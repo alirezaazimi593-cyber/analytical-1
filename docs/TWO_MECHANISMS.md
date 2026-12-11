@@ -31,7 +31,7 @@ If the intervals $[\lambda_i(H)-\varepsilon,\lambda_i(H)+\varepsilon]$ are inter
 $$
  \boxed{|s_i-\lambda_i(H)|\le\varepsilon,\qquad i=1,2.}
 $$
-For a rigid pair a distance at least $m>0$ from the endpoints, $t>v+a^2/m$ suffices. Neither threshold contains $(d_2-d_1)^{-1}$. Uniformity across geometries requires uniform $a,v$ and endpoint margins.
+For a rigid pair a distance at least $m>0$ from the endpoints, $t>v+a^2/m$ suffices. Neither threshold contains $(d_2-d_1)^{-1}$. Uniformity across geometries requires uniform $a,v$ and endpoint margins. Both $a^2$ and $v$ scale with $\|K^{-1}\|$, so the thresholds on $t$ are relative to the weakest connection stiffness. A family of patterns with arbitrarily weak individual screws needs a uniform bound on $\|K^{-1}\|$ before the thresholds are uniform.
 
 ### Proof and field recovery
 
@@ -41,7 +41,7 @@ $$
 $$
 The full negative index and nullity equal those of $P(s)$. The resolvent identity bounds $\|P(s)-(H-sI)\|$ by $\varepsilon$. Moreover $G[Ub+f+Jz]=|b|^2+G[f+Jz]$; minimizing at fixed $b$ yields $P(s')\preceq P(s)-(s'-s)I$ for $s'>s$. Each ordered continuous eigenvalue therefore crosses zero once, in its stated interval. At $l$ the full form is positive, excluding earlier loads by monotonicity. This proves the count, even when both brackets overlap. The threshold follows from $\|D_0-H\|+\varepsilon\le a^2/(t-v)$.
 
-For $b\in\ker P(s)$, the reconstructed field is $Ub+Jz-T_s^{-1}L_sz$, where $z=-K^{-1/2}(tI+V_s)^{-1}Ab$. If the predicted splitting $g=\lambda_2(H)-\lambda_1(H)>2\varepsilon$, projection on the opposite eigenvector bounds $\sin\angle(b,b_i(H))\le\varepsilon/(g-\varepsilon)$. At coalescence the pair remains identifiable even if an individual direction is undetermined.
+For $b\in\ker P(s)$, the reconstructed field is $Ub+Jz-T_s^{-1}L_sz$, where $z=-K^{-1/2}(tI+V_s)^{-1}Ab$. If the predicted splitting $g=\lambda_2(H)-\lambda_1(H)>\varepsilon$, then $|s_i-\lambda_i(H)|\le\varepsilon$ puts the opposite eigenvalue at distance at least $g-\varepsilon>0$ from $s_i$, and projection on the opposite eigenvector bounds $\sin\angle(b,b_i(H))\le\varepsilon/(g-\varepsilon)$. At coalescence the pair remains identifiable even if an individual direction is undetermined.
 
 Write $p_{ij}=r_i^TK^{-1}r_j$, $h_i=d_i-p_{ii}/t$. The closed prediction is
 $$
@@ -51,7 +51,7 @@ The common virtual work of the two reaction patterns controls mixing. A symmetry
 
 ## A four-piece folded section with an analytically certified pair
 
-Take two identical flat covers of width $b$, thickness $t_f$, and two folded side channels with return flanges and facet thicknesses at least $t_s$. Each cover overlaps the returns. Clamp incremental displacement and slope at $x=0,L$. Disjoint screw footprints of positive area fit strictly inside the four laps and in end zones $x\le e$ or $x\ge L-e$, $0<e<L/2$. Use prescribed uniform compressive stress, inactive interface contact and positive elastic bilateral screw stiffness. All facets have isotropic $E$ and $0<\nu<1/2$. Folds have displacement and angle compatibility. This section models cover, web and flange deformations including eccentric slip at the sheet surfaces.
+Take two identical flat covers of width $b$, thickness $t_f$, and two folded side channels with return flanges and facet thicknesses at least $t_s$. Each cover overlaps the returns. Clamp incremental displacement and slope at $x=0,L$. Disjoint screw footprints of positive area fit strictly inside the four laps and in end zones $x\le e$ or $x\ge L-e$, $0<e<L/2$. Use prescribed uniform compressive stress, tied (bilateral) laps and positive elastic bilateral screw stiffness. The laps carry no unilateral contact constraint, so a mode and its negative are both admissible; in a physical gap-free lap one sign of the cover trial field below would press into the return flange. The certificate therefore concerns the bilateral model. A unilateral interface needs a separate argument on the compatible cone, where the pair may reduce to a single mode. All facets have isotropic $E$ and $0<\nu<1/2$. Folds have displacement and angle compatibility. This section models cover, web and flange deformations including eccentric slip at the sheet surfaces.
 
 On each facet use positive plane-stress membrane energy on $H^1$ and the Kirchhoff–Love bending form on $H^2$,
 $$

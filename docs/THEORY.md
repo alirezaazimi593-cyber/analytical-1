@@ -114,6 +114,8 @@ Indeed \(m_T(n)\le n^{-s}\), which handles the high frequencies by the assumed a
 \]
 After scaling \(v=Nu\), the integral tends, after multiplication by \(N^s\), to \(\Gamma(s)\zeta(s)\). Choose a carrier achieving \(a_*\). Feasibility then requires \(1/B\le a_*-(2(1-\epsilon)\gamma\zeta(s)+o(1))N^{-s}\). Invert, then send epsilon to zero. This proof is uniform over clustered nodes and vanishing spring weights; no local spacing assumption is made.
 
+Remarks on the hypotheses. (i) The condition \(s>1\) is needed: for \(s\le1\) the integral \(\int_0^\infty v^{s-1}/(e^v-1)\,dv\) diverges at the origin, and \(s=1\) is a logarithmic borderline not covered here. (ii) If the two tails differ, \(r_m\sim\gamma_\pm|m|^{-s}\) as \(m\to\pm\infty\), the Hardy bound is applied to each sign separately and the limit is \(N^s(B_N-B_\infty)\to(\gamma_++\gamma_-)\zeta(s)B_\infty^2\). (iii) The identification of \(B_\infty=1/a_*\) with the continuous-measure infimum rests on translation averaging. The two bounds above already prove \(B_N\to1/a_*\), so \(B_\infty:=\lim B_N\) may be taken as the definition without that step.
+
 **Matching upper bound.** For equal stiffness and equally spaced nodes with N larger than the span of the carrier indices, the carrier columns belong to distinct discrete Fourier classes. The minimized compliance matrix is diagonal with entries
 \[
 1/B+r_j+\sum_{\ell\ne0} r_{j+\ell N}.
@@ -122,7 +124,7 @@ Thus the exact uniform-grid budget is
 \[
 B_N^{\rm grid}=\max_j\left(a_j-\sum_{\ell\ne0}r_{j+\ell N}\right)^{-1}
 \]
-when all denominators are positive. Dominated convergence (the finite carrier set is fixed) gives \(N^s\sum_{\ell\ne0}r_{j+\ell N}\to2\gamma\zeta(s)\). This matches the lower bound. The theorem does not assert exact finite-N optimality of the grid for a general symbol.
+when all denominators are positive. Dominated convergence (the finite carrier set is fixed) gives \(N^s\sum_{\ell\ne0}r_{j+\ell N}\to2\gamma\zeta(s)\). The domination uses \(r_m\le C|m|^{-s}\) for all \(m\ne0\), which follows from the asymptotic together with positivity off the finite exceptional set, and \(|j+\ell N|\ge N|\ell|/2\), valid for \(N>2\max_{j\in\mathcal M}|j|\). This matches the lower bound. The theorem does not assert exact finite-N optimality of the grid for a general symbol.
 
 For a single carrier with an even demodulated moment sequence \(r_{j\pm n}=\int_0^1 t^n d\omega(t)\), the same proof without truncation gives the exact finite-N minimum \(B_N=(a_j-2\sum_{\ell\ge1}r_{j+\ell N})^{-1}\) if its denominator is positive. If nonpositive, no finite positive budget on N nodes works. The equally spaced equal-weight design attains the minimum.
 
@@ -135,7 +137,7 @@ For a justified edge principal symbol substitute its corresponding coefficient, 
 
 ## 9. Exact target multiplicity and spectral orthogonality (from the overlapping chat)
 
-For an invertible self-adjoint target form H with finite negative index r, bounded C of finite row dimension m, and SPD K on the active observation range, define N=-C H^{-1} C^*, J=K^{-1}-N. Two Schur congruences of the block matrix with blocks H, C^*, C, -K^{-1} give
+For an invertible self-adjoint target form H with finite negative index r, bounded C of finite row dimension m, and SPD K on the active observation range, define N=-C H^{-1} C^*, J=K^{-1}-N. Two Schur congruences of the block matrix with blocks H, C^*, C, -K^{-1} give (in infinite dimension the inertia additivity is applied with H invertible, of finite negative index, and C of finite rank, so the argument reduces to a finite-dimensional one)
 \[
 n_-(H+C^*KC)=r-n_-(J)-n_0(J),\qquad
 \dim\ker(H+C^*KC)=n_0(J).
