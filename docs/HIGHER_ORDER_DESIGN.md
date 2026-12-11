@@ -252,3 +252,51 @@ For s=4 and t=6 choose gamma_s=1/[2 zeta(4)] so c_s=1 (a synthetic normalization
 ## 7. Which asymptotic information is universal?
 
 The leading equivalence (2) determines a first nonzero exponent and coefficient, including degenerate cases of arbitrarily small first-scale sensitivity. It does not guarantee a full Puiseux series for the original discrete optimum: the high-frequency relative error can be e.g. O(1/log |m|) and then the next term need not be algebraic. Even the scalar row can exhibit an N^-s/log N correction if the tail is modified accordingly; the theorem here makes no claim of its exact next coefficient. The semialgebraic effective problem itself has a Puiseux expansion, but transferring more than its first nonzero term would require quantitative high-frequency remainder and stronger grid/sampling comparisons. Likewise the quadratic exposure result for free transverse location in VECTOR_FREE_CONTACT §7 does not automatically extend (2) to all higher-order free-location degeneracies: small shifts of the continuous optimum and newly purchased auxiliary locations may change the effective tangent problem. Contact requires the admissible-variation and complementary-minimum hypotheses of that file.
+
+
+## 8. Retaining soft complementary modes: uniform reduction without inverse small gaps
+
+A closing gap in the elastic complement cannot be handled by pretending its inverse stays bounded. There is, however, a useful extension when the closing gap involves only finitely many modes in finitely many harmonics. This section supplies an independent uniform comparison under stronger finite-frequency force positivity. It is not a general theorem for infinitely many soft modes.
+
+Allow a parameter tau (e.g. target or geometry) and split the translation-invariant target space into a finite retained space E_tau and a complementary space F_tau, orthogonal for Q_tau. Retain every potentially soft mode, including positive ones, in the same finite set of harmonic carriers j. On the retained carrier let the actual target matrix be L_j(tau), Hermitian of any inertia, including zero eigenvalues. Use the observation T_j(tau) with no necessary full column rank. On the remaining F_tau assume uniform coercivity in its energy norm, bounded observations and the uniform separated scaled principal and sign-pair assumptions of §1. The finite retained space and port dimensions and carrier indices are fixed. At any zero harmonic either retain all relevant relative affine amplitudes as another carrier or eliminate them via the force balance as in MULTIROW (in the latter case no retained carrier at zero). Common invisible gauges are removed. When zero is retained there is no eliminated affine force constraint on those same amplitudes.
+
+The extra low-mode assumption for this extension is that at each fixed finite harmonic m the complementary compliance R_m is uniformly strictly positive on **all** force directions allowed by the eliminated affine balance, including at retained carriers (other than the selected carrier when applying the lower test). This is stronger than positivity only on zero-demand force subspaces at other carriers. It cannot be inferred just from coercivity of the remaining F_tau; it requires sufficient observation of that complement. Uniform boundedness of the retained matrices and shapes and of the fixed-mode complementary data is assumed. The budget bound used in §2.1 is taken uniform for the designs considered.
+
+With these conventions, the exact continuous condition is
+$$
+ L_j+T_j^*U(b,R_j)T_j\succeq0 ,
+$$
+and define \(\mathcal V_\tau(M)\) by (1) replacing its constraints by
+$$
+ L_j+T_j^*U(b,R_j+W(n))T_j\succeq0 . \tag{7}
+$$
+No inverse of L_j is taken, so zero or small retained target eigenvalues do not cause a singular algebraic formula.
+
+**Uniform comparison.** For every tolerance eps>0, all sufficiently large padded counts and bounded budgets, the lower effective test with (1-eps)W is necessary for actual feasibility, and the upper grid test with (1+eps)W is sufficient. Consequently (4) holds for K_N(tau) and V_tau with a uniform sufficiently large N whenever the finite effective near-optima and the actual near-optima involved in the comparison have a uniform budget bound. For fixed data and an attained finite continuous optimum, a strictly feasible finite budget in (7) at W=0 suffices for such a bound. Uniform strict feasibility and bounded carrier/port data suffice for parameter families. A physical ceiling can fail strict feasibility, so a uniform bounded-budget assertion is not automatic near that ceiling.
+
+Proof: eliminate F_tau by completing squares. The exact effective spring penalty on a retained displacement a=(a_j) is
+$$
+ \mathcal P_N[a]=\sup_{p}
+ [2\Re\sum_j \widehat p(j)^* T_j a_j
+ -\sum_{ri}\|p_{ri}\|^2/k_{ri}
+ -\sum_m\widehat p(m)^*R_m\widehat p(m)] ,
+$$
+with only the eliminated affine force balance on p. Stability is \(\sum_j a_j^*L_j a_j+\mathcal P_N[a]\ge0\) for all retained amplitudes. For the lower necessary condition take a supported at one carrier j. Now p in the supremum has arbitrary other carrier moments, not necessarily zero-demand moments. The strengthened positivity assumption allows the uniform low-frequency step of §2.1 for these arbitrary forces. Apply (3) with z=phat(j), and maximize over all supported z, relaxing any remaining affine restriction on that carrier if necessary (the convention above ensures none on a retained carrier). This yields
+$$
+ \mathcal P_N[a]\le a_j^*T_j^*U(b,R_j+(1-\epsilon)W(n))T_j a_j .
+$$
+Necessity of each matrix condition follows without requiring L_j negative definite or inverting it. For the upper construction take equal grids, and use independent demodulated forces at each carrier as in §2.2, now as a restricted family in this supremum, rather than as a dual for -L_j. Their exact carrier values are independent; the separated majorant bounds their work by the sum of their supported row compliance works with (1+eps)W. Maximization over all z_j then gives
+$$
+ \mathcal P_N[a]\ge\sum_j a_j^*T_j^*
+ U(b,R_j+(1+\epsilon)W(n))T_j a_j .
+$$
+This proves sufficiency for the entire retained space including cross-carrier combinations. The count dilation proof is identical, and its uniform cutoff uses only the complement force coercivity and summable principal tails, not a retained eigenvalue gap.
+
+This comparison is valid for arbitrary varying tau satisfying the uniform assumptions. It does not by itself imply a relative equivalence of excess along a joint parameter/count transition where the continuous optimum, its scale or strict feasibility may change. For example an inactive retained direction may reach a threshold at exactly a particular count. The count dilation changes count but holds tau fixed; transferring a small joint leading term requires uniform continuity of the rescaled effective value under that dilation. For fixed tau with nonzero unstable retained directions, strict continuous feasibility and rational powers, the proof of positive growth and Puiseux applies as in §2.4: a positive continuous budget is necessary, and replacing a scalar alias by the smaller effective b' gives the same positive budget difference. If there are no unstable directions, zero springs may be feasible at all N, and a positive leading coefficient is not asserted.
+
+**Elementary visibility obstruction.** Let a single scalar port observe two retained amplitudes by T=(1,1) and let \(L=\operatorname{diag}(-d,\varepsilon)\), \(d,\varepsilon>0\). Write u=U(b,R+W)>=0 for its effective stiffness. Then stability of the entire retained two-dimensional block requires
+$$
+ \begin{pmatrix}u-d&u\\u&u+\varepsilon\end{pmatrix}\succeq0,
+ \qquad \det=-d\varepsilon+u(\varepsilon-d).
+$$
+If \(\varepsilon\le d\), no finite u can stabilize the block (at equality the dark vector has zero energy but nonzero cross work). If \(\varepsilon>d\), the exact condition is \(u\ge d\varepsilon/(\varepsilon-d)\), which also ensures the first diagonal is positive. Thus near a closing positive target gap, simply projecting out the positive mode would predict the incorrect threshold u>=d. For R+W>0, u has the ceiling 1/(R+W); the required threshold may exceed it even when epsilon>d. This is a full retained two-mode result rather than a divergent complement inverse. It illustrates the additional visibility and feasibility obstructions; it is not the physical two-cover model of TWO_MECHANISMS.
