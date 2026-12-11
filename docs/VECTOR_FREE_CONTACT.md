@@ -136,3 +136,75 @@ $$
 The operator-norm convergence of H_N to H multiplies this bound by 1+o(1), which does not affect the following estimate. The diagonal quadrature error is uniformly o(N^-s_a) by p>s_a+2. The correction measure has work \(N^{-s_a}\int q(a,y)dh(y)\), with q continuous uniformly near A. Strict tangent feasibility at a_0 gives a positive margin times N^-s_a, and continuity preserves half that margin near A (including all auxiliary off-row atoms). Finally, the mixed term \(C N^{-(s_a+s_0)/2}d\) is bounded above by \((c/4)d^2+C' N^{-(s_a+s_0)}\) by Young's inequality. The last term is o(N^-s_a), and the quadratic error \(C N^{-s_0}d^2\) is absorbed by the assumed growth of Phi. Thus the full-field upper inequality remains nonnegative near A. The remainder of the proof is unchanged. This avoids wrongly assuming that slow-channel absence on A extends to a whole neighborhood.
 
 For a bilateral model with finitely many carriers, the complementary minimizer is linear in a, its row traces have finite harmonic support, and Phi is a PSD quadratic form; the two growth/Lipschitz assumptions therefore hold whenever the complement is coercive. For unilateral contact the growth and Lipschitz Fourier estimates must be proved for the actual cone minimizers; continuity and pressure confinement alone are not sufficient for the stronger exponent. In the fixed interior disk model the result may give s_a=6 even with a coupled quartic tangent channel, if the global dual and critical-force hypotheses are verified. It is not an assertion that any arbitrary physical vector-contact section has that polarization.
+
+
+## 7. Quadratic transverse exposure: high-frequency transport rather than total-norm transport
+
+The condition alpha>beta/2 in §§1–3 was sufficient but not necessary. In particular an isolated *interior* optimum of a smooth exposure function will normally have a quadratic loss, not a linear one. We now prove the same sharp coefficient for beta=2 under a different regularity condition. We do not assume that the transverse displacement of the connectors is smaller than the leading square-root excess.
+
+Retain all hypotheses of §§1–5 except the condition alpha>beta/2 and replace the exposure estimate by
+$$
+ 1-\Psi_{\lambda_0}(y)\ge c\,\operatorname{dist}(y,\{y_r\})^2 .
+$$
+Assume that the observation maps y->C_y(0) are continuously differentiable in operator norm on the transverse intervals, on X and hence on V, including one-sided derivatives at permitted endpoints. It suffices that they extend with that regularity to a neighborhood of each y_r and are uniformly Lipschitz elsewhere. Assume for the following proof that the row principal symbols in V have the sign-paired block-diagonal property of HIGHER_ORDER_DESIGN §1. This holds for the fixed circular disk symbol of RECTANGULAR_MIXED. The upper hypotheses and proof are unchanged. Then formula (1) holds at the universal scale s. With the extra growth and trace Lipschitz hypotheses of §6, it also holds at the faster active scale s_a. No new term is needed in the leading coefficient under these differentiability and sign-sum hypotheses.
+
+**Why total-norm transport is insufficient.** Let d_i=dist(y_i,{y_r}) and Delta=K_N-K_*. Equation (2) of this file gives
+$$
+ \sum_i k_i d_i^2=O(\Delta)
+$$
+from lambda_0. For another global witness lambda, the same inequality (2) controls the integrated spring-work defect E and dual load defect F by Delta. Moving the loads to the nearest row now changes their total dual norm by O(sqrt(Delta)), not necessarily o(sqrt(Delta)). Simply reusing (3) would be unjustified. We use only the high longitudinal frequency part of that transport error, because the Hardy lower bound can be obtained with arbitrarily small weights at finitely many low frequencies.
+
+Let \(\Pi_{>M}\) be the orthogonal longitudinal Fourier projection onto |m|>M in the dual norm of V induced by Q|V. The form and V are translation invariant, so Fourier modes are orthogonal. In this proof a load is represented as a functional on V, not as a distribution in an unrelated L2 norm. The derivative of the adjoint of a port evaluation, \(\partial_y C_y(0)^*\), is a continuous family of operators from a finite-dimensional port space into V'. Its images of the unit ball form a compact set as y varies over a compact interval. Therefore the strong convergence \(\Pi_{>M}\to0\) is uniform on this set. At any theta the same estimate holds since translations are isometric and commute with the projection. In particular there are numbers \(\epsilon_M\to0\) such that
+$$
+ \|\Pi_{>M} C_{y_r}(\theta)^*\|\le\epsilon_M,\qquad
+ \|\Pi_{>M}(C_y(\theta)^*-C_{y_r}(\theta)^*)\|\le \epsilon_M |y-y_r|
+$$
+for y in the same local interval near the row. For y outside that neighborhood use compactness of the evaluation family and a fixed positive lower bound on d_i, giving the same estimate with a possibly enlarged epsilon_M->0. If Y is a union of disjoint intervals, this argument also handles nearest-row assignments across components. The full-norm versions of these estimates have a fixed constant instead of epsilon_M.
+
+For the forces of (2), put \(g_i^r=C_{y_r}(\theta_i)u_{a,\tau}\) with r the assigned row. Define the **ideal row load**
+$$
+ L^0=\sum_i C_{y_r}(\theta_i)^* k_i g_i^r,\quad
+ L=\sum_i C_{y_i}(\theta_i)^*p_i,\quad
+ L_*=\sum_r\int C_{y_r}(\theta)^* b_rg_{a,r}(\theta-\tau)
+ \frac{d\theta}{2\pi}.
+$$
+Here L, L^0 and L_* depend on a,tau,N. The integrated squared norm of L-L_* is F. Subtract L^0-L by first moving the actual force p_i, then replacing it by k_i g_i^r. Cauchy–Schwarz and the above derivative bounds give
+$$
+ \begin{aligned}
+ \|\Pi_{>M}(L^0-L)\|
+ &\le \epsilon_M\left[
+  (\sum_i k_i d_i^2)^{1/2}(\sum_i\|p_i\|^2/k_i)^{1/2}
+  +(\sum_i k_i)^{1/2}
+    (\sum_i\|p_i-k_i g_i^r\|^2/k_i)^{1/2}\right].
+ \end{aligned}
+$$
+The norms of u_a on A and total budget are bounded. The integral of sum ||p_i||²/k_i is bounded because p_i=k_i g_i+defect and (2) controls the defect. The last squared defect integral is O(Delta), by the uniform Lipschitz bound on g and sum k_i d_i²=O(Delta). These constants may depend on lambda; uniformity over the entire dual set is not needed. Thus
+$$
+ \int_A\overline{\|\Pi_{>M}(L^0-L)\|^2}\,d\lambda
+ \le C_\lambda\epsilon_M^2\Delta,\qquad
+ \int_A\overline{\|L^0-L_*\|^2}\,d\lambda\le C_\lambda\Delta .
+$$
+For every eta>0 take the high cutoff M sufficiently large. The quadratic norm inequality then yields
+$$
+ \int_A\overline{\|\Pi_{>M}(L^0-L_*)\|^2}\,d\lambda
+ \le (1+\eta)\Delta . \tag{6}
+$$
+Constants and tolerances can be chosen by first using a smaller tolerance in the inequality for the norm of a sum and then choosing M. This is where compactness of the derivative, rather than just a Lipschitz bound, is used.
+
+**Lower coefficient.** Take phase Fourier coefficients of the ideal row load at each fixed finite set |j|<=J. In spatial harmonic m!=j its port force is exactly \(v_{r,j}(m)=b_{N,r}\widehat g_{a,r}(j)\mu_r(m-j)\), with the stiffness probability measures of §3; at m=j subtract the continuous reference. The row budgets converge as in §2, which used exposure and uniqueness, not alpha>beta/2. In (6) keep only |m-j|>M+J. All these modes are high, the reference is absent, and the scaled Loewner comparison of R^V_m with the signed shifted principal symbol has arbitrarily small relative error by increasing M. Pair m-j=k and -k using the reality of the purchased measures, so the block-diagonal sign sum yields a sum of nonnegative scalar powers for every a,j. Use the truncated Mellin weight for each power as in HIGHER_ORDER_DESIGN §2.1. For the finitely many missing nonzero |m-j|<=M+J the full-norm bound above and the strict positivity of the finite-frequency R^V_m give
+$$
+ \int_A\sum_{|j|\le J}\sum_{0<|m-j|\le M+J}
+ \|v_j(m)\|^2\,d\lambda\le C_{\lambda,M,J}\Delta .
+$$
+Here m=j is excluded, which matters because the reference load is present there. Choose T small so the truncated weights on this finite set cost at most eta Delta. Applying the Hardy integral yields
+$$
+ (1+O(\eta))\Delta\ \ge
+ \sum_{|j|\le J}\int_A\sum_{r,l}
+ 2b_{N,r}^2 (E_{rl}H_r^{1/2}\widehat g_{a,r}(j))^*
+ G_{rl}(E_{rl}H_r^{1/2}\widehat g_{a,r}(j))
+ \frac1{\Gamma(s_{rl})}
+ \int_0^T\frac{u^{s_{rl}-1}}{e^{N_r u}-1}\,du\,d\lambda .
+$$
+A row with positive limiting budget has a nonzero number of stations; all such budgets are positive by the retained assumptions. This bound holds along near-optimal sequences; the integral is nonnegative and exact up to the fixed tolerance. At the universal slow scale discard faster groups; for the active scale all slower force groups are exactly absent on A. Pass to a subsequence of fractions, take the liminf after multiplying by N^s (or N^s_a), use the integral asymptotic or its bounded-count positive value, then J->infty and eta->0. Parseval gives exactly max over lambda of sum c_r(lambda)/alpha_r^s, as in §3. The auxiliary-location upper construction of §4 and the faster-growth argument of §6 are unaffected. This proves the extension.
+
+**Mechanical verification of differentiability.** For a fully interior translating uniform disk, observation of a membrane component u in H1, a slope of w in H2, or the normal value itself, is integration against a fixed normalized disk indicator. Its derivative with respect to transverse translation is the same disk average of the weak transverse derivative of the component. Operator-norm differentiability follows from the fundamental theorem for H1 translations into L2, with derivative continuity in operator norm because the translated disk indicator is continuous in L2. Explicitly the difference of two derivative functionals is bounded by the L2 norm of the difference of their shifted indicators times the L2 norm of the component derivative. Integrating these continuous derivative functionals proves differentiability without requiring H2 membrane fields or H3 bending fields. Smooth port shapes and frame maps preserve it. The footprint and its translations must be entirely within the facet, or a suitable extension with the actual observation definition must be justified. Thus beta=2 is now covered for fully interior fixed disks and smooth shapes when the other exposure, cone, coercivity and trace assumptions hold. No result for higher-order flat exposure beta>2, edge-truncated disks, or contact constraints preventing the V-ball is implied.
