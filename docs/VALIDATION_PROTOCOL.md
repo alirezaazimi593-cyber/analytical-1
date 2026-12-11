@@ -37,3 +37,8 @@ INVERSE_MECHANICAL supplies an exact fixed hybrid continuum benchmark, with an i
 ## Eighth continuation: compatible root enclosure
 
 The shifted reference with physical opposite face offsets has a rigorous rational first-root certificate on the fully compatible invisible subspace. To compare with a numerical model, the single-sheet/overlap/ single-sheet geometry, translational-only individual prestress work, actual face translations, induced overlap stress moment and work-conjugate shifts must all be reproduced. The certificate is not a finite-screw target guarantee. No FE was run. The exact grid inner-detuning law is mathematical for overlapping distributed observations; physical minimum pitch is not waived.
+
+
+## Certified scalar-contact reference
+
+The [executed interval benchmark](../verification/analytical_validation/CERTIFIED.md) encloses finite-target continuous and grid budgets in the complete cone, with a quantitative continuous placement margin and separate bilateral calculation. Use these as reference data for an independent constrained FE study, not frozen-contact linear buckling. Section 8 records FE/physical verification requirements and the severe observability limitation of the tiny fixed-target excess. No physical measurements or FE validation are available.

@@ -187,3 +187,8 @@ The first actual arbitrary-layout sextic boundary path is now resolved under the
 ## Overlapping-plate manuscript equation review
 
 For the overlapping-plate manuscript based on 83be619, Appendices A–C derive modal normalization, the two-sided sampling constant, the finite-grid variational stiffness, and the projected strip compliance for the second-order onset coefficient. Equation (C5) controls the harmonic truncation of that coefficient. The theorem takes the count limit at fixed positive target increment and positive clearance. No numerical or experimental validation is included in this review.
+
+
+## Scalar contact manuscript: numerical certification
+
+See [CERTIFIED.md](../verification/analytical_validation/CERTIFIED.md) for the directed interval derivation, executed scripts and raw logs. The free root and J are enclosed independently; the full unilateral energy at finite target is bounded by point relaxation for stability and an explicitly repaired nonpenetrating trial for instability. The all-phase check is analytic. A uniform positive transverse exposure and contact-free row-gap certificate is obtained for 0<d<=1e-6 MPa, so the continuous budget is globally optimal in the permitted strip for this geometry. Eight aligned even-grid counts and four positive target increments were executed; the N=1024 normalized fixed-target ratio is [0.999758017,1.000035627]. The bilateral comparison is separate. This does not certify arbitrary finite-layout optima, FE or experiments, exact contact patch shape, or wider target/geometry ranges.

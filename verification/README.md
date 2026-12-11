@@ -33,3 +33,8 @@ The new test_inverse_mechanical.py contains two tests: closed scalar inverse tra
 Six new checks in test_fractional_detuning.py cover synthetic joint feasible recovery and slack sextic absorption, continuous detuning primal/dual scaling, full-transfer implicit stress derivative, flat compatible ceiling and origin invariance, full-width compatible boundary work/characteristic determinant, and constrained count KKT allocation. They require mpmath and SciPy (via test_inverse_mechanical). They were run with the four recent test files (26 passes). The synthetic detuning test varies the scalar demand with fixed compliance, not the entire physical stress family; the exact transfer derivative is tested separately.
 
 Six further tests: test_inner_detuning.py (five checks of effective inner recovery, shifted oscillatory residue sum, unequal-centroid full transfer, fold work conjugacy, and full shifted-lap transfer) and test_compatible_enclosure.py (one exact rational determinant/root screen). compatible_enclosure.py uses only the standard library, integer outward rounding and explicit Taylor tails; it is not an FE solver. The six tests and 26 recent tests passed together. The 19 oldest tests were not rerun.
+
+
+## Scalar unilateral-contact manuscript
+
+See [analytical_validation/CERTIFIED.md](analytical_validation/CERTIFIED.md) for the directed-interval scripts, mathematical derivation, reproduction commands, full raw output and limitations. The earlier floating scripts and onset-first diagnostic are distinct from the new fixed-target certificates. Use Python without -O. No FE/physical validation.

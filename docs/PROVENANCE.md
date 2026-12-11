@@ -56,3 +56,8 @@ Base 5c91e3dbcff2e42dfd961a0702db89ec89e2711d. INNER_DETUNING is a new proof of 
 ## Overlapping-plate manuscript equation review
 
 The analytical appendices of manuscripts/optimal-connector-placement.md were derived from the energy, row work and contact cone of the manuscript at 83be619. Markdown is the equation source for the accompanying Word document. No benchmark or measurement is used in the new derivations.
+
+
+## Scalar contact manuscript independent verification
+
+Reference manuscript commit 44bc2fb784a0d9391e3072d03393bf09530a83f3. Historical floating diagnostics are preserved separately. SHA-matched interval code and six raw logs were added at 8bf15d1bdc3f477615713f29428704ed24c33ef7; independent bilateral code/log at fdaa540289f794077de383a920ee6aa1a84d5847; original onset-first diagnostic at d18399f74b15418024527ff230d7daa7e309461d. [Derivation, commands and scope](../verification/analytical_validation/CERTIFIED.md). No numerical result fitted to the manuscript asymptotic prediction; no physical test or FE run.

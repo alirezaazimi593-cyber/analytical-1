@@ -66,3 +66,8 @@ for d in ['1e-6','3e-7','1e-7','3e-8']:
 ```
 
 The theoretical A is computed *only after* the independent continuous and discrete budgets. No fixed-d ratio is forced to 1. The intervals expand at N=1024 owing to subtracting two nearly equal budgets and the numerical padding. The bounds do not include a directed-rounding estimate of all finite Green solves, FFT, root and zeta arithmetic; in particular the printed digits of individual budgets must not be treated as certified. No proof of a practical d-range, other geometries, nonaligned or irregular finite layouts, actual pressure fields or FE validation is implied.
+
+
+## Superseding directed-interval results
+
+The fixed-target results in the floating diagnostics above are superseded by [CERTIFIED.md](CERTIFIED.md), which contains the analytic proof, exact commands, limitations, and links to the new code and logs. The archived preliminary scripts and selected raw logs remain available for comparison; not every historical intermediate stdout file is archived. No physical or FE run has been performed.
