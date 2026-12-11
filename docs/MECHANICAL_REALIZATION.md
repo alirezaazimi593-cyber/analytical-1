@@ -269,3 +269,38 @@ Here signed e_i,e_j are the offsets of that port and the bars denote the same ha
 For the shifted reference pair, even one row of the overlap has the two by two slope-sum matrix with columns proportional to \((i q\bar\phi(z_1),\bar\phi'(z_1))\) and \((i q\bar\phi(z_2),-\bar\phi'(z_2))\). Its determinant has magnitude \(q(\bar\phi(z_1)\bar\phi'(z_2)+\bar\phi(z_2)\bar\phi'(z_1))>0\) on the compact permitted interval. Thus no hidden charged fast-only near-onset mode with opposite nonzero offsets is possible even by selecting other interior rows in this reference geometry. For arbitrary prescribed row sets, to use the small-correction argument also require that the optimal total budget is O(d); here the two slope channels at any single row already have full negative rank for fixed e>0, giving such a feasible continuous bound as d->0. This statement excludes zero slow work at an active field; the general higher-order theorem may then give a positive quartic coefficient for prescribed rows under its other hypotheses. The proof is not a global support/exposure theorem for a different geometry.
 
 To realize the fixed-section fractional mechanism, the inverse mechanical search must instead find a coupled structure with a sufficiently large critical kernel, a positively charged fast-only space satisfying the physical equations above (or their folded-frame analogues), and a simultaneously critical slow-visible direction outside every optimal multiplier range. Its full positive complement, strict feasibility, and the higher-order projected constraints analogous to (6) of HIGHER_ORDER_DESIGN must be checked. Exact or approximate matching of only a few eigenvalues is insufficient. The reference shifted pair fails this necessary test; no fixed thin-walled section with p=16/3 has been certified here.
+
+
+## 6. Independent closed-transfer evaluation at a fixed target
+
+This supplies actual six-channel complementary data for the concrete model, not only a limiting onset-mode estimate. Use the real axial phase frame (u_axial=i u, divide the axial port by i) and the eight-state Hamiltonian A8 of SPECTRAL_CERTIFICATES with translational prestress only. Set E(y)=exp(A8 y), \(F=E(b)_{f,x}\) where b is sheet width; \(\Pi_x,\Pi_f\) select its displacement and force states. For a port P_i acting on the four displacement components x, define \(\mathsf P_i=P_i\Pi_x,\ \mathsf J_i=\Pi_f^TP_i^T\). Variation of constants for a point force requires the force-state jump \(-P_i^T p\), because the boundary work from the two sides of a source is minus the jump times the test displacement. The free left and right ends have zero force state. Thus for a point observation at y and source at z the full (not pole-subtracted) response is
+$$
+ \mathsf P_i E(y)\Pi_x^T F^{-1}\Pi_f E(b-z)\mathsf J_j
+ -1_{y>z}\mathsf P_i E(y-z)\mathsf J_j.
+$$
+The matrix disk multiplier is the entire series \(\mathsf M=M(A8)\) of §2.1, with \(r^2\) replaced by \(A8^2\). Averaging E(y+u) over the disk yields E(y)M. For the first term use M on both sides of the middle boundary inverse; all these exponential functions commute on their respective side, not across the boundary inverse. In the particular term, for disjoint transverse disk supports with y>z the exact integral is E(y-z)M², and for y<z it is zero. At equal centers use
+$$
+ \mathsf Z=\int_{-a}^{a}\int_{-a}^{u}
+          k_{q,a}(u) k_{q,a}(v) E(u-v)\,dv\,du .
+$$
+Sum the two sheets' responses with the appropriate signed port matrices and divide by L for the periodic total stiffness normalization. Then add \(TT^*/d\) to remove the negative pole. This gives exactly R in (8). Matrix functions or convergent series are valid even at confluent roots; the small regression uses an eigendecomposition only at the specified nonconfluent parameters. This expression uses the actual full plate domain and exact free-edge boundary conditions. In the numerical calculation only the bounded triangular integral uses Gauss quadrature (after u=a sin theta); the large near-pole homogeneous term uses analytic disk multipliers at 60 decimal digits. No post-hoc symmetrization of the compliance is performed.
+
+The reference evaluation uses d=10^-9 MPa, fixed before the count limit. Independent solution of the free shear equation gives sigma0=1.49383302207126220752824 MPa. The sufficient radii from (11) and the complete harmonic-1 complementary evaluations are:
+
+| quantity | e=0 | e=0.75 mm |
+|---|---:|---:|
+| s_+ | 5.34434188890e-6 | 1.55928017544e-5 |
+| s_- | .461466695831 | .461466816331 |
+| d_cert (MPa) | 4.51500130e-9 | 4.51802784e-9 |
+| K_* (N/mm), at d=1e-9 | .000374227573379907 | .000128264313564661 |
+| C_4 (N/mm) | 0 | 9.28393527863e-8 |
+| C_6 (N/mm), crossover coefficient | .129556022592319 | .00521636279181729 |
+| min eigenvalue of R, approximate (mm/N) | 2.684028122e-8 | 7.913306752e-8 |
+
+V_n=28909.1991737 mm/N; the two tangential entries of V_t are (.390274188845,.707371967281) mm/N at e=0 and (1.073254019323,.878116924900) mm/N at e=.75 mm. The very small load increment is chosen to lie within the explicit conservative onset estimate, not to represent a practically significant strengthening target. The fixed-e leading laws at this d are respectively \(.129556022592319 N^{-6}\) and \(9.28393527863\,10^{-8} N^{-4}\) N/mm for the budget excess. The normal coefficient in the eccentric column is for the uniform crossover formula; at this fixed nonzero e it is not a proved second asymptotic coefficient.
+
+A second sequential check, d->0 after extracting the coefficient at fixed d, gives \(b(e)/d\to1/s_+\), and \(C_6(0)/d^2\to1.2955601010376604\,10^{17}\), \(C_4(.75)/d^2\to9.283935047374942\,10^{10}\), with corresponding stiffness/stress² units. Do not interchange that near-onset limit with the count or lever-arm limit.
+
+The calculations are reproduced by verification/test_mechanical_realization.py. The free root and analytic disk multiplier were cross-checked against direct disk integrals. At d=10^-9 the 20- and 40-point Gauss rules in each triangular variable agree to the tolerances in the test; raw reciprocity norm is below 1e-20 and positive-work eigenvalues are checked without symmetrizing R. Numerical values use multiprecision with binary64 quadrature nodes, not outward rounding or interval enclosures. The proof of the sufficient radius is analytical, but its displayed decimal evaluation is not an interval certificate. The fixed target does not validate the larger historical scalar target. No full discrete/FE solve or experiment has been performed.
+
+For completeness the restricted positive-complement force hypothesis for the prescribed-row grid test holds here: if a force lies in ker T_j^* at a negative carrier and its complementary compliance work is zero, it annihilates both the negative amplitudes and all stable fields and hence all harmonic fields. Independence of the disk port loads established in §3 then makes the force zero. At zero use the identical argument with the actual affine balance; at all other harmonics no negative or affine field is omitted. The same property is uniform for the compact e family at finitely many fixed modes by continuity and positivity.
