@@ -46,3 +46,12 @@ THEORY.md §8 now proves the exact sharp coefficient for arbitrary longitudinal 
 2. For the unilateral design, determine whether the global minima proved to approach the base orbit have exact finite-load reflection symmetry or distinct patch masses, and prove the required second-order mass expansion. [Established contact results](CONTACT_AFFINE.md)
 3. For four periodic angles, recover or independently specify all facet/corner data and give sector-wise lower and upper certificates at the quoted endpoints. For general folded members, verify the spectral gap under their actual prestress work. [First-load certificates](SPECTRAL_CERTIFICATES.md)
 4. Distinguish the new full-field stiffness coefficient from prior equal-node quadrature and from existing built-up section mechanics. The latter includes buckling with discrete fasteners in GBT. Priority of the specific free-placement theorem still requires a systematic literature comparison. [Chakhkiev on periodic operator quadrature](https://www.mathnet.ru/eng/im1508) · [Basaglia and colleagues on built-up-section GBT](https://www.sciencedirect.com/science/article/pii/S0263823125006020)
+
+## Current priorities after the second audit (supersedes earlier open-status wording)
+
+1. Independently review CONTACT_DISCRETENESS, including the band coercivity, two-phase Parseval/Hardy lower bound, and uniform complementary upper construction; derive finite-N remainder and quantitative contact onset radius. Extend only after verifying the active rows remain strictly separated from contact.
+2. Sharpen the conservative bilateral d_cert with the exact parity and Green derivative inequalities; certify a concrete larger target including 1.51 MPa if possible.
+3. Recover the four-angle facet/corner/prestress specification and evaluate sector trace enclosures at the quoted endpoints. Do not substitute a different box or invent missing source data.
+4. Extend the rectangular theorem to nonunique/boundary optima and the mixed-power theorem to coupled principal symbols, variable footprint and finite strips.
+5. Evaluate the local transition variational function and prove uniform localization to the actual finite structure. Replication now proves existence of the full cell limit.
+6. Follow VALIDATION_PROTOCOL before claiming physical accuracy; run full FE/experiments only with separate authorization and the required data.

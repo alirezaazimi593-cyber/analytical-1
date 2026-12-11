@@ -1,0 +1,24 @@
+# Verification protocol and unresolved source inputs
+
+## Separate the three mechanical experiments
+
+1. Co-located two periodic overlapping strips: width 150 mm each, overlap 20 mm, t=1.5 mm, L=1000 mm, E=200000 MPa, nu=.3. Free longitudinal edges, fixed axial prestress, scalar opening springs strictly internal. The idealized scalar model excludes membrane/shear transfer and the parallel-axis increment.
+2. Periodic four-angle compatible model of STAGES_24_28: co-located and separated-mid-surface versions require different membrane/bending/rotary geometric work and exact eccentric displacement/force maps. Do not use a two-strip load or the clamped-cover theorem as its certificate.
+3. Clamped folded four-piece isolation example of TWO_MECHANISMS: a different admissible space and end conditions. Its analytical pair isolation is not a four-angle continuum numerical certificate.
+
+## Four-angle certificate input and acceptance
+
+Before a new numerical claim, recover the exact wall lengths/orientation, thickness/material, period, reference axial stress and its geometric-work terms, 8-state unloaded and prestressed wall matrices, eccentric and corner compatibility maps (including inverse-transpose work transport), sector convention and all high-harmonic screening constants. Record the original source or clearly specify a new benchmark. Existing historical summaries do not uniquely determine all these inputs. A search of accessible resources did not recover the original interval program or complete facet data. No substitute four-channel box is used.
+
+For each retained m and chi in {1,-1,i,-i}, evaluate the unloaded trace kernels and the moment enclosures in SPECTRAL_CERTIFICATES and THREE_EXTENSIONS. Supply the lower and upper load bounds, positive spectral/trace-class assumptions, arithmetic tolerances, and the excluded-harmonic lower bound. For the historical co-located interval (65.34439913,65.34439914) MPa and separated interval (92.994687,92.994688) MPa, require upper bounds below the high endpoint in at least one retained sector, lower bounds above the low endpoint in every retained sector, and a certified high-mode screen above the low endpoint. If a denominator interval contains zero, refine or report unresolved. No such endpoint table exists yet; neither historical decimal interval is upgraded.
+
+## Physical validation (not run)
+
+The analytical conclusions are statements about the specified conservative elastic model. An independent shell model should first match that mathematical model before adding physical complexity:
+- Use periodic constraints with the same prestress and free edges; compare the unloaded free load and the co-located full-compatibility and rigid-line limits. Verify geometric energy normalization, phase multiplicity, affine modes and reflection before comparing finite connectors.
+- Use the same spring work (normal scalar first, then independently calibrated vector footprint). Compare two internal rows with three distinct phases per row, a deliberately rank-deficient single row, and unequal weights/staggered locations at the same total budget. Report errors in the load increment, not just total load.
+- At fixed target and fixed clearance, increase N and compare N^3(K_N-K_*) against the analytical coefficient, with uncertainty in the optimization and discretization reported separately. Do not fit a slope and call it proof of global optimality. The fixed target must lie within a verified onset regime.
+- For unilateral contact use an initially touching frictionless interface with zero initial pressure, no artificial tie on the overlap, and retain relative opening and tilt. Verify that the unconstrained elastic perturbation calculation uses the correct contact cone; a conventional linear perturbation eigenanalysis that freezes an arbitrary active set is not sufficient. Compare integrated edge forces and active support, not just peak pressure. Below thickness/roughness scales use a physically appropriate 3D/contact model rather than claiming a plate asymptotic is experimentally resolved.
+- In the four-angle models validate the coincident and actual centroid variants separately, including rotation of force maps, shear/membrane work and eccentricity. Test modal identity and spectral gaps as well as first loads.
+
+Experiment requires material modulus/thickness and geometric imperfections, connector load-slip and opening/rotation characterization, fixture/end conditions, preload/contact/friction and uncertainty in onset identification. Measure the elastic onset and mode separately from nonlinear peak strength. Use independent calibration specimens and repeat tests; no measured data are available in this repository. The full FE study, calibration and experiment have not been executed in this continuation. The 15 small source regressions test algebra and Green response only.

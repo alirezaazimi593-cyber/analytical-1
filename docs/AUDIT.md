@@ -69,3 +69,21 @@ Earlier ledger entries describe the scope reached in the indicated revision. The
 [Subsequent proofs](THREE_EXTENSIONS.md) cover a common-station vector row, an order-three-halves edge-force imbalance bound and a sector moment test. The general active-contact coefficient, second mass derivative and decimal endpoint inequalities remain open.
 
 [Five-step continuation](FIVE_STEPS.md) gives the rank-stratified row count, a matrix sampling inequality and an aligned vector-row coefficient. For the prescribed symmetric two-row surface problem with a strict odd-sector gap it derives exact interchange symmetry and the second-order mass of every first minimizer. The unrestricted discrete unilateral design problem remains open.
+
+## Adjudication of the second audit (566c835)
+
+This section supersedes earlier status entries only in the stated domains.
+
+| Priority | Result | Status / limitation |
+|---|---|---|
+| P0 clustered Green | spacing/work screen, explicit rational option and two regression tests | All 15 small tests pass on SHA-matched sources. Fast screen is heuristic; rational entries are certified. |
+| P0 continuous surface optimum | [contact-free band theorem](CONTACT_DISCRETENESS.md) §1 | Proved for positive fixed clearance and sufficiently small target increment under the two strict geometry inequalities. |
+| P0 discrete surface optimum | [same theorem](CONTACT_DISCRETENESS.md) §§2–3 | Sharp global N^-3 coefficient in that class. Not a simultaneous d or clearance limit. |
+| P1 bilateral quantitative radius | [explicit bound](FREE_PLACEMENT.md#4-a-quantitative-sufficient-bilateral-onset-radius) | Sufficient, not maximal; the root-free reference formula is ~9.57638e-8 MPa. |
+| P1 four angles | [trace evaluation](SPECTRAL_CERTIFICATES.md) and [data requirements](VALIDATION_PROTOCOL.md) | No original facet/corner data or certified moment values recovered; endpoint digits remain unverified. |
+| P1 redundant row maps | [rectangular theorem](RECTANGULAR_MIXED.md) §1 | Full column rank, positive redundant-force complement, unique strictly positive continuous optimum; boundary/nonunique cases remain open. |
+| P1 mixed channels | [fixed-disk symbol and block-separated theorem](RECTANGULAR_MIXED.md) §§2–3 | Explicit Q^-4, Q^-5, Q^-6 principal orders. Genuinely coupled scaled blocks and general finite strips remain open. |
+| P2 count and stiffness | [full local cell limit](STAGES_29_44.md) | Exact variational transition function and explicit bounds, not its exact scalar evaluation or finite-member homogenization. |
+| P2 physical verification | [protocol](VALIDATION_PROTOCOL.md) | No full FE or experiment executed; no unsupported priority or acceptance claims. |
+
+Proofs use fixed prestress and the actual interior connector rows. The contact cost proof uses feasible variations supported away from the active surface and full complementary minimization, not an assumption that a contact cone is an invariant linear space.

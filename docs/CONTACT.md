@@ -84,3 +84,7 @@ A_{\mathcal K}(d)=
 +\frac{32L^3 H_r\mathcal J}{D_r\mathfrak b^2}d^3+o(d^3).
 $$
 Take N->infty at fixed d before d->0. The exponentially shrinking contact patch may prevent uniformity in a simultaneous limit; it does not itself prove noncommutation. See CONTACT_PATCH.md for the later conditional pressure-shape result.
+
+## Status update: sharp fixed-target surface result
+
+The [active-contact discreteness theorem](CONTACT_DISCRETENESS.md) now proves the previously conditional fixed-d global coefficient for the identical strips with fixed positive clearance, the two strict onset inequalities in FIVE_STEPS and sufficiently small positive d. The continuous optimum is globally attained by the uniform extreme permitted rows; the matching lower bound allows arbitrary sites and weights. The interior gap stays strictly positive about these rows, allowing unconstrained local test variations without violating the full contact constraint. For the upper bound the actual constrained complementary minimizers have exponentially decaying row traces near the critical orbit because pressure is a positive transverse distance from the rows. This replaces the earlier unresolved global localization and row-quadrature hypotheses in that restricted setting. The second-order onset expansion and exact symmetry are justified in FIVE_STEPS. No finite-target claim at 1.51 MPa, simultaneous clearance limit, or physical pressure validation is implied.

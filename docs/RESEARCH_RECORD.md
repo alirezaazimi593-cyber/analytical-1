@@ -43,3 +43,7 @@ The same-depth quadrature positive-moment condition is now proved for the specif
 ## Continuation after the audit of f583bff
 
 The two-row normal-opening model now has an explicit affine-observability criterion and a sharp fixed-target discreteness coefficient. The lower bound first treats arbitrary nodes on prescribed rows and then screws anywhere in the positive-clearance strip through a critical-field concentration estimate. Fixed-design contact minimizers exist, approach the base orbit and have boundary-confined contact under the strict near-onset geometry inequality. These advances concern different admissible sets. [Multirow proof](MULTIROW.md) · [Free placement](FREE_PLACEMENT.md) · [Contact minimizers](CONTACT_AFFINE.md)
+
+## Second audit continuation
+
+The repository now includes a sharp fixed-target global active-contact placement proof with full-field constrained complementary minimization; a conservative analytic bilateral onset radius; a rectangular carrier theorem; fixed-footprint mixed-power symbols; and the full local cell replication limit. The numerical strip screening was strengthened for clustered stations and all 15 small tests were rerun on SHA-matched sources. Remaining issues are recorded in AUDIT and ROADMAP; no structural or experimental validation is claimed.

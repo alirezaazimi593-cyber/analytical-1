@@ -35,7 +35,7 @@ At q=.04, G(1e-6,1e-6)=.221995876041; old endpoint discontinuity is artificial. 
 - Multi-component orientation: reflection y→b−y with correct transformations of vector components must leave physical response/spectrum unchanged. A wrongly selected derivative limit may introduce artificial asymmetry or incorrect modal coupling.
 
 ## Regression requirements
-Test both branches of original code when recovered, both boundary-force cases and interior cases, raw reciprocity, reflection, near-edge continuity, high-q symbols, energy positivity ONLY in stable regimes, characteristic pole handling, low/high switch and independent boundary-load BVP. Test coordinate reversal for real folded assemblies. Do not claim original code fixed until the actual repository/file is available and patched. The new verification/green_reference.py is a limited independent high-q kernel (positive real decay rates including their repeated-root limit); it is not the full low-q/pole solver.
+Test both branches of original code when recovered, both boundary-force cases and interior cases, raw reciprocity, reflection, near-edge continuity, high-q symbols, energy positivity ONLY in stable regimes, characteristic pole handling, low/high switch and independent boundary-load BVP. Test coordinate reversal for real folded assemblies. Do not claim original code fixed until the actual repository/file is available and patched. The historical decay branch is an independent reference, not the missing original solver. Subsequent rational transfer additions extend its domain to nonzero long waves and oscillatory roots, subject to pole resolution.
 
 ## Coalescing decays at zero compressive stress
 
@@ -49,3 +49,7 @@ For derivatives split $(a^n-c^n)/\delta$ analytically before evaluating exponent
 ## Long-wave and general-root correction after the independent audit
 
 The audit of f583bff found spurious negative eigenvalues at zero stress for q=1e-7 and 1e-8 per mm on stations 0, 75 and 150 mm. The repeated-root decay basis fixes a different cancellation and cannot by itself resolve the affine soft modes. The current fallback uses rational bounds for the closed-form transfer matrix and explicitly checks loss of stable modes on binary64 conversion. The enclosure API handles oscillatory transverse solutions and exposes a determinant test. [Derivation and bounds](STRIP_RESOLVENT.md) · [Evaluator](../verification/green_enclosure.py)
+
+## Clustered-station correction
+
+Even a moderately conditioned boundary matrix can produce a dense sampled compliance with unresolved tiny work on balanced forces when stations coalesce. The new fast-path guard uses minimum station spacing and the interpolation-energy lower bound from STRIP_RESOLVENT, plus a Cholesky diagnostic of the symmetric quadratic form. It does not symmetrize the returned entries or certify a floating-point error by itself. If the guard is inconclusive the rational entry enclosure is used; certified=True requests it directly. The binary64 conversion rejects the sample when its rigorous sufficient positive-work condition fails. Use green_enclosure for exact rational work on such loads.

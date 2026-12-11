@@ -23,3 +23,9 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 [Vector screw cost, edge-force imbalance and four-angle moment certificates](docs/THREE_EXTENSIONS.md)
 
 [Five analytical steps, including the global contact mass and width under an odd-sector gap](docs/FIVE_STEPS.md)
+
+## Latest analytical completion
+
+- [Sharp free-placement cost with active unilateral surface contact](docs/CONTACT_DISCRETENESS.md): matching arbitrary-layout lower bound and feasible grid upper bound at fixed positive clearance near onset.
+- [Explicit bilateral onset certificate](docs/FREE_PLACEMENT.md#4-a-quantitative-sufficient-bilateral-onset-radius), [rectangular carrier and mixed-power results](docs/RECTANGULAR_MIXED.md), and the full periodic cell limit in [Stages 29–44](docs/STAGES_29_44.md).
+- [Validation and sector certificate requirements](docs/VALIDATION_PROTOCOL.md): four-angle source geometry and physical data remain incomplete; these are not claims of new FE/experimental validation.

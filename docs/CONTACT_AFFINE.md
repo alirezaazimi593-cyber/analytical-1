@@ -55,3 +55,7 @@ $$
  d\log(L/W)\longrightarrow a_0/(\kappa m_1)>0.
 $$
 This supplies $W^2/M\to0$ and $W/M\to0$ without assuming them for the selected global minima. The Rolle and Chebyshev arguments of [the patch derivation](CONTACT_PATCH.md) now apply separately on the two edges. In particular each support is a full interval for small positive $\Lambda$, the rescaled pressure on each converges weakly to the arcsine probability, and its width in terms of its **actual** mass and regular midpoint curvature has the geometric factor four. These conclusions use the fixed-clearance identical-strip kernel and strict onset inequality. To replace actual patch mass and curvature by a constant prefactor multiplying $\exp(-C/d)$ still requires the outer curvature through order $d$ and each mass through order $d^2$. Leading orbit selection alone does not give these coefficients.
+
+## Global design consequence
+
+Under the additional strict odd-sector condition in FIVE_STEPS, phase-averaged gap work exposes the extreme permitted internal rows. The [contact discreteness proof](CONTACT_DISCRETENESS.md) establishes their global continuous optimality and the matching sharp cubic budget correction for arbitrary discrete positions at fixed positive near-onset target. This is not an assertion that pressure is smooth, or that every finite-count optimum is an equal grid.

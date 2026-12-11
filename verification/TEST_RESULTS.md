@@ -13,3 +13,14 @@ The revised suite was executed locally under Python 3.14 with NumPy and pytest. 
 | Two-mechanism tests (2) | Error enclosure on finite-dimensional pencils and a geometric kernel with asymmetric weights in frequency |
 
 The long-wave and pole regressions exercise a rational enclosure of an analytical formula. They do not compute a new structural buckling benchmark. The proof of the sharp free-placement coefficient and the global contact-minimum results are in the research documents. No FE, physical calibration, four-angle interval run or experiment was performed in this revision.
+
+## Second-audit regression (7e27e3e)
+
+All five Python files were transferred from the GitHub connector and their Git blob SHA values verified locally:
+- green_enclosure.py: 01d4c55aeb5c122b49d9511dc95c1659f65f2be4
+- green_reference.py: 39e72307e32e3af2c1e658d46075d43ec6ea217c
+- test_green_reference.py: b34f5634b86bdf6f613e463f7651029b04e14734
+- test_periodic_design.py: 9507230a0026356cb2a49643459f005a43affadd
+- test_two_mechanism_numeric.py: fea097b8798a2118c08c67c5ddad4fafbb9c747d
+
+Executed OPENBLAS_NUM_THREADS=1 python -B -m pytest -q -p no:cacheprovider verification. Result: **15 passed in 0.31s** (10 strip, 3 design and 2 pair checks). This is a small regression run, not a complete continuum or FE benchmark. The clustered example gives certified positive work ~1.0785185247381519e-20, interval width ~7.458588570854772e-56; both matrix paths correctly refuse conversion. The certified and fast resolved .04/mm examples agree to absolute max difference 2.7755575615628914e-17 in the tested entries. No four-angle numerical certificate, full FE or experiment was run.

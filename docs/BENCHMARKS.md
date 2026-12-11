@@ -89,3 +89,10 @@ These figures were supplied with the audit. Its 55-decimal transfer calculation 
 | Second transverse load at the fundamental, free / compatible strips | 26.787119 / 5.111820 | Codimension-one estimates |
 
 The reviewer's independent full-plane disk Fourier–Bessel checks give normal coefficients 0.001862620410, 0.000787478920 and 0.000174186925 at radius/pitch 0.10, 0.25 and 0.40 respectively, and reported tangential discrepancies below $4.1\,10^{-9}$. Its near-onset contact budget ratios are the slope ratios in the table above. These checks concern formula evaluation. The four-angle decimal enclosures and the full second-order contact solution were outside that reproduction.
+
+## Second audit analytical checks
+
+- For q=.002/mm, zero compression and stations 74.99999,75,75.00001 mm, the exact rational interval for work of (1,-2,1) has midpoint approximately 1.0785185247381519e-20 and width 7.458588570854772e-56. The dense binary64 wrapper refuses this example with and without certified=True. The enclosure comparison at q=.04/mm differs from the resolved decay path by at most 2.77555756e-17 in the tested entries. These are independent tests of the current reference code, not structural load evaluations.
+- The new root-dependent sufficient bilateral radius at epsilon=5 mm is approximately 2.83644468e-6 MPa; the conservative root-free expression is approximately 9.57638e-8 MPa. The formulas, not these rounded decimals, specify the certificate.
+- The local sign-average and robust count-only bounds at nu=.3 are .001624702911467 and .002144607843137, respectively, from direct symbolic integration of the compact polynomial trials. They are not the sharp rigid coefficients.
+- No new four-angle endpoint enclosures or finite-target pressure numbers were produced. The active-contact coefficient theorem holds in an onset neighborhood, not automatically at sigma=1.51 MPa.

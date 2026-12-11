@@ -115,3 +115,7 @@ The denominator must be positive, as required by $A_1>0$. The [two-by-two strip 
 ## Limits of the coefficient
 
 At coincident rows the trace matrix loses rank and the first load returns to $\sigma_0$. If row separation shrinks proportionally to pitch, the off-diagonal symbol at alias frequencies need not tend to zero relative to its diagonal. For the unloaded infinite plate the ratio is $(1+|k|\delta)e^{-|k|\delta}$ at separation $\delta$. This gives a direct obstruction to a uniform extension of the fixed-row coefficient. When individual screws can move transversely, the proof no longer has fixed row moments and its lower bound does not apply. For the symmetric bilateral two-strip onset regime, the [free-placement proof](FREE_PLACEMENT.md) supplies the missing estimate via an exact critical witness. Active unilateral contact changes the dual admissible forces. Neither extension follows by substituting stiffnesses in the formula above.
+
+## Further extensions
+
+The [rectangular carrier proof](RECTANGULAR_MIXED.md) permits p_j<=R under positivity on redundant zero-demand forces and an interior unique continuous design. For active surface contact at fixed positive clearance near onset, the [separate band proof](CONTACT_DISCRETENESS.md) now yields the same form of cubic coefficient with the unilateral optimal continuous Lambda. The contact proof does not follow from the bilateral force identity alone.
