@@ -381,3 +381,15 @@ The continuous fast Schur has least eigenvalue bounded below by a positive multi
 For the square inverse-budget constraints of HIGHER_ORDER_DESIGN §6, use *purchased-budget* variations h_i=b_i-1, rather than the inverse-budget variations in that file. The three linear coordinates are \(A=(h_1+h_2+h_3)/3,\ B=(h_1-h_2)/\sqrt6,\ C=(h_1+h_2)/2\), so gamma=3, kappa=1/sqrt6. Along h_C=(1,1,-2), the expansion \(1-1/(1+h_i)=h_i-h_i^2+O(h_i^3)\) contributes 2 to k_c through its charged diagonal. The fast positive w complement contributes another 2 from the squared u-w work divided by its unit gap. Hence \(k_c=4\). The slow row coefficients are \(d_i=c_s\omega_i\). Substitution in (18) gives exactly the previous coefficient 9 times the 4/3 power, because \(3\gamma\,2^{-2/3}4^{1/3}=9\). This check demonstrates that (18) does not depend on arbitrary choices between inverse and direct budget coordinates.
 
 The theorem gives a mechanically testable finite set of equalities, inequalities, and derivatives for the inverse problem, rather than requiring a prescribed six by six carrier matrix. It does not establish that a specific fabricated folded assembly realizes those equalities. Approximate satisfaction at a fixed perturbation may restore a quartic law at sufficiently large N; parameter tuning must be exact or its simultaneous count limit stated separately. The reference pair solved in §§2–6 fails conditions 1 and 4 at nonzero e, and at e=0 has only the fast branch. Its exact exponents and the joint crossover must not be confused with (18).
+
+
+### 7.2 Direct closed evaluation of the derivatives
+
+For the rectangular constraints set \(G=(I+R_j K)^{-1}T_j\), \(\dot K=\operatorname{diag}_i(h_i I_i)\) and hold the target, R_j and T_j fixed. Differentiating twice gives
+$$
+ F'_j[h]=G^*\dot K G,\qquad
+ \boxed{F_j''[h,h]=-2G^*\dot K (I+R_j K)^{-1}R_j\dot K G.}
+$$
+The central factor equals \(R_j^{1/2}(I+R_j^{1/2}K R_j^{1/2})^{-1}R_j^{1/2}\), so the Hessian is NSD, including singular R_j. Mixed derivatives follow by polarization. Thus the coordinate matrix of condition 2, its inverse direction h_C, and k_c can all be evaluated from the same closed carrier transfer data used for continuous stability. They require no finite differencing of close buckling eigenvalues. In §7 the paired principal sum must be block diagonal between the two exponent groups (or separately prove the relative projected-loss and row lower estimates used there); the general positive-Mellin criterion alone was not used for the stated proof.
+
+The two additional regressions verify k_c=4 directly in purchased-budget coordinates for the earlier synthetic example and verify the rectangular Hessian by independent multiprecision differentiation of the exact scalar quadratic work. The derivative criterion is still conditional, with no fixed physical geometry realizing it certified in this continuation.

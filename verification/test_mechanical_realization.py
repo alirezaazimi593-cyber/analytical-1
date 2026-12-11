@@ -205,3 +205,33 @@ def test_fixed_target_disk_compliance(model):
             assert abs(got2-mp.mpf(ref)) < mp.mpf('1e-16')*max(1, abs(got2))
         assert abs(mp.im(results40[1])) < mp.mpf('1e-45')
         assert (results40[1] == 0) if e == 0 else (mp.re(results40[1]) > 0)
+
+
+def test_derivative_fractional_curvature(model):
+    # Independent check in direct purchased-budget coordinates.
+    u = mp.matrix([1, 1, 1])/mp.sqrt(3)
+    v = mp.matrix([1, -1, 0])/mp.sqrt(2)
+    w = mp.matrix([1, 1, -2])/mp.sqrt(6)
+    hc = mp.matrix([1, 1, -2])
+    assert abs((u.T*mp.diag(hc)*u)[0]) < mp.mpf('1e-50')
+    assert abs((u.T*mp.diag(hc)*v)[0]) < mp.mpf('1e-50')
+    assert abs((v.T*mp.diag(hc)*v)[0]-1) < mp.mpf('1e-50')
+    elastic_curvature = (u.T*mp.diag([h*h for h in hc])*u)[0]
+    schur_curvature = (u.T*mp.diag(hc)*w)[0]**2
+    kc = elastic_curvature+schur_curvature
+    assert abs(kc-4) < mp.mpf('1e-50')
+    assert abs(9*2**(-mp.mpf(2)/3)*kc**(mp.mpf(1)/3)-9) < mp.mpf('1e-50')
+
+
+def test_rectangular_budget_hessian(model):
+    R = mp.matrix([[2, mp.mpf('.3')], [mp.mpf('.3'), 1]])
+    T = mp.matrix([[1], [2]])
+    K = mp.diag([1, 2])
+    H = mp.diag([mp.mpf('.4'), -mp.mpf('.2')])
+    G = (mp.eye(2)+R*K)**-1*T
+    exact = -2*(G.T*H*(mp.eye(2)+R*K)**-1*R*H*G)[0]
+    def work(t):
+        Kt = K+t*H
+        return (T.T*(mp.eye(2)+Kt*R)**-1*Kt*T)[0]
+    assert exact < 0
+    assert abs(mp.diff(work, 0, 2)-exact) < mp.mpf('1e-50')
