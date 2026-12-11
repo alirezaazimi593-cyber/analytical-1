@@ -12,7 +12,7 @@ The status column identifies the evidence available in this repository. In parti
 | Global witness and 1D placement | Sufficient witness and periodic cell formula in [Theory](THEORY.md) | All admissible fields must satisfy stability. Cell below its Dirichlet pole. |
 | Finite-footprint observations and high-frequency compliance | Energy-space boundedness and local strip derivation | Point membrane displacement and point slope require regularization. |
 | Near-ceiling count/budget crossover | Source-specific order estimate in [stage 28](STAGES_24_28.md) | Accessible edge layer, nonzero moment, admissible costs. Sharp transition function and sharp rigid-count coefficient open. |
-| Sharp global plate discreteness coefficient | Conditional global claim; periodic principal coefficient available | Uniform localization for arbitrary layouts, clustered points and vanishing weights still required. |
+| Sharp global plate discreteness coefficient | Proved for free two-sheet placement near bilateral onset in [the new theorem](FREE_PLACEMENT.md); conditional outside that class | Other active witnesses, vector channels, active contact and simultaneous limits require additional analysis. |
 | General exponent from dimensions and derivative orders | Scaling hypothesis | Capacity threshold, logarithms, boundary conditions and footprint scaling can change the result. |
 | Contact budget coefficients and support-optimal rows | Reduced onset calculation in [Contact](CONTACT.md) | Uniform remainder and matching global design lower bound require independent proof. |
 | Connected support, arcsine force, width prefactor, surface confinement | Conditional derivations in [Contact patch](CONTACT_PATCH.md) | Reduced branch, mass and regularity, uniform Green remainder, and outer expansion for constant prefactor. Weak measure limit only. |
@@ -49,3 +49,19 @@ The new archival record does not upgrade earlier conditional global claims to th
 | Maximal critical multiplicity and independent spring orthogonality | Exact off-pole inertia criterion and minimal-row constructions, THEORY.md §9 | Directional springs not isotropic bolts; full contact/nonlinear behavior not proved |
 
 Three small independent algebraic regression tests were executed for this update. No full FE or structural continuum solve was executed. These proofs do not upgrade the arbitrary-layout global plate N^-3 claim or the conditional contact/joint-limit claims above.
+
+## Adjudication of the independent audit at f583bff
+
+| Finding | Resolution in this revision | Boundary of the result |
+|---|---|---|
+| Relative affine opening and rotation | Exact projected stiffness and affine-balanced dual forces. [Bilateral derivation](MULTIROW.md) · [Cone projection](CONTACT_AFFINE.md) | Eliminating the affine offset without its contact inequality would change the feasible set. |
+| Rank of scalar row observations | One row leaves the first load unchanged. Two symmetric rows need transverse independence and at least three distinct longitudinal phases per row for strict uplift after affine relaxation. | Applies to the two-sheet, two-phase first eigenspace and independent scalar opening springs. |
+| Matrix extension of the sharp cost | [Prescribed-row theorem](MULTIROW.md), including clusters, arbitrary positive weights, multiple carriers and non-diagonal finite-frequency Green blocks. | Full row-rank square carrier traces, positive complement and fixed separated-row symbol. |
+| Free transverse placement | [Unrestricted placement theorem](FREE_PLACEMENT.md) on the permitted strip at fixed positive clearance for all sufficiently small positive bilateral load increments. | Requires an exposed witness, transversely regular normal observations and fixed target. A general vector, contact or coalescing-row theorem remains open. |
+| Uniform pair bound | [Exact endpoint evaluation and bracket](TWO_MECHANISMS.md) under the original coercivity assumptions. | Does not remove the third-mode gap requirement. |
+| Unloaded long-wave numerical defect | [Entire strip formula and rational enclosure](STRIP_RESOLVENT.md). A binary64 matrix is refused if its rounding cannot be certified in the stable fallback. | Finite truncation may return unresolved near a pole. The energy certificate is sufficient; exact enclosed entries are available separately. |
+| Global contact minimum and confinement | [Existence, affine correction, leading orbit selection and confinement](CONTACT_AFFINE.md) for the specified two-row problem. | Exact finite-load branch symmetry and the second patch-mass coefficient of every minimizer remain unproved. |
+| Three two-strip loads and disk averaging | Independent checks reported by the supplied reviewer, distinguished from tests rerun here. [Evidence table](BENCHMARKS.md) | High precision is distinct from directed rounding. Original four-angle enclosures remain externally uncertified. |
+| Missing sources and priority | Original Paper 1 and missing stage texts remain unidentified. Literature establishes prior work on discrete-fastener buckling and periodic quadrature. | No blanket priority claim, experimental validation or certification of journal acceptance. |
+
+Earlier ledger entries describe the scope reached in the indicated revision. The global bilateral two-sheet result above extends those entries only under its stated assumptions.

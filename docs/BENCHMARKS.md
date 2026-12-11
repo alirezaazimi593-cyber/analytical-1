@@ -75,3 +75,17 @@ The [stage-by-stage record](STAGES_24_28.md) identifies the source pages, geomet
 | 46, parallel noneccentric footprint | c_t, mm/N | 1.862112834e-6 |
 
 These numbers belong to the particular units and normalizations in [STAGES_29_44.md](STAGES_29_44.md) and [STAGES_45_46.md](STAGES_45_46.md). The two four-angle C_K values in stages 27 and 30 are historical approximations, not newly certified different physical results. The optimized C_D is a conditional sequential-limit prediction. Do not substitute any of these coefficients into the two-plate fixed-target benchmark.
+
+## Independent reviewer evidence at f583bff
+
+These figures were supplied with the audit. Its 55-decimal transfer calculation was not rerun here. [Analytical mode screens and first-load identification](SPECTRAL_CERTIFICATES.md)
+
+| Quantity | Reviewer value, MPa | Repository comparison, MPa |
+|---|---:|---:|
+| Free periodic plate | 1.493833022071 | 1.493833022071 |
+| Fully compatible co-located overlapping plates | 1.514999285719 | 1.514999285719 |
+| Two continuous rigid internal rows | 1.514558420539 | 1.514558421 to displayed precision |
+| All longitudinal harmonics with absolute index at least two, lower bound | 5.92176264 | Energy screen |
+| Second transverse load at the fundamental, free / compatible strips | 26.787119 / 5.111820 | Codimension-one estimates |
+
+The reviewer's independent full-plane disk Fourier–Bessel checks give normal coefficients 0.001862620410, 0.000787478920 and 0.000174186925 at radius/pitch 0.10, 0.25 and 0.40 respectively, and reported tangential discrepancies below $4.1\,10^{-9}$. Its near-onset contact budget ratios are the slope ratios in the table above. These checks concern formula evaluation. The four-angle decimal enclosures and the full second-order contact solution were outside that reproduction.

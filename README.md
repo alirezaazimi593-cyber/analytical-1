@@ -6,6 +6,9 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 
 | Research question | Derivation or record |
 |---|---|
+| How much stiffness does allowing only N screws cost when their positions are free across the lap? | [Sharp free-placement theorem near bilateral onset](docs/FREE_PLACEMENT.md) · [Matrix proof and affine observability](docs/MULTIROW.md) |
+| Which global contact minima exist and where can they touch? | [Affine correction, orbit selection and edge pressures](docs/CONTACT_AFFINE.md) |
+| How are first loads and long-wavelength Green responses identified? | [Spectral certificates](docs/SPECTRAL_CERTIFICATES.md) · [Closed-form strip resolvent with enclosures](docs/STRIP_RESOLVENT.md) |
 | How do finite screws split a close pair of modes? Which folded section satisfies the hypotheses? | [Uniform two-mechanism theorem and four-piece isolation proof](docs/TWO_MECHANISMS.md) |
 | Which modes are invisible, what ceilings follow, and which stiffness designs meet a given target? | [Energy spaces, observation, inverse design and discreteness](docs/THEORY.md) |
 | What changes when overlapping angle mid-surfaces are separated? Where does the count–stiffness crossover enter? | [Four-angle derivations, source pages and bounds for stages 24–28](docs/STAGES_24_28.md) |

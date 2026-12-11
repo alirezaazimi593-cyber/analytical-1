@@ -62,9 +62,45 @@ def test_input_domains_match_for_matrix_and_edge_response():
     for q, stress, points, options in [
         (0., 1., P, {}), (.04, -1., P, {}), (.04, 0., P, {"nu": 1.}),
         (.04, float("nan"), P, {}), (.04, 0., [151.], {}), (.04, 0., [np.nan], {}),
-        (.04, 0., P, {"b": np.inf}), (.001, 1., P, {})
+        (.04, 0., P, {"b": np.inf}), (.001, 1., P, {"E": 0.})
     ]:
         with pytest.raises(ValueError):
             green_matrix(q, stress, points, **options)
         with pytest.raises(ValueError):
             boundary_force_response(q, stress, points, "left", **options)
+
+
+def test_long_wave_enclosures_and_binary64_limit():
+    from fractions import Fraction
+    import pytest
+    from verification.green_enclosure import green_enclosure, UnresolvedGreenError
+
+    stations = [0, 75, 150]
+    bounds = green_enclosure("1e-7", 0, stations, digits=35)
+    # A self-equilibrated test load removes both affine motions.
+    force = [1, -2, 1]
+    work_lower = Fraction(0)
+    for i in range(3):
+        for j in range(3):
+            lo, hi = bounds[i][j]
+            assert max(lo, bounds[j][i][0]) <= min(hi, bounds[j][i][1])
+            weight = force[i] * force[j]
+            work_lower += weight * (lo if weight >= 0 else hi)
+    assert work_lower > 0
+    with pytest.raises(UnresolvedGreenError, match="Binary64"):
+        green_matrix(1e-7, 0, stations)
+
+
+def test_entire_transfer_with_oscillatory_roots_and_pole():
+    import pytest
+    from verification.green_enclosure import green_enclosure, UnresolvedGreenError
+
+    # For nu=0, E=12, b=t=q=1 the first pole is exactly sigma=1.
+    with pytest.raises(UnresolvedGreenError, match="Exact"):
+        green_matrix(1., 1., [0., 1.], b=1., t=1., E=12., nu=0.)
+    bounds = green_enclosure(1, 2, [0, 1], b=1, t=1, E=12, nu=0)
+    response = green_matrix(1., 2., [0., 1.], b=1., t=1., E=12., nu=0.)
+    assert max(bounds[0][1][0], bounds[1][0][0]) <= min(bounds[0][1][1], bounds[1][0][1])
+    # The reflected endpoints must agree. The odd load has positive work.
+    np.testing.assert_allclose(response, response[::-1, ::-1])
+    assert bounds[0][0][0] - bounds[0][1][1] > 0

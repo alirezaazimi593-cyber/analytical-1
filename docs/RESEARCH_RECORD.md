@@ -39,3 +39,7 @@ The earlier conversation reports a 22-page English Paper 1 manuscript, a LaTeX/r
 ## Analytical continuation of overlapping topics (not an archival stage number)
 
 The same-depth quadrature positive-moment condition is now proved for the specific stage-41 kernel. THEORY.md §8 proves the fixed-target sharp scalar-row coefficient uniformly over longitudinal layouts by a positive-moment minorant and a matching periodic construction. Section 9 consolidates the exact multiplicity and directional-spring orthogonality criterion from the overlapping chat. Neither proof closes the full arbitrary-layout plate/contact problem. See the updated AUDIT and verification record.
+
+## Continuation after the audit of f583bff
+
+The two-row normal-opening model now has an explicit affine-observability criterion and a sharp fixed-target discreteness coefficient. The lower bound first treats arbitrary nodes on prescribed rows and then screws anywhere in the positive-clearance strip through a critical-field concentration estimate. Fixed-design contact minimizers exist, approach the base orbit and have boundary-confined contact under the strict near-onset geometry inequality. These advances concern different admissible sets. [Multirow proof](MULTIROW.md) · [Free placement](FREE_PLACEMENT.md) · [Contact minimizers](CONTACT_AFFINE.md)

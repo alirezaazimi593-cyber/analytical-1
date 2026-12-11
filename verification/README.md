@@ -1,13 +1,17 @@
-# Strip Green evaluator
+# Checking the analytical formulas
 
-From the repository root, with Python, NumPy and pytest installed, run
+Run the repository regressions with Python, NumPy and pytest:
 
-    python -m pytest -q verification
+    python -B -m pytest -q -p no:cacheprovider verification
 
-`green_matrix(q, sigma, points)` returns the unsymmetrized response at physical transverse stations. For the default mm–N units, q is in inverse mm and sigma and E are in MPa. Both functions accept finite points in the closed strip and nonzero signed q. The decay formula supports compression with $0\le\sqrt{\sigma t/D}/|q|<1$, including zero stress. The boundary matrix must be invertible. Close to a pole or at very long wavelengths conditioning limits floating-point accuracy.
+The public `green_matrix` and `boundary_force_response` functions use mm–N units by default. The first returns an unsymmetrized matrix and the second a vector. They accept positive strip dimensions, a nonzero signed longitudinal wave number, nonnegative compression and evaluation stations on the closed strip. The well-conditioned real-decay branch uses four homogeneous functions. Long waves, nonpositive squared decay rates or a poorly conditioned boundary matrix trigger the entire transfer formula. The historical wrong left-edge sign is available only on the fast branch for a regression.
 
-`boundary_force_response(q, sigma, points, edge)` independently imposes a unit force through the boundary shear equation. The historical left-edge defect is available only through the explicit regression flag on the matrix evaluator. [Analytical conventions](../docs/GREEN_FUNCTION.md) · [Test results](TEST_RESULTS.md)
+For rigorous entry enclosures use the following from the repository root:
 
-The independent test_periodic_design.py adds three small algebraic regressions for THEORY.md §§8–9: arbitrary-node geometric-kernel bound, shifted-carrier finite Fourier alias identity, and maximal target multiplicity. These do not test a physical plate eigenproblem or replace the analytical proof.
+    from verification.green_enclosure import green_enclosure
+    bounds = green_enclosure("1e-7", 0, [0, 75, 150], digits=35)
+    lower, upper = bounds[0][1]
 
-The test_two_mechanism_numeric.py file adds two further finite-dimensional checks: the error bound of the uniform two-mechanism theorem on random pencils, including a crossing pair, and the geometric-kernel lower bound for a shifted carrier with an asymmetric symbol.
+Each bound is an exact Python Fraction. Pass decimal strings or Fractions to specify input exactly. Optional sources give rectangular evaluation-by-source arrays. The bound on the radius of an entry is 10 to the power minus digits times the larger of one and the absolute midpoint in the chosen units. The power-series order is increased up to max_order. The method can raise UnresolvedGreenError at a pole, when the requested order is insufficient, or in the binary64 matrix wrapper when rounding cannot certify stable quadratic work. With explicit rational bounds a small self-equilibrated load can be tested before converting to float. A single unit-load inverse is undefined at zero wave number. [Strip formula, static limits and rounding proof](../docs/STRIP_RESOLVENT.md)
+
+The periodic-design and finite-dimensional pair tests check selected algebraic consequences. The pair-bound regression now obtains its uniform constant from the two load endpoints. [Test record](TEST_RESULTS.md)

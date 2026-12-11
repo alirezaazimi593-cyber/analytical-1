@@ -45,3 +45,7 @@ $$
  \ \longrightarrow\ d e^{-d}.
 $$
 For derivatives split $(a^n-c^n)/\delta$ analytically before evaluating exponential differences. For $n\ge1$ this quotient is $-\sum_{j=0}^{n-1}c^{n-1-j}a^j$; for $n=-1$ it is $1/(ac)$. The infinite-line kernel in units $1/(D|q|^3)$ becomes $(1+d)e^{-d}/4$ at $\chi=0$, and its dimensionless third-derivative jump is one. The independent strip evaluator now uses this continuation for $0\le\chi<1$, with the same edge shear convention on both branches. It requires a nonsingular boundary matrix; evaluations close to a spectral pole or in a nearly rigid long-wave regime can be ill-conditioned.
+
+## Long-wave and general-root correction after the independent audit
+
+The audit of f583bff found spurious negative eigenvalues at zero stress for q=1e-7 and 1e-8 per mm on stations 0, 75 and 150 mm. The repeated-root decay basis fixes a different cancellation and cannot by itself resolve the affine soft modes. The current fallback uses rational bounds for the closed-form transfer matrix and explicitly checks loss of stable modes on binary64 conversion. The enclosure API handles oscillatory transverse solutions and exposes a determinant test. [Derivation and bounds](STRIP_RESOLVENT.md) · [Evaluator](../verification/green_enclosure.py)

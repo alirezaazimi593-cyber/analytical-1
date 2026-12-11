@@ -1,8 +1,9 @@
-"""Free-edge Kirchhoff–Love strip compliance for real, positive decay rates."""
+"""Free-edge Kirchhoff–Love strip compliance with a certified long-wave fallback."""
 import numpy as np
+from verification.green_enclosure import float_response, green_enclosure
 
 
-def _parameters(q, sigma, b, t, E, nu):
+def _kinematics(q, sigma, b, t, E, nu):
     q = abs(float(q))
     if not np.all(np.isfinite([q, sigma, b, t, E, nu])):
         raise ValueError("Material, geometry, stress and wave number must be finite")
@@ -10,6 +11,11 @@ def _parameters(q, sigma, b, t, E, nu):
         raise ValueError("Invalid geometry, material, compression or wave number")
     D = E * t**3 / (12 * (1 - nu**2))
     chi = np.sqrt(sigma * t / D) / q
+    return q, D, chi
+
+
+def _parameters(q, sigma, b, t, E, nu):
+    q, D, chi = _kinematics(q, sigma, b, t, E, nu)
     if chi >= 1:
         raise ValueError("The strip reference requires chi < 1")
     a, c = np.sqrt(1 - chi), np.sqrt(1 + chi)
@@ -55,11 +61,27 @@ def _points(points, width):
     return points
 
 
+def _fast_parameters(q, sigma, b, t, E, nu):
+    q, _, chi = _kinematics(q, sigma, b, t, E, nu)
+    if chi >= 1 or q * b < .25:
+        return None
+    parameters = _parameters(q, sigma, b, t, E, nu)
+    if np.linalg.cond(parameters[-1]) * np.finfo(float).eps > 1e-8:
+        return None
+    return parameters
+
+
 def green_matrix(q, sigma, points, b=150., t=1.5, E=200000., nu=.3,
                  *, reproduce_old_bug=False):
     """Raw response, including the limits of source loads on either free edge."""
-    q, D, width, basis, kernel, matrix = _parameters(q, sigma, b, t, E, nu)
-    stations = q * _points(points, b)
+    points = _points(points, b)
+    parameters = _fast_parameters(q, sigma, b, t, E, nu)
+    if parameters is None:
+        if reproduce_old_bug:
+            raise ValueError("Historical defect reproduction requires the resolved decay branch")
+        return float_response(q, sigma, points, b, t, E, nu)
+    q, D, width, basis, kernel, matrix = parameters
+    stations = q * points
     result = np.empty((len(stations), len(stations)))
     for j, z in enumerate(stations):
         left_side = 1 if reproduce_old_bug and z == 0 else -1
@@ -75,15 +97,20 @@ def green_matrix(q, sigma, points, b=150., t=1.5, E=200000., nu=.3,
 
 def boundary_force_response(q, sigma, points, edge, b=150., t=1.5,
                             E=200000., nu=.3):
-    """Independent homogeneous boundary-value problem with unit external edge force."""
-    q, D, _, basis, _, matrix = _parameters(q, sigma, b, t, E, nu)
-    stations = q * _points(points, b)
+    """Resolve a unit edge force by homogeneous decays or enclosed transfer."""
+    points = _points(points, b)
+    parameters = _fast_parameters(q, sigma, b, t, E, nu)
+    if edge not in ("left", "right"):
+        raise ValueError("edge must be left or right")
+    if parameters is None:
+        source = 0 if edge == "left" else b
+        return float_response(q, sigma, points, b, t, E, nu, sources=[source])[:, 0]
+    q, D, _, basis, _, matrix = parameters
+    stations = q * points
     rhs = np.zeros(4)
     if edge == "left":
         rhs[1] = 1
-    elif edge == "right":
-        rhs[3] = -1
     else:
-        raise ValueError("edge must be left or right")
+        rhs[3] = -1
     coefficients = np.linalg.solve(matrix, rhs)
     return np.array([basis(y, 0) @ coefficients / (D * q**3) for y in stations])

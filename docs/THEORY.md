@@ -133,7 +133,7 @@ For a single carrier with an even demodulated moment sequence \(r_{j\pm n}=\int_
 B_N-B_\infty\sim\frac{L^4\Lambda^2 H_I}{D_r N^3},
 \qquad H_I=\zeta(3)/(16\pi^3).
 \]
-For a justified edge principal symbol substitute its corresponding coefficient, but a boundary observation is not an admissible installed screw in the two-plate benchmark. The actual full plate needs a verified carrier/complement decomposition, positivity and relative affine treatment. A finite rectangular footprint with a sinc-squared multiplier and shifted singularities does not satisfy this positive power asymptotic; the local N^-4 spline theory from the other chat is a distinct conditional result. In particular do not infer N^-4 by merely setting s=4 here.
+For a justified edge principal symbol substitute its corresponding coefficient, but a boundary observation is not an admissible installed screw in the two-plate benchmark. The actual two-plate fundamental has a dark mode on any single scalar row. Its sharp two-row law, including affine treatment and the complement checks, is proved in [Multirow design](MULTIROW.md). A finite rectangular footprint with a sinc-squared multiplier and shifted singularities does not satisfy this positive power asymptotic; the local N^-4 spline theory from the other chat is a distinct conditional result. In particular do not infer N^-4 by merely setting s=4 here.
 
 ## 9. Exact target multiplicity and spectral orthogonality (from the overlapping chat)
 
@@ -149,3 +149,7 @@ For maximal multiplicity p=r, J must be PSD of rank m-r. Hence all such positive
 For two vector observation sites each with a two-dimensional direction space, fix unit v at site 1. If \(z=N_{21}v\ne0\), choose \(w=J_2 z/\|z\|\), where \(J_2\) is the 90-degree rotation. This enforces \(w^TN_{21}v=0\). If both diagonal projected compliances are positive and r=2, the two independent directional stiffnesses are their reciprocals. This is a sufficient exact construction, not a claim of optimal orientation, feasibility for isotropic screws, or arbitrary multimode crossing. The separate four-channel example from the chat has different boundary conditions; its historical numerical results are not imported or rerun here. Pole targets and unilateral contact require different arguments.
 
 Small algebraic regressions are in verification/test_periodic_design.py.
+
+## 10. Affine observability and sharp multirow continuation
+
+The scalar result of §8 cannot stabilize the two-sheet fundamental with just one opening row. The affine-eliminated station rank determines strict uplift. For the symmetric internal pair, finite-frequency cross compliance and the two independent plate amplitudes enter the continuous budget through a two-by-two Hermitian matrix. The new proof gives both the sharp coefficient and the optimal split of the total station count. A critical-field dual inequality also extends the lower bound to arbitrary transverse positions in the permitted strip near bilateral onset. [Affine projection and matrix theorem](MULTIROW.md) · [Free-placement proof](FREE_PLACEMENT.md)

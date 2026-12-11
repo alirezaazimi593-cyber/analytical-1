@@ -75,3 +75,11 @@ $$
 **Lower bound.** The clamped longitudinal inequality for $\int|w''|^2/\int|w'|^2$ has first value $q^2$. Its determinant factors as $\sin(z/2)[2\sin(z/2)-z\cos(z/2)]$, $z=L\sqrt\lambda>0$. The second root $2\xi$ satisfies $\tan\xi=\xi$, $4\pi/3<\xi<3\pi/2$. Impose one condition per cover, making its transverse mean derivative-orthogonal to the first longitudinal shape. The mean then obeys the second longitudinal bound. The mean-zero fluctuation obeys the first bound and transverse Poincaré applied to $w_x$ adds $2(1-\nu)(\pi/b)^2$. On each side facet retain the first longitudinal bound. Discarding the nonnegative remaining terms yields $B\ge L_*G$ on a subspace of codimension at most two, including after rigid screw constraints. Min–max proves the claim. Under reflection the trial plane supplies both parities and the total count is two.
 
 For example take $\nu=3/10,\ e/L=1/20,\ b/L\le1/5,\ t_s/t_f\ge3/2$. In units $A_fq^2$, $U_*=100/81$, and the three lower bounds are at least $(91/100)(9/4),(91/100)(16/9),91/100+(7/5)(25/4)$, respectively. All exceed $100/81$. Strictness gives a nonempty open family. These are sufficient geometric inequalities. The periodic four-angle section in [stages 24–28](STAGES_24_28.md) uses different prestress terms and end conditions; its reported first load alone cannot certify a pair or its separation from a third load.
+
+## Endpoint formula and a two-sided enclosure without a load sweep
+
+With the fixed lift $J$ above, $z^*M_s z=\inf_{f\in F}Q_s[Jz+f]$. As $G\succeq0$, every function in this infimum decreases with $s$. Congruence with $K^{-1/2}$ gives $V_h\preceq V_s\preceq V_l$. For Hermitian matrices the norm is the maximum absolute Rayleigh value, hence
+$$
+ v=\max(\|V_l\|,\|V_h\|).
+$$
+In fact $t+\lambda_{\min}(V_h)>0$ suffices for positive port elimination on the whole interval. With $H_x=D_0-A^*(tI+V_x)^{-1}A$ for $x=l,h$, inverse order gives $H_h\preceq P(s)+sI\preceq H_l$. When the two crossings lie inside $I$, their ordered loads therefore obey $\lambda_i(H_h)\le s_i\le\lambda_i(H_l)$. Strict lower and upper endpoint margins for these enclosures imply the crossing count directly by the monotonicity proof. This uses two evaluations of the complementary response and no separation of the two internal loads.

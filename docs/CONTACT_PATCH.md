@@ -1,5 +1,7 @@
 # Edge pressure, contact width and surface admissibility (stages 55–58)
 
+The [global-minimum continuation](CONTACT_AFFINE.md) verifies confinement, leading masses and patch shrinkage for the fixed two-row surface problem under its strict geometry inequality. Its affine force balances also cover unequal finite-load patch masses. The later matching formulas here use the specified symmetric branch.
+
 ## Hypotheses on the symmetric branch
 
 Use the two identical periodic plates, internal connector rows and zero-preload contact of [stages 53–54](CONTACT.md). Fix the longitudinal phase and one patch. Let $p\ge0$ be its pressure measure, $M=\int dp=m_1d+o(d)$, $m_1=L\Delta_0/\mathfrak b$; let $W$ be its support diameter and $x_c$ its midpoint. Assume the shrinking branch of stage 54, $W^2/M\to0,\ W/M\to0$, and the local gap representation $g=h+\mathscr G*p$ with $g\ge0,\ g|_{\operatorname{supp}p}=0$. Require $g\in C^1$, $h^{(4)}$ bounded and $\operatorname{osc} h''=o(M)$ on the patch. These are statements about the outer solution and reduced resolvent. They do not follow from plate energy alone.
