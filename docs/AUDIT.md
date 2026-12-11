@@ -67,3 +67,5 @@ Three small independent algebraic regression tests were executed for this update
 Earlier ledger entries describe the scope reached in the indicated revision. The global bilateral two-sheet result above extends those entries only under its stated assumptions.
 
 [Subsequent proofs](THREE_EXTENSIONS.md) cover a common-station vector row, an order-three-halves edge-force imbalance bound and a sector moment test. The general active-contact coefficient, second mass derivative and decimal endpoint inequalities remain open.
+
+[Five-step continuation](FIVE_STEPS.md) gives the rank-stratified row count, a matrix sampling inequality and an aligned vector-row coefficient. For the prescribed symmetric two-row surface problem with a strict odd-sector gap it derives exact interchange symmetry and the second-order mass of every first minimizer. The unrestricted discrete unilateral design problem remains open.

@@ -21,3 +21,5 @@ The free-edge Green function is available as a short [reference implementation](
 For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inventory](docs/PROVENANCE.md), [open mathematical questions](docs/ROADMAP.md) and [project instructions](AGENTS.md).
 
 [Vector screw cost, edge-force imbalance and four-angle moment certificates](docs/THREE_EXTENSIONS.md)
+
+[Five analytical steps, including the global contact mass and width under an odd-sector gap](docs/FIVE_STEPS.md)
