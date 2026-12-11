@@ -139,6 +139,8 @@ def float_response(q, sigma, points, b, t, E, nu, *, sources=None):
         evaluation = unique
     else:
         evaluation = points
+    if sources is not None:
+        sources = list(sources)
     bounds = green_enclosure(q, sigma, evaluation, b, t, E, nu, sources=sources)
     width = len(evaluation) if sources is None else len(sources)
     result = np.empty((len(evaluation), width))
@@ -146,6 +148,8 @@ def float_response(q, sigma, points, b, t, E, nu, *, sources=None):
     for i, row in enumerate(bounds):
         for j, (lo, hi) in enumerate(row):
             value = float((lo + hi) / 2)
+            if not np.isfinite(value):
+                raise UnresolvedGreenError("Binary64 overflow; use green_enclosure")
             stored = Fraction.from_float(value)
             max_error = max(max_error, abs(stored - lo), abs(stored - hi))
             result[i, j] = value

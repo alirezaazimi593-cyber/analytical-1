@@ -71,9 +71,45 @@ def _fast_parameters(q, sigma, b, t, E, nu):
     return parameters
 
 
+
+def _needs_enclosure(result, points, q, sigma, b, t, D, nu, boundary_matrix):
+    """Conservative screening, not an interval certificate of the fast branch."""
+    if not np.all(np.isfinite(result)):
+        return True
+    if sigma * t >= D * (1 - nu**2) * q**2:
+        return False  # No positive-inertia claim in this regime.
+    unique, idx = np.unique(points, return_index=True)
+    if not len(unique):
+        return False
+    sub = result[np.ix_(idx, idx)]
+    h = min(b, np.min(np.diff(unique)) / 2) if len(unique) > 1 else b
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        energy = D * ((1 + abs(nu)) * (24/h**3 + 26*q**4*h/35)
+                      + 2*(1-nu)*q**2*12/(5*h))
+        # The exact interpolation bound is 1/energy. The following floating
+        # estimate is only a trigger; certified=True bypasses it entirely.
+        round_scale = (64 * np.finfo(float).eps * len(unique)
+                       * max(1., np.linalg.cond(boundary_matrix))
+                       * np.max(np.abs(sub)))
+        if not np.isfinite(energy * round_scale) or energy * round_scale >= 1:
+            return True
+    try:
+        np.linalg.cholesky((sub + sub.T) / 2)  # diagnostic only; return raw entries
+    except np.linalg.LinAlgError:
+        return True
+    return False
+
 def green_matrix(q, sigma, points, b=150., t=1.5, E=200000., nu=.3,
-                 *, reproduce_old_bug=False):
-    """Raw response, including the limits of source loads on either free edge."""
+                 *, reproduce_old_bug=False, certified=False):
+    """Raw response; certified=True uses rational bounds for decimal inputs.
+
+    The fast path is approximate. In the sufficient stable regime it screens
+    observation-space cancellation as well as the boundary solve.
+    """
+    if certified:
+        if reproduce_old_bug:
+            raise ValueError("Cannot certify historical defect reproduction")
+        return float_response(q, sigma, points, b, t, E, nu)
     points = _points(points, b)
     parameters = _fast_parameters(q, sigma, b, t, E, nu)
     if parameters is None:
@@ -92,6 +128,9 @@ def green_matrix(q, sigma, points, b=150., t=1.5, E=200000., nu=.3,
         correction = np.linalg.solve(matrix, rhs)
         for i, y in enumerate(stations):
             result[i, j] = (kernel(y, z, 0) - basis(y, 0) @ correction) / (D * q**3)
+    if not reproduce_old_bug and _needs_enclosure(
+            result, points, q, sigma, b, t, D, nu, matrix):
+        return float_response(q, sigma, points, b, t, E, nu)
     return result
 
 

@@ -104,3 +104,28 @@ def test_entire_transfer_with_oscillatory_roots_and_pole():
     # The reflected endpoints must agree. The odd load has positive work.
     np.testing.assert_allclose(response, response[::-1, ::-1])
     assert bounds[0][0][0] - bounds[0][1][1] > 0
+
+
+def test_clustered_stations_refuse_loss_of_positive_work():
+    from fractions import Fraction
+    import pytest
+    from verification.green_enclosure import green_enclosure, UnresolvedGreenError
+
+    stations = ["74.99999", "75", "75.00001"]
+    bounds = green_enclosure(".002", 0, stations, digits=40)
+    p = [1, -2, 1]
+    lower = sum((p[i]*p[j]) * bounds[i][j][0 if p[i]*p[j] >= 0 else 1]
+                for i in range(3) for j in range(3))
+    assert lower > Fraction(0)
+    with pytest.raises(UnresolvedGreenError, match="Binary64"):
+        green_matrix(.002, 0., list(map(float, stations)))
+    with pytest.raises(UnresolvedGreenError, match="Binary64"):
+        green_matrix(".002", 0, stations, certified=True)
+
+
+def test_certified_option_matches_resolved_decay():
+    np.testing.assert_allclose(green_matrix(.04, 0., P, certified=True),
+                               green_matrix(.04, 0., P), rtol=1e-10, atol=1e-12)
+    # Duplicate sites have exact coincident rows, not positive definite inertia.
+    a = green_matrix(.04, 0., [0., 0., 75.], certified=True)
+    np.testing.assert_array_equal(a[0], a[1])
