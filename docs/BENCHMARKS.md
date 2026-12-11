@@ -1,0 +1,49 @@
+# Numerical reference ledger
+
+All tables below reproduce numbers reported by the previous chat audit; no new complete numerical verification, FEM, or experiment is claimed. The high-q reference tests are a separate small verification task.
+
+## Reference geometry
+b=150 mm, overlap o=20 mm, thickness t=1.5 mm, L=1000 mm, E=200000 MPa, ν=0.3, D=61813.1868131868 N mm, D_r=D/2. Plate intervals [0,150] and [130,280], free longitudinal edges, periodic x. Original internal rows 135/145 mm. q=2π/L.
+
+| quantity | value (MPa) |
+|---|---:|
+| free onset σ0 | 1.493833022071262 |
+| 40 discrete finite stiffness (reported full calculation) | 1.513354483 |
+| rigid same discrete layout | 1.514094248 |
+| rigid continuous internal rows | 1.514558421 |
+| full overlap compatibility σ_A | 1.514999285719 |
+| Green M=10 | 1.513357100282 |
+| Rayleigh–Ritz M=10, p=32 | 1.513357100567 |
+
+Ritz p=2,4,8,12,20,32 values: 1.513400755747, 1.513370566207, 1.513359132388, 1.513357579590, 1.513357119719, 1.513357100567. Previous code rerun absolute difference 2.8452e-10 MPa for final comparison. Same model/Fourier truncation, not physical validation.
+σ_A−σ0 relative gain ~1.417%. Separate four-component σ_A≈92.9946875 MPa not independently reproduced.
+
+## Stage 51 bilateral fixed target 1.51 MPa
+| quantity | ε=5 mm | ε→0 limiting |
+|---|---:|---:|
+| Λ_star | 13.7487760862 | 3.3089870760 |
+| K_infty=2LΛ | 27497.5521725 | 6617.9741521 |
+| A_star | 237111352.6765 | 30650043.9476 |
+
+H_I≈0.00242301122518; H_F≈0.00540719604581 (rounding from historical record; use exact formula in computation).
+
+## Stages 53–54 near-onset contact
+Normalized φ(55)=10.672482167, φ(60)=10.704486508, φ(70)=10.777590509, φ(75)=10.818812572. Δ0=.146330404378615, Δ5=.073104001271258. d measured in MPa, total K in N/mm, line Λ in N/mm².
+
+| quantity | ε→0 limiting | ε=5 mm |
+|---|---:|---:|
+| bfrak | .064237762 | .048169369 |
+| lambda1 | 15.567168 | 20.760081 |
+| J0 | 0 | .0497650945 |
+| J1 | 11.9304913014 | 11.9413500898 |
+| sum J_m, m≥2 | 200.8289485512 | 357.1619550341 |
+| mathcal J | 851037.76 | 1476512.75 |
+| A1 contact | 31134.3351002 | 41520.1614853 |
+| A2 contact | 26496494.7844 | 61305047.8436 |
+| A1 bilateral | 93403.005301 | 374237.841116 |
+| contact/bilateral slope ratio | .3333333333 | .110945919743 |
+| sequential cost coefficient ratio | .1111111111 | .012308997108 |
+| A1/A2 (MPa) | .00117504 | .00067727 |
+| C_contact (MPa) | .0004413615032 | .0003309596217 |
+
+Prior calculation used 65-digit pole subtraction, harmonics 2–1000 and Hurwitz-zeta tail; no interval certification. High harmonics contribute ~94.39% and ~96.76% to A2. These are evaluations of the proposed formulas, not independent proofs of global optimality. At σ_target=1.51, d≈.01616698, second-order/first-order ratio ~13.76 or 23.89, so do not extrapolate.
