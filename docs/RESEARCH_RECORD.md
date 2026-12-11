@@ -51,3 +51,7 @@ The repository now includes a sharp fixed-target global active-contact placement
 ## Coupled vector continuation
 
 The latest development identifies the active physical force exponent rather than the slowest exponent in the entire port space. A force-defect argument supplies a sharp arbitrary-node lower bound even with mixed principal blocks; a positive-matrix Schur estimate gives the matching grid upper bound. Dual multipliers supply the multirow allocation and the rectangular extension. For interior fixed disks a uniform two-power law captures rotation of the critical force from normal to tangential polarization under a fixed spectral gap. See RECTANGULAR_MIXED §§4–9. Four new algebraic regressions passed together with the prior 15; no continuum or physical validation was added.
+
+## Third continuation
+
+Global exposed-design vector/contact theorem with off-row corrections; boundary/nonunique continuous budget law; curvature-induced exponent example; uniform carrier-cluster squeeze; Bessel grid footprint transition; conditional folded interior transfer and nonparallel port rank; explicit work-conjugate eight-state compatible-wall transfer and high-mode estimates. Seven new independent tests passed; historical four-angle decimals and physical validation remain unresolved. See AUDIT for precise assumptions.

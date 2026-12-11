@@ -31,3 +31,9 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 - [Validation and sector certificate requirements](docs/VALIDATION_PROTOCOL.md): four-angle source geometry and physical data remain incomplete; these are not claims of new FE/experimental validation.
 
 [Coupled mixed-order vector theorem, rectangular carriers, minimax row allocation and uniform polarization crossover](docs/RECTANGULAR_MIXED.md) (sections 4–9). The sharp result covers prescribed rows and arbitrary longitudinal station layouts in the specified bilateral elastic model; it does not yet establish free transverse vector placement.
+
+## Free vector placement and singular design continuation
+- [VECTOR_FREE_CONTACT](docs/VECTOR_FREE_CONTACT.md): global free transverse/longitudinal vector theorem on an exposed continuous design, including homogeneous contact cones and auxiliary correction measures. Faster active powers under quantitative growth.
+- [SINGULAR_DESIGNS](docs/SINGULAR_DESIGNS.md): nonunique/boundary continuous budgets, exact curvature-induced next exponent in a model pencil, and uniform closing carrier-gap matrix law.
+- [FOOTPRINT_TRANSITION](docs/FOOTPRINT_TRANSITION.md): explicit Bessel-integral count-radius grid transition and conditional folded interior symbol; nonparallel normals may eliminate the fast physical port.
+- [SPECTRAL_CERTIFICATES](docs/SPECTRAL_CERTIFICATES.md): new eight-state work-conjugate wall transfer and independent high-harmonic screen. Historical four-angle decimal roots and physical validation remain unverified.

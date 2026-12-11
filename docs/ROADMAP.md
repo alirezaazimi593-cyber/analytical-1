@@ -59,3 +59,12 @@ THEORY.md §8 now proves the exact sharp coefficient for arbitrary longitudinal 
 ## Current vector priorities
 
 The within-row mixed-order coupling and redundant carrier restriction are now resolved under the conditions of RECTANGULAR_MIXED §§4–9. The remaining design question is the genuinely multidimensional free-location problem for vector observations (including footprint overlap and physical spacing), followed by boundary/nonunique continuous designs and multirow zero-sensitivity higher-order exponents. Vector unilateral contact requires a separate admissible-band proof for all measured channels. A uniform limit in shrinking footprint or closing spectral gap is not implied by the polarization crossover. Retain the four-angle source recovery, near-ceiling finite-member homogenization and independent physical validation priorities.
+
+## Remaining tasks after the free-vector/singular continuation
+
+1. Verify a concrete vector assembly's globally exposing witness, positive row gap on complete footprints, and unique averaged transverse budgets. Extend VECTOR_FREE_CONTACT to quadratic exposing loss (transport can then contribute at leading order), arbitrary vector contact near footprints and variable purchased shape. Prove quantitative growth/Lipschitz conditions for fast contact polarization if applicable.
+2. Develop general higher-order tangent/value theory beyond the explicit curvature example; simultaneous closure of the positive elastic-complement gap remains distinct from the solved carrier-cluster matrix law.
+3. Derive a sharp global arbitrary-layout lower bound for moving radius at fixed aN/L and for actual nonoverlap/minimum spacing. The Bessel grid series alone does not prove optimality. Do not interchange fixed-radius and shrinking-radius limits.
+4. Verify polynomial high-q endpoint resolvent and transformed physical channel ranks for actual folded geometry, including corner footprints and any rotary prestress in the leading symbol.
+5. Recover exact four-angle corner maps, period, materials and original prestress convention; use the new eight-state transfer and trace-moment tests to produce verified sector intervals. The original two decimal brackets remain unverified.
+6. Perform full FE/experimental validation only with the required authorization and source data, following VALIDATION_PROTOCOL. The local-cell to finite-member near-ceiling transfer is also still open.

@@ -99,3 +99,20 @@ Proofs use fixed prestress and the actual interior connector rows. The contact c
 | Small regression checks | 19/19 on SHA-matched sources; no physical validation. |
 
 This supersedes the previous open-status wording about within-row genuinely coupled scaled blocks in the stated classes. Free transverse vector placement, nonunique/boundary continuous optima, vanishing footprints, independently oriented station shapes, vector unilateral contact and general multirow higher-order degeneracy remain open. The four-angle decimal certificates and the global near-ceiling transition remain independently unresolved.
+
+## Third continuation: remaining vector design problems (base 1fc57f9)
+
+| Requested topic | New result | Remaining limitation |
+|---|---|---|
+| Free transverse and longitudinal vector placement | VECTOR_FREE_CONTACT §§1–5, sharp global first-principal-scale theorem, arbitrary positive weights/locations, dual witness on the whole allowed domain and auxiliary off-row correction measures | Actual exposed row geometry, unique averaged budgets and regularity must be verified for a particular structure; quadratic exposing loss is not covered |
+| Unilateral vector contact | Same theorem on the homogeneous cone using a full feasible V ball, not an unconstrained replacement | Contact-free footprint bands and uniform trace regularity must hold; general active contact at footprints remains open |
+| Faster active exponent | VECTOR_FREE_CONTACT §6, sharp active-scale theorem under quadratic growth and Lipschitz weighted Fourier traces | These stronger growth estimates are automatic in the stated bilateral finite-carrier setting but not proved for arbitrary cone minimizers; zero dual coefficient still possible |
+| Nonunique and zero budgets | SINGULAR_DESIGNS §1, exact first-scale law over all continuous optima with boundary KKT multipliers | No universal subsequent exponent when the coefficient vanishes |
+| Zero first-order sensitivity | SINGULAR_DESIGNS §2, globally sharp curvature-induced N^-2s example | General second/higher-order multirow tangent theory remains open |
+| Count/radius simultaneous limit | FOOTPRINT_TRANSITION §§1–3, exact centered periodic grid Bessel-integral series, endpoint limits, uniform compact positive aN/L regime | Global arbitrary-layout optimality at moving radius and physical exclusion constraints not proved |
+| Closing carrier gap | SINGULAR_DESIGNS §3, uniform matrix squeeze and critical cluster coefficient | Requires uniform coercivity of the positive complement; not a closing elastic-complement gap theorem |
+| General folded/nonparallel geometry | FOOTPRINT_TRANSITION §§4,6, conditional interior principal transfer; full-rank tangent symbol for two nonparallel normal lines | Polynomial high-q assembled endpoint inverse, actual transported channel groups and low-mode ranks must be checked; corner footprints not covered |
+| Four angles | SPECTRAL_CERTIFICATES, explicit Hamiltonian state and independent membrane/bending high-mode bounds | Original full geometry/maps and sector moments still missing; no new certified decimal loads |
+| Physical validation | Existing protocol clarified | No physical data or FE run; not a validated engineering design method |
+
+Seven new small tests ran locally on a SHA-matched new test source. The six prior Python files were not changed; their 19-pass record is historical, not a new combined run. See verification/TEST_RESULTS.md.

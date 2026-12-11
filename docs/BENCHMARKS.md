@@ -96,3 +96,11 @@ The reviewer's independent full-plane disk Fourier–Bessel checks give normal c
 - The new root-dependent sufficient bilateral radius at epsilon=5 mm is approximately 2.83644468e-6 MPa; the conservative root-free expression is approximately 9.57638e-8 MPa. The formulas, not these rounded decimals, specify the certificate.
 - The local sign-average and robust count-only bounds at nu=.3 are .001624702911467 and .002144607843137, respectively, from direct symbolic integration of the compact polynomial trials. They are not the sharp rigid coefficients.
 - No new four-angle endpoint enclosures or finite-target pressure numbers were produced. The active-contact coefficient theorem holds in an onset neighborhood, not automatically at sigma=1.51 MPa.
+
+## Third continuation: independent algebraic checks
+
+For the tangent-correction LP with old work (1,1), new work (2,0), and required correction (4,1), the exact optimum is 2.5 (old-row-only cost 4); primal correction (1,1.5) and global dual (.5,.5) attain equality. These are synthetic tangent data illustrating why auxiliary locations can change the coefficient, not a physical assembly.
+
+For the normalized disk integral at delta=.25, A0=1.2, B0=-.4, Bn=.9, L=1, the archived closed formula gives T diagonal approximately (.03518987,.04474560) and N=.0007087310278124135. Independent SciPy Bessel quadrature of 64 aliases satisfies the stated tolerances in test_singular_designs.py. This is a check of the analytic transition and normalization, not a global moving-footprint optimization.
+
+For a cluster with D=diag(0,.7), V=[[.5,.3],[.3,1.8]], the exact leading scaled reciprocal loss is 1.2242640687119286; the finite 3x3 Schur examples approach it. The curvature test checks the cancellation-free excess 3delta²/[(1-delta)(1+2delta)]. All seven new tests passed; earlier suite unchanged and not rerun. No new four-angle root enclosure.
