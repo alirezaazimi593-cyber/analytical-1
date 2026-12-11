@@ -119,3 +119,5 @@ At coincident rows the trace matrix loses rank and the first load returns to $\s
 ## Further extensions
 
 The [rectangular carrier proof](RECTANGULAR_MIXED.md) permits p_j<=R under positivity on redundant zero-demand forces and an interior unique continuous design. For active surface contact at fixed positive clearance near onset, the [separate band proof](CONTACT_DISCRETENESS.md) now yields the same form of cubic coefficient with the unilateral optimal continuous Lambda. The contact proof does not follow from the bilateral force identity alone.
+
+**Coupled continuation.** RECTANGULAR_MIXED §§4–9 replaces the scalar principal tail by coupled mixed-order row blocks and the scalar allocation by a dual-weighted minimax law. The rectangular extension uses a fixed continuous-force defect rather than inversion of a rectangular observation map.

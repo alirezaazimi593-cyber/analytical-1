@@ -29,3 +29,5 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 - [Sharp free-placement cost with active unilateral surface contact](docs/CONTACT_DISCRETENESS.md): matching arbitrary-layout lower bound and feasible grid upper bound at fixed positive clearance near onset.
 - [Explicit bilateral onset certificate](docs/FREE_PLACEMENT.md#4-a-quantitative-sufficient-bilateral-onset-radius), [rectangular carrier and mixed-power results](docs/RECTANGULAR_MIXED.md), and the full periodic cell limit in [Stages 29–44](docs/STAGES_29_44.md).
 - [Validation and sector certificate requirements](docs/VALIDATION_PROTOCOL.md): four-angle source geometry and physical data remain incomplete; these are not claims of new FE/experimental validation.
+
+[Coupled mixed-order vector theorem, rectangular carriers, minimax row allocation and uniform polarization crossover](docs/RECTANGULAR_MIXED.md) (sections 4–9). The sharp result covers prescribed rows and arbitrary longitudinal station layouts in the specified bilateral elastic model; it does not yet establish free transverse vector placement.

@@ -87,3 +87,15 @@ This section supersedes earlier status entries only in the stated domains.
 | P2 physical verification | [protocol](VALIDATION_PROTOCOL.md) | No full FE or experiment executed; no unsupported priority or acceptance claims. |
 
 Proofs use fixed prestress and the actual interior connector rows. The contact cost proof uses feasible variations supported away from the active surface and full complementary minimization, not an assumption that a contact cone is an invariant linear space.
+
+## Coupled vector continuation after 7db84aa
+
+| Result | Status / scope |
+|---|---|
+| Genuinely coupled principal mixed powers, one row | [RECTANGULAR_MIXED §§4–6](RECTANGULAR_MIXED.md): sharp first nonzero exponent and coefficient, arbitrary longitudinal sites and positive weights, fixed common station shape and square carriers. |
+| Several prescribed vector rows | §§5,8: sharp dual-weighted minimax allocation at the candidate scale, including rectangular carriers under interior uniqueness, strict feasibility and low-frequency force-space positivity. Zero sensitivity does not determine the next exponent. |
+| Fixed interior disks | §6: finite straight isotropic parallel strip principal symbol and separated-row limit for fixed interior disk radius and separated centers. Not arbitrary folds or actual holes. |
+| Polarization crossover | §9: uniform two-power law for a simple active one-row force, fixed spectral gaps, uniform complement bounds and sign-odd principal mixing. For disk footprints the crossover occurs at tangent force amplitude O(N^-1). |
+| Small regression checks | 19/19 on SHA-matched sources; no physical validation. |
+
+This supersedes the previous open-status wording about within-row genuinely coupled scaled blocks in the stated classes. Free transverse vector placement, nonunique/boundary continuous optima, vanishing footprints, independently oriented station shapes, vector unilateral contact and general multirow higher-order degeneracy remain open. The four-angle decimal certificates and the global near-ceiling transition remain independently unresolved.

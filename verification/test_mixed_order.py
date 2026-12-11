@@ -80,3 +80,18 @@ def test_nonunique_multiplier_minimax_and_mellin_obstruction():
     G = np.array([[1., .95], [.95, 1.]])
     assert np.linalg.det(G) > 0
     assert np.linalg.det(G/np.array([[6., 24.], [24., 120.]])) < 0
+
+
+def test_sign_odd_uniform_polarization_crossover():
+    gamma = np.array([[2., .8j], [-.8j, 1.4]])
+    u = .7
+    target = 2*np.pi**4/90*2*u*u + 2*np.pi**6/945*1.4
+    for N in (32, 128, 512):
+        d = u/N
+        c = np.sqrt(1-d*d)
+        U = np.array([[c, 1j*d], [1j*d, c]])
+        # Active physical tangent component is i*u/N, not exactly zero.
+        A = U.conj().T @ _alias(N, 1, gamma) @ U
+        gap = 1-A[0, 0].real+A[1, 1].real
+        loss = A[1, 1].real + 2*abs(A[0, 1])**2/(gap+np.hypot(gap, 2*abs(A[0, 1])))
+        np.testing.assert_allclose(N**6*loss, target, rtol=3/N)

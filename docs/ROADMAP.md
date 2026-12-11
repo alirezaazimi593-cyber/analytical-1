@@ -55,3 +55,7 @@ THEORY.md §8 now proves the exact sharp coefficient for arbitrary longitudinal 
 4. Extend the rectangular theorem to nonunique/boundary optima and the mixed-power theorem to coupled principal symbols, variable footprint and finite strips.
 5. Evaluate the local transition variational function and prove uniform localization to the actual finite structure. Replication now proves existence of the full cell limit.
 6. Follow VALIDATION_PROTOCOL before claiming physical accuracy; run full FE/experiments only with separate authorization and the required data.
+
+## Current vector priorities
+
+The within-row mixed-order coupling and redundant carrier restriction are now resolved under the conditions of RECTANGULAR_MIXED §§4–9. The remaining design question is the genuinely multidimensional free-location problem for vector observations (including footprint overlap and physical spacing), followed by boundary/nonunique continuous designs and multirow zero-sensitivity higher-order exponents. Vector unilateral contact requires a separate admissible-band proof for all measured channels. A uniform limit in shrinking footprint or closing spectral gap is not implied by the polarization crossover. Retain the four-angle source recovery, near-ceiling finite-member homogenization and independent physical validation priorities.

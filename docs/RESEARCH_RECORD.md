@@ -47,3 +47,7 @@ The two-row normal-opening model now has an explicit affine-observability criter
 ## Second audit continuation
 
 The repository now includes a sharp fixed-target global active-contact placement proof with full-field constrained complementary minimization; a conservative analytic bilateral onset radius; a rectangular carrier theorem; fixed-footprint mixed-power symbols; and the full local cell replication limit. The numerical strip screening was strengthened for clustered stations and all 15 small tests were rerun on SHA-matched sources. Remaining issues are recorded in AUDIT and ROADMAP; no structural or experimental validation is claimed.
+
+## Coupled vector continuation
+
+The latest development identifies the active physical force exponent rather than the slowest exponent in the entire port space. A force-defect argument supplies a sharp arbitrary-node lower bound even with mixed principal blocks; a positive-matrix Schur estimate gives the matching grid upper bound. Dual multipliers supply the multirow allocation and the rectangular extension. For interior fixed disks a uniform two-power law captures rotation of the critical force from normal to tangential polarization under a fixed spectral gap. See RECTANGULAR_MIXED §§4–9. Four new algebraic regressions passed together with the prior 15; no continuum or physical validation was added.
