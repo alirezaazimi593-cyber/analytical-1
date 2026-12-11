@@ -239,3 +239,84 @@ For the physical disk symbol, write \(G_t,G_n\) for the tangent and normal princ
 ## 7. Scope of the completion
 
 Sections 4–6 close the genuinely coupled principal-tail problem for common-station prescribed vector rows under the stated square-carrier and coercivity conditions, including arbitrary longitudinal nodes and positive weights. They remove the artificial principal block-separation condition *within* a row. They do not close free transverse vector placement, independent port orientations per station, the non-square mixed-power problem, unilateral vector contact, or joint vanishing footprint/count limits. The multirow formula may have zero sensitivity at its first candidate scale, and then a further asymptotic analysis is needed. These are analytical statements for ideal linear elastic port observations; a physical validation or a novelty claim relative to all published work is not supplied.
+
+
+## 8. Coupled mixed powers with redundant carrier channels
+
+The square hypothesis of §§4–5 can be removed under the following interior design assumptions. Use the same fixed row geometry, common stations within each screw, fixed \(H_r\succ0\), and the scaled separated-row principal symbols of §4.1. Whiten forces throughout this section; thus write \(T_j\) for the congruently transformed observation map \(H^{1/2}T_j^{\rm physical}\), and \(R_j\) for the whitened compliance. Take full column rank rectangular \(T_j\) with possibly different carrier dimensions. At any other carrier \(\ell\) assume strict positivity of \(R_\ell\) on \(\ker T_\ell^*\); at zero retain strict positivity on the affine-balanced force subspace. All other noncarrier blocks are strictly positive. These finite-frequency assumptions are used in the force-defect estimate, not replaced by a high-frequency limit.
+
+Let \(b_r\) denote the purchased row stiffness and \(X(b)=\operatorname{diag}_r(b_r^{-1}I_r)\). Define
+$$
+ M_j(b)=X(b)+R_j,\qquad
+ F_j(b)=T_j^*M_j(b)^{-1}T_j-D_j .
+$$
+The continuous feasibility conditions are \(F_j(b)\succeq0\), or equivalently the original primal stability inequalities, which extend to zero row stiffness. Assume a unique continuous optimum \(b^*>0\) in the closed nonnegative budget class, with finite \(K_*=\sum b_r^*\), and assume strict feasibility \(F_j(\bar b)\succ0\) for some finite \(\bar b>0\) and every carrier. The matrix functions \(F_j\) are concave in b: for any fixed carrier amplitude a, the work \(a^*T_j^*M_j^{-1}T_ja\) is the infimum of affine functions of b obtained by minimizing the positive complementary elastic work plus the row spring work. This gives matrix concavity by testing all a. It also proves continuity at a zero row budget via the original variational formulation on bounded budget sets with coercive stable complement; alternatively feasibility is closed directly as an intersection of the primal linear inequalities.
+
+Write \(M_j^*=M_j(b^*)\), \(Z_j=(M_j^*)^{-1}T_j\), and define \(P_j\) as the projector onto \(\ker F_j(b^*)\) in the *negative-mode amplitude space*, not the row space. Define \(G_j=X(b^*)Z_j\). Its r-th block \(G_{jr}\) is the whitened continuous row gap map conjugate to the purchased spring force. Differentiation of the inverse gives
+$$
+ \partial_{b_r}F_j(b^*)=G_{jr}^*G_{jr}.
+$$
+Let \(\mathcal Y_b\) be the set of PSD \(Y_j=P_jY_jP_j\) with
+$$
+ \sum_j\operatorname{tr}(Y_j G_{jr}^*G_{jr})=1\qquad(r=1,\ldots,R). \tag{8.1}
+$$
+This is the KKT set for minimizing \(\sum b_r\) subject to the concave matrix constraints. Slater gives existence. It is compact: \(G_j\) is injective since \(T_j\) has full column rank and \(X,M_j^*\) are invertible, so summing (8.1) bounds \(\sum_j\operatorname{tr}Y_j\) by \(R/\min_j\lambda_{\min}(G_j^*G_j)\).
+
+Define \(s_*\) as the smallest physical exponent present in any critical row force \(H_r^{1/2}Z_{jr}P_j\), with \(Z_{jr}\) the r-th block of \(Z_j\). There is a nonzero active space by optimality and (8.1). Use \(V_r\) from §5, now formed at this \(s_*\). Put
+$$
+ c_r(Y)=\sum_j\operatorname{tr}
+  (Y_j Z_{jr}^*V_rZ_{jr}) .
+$$
+Then for any fixed positive count fractions \(\alpha\), the exact coefficient at scale \(N^{-s_*}\) is \(\max_{Y\in\mathcal Y_b}\sum_r c_r(Y)\alpha_r^{-s_*}\). Over all longitudinal layouts, weights and total count at most N,
+$$
+ \boxed{\lim_{N\to\infty}N^{s_*}(K_N-K_*)=
+ \max_{Y\in\mathcal Y_b}
+ \left(\sum_r c_r(Y)^{1/(s_*+1)}\right)^{s_*+1}.} \tag{8.2}
+$$
+As in §5 a zero coefficient is only an upper-order statement. This includes square carriers as a special case via the change from inverse budget to purchased budget and the corresponding active force map; it also includes genuinely mixed principal symbols without any block invariance assumption on the low modes.
+
+**Lower proof: an exact identity with movable carrier force.** Fix an active amplitude a in \(\operatorname{ran}P_j\). Put \(z_*=Z_ja\), \(g_*=X(b^*)z_*\), \(e=D_ja=T_j^*z_*\). Feasibility of a discrete design provides forces satisfying \(T_j^*\widehat p(j)=e\), zero demands at other carriers, affine balance and total dual work at most \(e^*D_j^{-1}e\). The carrier force \(z=\widehat p(j)\) is now variable and need not equal \(z_*\). With
+$$
+ E_*=\sum_{ri}\|p_{ri}-k_{ri}e^{ij\theta_{ri}}g_{*r}\|^2/k_{ri},\qquad
+ F=\sum_{m\ne j}\widehat p(m)^*R_m\widehat p(m),
+$$
+expand the squares to obtain the exact inequality
+$$
+ E_*+F+(z-z_*)^*R_j(z-z_*)
+ \le \sum_r(b_r-b_r^*)\|g_{*r}\|^2. \tag{8.3}
+$$
+Indeed \(g_*+R_jz_*=M_j^*z_*=T_ja\), so its work on z is \(a^*e\), independent of the redundant forces. Also \(e^*D_j^{-1}e=a^*D_ja=z_*^*M_j^*z_*\) by the active equation. The expansion's constant terms reduce to \(-\sum b_r^*\|g_{*r}\|^2\). Positivity of \(R_j\) makes the last term on the left nonnegative. This identity is the reason it is unnecessary to invert T or freeze the discrete carrier forces.
+
+Apply the proof of (4.3) to \(v_r(m)=b_rg_{*r}\mu_r(m-j)\) and \(p-v\), with E replaced by \(E_*\). No zero mean of the defect is needed there, because the estimate excludes m=j. At the other carriers use positivity on their allowed zero-demand subspace. For fixed active a and nonzero \(g_{*r}\), the exponent of \(H_r^{1/2}b_rg_{*r}\) is fixed and its scalar coefficient is \(b_r^2\) times that for \(g_{*r}\). Along a near-optimal sequence \(b\to b^*\) by uniqueness and closed primal feasibility under translation averaging. Thus all budgets are bounded above and away from zero, and the cutoff and T in the sampling proof can be chosen uniformly (the only varying row factor is \(b_r\) in a compact positive interval). The limiting scalar coefficient is exactly that of \(z_{*r}=b_r^*g_{*r}\).
+
+For fixed \(Y\in\mathcal Y_b\) decompose each \(Y_j=\sum aa^*\) on its active space. Sum (8.3), discard the positive carrier defect, and use (8.1). The sum of right sides is precisely \(K-K_*\), not an unproved sensitivity approximation. The sampling lemma, passage to limiting fractions including zero counts, and compactness/minimax argument of §5 then give the lower bound in (8.2).
+
+**Upper proof: retain the entire complementary and redundant work.** For positive count fractions use the grid majorant \(A_{j,N}\succeq0\) of §5 in whitened row coordinates. At each carrier select the minimizing force for \(M_j(b)+A_{j,N}\) at the specified demand; the common-station grids reproduce the desired moment and affine constraints, and the majorant bounds the sum of cross-row aliases for joint demands. A sufficient condition is
+$$
+ T_j^*(M_j(b)+A_{j,N})^{-1}T_j-D_j\succeq0 .
+$$
+For \(b=b^*\), the loss matrix
+$$
+ L_{j,N}=T_j^*[(M_j^*)^{-1}-(M_j^*+A_{j,N})^{-1}]T_j
+$$
+is PSD with \(\|L_{j,N}\|=O(N^{-s_{\min}})\). The exact identity
+$$
+ L_{j,N}=Z_j^*A_{j,N}^{1/2}
+ (I+A_{j,N}^{1/2}(M_j^*)^{-1}A_{j,N}^{1/2})^{-1}
+ A_{j,N}^{1/2}Z_j
+$$
+shows that
+$$
+ P_jL_{j,N}P_j=N^{-s_*}
+ P_j Z_j^*W(\alpha) Z_jP_j+o(N^{-s_*}).
+$$
+In fact the error relative to the uncorrected \(Z_j^*A Z_j\) is bounded in quadratic form by \(C\|A\|\) times that same PSD matrix, so it is of higher order on the active space. The slower physical components vanish exactly on \(Z_jP_j\). The positive-matrix cross estimate gives \(\|L_{j,N}P_j\|^2=O(N^{-s_{\min}-s_*})\).
+
+Perturb the purchased budgets by \(b=b^*+N^{-s_*}h\), with real signed fixed h. Since inverse matrices here stay bounded and the functions of b are smooth near \(b^*\), their derivative with the alias tends uniformly to the derivative without it. Thus the sufficient strict tangent conditions are
+$$
+ P_j\left(\sum_r h_r G_{jr}^*G_{jr}
+          - Z_j^*W(\alpha)Z_j\right)P_j\succ0
+$$
+on the active spaces. The inactive block retains a positive gap and the cross-Schur correction is \(o(N^{-s_*})\) by the previous bound; this proves the full positive-semidefinite inequality, not just positivity on the old kernel. Minimize \(\sum_r h_r\) subject to the corresponding non-strict tangent conditions. Its dual is exactly the maximum over (8.1), with objective \(\sum_r c_r(Y)\alpha_r^{-s_*}\). Strict feasibility follows by choosing all h equal and large, because \(G_j\) is injective. The dual is feasible and bounded, and adding a small common constant to any near-optimal tangent solution makes it strict. This proves the matching upper bound. Taking the infimum over positive fractions and the same minimax proof as (5.5) yields (8.2).
+
+**Scope.** This replaces the square restriction in §§4–5 when the stated interior uniqueness and strict feasibility assumptions hold. It also extends the scalar rectangular theorem of §1 to general coupled mixed tails. If the continuous optimum is not unique, if some optimal row budgets vanish, or if a low-frequency redundant-force nullspace survives, the uniform cutoff, critical-force selection and/or value perturbation need additional analysis. Those cases are not silently included. Free transverse vector locations, unilateral vector contact and independently varying screw shapes are also not included.
