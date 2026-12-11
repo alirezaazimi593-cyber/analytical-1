@@ -65,3 +65,5 @@ Three small independent algebraic regression tests were executed for this update
 | Missing sources and priority | Original Paper 1 and missing stage texts remain unidentified. Literature establishes prior work on discrete-fastener buckling and periodic quadrature. | No blanket priority claim, experimental validation or certification of journal acceptance. |
 
 Earlier ledger entries describe the scope reached in the indicated revision. The global bilateral two-sheet result above extends those entries only under its stated assumptions.
+
+[Subsequent proofs](THREE_EXTENSIONS.md) cover a common-station vector row, an order-three-halves edge-force imbalance bound and a sector moment test. The general active-contact coefficient, second mass derivative and decimal endpoint inequalities remain open.

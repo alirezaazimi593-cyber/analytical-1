@@ -19,3 +19,5 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 The free-edge Green function is available as a short [reference implementation](verification/green_reference.py) with [derivation and edge conventions](docs/GREEN_FUNCTION.md) and [regression instructions](verification/README.md). It evaluates a closed-form strip response. The research uses separate boundary conditions for the periodic overlapping plates, the periodic four-angle section and the clamped four-piece isolation example.
 
 For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inventory](docs/PROVENANCE.md), [open mathematical questions](docs/ROADMAP.md) and [project instructions](AGENTS.md).
+
+[Vector screw cost, edge-force imbalance and four-angle moment certificates](docs/THREE_EXTENSIONS.md)
