@@ -320,3 +320,68 @@ $$
 on the active spaces. The inactive block retains a positive gap and the cross-Schur correction is \(o(N^{-s_*})\) by the previous bound; this proves the full positive-semidefinite inequality, not just positivity on the old kernel. Minimize \(\sum_r h_r\) subject to the corresponding non-strict tangent conditions. Its dual is exactly the maximum over (8.1), with objective \(\sum_r c_r(Y)\alpha_r^{-s_*}\). Strict feasibility follows by choosing all h equal and large, because \(G_j\) is injective. The dual is feasible and bounded, and adding a small common constant to any near-optimal tangent solution makes it strict. This proves the matching upper bound. Taking the infimum over positive fractions and the same minimax proof as (5.5) yields (8.2).
 
 **Scope.** This replaces the square restriction in §§4–5 when the stated interior uniqueness and strict feasibility assumptions hold. It also extends the scalar rectangular theorem of §1 to general coupled mixed tails. If the continuous optimum is not unique, if some optimal row budgets vanish, or if a low-frequency redundant-force nullspace survives, the uniform cutoff, critical-force selection and/or value perturbation need additional analysis. Those cases are not silently included. Free transverse vector locations, unilateral vector contact and independently varying screw shapes are also not included.
+
+
+## 9. Uniform crossover between a nearly fast and a slow active polarization
+
+The fixed-target limit (4.2) is not in general uniform when a critical force approaches the faster physical subspace. For a sign-odd mixed principal block, however, a stronger uniform two-power result is possible. This includes the interior circular-footprint symbol of §2.
+
+Consider the one-row square-carrier setting of §4, with two physical exponent groups \(1<s_t<s_n\), and allow a sequence of targets/port shapes/finite-frequency data indexed by a parameter \(\tau\) in a compact neighborhood. The carrier set is fixed and finite; the only active carrier is j and, for real fields, its conjugate, with a simple unit whitened active force \(z_\tau\) at \(a_\tau>0\). All other eigenvalues/carriers have a fixed positive gap above \(a_\tau\). The matrices \(S_{j,\tau}\), the SPD screw shapes \(H_\tau\) and their inverses are uniformly bounded; \(a_\tau\) is bounded away from zero. Require uniform scaled high-frequency convergence as in (4.1), uniform positivity of its principal matrices, and a uniform lower bound on the nonzero allowed low-frequency complementary force blocks for each fixed finite frequency set. The affine force subspaces may be fixed, or vary with those same uniform restricted bounds. These are additional hypotheses, not automatic consequences of continuity of a buckling mode.
+
+Suppose the sum of the positive and negative principal matrices is block diagonal in the two physical groups:
+$$
+ \Gamma_{+,\tau}+\Gamma_{-,\tau}
+ =2\operatorname{diag}(G_{t,\tau},G_{n,\tau}).
+$$
+Individual \(\Gamma_{\pm,\tau}\) can have nonzero mixed blocks. Let \(w_\tau=H_\tau^{1/2}z_\tau=(w_{t,\tau},w_{n,\tau})\), and define
+$$
+ L_N(\tau)=2\zeta(s_t)N^{-s_t}w_{t,\tau}^*G_{t,\tau}w_{t,\tau}
+ +2\zeta(s_n)N^{-s_n}w_{n,\tau}^*G_{n,\tau}w_{n,\tau}.
+$$
+Then, uniformly under the stated bounds,
+$$
+ \boxed{B_N(\tau)-a_\tau^{-1}
+ =a_\tau^{-2}L_N(\tau)[1+o(1)] .} \tag{9.1}
+$$
+Uniform means the result holds along *every* parameter sequence satisfying the hypotheses. It applies to arbitrary longitudinal positions and positive purchased weights, not just the uniform grid. It does not apply to arbitrary different active carrier directions that cross each other with vanishing spectral gaps.
+
+**Lower bound.** For active \(z_\tau\) the exact dual slack is \(a_\tau-B^{-1}\). The spring-force defect estimate of §4.1 is uniform in the unit active vector and in the parameter: the high-tail operator norms have a uniform summable majorant, and all finitely many low-mode restricted coercivity constants and the budgets are bounded. The grids below give a uniformly bounded candidate budget. For a fixed tolerance choose the high cutoff so that \(R_{j+\ell,\tau}\) is, up to an arbitrarily small relative Loewner loss, the principal matrix with scaling \(|\ell|\), not \(|j+\ell|\). This replacement is uniform because j is fixed, the scaled matrices have a uniform positive minimum eigenvalue, and the ratio of the two diagonal scalings tends to identity. Use the quadratic inequality for the defect at these frequencies as in §4.1. The normalized positive stiffness measure has \(|\mu(-\ell)|^2=|\mu(\ell)|^2\), so the sign-odd mixed blocks cancel when pairing the principal work of \(w_\tau\mu(\ell)\) at the two signs. The remaining pair work is exactly
+$$
+ 2|\mu(\ell)|^2\big[
+ |\ell|^{-s_t}w_t^*G_tw_t+
+ |\ell|^{-s_n}w_n^*G_nw_n\big].
+$$
+At the finitely many remaining frequencies \(\ell\ne0\), both truncated Mellin coefficients can be made uniformly small by taking one sufficiently small T: their sum is bounded by a small constant times \(\|z_\tau\|^2=1\), and the low-force estimate of §4.1 controls \(|\mu(\ell)|^2\) with no division by a possibly vanishing tangential component. Apply the positive-moment Hardy bound to each power of the *same* measure. The ratios of the truncated integrals to \(\Gamma(s)\zeta(s)N^{-s}\) tend to one for each fixed exponent; their relative errors do not depend on the polarization. After letting the tolerance decrease, the result is \(a_\tau-B^{-1}\ge(1-o(1))L_N(\tau)\). A design with fewer than N nodes only increases these lower bounds. This proof uses positivity of purchased weights to pair the two signs; no fictitious independent choice of the two channel forces is made.
+
+**Upper bound.** On the equal grid the positive alias matrix obeys \(\|A_{j,N,\tau}\|\le C N^{-s_t}\). Uniform scaled convergence and \(|j+\ell N|/|\ell N|\to1\) uniformly for nonzero integer \(\ell\) imply
+$$
+ z_\tau^*A_{j,N,\tau}z_\tau=L_N(\tau)[1+o(1)] .
+$$
+For example the principal sum, after replacing the shifted scalings, pairs its two signs exactly as in the lower proof; the scaled-norm error is bounded by \(o(1)\) times \(\|w_t\|^2 N^{-s_t}+\|w_n\|^2 N^{-s_n}\), comparable to \(L_N\) by uniform principal positivity. Uniform spectral separation and the positive-matrix estimate in §4.2 make the Schur correction \(O(N^{-s_t}L_N)=o(L_N)\), even when the tangent part is arbitrarily small. Thus the least reciprocal grid budget is \(a_\tau-L_N(\tau)[1+o(1)]\). Taking reciprocals and combining with the lower bound proves (9.1).
+
+In particular if \(a_{\tau_N}\to a_0\), \(G_{t,\tau_N}\to G_t\), \(G_{n,\tau_N}\to G_n\), \(N^{(s_n-s_t)/2}w_{t,\tau_N}\to u\) and \(w_{n,\tau_N}\to v\), then
+$$
+ \boxed{\lim_{N\to\infty}N^{s_n}(B_N(\tau_N)-B_*(\tau_N))
+ =a_0^{-2}\big[2\zeta(s_t)u^*G_tu+2\zeta(s_n)v^*G_nv\big].} \tag{9.2}
+$$
+For disk footprints \(s_t=4,s_n=6\): the transition occurs for tangential active **force amplitude** of order \(1/N\), not \(1/N^2\). Any fixed nonzero tangential component eventually gives the quartic law. Exactly zero gives the sextic law; an O(1/N) component contributes to its coefficient. This is a different joint limit from the near-ceiling count/stiffness transition of STAGES_29_44. No joint limit of footprint radius, clearance, or closing spectral gaps is included.
+
+### Explicit dimensional disk constants
+
+With the notation of §2, in the periodic \(\theta=2\pi x/L\) normalization the matrices multiplying \(N^{-4}\) and \(N^{-6}\) in \(L_N\), before the force congruence by \(H^{1/2}\), are
+$$
+ C_t=\frac{L^3}{360\pi^2a^3}
+ \operatorname{diag}\left(\frac{4A_0}{3}+\frac{16B_0}{15},
+                          \frac{4A_0}{3}+\frac{4B_0}{15}\right),
+ \qquad
+ C_n=\frac{L^5 B_n}{14175\pi^2a^3}.
+$$
+These follow directly from the factor \(1/L\), the wave-number conversion, \(\zeta(4)=\pi^4/90\), and \(\zeta(6)=\pi^6/945\). Thus \(L_N=w_t^*C_t w_t/N^4+C_n|w_n|^2/N^6\). The constants have the compliance units dictated by the specified conjugate port work; the force factors and \(a_\tau^{-2}\) give the purchased-budget units. In this paragraph \(a\) denotes physical footprint radius (not the reciprocal budget \(a_\tau\)). For identical opposite eccentricities \(B_e=0\), but (9.1) also holds for \(B_e\ne0\) since the mixed principal entry is imaginary sign-odd. A local normal Schur coefficient is not the coefficient of this global discrete design problem.
+
+## 10. Small independent checks and limitations
+
+The companion regression file verification/test_mixed_order.py checks a non-block-diagonal positive screw shape and a principal symbol with nonzero complex off-diagonal, a genuinely redundant complex carrier with variable carrier force, and the minimax allocation for nonunique multipliers. In the first test, a unit whitened active force is chosen so that its physical tangential component is zero. The exact predicted scaled eigenvalue loss for the normal active polarization is 3.4752438997388775. The finite-grid cancellation-free values from the alias series at N=32,128,512 are respectively 3.5460051234301453, 3.4796418073385773, and 3.4755186730285637. They converge with the sextic exponent although the full matrix has a slower quartic block and a nonzero quintic mixed block. The series was truncated at 4000 positive and negative aliases; these are floating-point algebraic checks, not interval enclosures.
+
+For a two-row allocation with dual coefficient vectors (4,1) and (1,4), and exponent 4, the worst-mechanism value is exactly 80 at equal counts. Separately optimizing either extreme multiplier gives only \((4^{1/5}+1)^5\approx67.13968\); that underestimates the coupled design problem. The midpoint multiplier has vector (2.5,2.5) and achieves the minimax value. The test also checks that a positive principal matrix \(\begin{pmatrix}1&.95\\.95&1\end{pmatrix}\) has an indefinite Mellin density after dividing its entries by \(\Gamma(4),\Gamma(5),\Gamma(6)\). Thus a naive matrix Mellin minorant is not guaranteed by scaled principal positivity. The force-defect proof avoids this obstruction.
+
+No physical assembly was used for these algebraic examples; no FE or experiment was run. The row theorem still requires checking the actual carrier rank, low-frequency positivity and continuous design hypotheses of the proposed multi-component structure. The new crossover result is a uniform one-row simple-active-polarization theorem, not a solution of the general multirow degeneracy with zero first-order dual sensitivity.
