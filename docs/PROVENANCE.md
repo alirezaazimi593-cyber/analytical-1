@@ -52,3 +52,7 @@ Base fd4f507e909b2072bbfc0ed418065f6ecd739f50. FRACTIONAL_DETUNING and SELF_EQUI
 ## Eighth analytical continuation
 
 Base 5c91e3dbcff2e42dfd961a0702db89ec89e2711d. INNER_DETUNING is a new proof of the inner pure-power boundary, a second stationary-phase disk term, refined exact-grid necessary/sufficient comparisons and a matched arbitrary-layout region. The compatible ceiling document is extended to unequal stress/elastic centroids, explicit rigid-fold work maps, and the three-region physical-offset shifted lap. The latter root is independently enclosed with rational fixed-point interval arithmetic, including a Machin pi enclosure, matrix exponential series remainder and exact high-mode/mean-zero screens; its scope is the specified invisible subspace only. The separate two-layer unequal-centroid numerical example uses the printed stresses as exact decimal input data, not the tuned hybrid stress equations. Six new and 26 previous small tests ran together, all passed; new and prior test blobs matched local sources. The oldest 19 were not rerun. No physical test, FE, ordinary screw-only fractional construction or novelty claim.
+
+## Overlapping-plate manuscript equation review
+
+The analytical appendices of manuscripts/optimal-connector-placement.md were derived from the energy, row work and contact cone of the manuscript at 83be619. Markdown is the equation source for the accompanying Word document. No benchmark or measurement is used in the new derivations.

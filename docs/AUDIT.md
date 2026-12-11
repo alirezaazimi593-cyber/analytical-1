@@ -183,3 +183,7 @@ The ordinary screw-only fixed fractional geometry remains open; the compatibilit
 | Regression | Six new and 26 previous small tests pass together (32/32); new sources and five previous test hashes match | Oldest 19 tests not rerun. No FE or experiments. Only the shifted-lap root has new directed rational certification; other reported values use numerical evaluations. |
 
 The first actual arbitrary-layout sextic boundary path is now resolved under the stated finer detuning. A general nonequispaced second-symbol sampling theorem and an ordinary screw-only fixed fractional geometry remain open.
+
+## Overlapping-plate manuscript equation review
+
+For the overlapping-plate manuscript based on 83be619, Appendices A–C derive modal normalization, the two-sided sampling constant, the finite-grid variational stiffness, and the projected strip compliance for the second-order onset coefficient. Equation (C5) controls the harmonic truncation of that coefficient. The theorem takes the count limit at fixed positive target increment and positive clearance. No numerical or experimental validation is included in this review.
