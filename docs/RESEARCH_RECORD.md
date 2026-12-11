@@ -67,3 +67,7 @@ Mechanical exclusion and derivative sufficient criterion for fractional leading 
 ## Sixth continuation
 
 A fixed full-domain six-strip hybrid continuum realizes the 16/3 law by passive distributed lever beds and compound stations, using exact inverse stress tuning and the derivative criterion. It is not a conventional unsupported screw-only section. The corresponding identical-copy pairwise graph obstruction and a reflection-parity obstruction were derived. PRESTRESSED_DISK_SYMBOL corrects the membrane initial-stress leading term and the previous two-strip C4. Two new and eighteen recent tests passed together; see audit for physical and numerical limits.
+
+## Seventh continuation
+
+Sharp slow-stress detuning and count crossover in FRACTIONAL_DETUNING, including the constrained sextic coefficient and exact positive-detuning dual scaling, and the compatible-field ceiling and full transverse determinant of SELF_EQUILIBRATED_CEILING. The hybrid architecture's practical count and tuning limits are quantified without equating mathematical existence to physical observation. Six new and twenty recent tests passed together. A conventional screw-only fractional geometry and the critical crossover boundary at the sextic scale remain open.

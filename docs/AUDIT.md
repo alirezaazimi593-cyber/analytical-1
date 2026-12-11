@@ -155,3 +155,18 @@ The preceding open-status item on an actual fixed-section fractional geometry re
 | Regression | Two new tests, six corrected/reexecuted mechanical tests and twelve recent tests: 20/20 pass, Git source hashes matched | Oldest 19 not rerun; no FE, physical calibration or interval certificate. |
 
 The earlier open realization item is resolved for the explicitly stated hybrid continuum, not for ordinary thin-walled steel members with only screw connections. The numerical C4 correction supersedes its earlier unloaded value for the stated prestressed two-strip model.
+
+## Seventh continuation: sharp detuning and self-equilibrated ceilings (base fd4f507)
+
+| Claim | New analytical result | Scope / limitation |
+|---|---|---|
+| Continuous slow-load detuning | FRACTIONAL_DETUNING §2: exact zero excess at negative detuning and sharp positive-side 4/3 power in purchased-budget threshold shift | One exact scalar slow stress path of the hybrid model, fixed fast data. Not arbitrary geometric perturbations. |
+| Joint count/threshold scale | §3: sharp scaled excess J[(ell+D0)_+^(4/3)-(ell)_+^(4/3)] for delta_N N^4 -> ell, with all arbitrary longitudinal arrangements included by uniform effective tests | At ell<=-D0 this is a zero scaled limit, not a relative law. |
+| Strictly slack joint regime | §4: sharp sextic coefficient via unique constrained count allocation, with exact scalar KKT root characterization | ell<-D0; transition ell=-D0 not covered at sextic scale. |
+| Fixed detuning | §5: negative gives p=6, positive sufficiently small gives p=4; C4(delta)~(4/3)J D0 delta^(1/3) | Positive continuous optimum and dual uniqueness proved locally using actual fast trace and curvature. Iterated limit, not an all-parameter uniform expansion. |
+| Stress tolerance and practical scale | §6: implicit exact stress derivative, numerical scale ~9.88e-13 MPa at N=100; formal comparison of fractional and fast-only leading terms at N~2.02e8 | Multiprecision and asymptotic comparison, not measured tolerance or certified finite-count onset. Nonoverlapping disks cap N at 750 in this model. |
+| Frame removal | SELF_EQUILIBRATED_CEILING §§1–2: aligned common-field obstruction for normal differences; compatible face displacement subspace for actual stacked heights | For matching local footprints and specified work. No general folded-section no-go. |
+| Stacked compatible ceiling | §§3–4: exact flat-trial two-by-two generalized eigenvalue, induced rotary geometric term, exact full-width characteristic determinant for common nu and coincident centroids | Ceiling on the chosen invisible subspace, not proof of equality with infinite connector stiffness. Nonmatching centroids need coupled equations. |
+| Regression | Six new and twenty recent tests run together, 26/26 pass, Git hash checked | Initial fixed small recovery margin failed at N=4096; corrected feasible recovery margin, disclosed. Oldest 19 not rerun; no FE, interval or physical validation. |
+
+The ordinary screw-only fixed fractional geometry remains open; the compatibility ceiling is a necessary filter for further inverse designs, not a construction of one. The hybrid example's fractional power is a strict mathematical leading limit in its stated count class, not a demonstrated practical scaling regime.

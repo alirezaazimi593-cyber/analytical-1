@@ -91,3 +91,10 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 2. Quantify perturbation tolerance of the exact fractional degeneracy and crossover to ordinary powers when target stress or coupling is detuned. Treat physical device spacing and the cost of permanent couplings separately.
 3. Continue the general free-transverse/contact/moving-radius/folded-corner tasks; use the corrected prestressed membrane principal symbol whenever that geometric work is included.
 4. Preserve the four-angle input recovery and independent physical validation priorities. No full FE or experiment has been performed.
+
+## After the detuning and compatibility continuation
+
+1. For an ordinary self-equilibrated folded inverse design, derive the actual common observation kernel including signed offsets, folded junction displacement/rotation work and its exact spectral ceiling (SELF_EQUILIBRATED_CEILING gives the aligned stacked case). Reject any target above that ceiling before trying the derivative realization conditions. A conventional screw-only fractional geometry is still open.
+2. Resolve the boundary ell=-D0 of the detuning law with quantitative physical symbol remainders and finer detuning; also handle perturbations rotating the fast plane or mixing the two families. The one-scalar detuning and strictly slack sextic allocation are now solved.
+3. Investigate whether a fractional law can enter a physically attainable count range with realistic pitch and robust fabrication: the current hybrid example's asymptotic coefficient disparity and tiny stress-detuning scale warn against treating its mathematical existence as practical validation.
+4. Continue the general free transverse, moving footprint, folded corner, active contact and finite-member tasks; recover missing four-angle inputs. No full FE or experiments have been authorized or run in this continuation.
