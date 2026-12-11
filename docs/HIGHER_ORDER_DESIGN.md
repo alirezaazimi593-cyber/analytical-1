@@ -152,3 +152,103 @@ $$
  W^{\rm phys}_{ik}(n)=S_{ik}\zeta((s_i+s_k)/2)n^{-(s_i+s_k)/2}.
 $$
 This is SPD and decreases in n in Loewner order by the positive integral representation W(n)=int density/(exp(nu)-1) du, and is congruence-scaled SPD. The upper grid test holds by the same scaled comparison. For count dilation one can use the representation and a uniform continuity argument instead of a coordinatewise PSD decomposition: after congruence by diag(n^{s_i/2}), the matrices are fixed SPD W0; for c>1, W(n)-W(cn) is SPD since the density is positive on each nonzero direction on a set of positive u measure and the scalar factor decreases strictly. Its relative minimum eigenvalue is independent of n and strictly positive for each c>1. The analogous comparison holds for c<1. Thus choose dilations arbitrarily close to one as tolerance decreases (or first fix c and then choose tolerance). The bounds by min/max powers and semialgebraicity persist, since their averages are rational. The PSD density condition is not implied by Gamma_± SPD, as the counterexample in RECTANGULAR_MIXED §10 shows. No unrestricted sign-even mixed-power theorem is claimed.
+
+
+## 6. A genuinely fractional exponent from integer port powers: sharp 16/3 example
+
+Here is a full synthetic periodic pencil showing that the rational exponent in (2) is not restricted to the original powers or their integer multiples. In particular the disk-like exponents 4 and 6 can give a first nonzero exponent 16/3 in an abstract coupled carrier design. This is not yet a realization by a specified physical plate assembly.
+
+Take three rows, each with one fast and one slow port, H_r=I, and group coordinates as (fast rows 1,2,3; slow rows 1,2,3). Let
+$$
+ u=(1,1,1)^T/\sqrt3,\quad v=(1,-1,0)^T/\sqrt2,\quad
+ w=(1,1,-2)^T/\sqrt6,
+$$
+$$
+ \omega=(1/2,1/6,1/3),\quad r=(\sqrt{\omega_i})_{i=1}^3,\quad
+ \kappa=1/\sqrt6 .
+$$
+Use two positive carriers (and their conjugates) with
+$$
+ S_1=\operatorname{diag}(I+ww^T,2I),\quad
+ S_2=\operatorname{diag}(2I,2I-rr^T).
+$$
+Choose T_j=I, any positive definite R_j, D_j=(S_j+R_j)^-1 and positive diagonal exact power tails, gamma_s |m|^-s in all slow ports, gamma_f |m|^-t in fast ports, \(t>4s/3,\ s>1\) rational. Other low noncarrier blocks may be any SPD blocks. The abstract realization is as in SINGULAR_DESIGNS §2: at each harmonic include an independent stable coordinate with observation R_m^{1/2} and unit energy; at carriers include the independent negative amplitudes with observation I. Summability ensures bounded observations. Choose no affine modes in this example, or independent invisible gauges removed from the system. These data obey strict feasibility (small inverse budgets) and all hypotheses of (2).
+
+Use inverse budgets x_i>0 with X repeating diag(x) in each group. At zero alias, testing u in carrier 1 gives sum x<=3, hence sum 1/x>=3, and equality uniquely at x=(1,1,1), which is feasible. Thus K_*=3. Put \(c_s=2\zeta(s)\gamma_s\), \(c_f=2\zeta(t)\gamma_f\). The effective problem (1) now consists exactly of
+$$
+ I+ww^T-\operatorname{diag}(x_i+c_fn_i^{-t})\succeq0,\qquad
+ 2I-rr^T-\operatorname{diag}(x_i+c_sn_i^{-s})\succeq0,
+$$
+and the two inactive blocks \(2I-\operatorname{diag}(x+\text{respective alias})\succeq0\).
+The latter have strict margin near x=1 with all n_i large.
+
+**Claim.** With n_i real or integer counts and total at most N, and also for the actual arbitrary-node optimal budget,
+$$
+ \boxed{
+ \lim N^{4s/3}(K_N-3)=
+ 9\left[\frac{c_s}{\kappa}
+       \left(\sum_i\omega_i^{1/(s+1)}\right)^{s+1}
+ \right]^{4/3}.} \tag{5}
+$$
+Every leading-optimal effective count sequence has limiting fractions
+$$
+ \alpha_i=\omega_i^{1/(s+1)}/\sum_k\omega_k^{1/(s+1)}.
+$$
+The same count fractions hold for leading-optimal actual layouts by the lower test (3) with padding and tolerance tending to zero, as shown below.
+
+**Lower bound and mechanism.** Put delta_i=1-x_i and define
+$$
+ A=(\delta_1+\delta_2+\delta_3)/3,\quad
+ B=(\delta_1-\delta_2)/\sqrt6,\quad
+ C=(\delta_1+\delta_2)/2 .
+$$
+The capital symbols A,B,C here are scalar design coordinates, not plate elastic moduli or observations. Dropping the positive fast aliases, the carrier 1 fast block in the orthonormal (u,v,w) frame is exactly
+$$
+ \begin{pmatrix}
+ A&B&\sqrt2(C-A)\\
+ B&C&B/\sqrt2\\
+ \sqrt2(C-A)&B/\sqrt2&1+2A-C
+ \end{pmatrix}\succeq0. \tag{6}
+$$
+Testing r in the carrier 2 slow block gives
+$$
+ A+\kappa B\ge c_s\sum_i\omega_i n_i^{-s}=:d_N,
+$$
+since omega_i=u_i²+kappa u_i v_i. By Hölder, d_N>=d_0 N^-s with \(d_0=c_s(\sum\omega_i^{1/(s+1)})^{s+1}\). The upper construction below gives excess O(N^-4s/3). Near-optimal budgets tend to x=1 by uniqueness, and the exact identity
+$$
+ \sum_i(1-\delta_i)^{-1}-3=3A+\sum_i\delta_i^2/(1-\delta_i)
+$$
+with A>=0 implies A=O(N^-4s/3), delta_i=O(N^-2s/3). Then B>0 and B>= (d_N-A)/kappa >= c N^-s for large N. From the principal 2x2 block AC>=B² we obtain C>=c' N^-2s/3 (and C=O(N^-2s/3)); B=O(N^-s). Therefore d_N=O(N^-s) and since every omega_i>0, all count fractions are bounded away from zero. In particular if any ratio tends to zero its scaled cost cannot stay bounded.
+
+Eliminate the last, uniformly positive diagonal of (6). It gives the exact constraints
+$$
+ A-\frac{2(C-A)^2}{1+2A-C}\ \ge\
+ \frac{B^2(1-(C-A)/(1+2A-C))^2}
+      {C-B^2/[2(1+2A-C)]}.
+$$
+The denominator is positive along the above sequences for large N. Expanding with the established scales, not with an assumed regular Taylor branch, yields
+$$
+ A\ge 2C^2+B^2/C+o(N^{-4s/3}).
+$$
+Moreover \(\sum\delta_i^2=6C^2+o(N^{-4s/3})\), since delta=(C+sqrt(6)B/2,C-sqrt(6)B/2,3A-2C). Hence for any subsequence with positive fractions alpha and C N^{2s/3}->c>0,
+$$
+ \liminf N^{4s/3}(K_N-3)\ge 12c^2+3[D(\alpha)/\kappa]^2/c,\quad
+ D(\alpha)=c_s\sum_i\omega_i\alpha_i^{-s}.
+$$
+Minimizing in c gives \(c=(D(\alpha)/\kappa)^{2/3}/2\), with value \(9(D(\alpha)/\kappa)^{4/3}\). Minimizing in alpha gives d_0 and the asserted fractions. This is a curvature and semidefinite tangency mechanism: the slow constraint forces B of order N^-s, the PSD cross work costs A>=B²/C, and the objective/Schur curvature costs C². Balancing these gives the fractional exponent 4s/3, rather than 2s.
+
+**Upper bound.** Fix any positive fractions alpha and counts with n_i/N->alpha_i; write d_N for their exact slow weighted alias sum. Choose
+$$
+ B=d_N/\kappa + L_0 N^{-4s/3},\quad
+ C=(D(\alpha)/\kappa)^{2/3}N^{-2s/3}/2,\quad
+ A=(2C^2+B^2/C)+\varepsilon N^{-4s/3}.
+$$
+For each fixed eps>0 the carrier 1 matrix (6) has positive Schur complement for large N, with its smallest eigenvalue bounded below by a positive multiple of eps N^-4s/3: the upper-left Schur excess is eps N^-4s/3+o(N^-4s/3), the second diagonal is comparable to C, and their off-diagonal elimination multiplier B/C tends to zero. The fast aliases are O(N^-t)=o(N^-4s/3), hence do not spoil stability. In carrier 2 the slow matrix is \(I-rr^T+\operatorname{diag}(\delta_i-c_sn_i^{-s})\). On r its excess is \(A+\kappa B-d_N=A+\kappa L_0 N^{-4s/3}\). Its complement remains bounded below by a positive constant, and its off-diagonal block has norm O(N^-2s/3); thus its Schur correction is bounded by a fixed multiple of N^-4s/3. Choose L_0 positive and sufficiently large (depending on alpha), which does not change the leading B, so the slow block is PSD. Inactive blocks retain margin. The cost tends at scale N^4s/3 to the lower coefficient plus 3eps; let eps->0 and choose the optimal fractions. This proves (5) for the effective problem, and (2) transfers it to arbitrary actual layouts.
+
+For the actual count statement use the lower one-carrier test (3) with each count padded to max(n_i,floor(sqrt N)). It replaces c_s by (1-eps)c_s in d_N without weakening the continuous fast PSD constraint. The same lower argument forces all fractions positive and gives the coefficient at least \(9[(1-\epsilon)D(\alpha)/\kappa]^{4/3}\). Let eps->0 along any subsequence of a leading-optimal design. Strict convexity of sum omega_i alpha_i^-s implies its unique optimum fractions; padding changes fractions by o(1). This establishes the count statement without asserting exact finite-N optimal grids.
+
+For s=4 and t=6 choose gamma_s=1/[2 zeta(4)] so c_s=1 (a synthetic normalization). Then p=16/3, and (5) is a completely explicit closed expression using fifth roots and a 4/3 power. It is a counterexample to a universal "choose one of 4 or 6" rule for multirow designs. In contrast, the one-row theorem of RECTANGULAR_MIXED retains its first-active-power rule. The abstract model uses a common purchased shape on each station, not independently adjustable fast and slow stiffness. Establishing actual thin-walled geometry with these active spaces is a separate mechanical realization problem.
+
+## 7. Which asymptotic information is universal?
+
+The leading equivalence (2) determines a first nonzero exponent and coefficient, including degenerate cases of arbitrarily small first-scale sensitivity. It does not guarantee a full Puiseux series for the original discrete optimum: the high-frequency relative error can be e.g. O(1/log |m|) and then the next term need not be algebraic. Even the scalar row can exhibit an N^-s/log N correction if the tail is modified accordingly; the theorem here makes no claim of its exact next coefficient. The semialgebraic effective problem itself has a Puiseux expansion, but transferring more than its first nonzero term would require quantitative high-frequency remainder and stronger grid/sampling comparisons. Likewise the quadratic exposure result for free transverse location in VECTOR_FREE_CONTACT §7 does not automatically extend (2) to all higher-order free-location degeneracies: small shifts of the continuous optimum and newly purchased auxiliary locations may change the effective tangent problem. Contact requires the admissible-variation and complementary-minimum hypotheses of that file.
