@@ -304,3 +304,80 @@ A second sequential check, d->0 after extracting the coefficient at fixed d, giv
 The calculations are reproduced by verification/test_mechanical_realization.py. The free root and analytic disk multiplier were cross-checked against direct disk integrals. At d=10^-9 the 20- and 40-point Gauss rules in each triangular variable agree to the tolerances in the test; raw reciprocity norm is below 1e-20 and positive-work eigenvalues are checked without symmetrizing R. Numerical values use multiprecision with binary64 quadrature nodes, not outward rounding or interval enclosures. The proof of the sufficient radius is analytical, but its displayed decimal evaluation is not an interval certificate. The fixed target does not validate the larger historical scalar target. No full discrete/FE solve or experiment has been performed.
 
 For completeness the restricted positive-complement force hypothesis for the prescribed-row grid test holds here: if a force lies in ker T_j^* at a negative carrier and its complementary compliance work is zero, it annihilates both the negative amplitudes and all stable fields and hence all harmonic fields. Independence of the disk port loads established in §3 then makes the force zero. At zero use the identical argument with the actual affine balance; at all other harmonics no negative or affine field is omitted. The same property is uniform for the compact e family at finitely many fixed modes by continuity and positivity.
+
+
+## 7. A sufficient local derivative criterion for fixed-section fractional realization
+
+The inverse mechanical search need not reproduce the exact synthetic matrices of HIGHER_ORDER_DESIGN §6. The following criterion uses only derivatives at a true continuous optimum and a stable complementary block. It is an analytical sufficient theorem for prescribed rows. It still requires a section satisfying the criterion; it does not assert such a section has been found.
+
+Use the fixed bilateral model of HIGHER_ORDER_DESIGN, with exactly three purchased row budgets, two exponent groups \(s<t\) with \(t>4s/3\), the sign-paired symbol hypotheses, and a unique strictly positive continuous optimal budget \(b^*\). Assume strict continuous feasibility and the low-frequency force conditions there. Write the continuous constraints \(F_j(b)=T_j^*U(b,R_j)T_j-D_j\succeq0\); they are analytic and matrix concave near b*. In a square-carrier system the equivalent concave constraints \(S_j-X(b)\succeq0\) may be used, with additive alias loss W instead. Work in a real symmetric phase frame on the following active kernels (or assume the relevant off-diagonal derivative always lies on a fixed real line, and rotate it to be real). In general complex frames a fourth real design coordinate might be needed; that case is not proved here.
+
+Suppose:
+1. Exactly two carrier constraints (excluding conjugate duplicates) are active. At carrier f the kernel has dimension two, with orthonormal vectors u,v and all its complementary eigenvalues strictly positive. At carrier s the kernel has dimension one, vector r, and its complement is strictly positive. All other constraints have strict margin.
+2. The three real linear coordinates on h=b-b* given by
+$$
+ A=u^*F_f'(b^*)[h]u,\quad B=u^*F_f'(b^*)[h]v,\quad C=v^*F_f'(b^*)[h]v
+$$
+are invertible as a map of the three budgets. The cost derivative (in fact the exact linear excess) is \(\sum h_i=\gamma A,\ \gamma>0\). This expresses the rank-one charged direction u, with v uncharged. Let \(h_C\) be the inverse image of (0,0,1). Choose the sign of v so the slow critical derivative is
+$$
+ r^*F_s'(b^*)[h]r=\beta A+\kappa B,\quad \kappa>0 .
+$$
+In particular it has zero derivative along h_C. These are structural equalities, not approximate small numerical values.
+3. Put \(Q_f=I-uu^*-vv^*\) (an orthogonal projection in the carrier amplitude space), and let the inverse below act only on its range. Define
+$$
+ \boxed{k_c=
+ -\tfrac12 u^*F_f''(b^*)[h_C,h_C]u
+ +u^*F_f'[h_C] Q_f (Q_fF_f(b^*)Q_f)^{-1} Q_f F_f'[h_C]u>0.}
+$$
+Both terms are nonnegative by matrix concavity and the positive complementary block. This is the exact curvature coefficient, with a factor 1/2 in the Hessian term. If there is no complement the second term is zero.
+4. Both u and v have exactly zero slow force at b* in carrier f; for the rectangular constraints this means \(E_s H^{1/2}Z_f u=E_s H^{1/2}Z_f v=0\), where \(Z_j=U(b^*,R_j)T_j\). For square constraints use the carrier vectors themselves as whitened forces. The slow alias quadratic forms at r have positive row coefficients \(d_i=(Z_s r)_i^* V_{i,s}(Z_s r)_i>0\) for each of the three rows (or \(r_i^*V_{i,s}r_i\) in the square constraint). Here V includes the paired zeta factor. These d_i are fixed physical coefficients, not derivatives with respect to b.
+
+Then the exact arbitrary-longitudinal-layout law is
+$$
+ \boxed{
+ \lim_{N\to\infty}N^{4s/3}(K_N-K_*)=
+ \gamma\,3\,2^{-2/3} k_c^{1/3}
+ \left[\frac{(\sum_i d_i^{1/(s+1)})^{s+1}}{\kappa}\right]^{4/3}.} \tag{18}
+$$
+The limiting optimal count fractions are \(d_i^{1/(s+1)}/\sum_k d_k^{1/(s+1)}\). With s=4,t=6 this is a sufficient derivative-level realization of the fixed-section 16/3 law. There is no prescribed count or fixed ratio of discrete budget corrections.
+
+**Proof.** Use the effective problem (1) of HIGHER_ORDER_DESIGN and its count-dilation comparison. For continuous carrier f, eliminate its strictly positive complementary block. The resulting two by two Schur matrix S_f is analytic near b*. Its first-order matrix is [[A,B],[B,C]], and its (1,1) entry along the C direction is \(-k_c C^2+o(C^2)\) after subtracting the linear part. In particular the formula for k_c follows by Taylor expansion and the exact Schur inverse at b*. Since F_f is concave, each diagonal of S_f is at most its respective linear part A or C (the Schur subtraction is PSD).
+
+For the lower bound take near-optimal feasible effective designs with excess O(N^-4s/3), supplied by the upper construction below. Dropping aliases gives continuous feasibility; compactness and uniqueness give h->0. Thus \(A\ge0,C\ge0\) and \(A=O(N^{-4s/3})\), by the exact cost equality. Positivity of S_f gives
+$$
+ |B|\le\sqrt{AC}+O((|A|+|B|+|C|)^2).
+$$
+For small h this implies \(|B|\le c(\sqrt{AC}+A^2+C^2)\) after absorbing the B² term. Necessarily C=O(sqrt A): otherwise along a subsequence C/sqrt A->infty, the last inequality implies B/C->0 and A/C²->0, and the expansion of S_f(1,1) is \(A-k_c C^2+o(C^2)<0\), a contradiction. This argument also covers A=0, for which continuous uniqueness forces h=0. Consequently B=O(A^{3/4}) (for small A), C=O(A^1/2). In particular B=O(N^-s), C=O(N^-2s/3).
+
+All row counts must tend to infinity. Indeed the slow active test at r for the effective carrier s has alias loss
+$$
+ L_s(b,n)=Z_s(b)^*W^{1/2}(I+W^{1/2}U(b,R_s)W^{1/2})^{-1}W^{1/2}Z_s(b)
+$$
+as an operator on carrier amplitudes. Its r-work is bounded below by a uniform positive multiple of \(\sum_i d_i n_i^{-s}\) near b*, since 1<=n_i and W is uniformly bounded, \(Z_s(b)r\to Z_s(b^*)r\) with every slow row component nonzero, and the paired alias matrix is block diagonal in the physical exponent groups. If a row count remained bounded this would contradict the convergence of the continuous r-work to zero. In the square constraint the same estimate is immediate from W. Hence W->0, and the exact PSD resolvent expression gives the sharper relative lower bound \((1-o(1))\sum_i d_i n_i^{-s}\) for the r-work. The first derivative of its continuous constraint is \(\beta A+\kappa B\), with remainder O(||h||²)=O(N^-4s/3). It follows that \(B\ge(1-o(1))\kappa^{-1}\sum_i d_i n_i^{-s}\); the sum is at least a positive constant times N^-s, so the remainder is negligible. Since B=O(N^-s) and every d_i>0, all n_i/N are bounded below by a positive constant.
+
+Now |S_f(1,2)|=|B+o(N^-s)| is bounded below by c N^-s; A=O(N^-4s/3) and S_f(2,2)<=C imply C>=c' N^-2s/3. The established scales give
+$$
+ S_{f,11}=A-k_c C^2+o(N^{-4s/3}),\quad
+ S_{f,12}=B+o(N^{-s}),\quad
+ S_{f,22}=C+o(N^{-2s/3}).
+$$
+The second diagonal is strictly positive and its scalar Schur inequality implies \(A\ge k_c C^2+B^2/C+o(N^{-4s/3})\). For limiting positive count fractions alpha let \(D_\alpha=\sum_i d_i\alpha_i^{-s}\). The scaled cost is at least
+$$
+ \gamma\min_{c>0}\{k_c c^2+(D_\alpha/\kappa)^2/c\}
+ =\gamma\,3\,2^{-2/3} k_c^{1/3}(D_\alpha/\kappa)^{4/3}.
+$$
+Hölder minimizes D_alpha at the stated fractions. This proves the lower effective coefficient.
+
+For the upper bound fix positive alpha and n_i/N->alpha_i; write \(D_N=\sum_i d_i n_i^{-s}\). Choose the inverse coordinate map with
+$$
+ B=D_N/\kappa+L_0 N^{-4s/3},\quad
+ C=[(D_\alpha/\kappa)^2/(2 k_c)]^{1/3} N^{-2s/3},\quad
+ A=k_c C^2+B^2/C+\epsilon N^{-4s/3}.
+$$
+The continuous fast Schur has least eigenvalue bounded below by a positive multiple of epsilon N^-4s/3 for sufficiently large N. To justify keeping the fast aliases: use the full effective fast PSD loss \(L_f\) as above. At fixed b* its slow force projection on both critical vectors is zero. For the perturbed b the lifted critical plane (using the analytic Schur complement) differs from the old one by O(||h||)=O(N^-2s/3). Hence the compressed loss is bounded by \(O(N^{-t})+O(N^{-s}\|h\|^2)=o(N^{-4s/3})\), using the grouped paired symbol and bounded U,Z. Eliminating the complementary block after subtracting L_f only adds a correction bounded by \(O(\|L_f\|)\) times this compressed loss, since \(L_f^2\preceq\|L_f\|L_f\) and the complementary inverse remains bounded. Thus the fast stability margin survives. At slow carrier s the first-order active work is \(\kappa B+\beta A\). Its alias r-work is \(D_N+o(N^{-4s/3})\): all counts are comparable to N, the change in force is O(||h||), and t>4s/3, with relative resolvent correction O(N^-s). The remaining continuous Taylor and complementary Schur costs are O(N^-4s/3). Choosing L_0 sufficiently large gives strict slow stability without changing leading B. Other carriers remain positive, and all b stay positive. Sending epsilon->0 proves the matching upper. The count-dilation comparison of HIGHER_ORDER_DESIGN transfers the positive leading power to arbitrary actual layouts; using the lower effective test with padded counts and fixed tolerance gives the same fraction conclusion by strict convexity of D_alpha and then tolerance->0.
+
+### 7.1 Exact reduction to the earlier synthetic benchmark
+
+For the square inverse-budget constraints of HIGHER_ORDER_DESIGN §6, use *purchased-budget* variations h_i=b_i-1, rather than the inverse-budget variations in that file. The three linear coordinates are \(A=(h_1+h_2+h_3)/3,\ B=(h_1-h_2)/\sqrt6,\ C=(h_1+h_2)/2\), so gamma=3, kappa=1/sqrt6. Along h_C=(1,1,-2), the expansion \(1-1/(1+h_i)=h_i-h_i^2+O(h_i^3)\) contributes 2 to k_c through its charged diagonal. The fast positive w complement contributes another 2 from the squared u-w work divided by its unit gap. Hence \(k_c=4\). The slow row coefficients are \(d_i=c_s\omega_i\). Substitution in (18) gives exactly the previous coefficient 9 times the 4/3 power, because \(3\gamma\,2^{-2/3}4^{1/3}=9\). This check demonstrates that (18) does not depend on arbitrary choices between inverse and direct budget coordinates.
+
+The theorem gives a mechanically testable finite set of equalities, inequalities, and derivatives for the inverse problem, rather than requiring a prescribed six by six carrier matrix. It does not establish that a specific fabricated folded assembly realizes those equalities. Approximate satisfaction at a fixed perturbation may restore a quartic law at sufficiently large N; parameter tuning must be exact or its simultaneous count limit stated separately. The reference pair solved in §§2–6 fails conditions 1 and 4 at nonzero e, and at e=0 has only the fast branch. Its exact exponents and the joint crossover must not be confused with (18).
