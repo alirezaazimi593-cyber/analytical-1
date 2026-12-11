@@ -58,3 +58,20 @@ Prior calculation used 65-digit pole subtraction, harmonics 2–1000 and Hurwitz
 | Separated mid-surfaces, corrected segment lengths | 92.994687–92.994688 | Source-reported first-load enclosure |
 
 The [stage-by-stage record](STAGES_24_28.md) identifies the source pages, geometric stiffness assumptions, root screens and limits of the interval evidence. None of these four entries belongs to the two-plate benchmark at the top of this ledger.
+
+## Intermediate-stage historical constants (not newly recomputed)
+
+| Stage/model | Quantity | Historical value |
+|---|---|---|
+| 29, two-point unit cell | rigid limit lower and upper bounds | .00900316, .15946956 |
+| 30, flexible two-point cell | A, B in A rho^-1/3+B rho^2/3 | 1.144714243, .000746945815 |
+| 30, four-angle normalized phase model | S, J | 83.372395584, 61.574340357 |
+| 30, conditional structural asymptotic | C_K, C_D | 416.927102015, 4500.871739302 |
+| 40, invisible gap trial | c_gap | .0013870731 |
+| 41–44, edge/interior row counts | optimal edge fraction | .5500022777 |
+| 43, uniform-count cell | B_inf | .005636765972091 |
+| 44, optimized sequential four-angle coefficient | C_D | 4245.68290974 |
+| 46, parallel eccentric finite footprint | c_t, mm/N | 3.310422816e-6 |
+| 46, parallel noneccentric footprint | c_t, mm/N | 1.862112834e-6 |
+
+These numbers belong to the particular units and normalizations in [STAGES_29_44.md](STAGES_29_44.md) and [STAGES_45_46.md](STAGES_45_46.md). The two four-angle C_K values in stages 27 and 30 are historical approximations, not newly certified different physical results. The optimized C_D is a conditional sequential-limit prediction. Do not substitute any of these coefficients into the two-plate fixed-target benchmark.

@@ -1,7 +1,7 @@
 # Research record: stages 1–58
 
 ## Provenance / هدف
-This thematic chronology reconstructs the available research conversation, not a verbatim or complete stage-by-stage transcript. Earlier stages are grouped where their exact boundaries cannot be recovered. Stages 24–28 have been recovered from the 19-page PDF. Stages 55–58 are available in the text supplied with this revision. No missing derivations are invented. See AUDIT.md for status.
+This thematic chronology reconstructs the available research conversation, not a verbatim or complete stage-by-stage transcript. Earlier stages are grouped where their exact boundaries cannot be recovered. Stages 24–28 have been recovered from the 19-page PDF. Stages 55–58 are available in the text supplied with the earlier revision. In the 2026-12-11 intermediate-stage archival addition, stages 29–46 are reconstructed in detail from the retained research-conversation record, not from full recovered original messages. Exact unavailable stage texts are not invented. See AUDIT.md for status.
 
 هدف نهایی: نظریه عمومی کنترل‌پذیری طیفی کمانش سازه‌های جدارنازک چندجزئی با اتصال‌های گسسته، تحلیل میدان کامل، شناسایی مکانیزم‌های نامرئی و تعیین سقف عملکرد و طراحی معکوس بهینه. کار باید تحلیلی و closed-form باشد و صرفاً مطالعات پارامتری نباشد.
 
@@ -13,11 +13,12 @@ This thematic chronology reconstructs the available research conversation, not a
 | 19–23 (grouped) | Full compatibility and section kinematics | Earlier thematic account |
 | 24–27 | Trial ceilings, full-field co-located and eccentric four-angle sections, and near-ceiling stiffness demand | [Page-indexed analytical record](STAGES_24_28.md) |
 | 28 | Joint cardinality/stiffness bound reported: sigma_A-sigma_opt(N,K) comparable to N^-1+K^-1/3 for accessible boundary layers, nonzero governing reaction | Conditional, not a universal law; source text available separately |
-| 29–30 | Cell correction reported: 1.144714243 rho^(-1/3)+0.000746945815 rho^(2/3)+O(rho^(5/3)); stiffness allocation proportional to reaction amplitude^1.5 and count allocation ^0.75 in stated regime | Need original definitions and independent proof |
-| 31–40 (grouped) | Sharp stiffness, spacing and boundary-layer asymptotics; complementary-field relaxation | Exact stage text unavailable |
-| 41 | Fourier sampling lower bound using Hardy/Blaschke construction; equispaced equal weights attain sharp periodic Sobolev error | Core bound checkable; transfer to 2D plate needs proof |
-| 42–44 | Other intermediate stages not recovered | Open archival gap |
-| 45–46 | Capacity and finite-footprint connector theory; membrane H1 point observations fail, bending H2 normal observations valid; local renormalization | Standard capacity result; specific footprint constants need validation |
+| 29–30 | Two-dimensional local cell, half-plane Green/polylogarithm, contact dual, flexible two-point expansion, optimal stiffness/count allocation | [Detailed reconstruction](STAGES_29_44.md#stage-29--two-dimensional-local-cell); exact original messages unavailable; sharp expansion conditional |
+| 31–38 | Dark/visible invariance, Gramian, harmonic design, Bloch aliasing, rigid ceiling, partial interaction, mechanism projections and exact cone deficit reduction | [Detailed reconstruction and proofs](STAGES_31_38.md); original algorithm and numerical scripts unavailable |
+| 39–40 | Periodic-to-member homogenization route, moment and invisible-gap trial bounds | [Detailed reconstruction](STAGES_29_44.md#stage-39--route-from-periodic-cells-to-the-finite-member); uniform structural estimates open |
+| 41 | Fourier sampling lower bound using Hardy/Blaschke construction; equispaced equal weights attain sharp periodic Sobolev error | [Direct proof](STAGES_29_44.md#stage-41--sharp-circular-quadrature-self-contained-mathematical-core); spatial localization still separate |
+| 42–44 | Depth concentration, centered interior microproblem, random projection proof, replication, uniform-count witness and sequential sharp coefficient | [Detailed reconstruction](STAGES_29_44.md#stage-42--concentration-and-interior-microproblem); microproblem solved, variational-limit identification and global transfer conditional |
+| 45–46 | Capacity, vector principal symbols, smoothed shear alias, finite disk constants and noncommuting footprint/count limits | [Detailed reconstruction](STAGES_45_46.md); original scripts unavailable; specific constants need independent regression |
 | 47–48 | Graph topology, local/distortional/global/torsional decomposition, analytical Green functions | Exact Kronecker decomposition only identical components/common observations |
 | 49 | Inverse spectral target, Schur complement and unrestricted matrix trace optimum | Conditional rigorous core |
 | 50 | Measure-valued stiffness design, global dual witness; 1D periodic exact example; generalized exponent hypothesis | Witness sufficiency and 1D formula checkable; general exponent not universal |

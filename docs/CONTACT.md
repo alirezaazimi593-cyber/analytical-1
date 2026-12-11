@@ -58,3 +58,29 @@ This logarithmic limit alone permits an algebraic prefactor. With additional ker
 
 ## Sequential limit
 Conditional fixed-d global law with persistent equal rows yields $A_{\mathcal K}(d)=16L^4H_r\Lambda_\star(d)^2/D_r$. Therefore as d→0 after N→∞, $A_{\mathcal K}/A_b\to(\Delta_\epsilon^2/\mathfrak b)^2$, 1/9 for limiting zero clearance. Not a uniform simultaneous limit. No complete solution at target 1.51 MPa.
+
+
+## Additional intermediate details from stages 53–54 (archival reconstruction)
+
+For the fixed-target upper construction with separated rows and h_r=L/n_r, define delta S_N=S_N-S_star and ell_{a,N}(w)=delta S_N(u_a,w), where u_a is the constrained minimizer with critical projection a. If u_a+w is admissible, first-order stationarity yields Q_star[u_a+w]>=Phi(a)+H_star[w]. The high-frequency principal-symbol computation, assuming a uniform estimate of the Fourier tail and exponentially small inter-row cross terms, gives the residual norm stated above. Complementarity g=0 on pressure support is essential: splitting the convolution of Fourier coefficients of g² into |j|<=M, |k-j|<=M and remainder bounds the latter by O(|k|^-3 M^-2). In the first two sums, replace G_{k-j} by G_k using its derivative estimate; the leading pressure integral contains g(x,y_r). Subtract g(x,z)=0 on pressure support and use H² Hölder continuity and exponential transverse decay to obtain O(|k|^(-3-beta)) for any beta in (0,1). Taking |k|->infty then M->infty produces the proposed uniform little-o. Trapezoidal alias sum then gives delta S_N[u_a]=o(N^-3).
+
+The corrected line stiffness is Lambda_{r,N}=Lambda_r+Lambda_r² H_r h_r³/D_{r,r}+eta_N N^-3, eta_N->0+. In the admissible field u_a+w, minimizing the resulting quadratic lower bound over unrestricted w (only a lower estimate, not a physically admissible replacement) gives
+$$
+Q_N[u_a+w]\ge \Phi(a)+\delta S_N^{corr}[u_a]
+-\|\ell_{a,N}^{corr}\|_{H_N^{-1}}^2.
+$$
+A uniform operator sampling estimate and complementary coercivity permit replacing H_N^-1 by H_star^-1 with error o(N^-3). A strictly positive observation sum on normalized critical fields allows eta_N to absorb the remainder; outside a critical neighborhood the positive Phi supplies a margin. Thus the periodic construction supplies a conditional upper cost matching the candidate global lower bound. The precise uniform Sobolev multiplier/sampling estimates and arbitrary-layout Blaschke localization remain proof obligations. If 1-Psi>=c dist^gamma, gamma<3, then int dist^gamma dmu_N=O(N^-3) implies int min(1,N dist/L)dmu_N->0 for bounded mass (split at a small multiple of L/N). This concentration alone does not establish the sharp lower coefficient.
+
+For the second-order onset, the affine correction for a complementary field v is explicitly
+$$
+C r_v(y)=-(Y_+-y)Cv(P_-)/o-(y-Y_-)Cv(P_+)/o .
+$$
+A further o(d) constant opening ensures nonpenetration for the trial u_0+d(v+r_v). With Lambda=lambda_1 d+lambda_2 d², optimizing v yields energy d²[lambda_2 L bfrak-J]+o(d²), hence the necessary second-order coefficient. Matching sufficiency needs uniform control of all normalized critical directions, not just this trial. The asserted near-onset support persistence uses C¹ convergence and a nonzero endpoint derivative of the averaged witness Psi_0(y)=Delta_0²+(phi_1-phi_2)²/2. Strict maximum at the extreme permitted rows plus a feasible exact critical design gives a global certificate; uniqueness of the longitudinal measure is a separate proof obligation, not implied merely by support concentration.
+
+If the sharp fixed-d global theorem and persistent equal rows hold, the sequential expansion is
+$$
+A_{\mathcal K}(d)=
+\frac{16L^4 H_r}{D_r\mathfrak b^2}d^2
++\frac{32L^3 H_r\mathcal J}{D_r\mathfrak b^2}d^3+o(d^3).
+$$
+Take N->infty at fixed d before d->0. The exponentially shrinking contact patch may prevent uniformity in a simultaneous limit; it does not itself prove noncommutation. See CONTACT_PATCH.md for the later conditional pressure-shape result.

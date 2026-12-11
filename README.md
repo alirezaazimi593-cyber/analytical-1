@@ -9,6 +9,7 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 | How do finite screws split a close pair of modes? Which folded section satisfies the hypotheses? | [Uniform two-mechanism theorem and four-piece isolation proof](docs/TWO_MECHANISMS.md) |
 | Which modes are invisible, what ceilings follow, and which stiffness designs meet a given target? | [Energy spaces, observation, inverse design and discreteness](docs/THEORY.md) |
 | What changes when overlapping angle mid-surfaces are separated? Where does the count–stiffness crossover enter? | [Four-angle derivations, source pages and bounds for stages 24–28](docs/STAGES_24_28.md) |
+| How do the intermediate cell, full-field spectral and finite-footprint derivations connect? | [Stages 29–30, 39–44](docs/STAGES_29_44.md) · [Stages 31–38](docs/STAGES_31_38.md) · [Stages 45–46](docs/STAGES_45_46.md) |
 | How does unilateral contact alter stiffness demand, patch width and cumulative pressure? | [Contact budget and onset](docs/CONTACT.md) · [Inner pressure and two-dimensional confinement](docs/CONTACT_PATCH.md) |
 | Which loads were reported, which checks were run, and which claims remain conditional? | [Benchmark ledger](docs/BENCHMARKS.md) · [Claim audit](docs/AUDIT.md) · [Verification record](verification/TEST_RESULTS.md) |
 

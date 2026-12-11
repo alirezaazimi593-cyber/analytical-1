@@ -26,3 +26,16 @@ The status column identifies the evidence available in this repository. In parti
 - The roughly 1.42% two-sheet ceiling increase is a periodic benchmark. The 65 and 93 MPa results use four angles. Reported reference loads carry no experimental strength interpretation.
 - The endpoint shear sign and the merging of strip decay roots are distinct issues. The [strip report](GREEN_FUNCTION.md) gives their analytical corrections. The accessible implementation is an independent reference.
 - Positive pressure preload changes the critical cone. A contact equilibrium needs a separate minimum argument to identify the global first mode. Patch widths below the thickness call for a physical length-scale assessment of the plate idealization.
+
+## Intermediate-stage additions: evidence status
+
+| Result | Status after archival reconstruction | Remaining dependency |
+|---|---|---|
+| Cell Fourier kernel and cubic trial bounds (29–30) | Explicit formulation, bounds and historical asymptotics recorded | Unbounded-domain duality, sharp optimizing-layout remainder and robust/average distinction |
+| Observation Gramian and exact cone deficit (31–38) | Direct energy-space identities under stated coercivity and lineality | Uniform moving-layout coercivity; original Krylov implementation not recovered |
+| Periodic homogenization and global tests (39–40) | Detailed proof route and trial coefficients recorded | Uniform sampling/cutoff, compactness, phase and complement estimates |
+| Sharp circular quadrature and projected interior microproblem (41–43) | Direct analytical proofs of the stated abstract inequalities | Identifying the microproblem as the actual cell limit and transferring to arbitrary structural layouts |
+| Uniform-count cell correction (44) | Witness construction and sequential global candidate documented | Uniform localization, padding, sign-average versus robust objective, nonmultiple counts, no simultaneous-limit claim |
+| Vector/footprint theory (45–46) | Principal symbols and explicit disk formulas recorded | Independent regression, actual finite strip/edge footprints, prestress effects and physical validation |
+
+The new archival record does not upgrade earlier conditional global claims to theorems. In particular distinguish the fixed-target N^-3 budget law from the near-ceiling sequential correction K^(2/3)/N³. See the three intermediate-stage documents for assumptions and normalization.

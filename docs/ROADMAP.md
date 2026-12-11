@@ -31,3 +31,7 @@ Do not split overlapping results artificially. Paper 1 has the most established 
 - Hu and Li (2026), New buckling analysis of plate assemblies: Analytical solutions (verify metadata)
 
 These prior works show that discrete fasteners, adjustable stiffness, full-field plate solutions, spectral measure optimization and complementarity are not themselves sufficient novelty. Focus on sharp limits, rigorous global coefficients and predictive design laws. No fresh systematic literature search is claimed for this archival turn.
+
+## Intermediate-stage consolidation
+
+The detailed [cell/Blaschke record](STAGES_29_44.md), [spectral/complement record](STAGES_31_38.md) and [vector/footprint record](STAGES_45_46.md) narrow the remaining proof gaps. First audit the infinite-cell dual, the fixed-J concentration-to-microproblem step, the uniform-count witness cutoff/energy estimates and the passage to arbitrary layouts. Separately verify the vector disk closed forms and line/per-connector units using independent small tests. The sharp near-ceiling sequential coefficient is not the fixed-target coefficient. Recover the original texts of stages 17, 18–23 and 47–48 and the original Paper 1 code if available; do not treat thematic reconstruction as a complete transcript. No full numerical study is authorized by this archival update.
