@@ -1,21 +1,16 @@
-# Regression verification — 2026-12-11
+# Verification record
 
-Executed locally with Python, NumPy and pytest on exact copies of the two committed source blobs; Git blob hashes matched the repository tree.
+The current reference passed **six tests** with Python 3.14, NumPy and pytest on 2026-12-11. Run from the repository root:
 
-Command:
+    python -B -m pytest -q -p no:cacheprovider verification
 
-    python -m pytest -q verification
-
-Result:
-
-    .... [100%]
-    4 passed in 0.06s
-
-| file | Git blob SHA |
+| Test | What it checks |
 |---|---|
-| verification/green_reference.py | d4726da3477b41d43061b9af9595010dff000e23 |
-| verification/test_green_reference.py | 4c2ca515fc394d0dfc9ec8fb1b538f8175c923b5 |
+| Reflection, reciprocity and boundary force | Raw strip matrix, independent loaded-boundary solve and positivity in the tested stable regime |
+| Historical edge defect | Opt-in reproduction of the left-edge error and invariance of the interior block |
+| Continuity | Interior source approaching either edge |
+| High wave number | Free-edge and interior principal symbols |
+| Repeated root | Exact unloaded infinite-line expression, unit third-derivative jump, agreement of edge solves, continuity down to tiny positive compression |
+| Input domains | Identical geometric, material, stress and station restrictions in both public entry points |
 
-Checks: raw reflection and reciprocity; independent homogeneous boundary-force BVP at q=.04,.08,1; stable PSD; reproduced erroneous left edge and verified unchanged interior block; near-edge continuity; high-frequency interior and edge principal symbols.
-
-Scope: small reference regressions only. The original benchmark.py remains unavailable and was not patched or rerun during this archive. No complete eigenvalue simulation, physical validation or new FEM was performed. Low-q, q=0, coalescing/complex roots and spectral poles remain outside this reference implementation.
+The previous revision recorded four tests for the separated-root formula. These are evaluator regressions. The historical four-angle eigenvalue enclosures and two-plate buckling tables were not recomputed, and no FE simulation or calibration was performed.

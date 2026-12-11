@@ -11,7 +11,7 @@ Develop a rigorous, general and analytical/closed-form spectral controllability 
 - Preserve the distinction between the two-plate reference and four-component folded-section models.
 
 ## Workflow
-1. Read docs/AUDIT.md and docs/GREEN_FUNCTION.md before extending the theory.
+1. Read docs/AUDIT.md and docs/PROVENANCE.md first. For the modal-pair theorem consult docs/TWO_MECHANISMS.md. Use docs/STAGES_24_28.md for the periodic four-angle model and docs/GREEN_FUNCTION.md for edge-load conventions.
 2. State hypotheses, exact normalization, units, functional spaces, spectral gaps, admissible set and order of limits. Derive, challenge and prove claims; do not silently upgrade conditional or conjectural results to theorems.
 3. Verify signs, factor-of-two conventions, Fourier normalizations, dimensional consistency, reciprocity, reflection and one-sided boundary limits. Never mask a Green-function error by symmetrization.
 4. Use symbolic/analytical developments as the research priority. Numerical evaluations of closed forms and small regression checks support verification, not replacement of the derivation. Defer full FE, experimental validation, large numerical studies and calibration until the researcher approves.

@@ -1,10 +1,10 @@
 # Research roadmap and publication plan
 
-## Immediate work — mathematical consolidation before stage 55
+## Analytical priorities after stages 55–58
 - Recover exact Paper 1 source package and earlier stages, not guessed transcripts. Fix original G_high using explicit one-sided limits; audit G_low, switch, pole treatment, both edges and orientation. Use independent boundary-force solve; rerun small reference checks.
 - Write complete operator theorem set with assumptions and proof ledger; independently audit arbitrary-layout N^-3 lower bound and contact matching upper bound. Do not claim proof if a uniform estimate is missing.
-- Finish rigorous full-field folded four-component model (membrane, bending, corners, orientation, eccentricity, finite footprint, relative mechanisms). Distinguish numerical verification from physical validation; defer full numerical studies until approved.
-- Stage 55 candidate: establish inner pressure problem and connected support; determine whether rescaled arcsine distribution holds and whether W=L C0 exp(-C/d)(1+o(1)) is valid or has algebraic factor. Determine d_c and fixed-target contact solution at 1.51 MPa. Do not assume results from the logarithmic width law.
+- The [four-piece isolation theorem](TWO_MECHANISMS.md) covers two clamped covers and two folded channels. Extending the pair certificate to the periodic four-angle source geometry requires its own complement bound, including its geometric-stiffness terms.
+- The [inner-contact calculation](CONTACT_PATCH.md) gives a conditional constant prefactor and weak arcsine pressure. Establish existence, uniform outer differentiability, global branch selection and a quantitative continuation range for the selected surface-contact design.
 - Establish uniform joint N,K,d limits, finite-footprint vector global design and generalized exponent/capacity classification.
 - Independent literature review, then FE/experimental verification when explicitly authorized.
 

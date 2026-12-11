@@ -1,29 +1,17 @@
-# Spectral controllability of built-up thin-walled structures
+# Spectral control of buckling in connected thin-walled members
 
-**A General Spectral Controllability Theory for Buckling of Multi-Component Thin-Walled Structures with Discrete Connections**
+Which buckling mechanisms can screws restrain, what critical load remains attainable with rigid screws, and how much stiffness is needed to approach it? This project treats all admissible plate fields through their elastic energy, geometric stiffness and relative displacement at the connections. Its results concern conservative elastic buckling under prescribed prestress.
 
-نظریه عمومی کنترل‌پذیری طیفی کمانش سازه‌های جدارنازک چندجزئی دارای اتصال‌های گسسته
+**مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
 
-Research archive and Codex handoff, 2026-12-11. The objective is a rigorous analytical theory of full-field buckling, controllability limits, and inverse connector design; not merely a parametric study. The reference plates have both longitudinal edges free and actual connectors strictly inside the overlap.
+| Research question | Derivation or record |
+|---|---|
+| How do finite screws split a close pair of modes? Which folded section satisfies the hypotheses? | [Uniform two-mechanism theorem and four-piece isolation proof](docs/TWO_MECHANISMS.md) |
+| Which modes are invisible, what ceilings follow, and which stiffness designs meet a given target? | [Energy spaces, observation, inverse design and discreteness](docs/THEORY.md) |
+| What changes when overlapping angle mid-surfaces are separated? Where does the count–stiffness crossover enter? | [Four-angle derivations, source pages and bounds for stages 24–28](docs/STAGES_24_28.md) |
+| How does unilateral contact alter stiffness demand, patch width and cumulative pressure? | [Contact budget and onset](docs/CONTACT.md) · [Inner pressure and two-dimensional confinement](docs/CONTACT_PATCH.md) |
+| Which loads were reported, which checks were run, and which claims remain conditional? | [Benchmark ledger](docs/BENCHMARKS.md) · [Claim audit](docs/AUDIT.md) · [Verification record](verification/TEST_RESULTS.md) |
 
-## Navigation
-- [Research record, stages 1–54](docs/RESEARCH_RECORD.md)
-- [Theory and derivations](docs/THEORY.md)
-- [Unilateral contact, stages 53–54](docs/CONTACT.md)
-- [Mathematical audit and claim status](docs/AUDIT.md)
-- [Green-function bug, correction and impact](docs/GREEN_FUNCTION.md)
-- [Reference numerical results](docs/BENCHMARKS.md)
-- [Publication plan, references and next work](docs/ROADMAP.md)
-- [Codex working instructions](AGENTS.md)
-- [Regression reference implementation](verification/green_reference.py) and [tests](verification/test_green_reference.py)
+The free-edge Green function is available as a short [reference implementation](verification/green_reference.py) with [derivation and edge conventions](docs/GREEN_FUNCTION.md) and [regression instructions](verification/README.md). It evaluates a closed-form strip response. The research uses separate boundary conditions for the periodic overlapping plates, the periodic four-angle section and the clamped four-piece isolation example.
 
-- [Persian executive summary](docs/SUMMARY_FA.md)
-- [Archive scope and recovery gaps](docs/PROVENANCE.md)
-- [Regression test execution record](verification/TEST_RESULTS.md)
-
-## Status and provenance
-This is an organized reconstruction of the available Persian conversation and its reported computational checks, not a verbatim transcript of every turn. The complete individual texts of stages 1–52 and original Paper 1 source package are not currently available; missing steps must not be fabricated. Later asymptotic results are conditional or pending independent proof review as identified in the audit. Reported numerical verification is not physical validation. No new full FE study or experiments are claimed. The original benchmark code has not been silently modified or represented as present.
-
-The repository is public. Only research-related material is included; personal conversation and unrelated projects are excluded.
-
-Start with the audit and the Green-function tests before extending any research claims.
+For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inventory](docs/PROVENANCE.md), [open mathematical questions](docs/ROADMAP.md) and [project instructions](AGENTS.md).

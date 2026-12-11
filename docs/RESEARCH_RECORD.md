@@ -1,7 +1,7 @@
-# Research record: stages 1–54
+# Research record: stages 1–58
 
 ## Provenance / هدف
-This thematic chronology reconstructs the available research conversation, not a verbatim or complete stage-by-stage transcript. Earlier stages are grouped where their exact boundaries cannot be recovered. Stage 28 is also available as a user-provided pasted-text source (see sources if imported). No missing derivations are invented. See AUDIT.md for status.
+This thematic chronology reconstructs the available research conversation, not a verbatim or complete stage-by-stage transcript. Earlier stages are grouped where their exact boundaries cannot be recovered. Stages 24–28 have been recovered from the 19-page PDF. Stages 55–58 are available in the text supplied with this revision. No missing derivations are invented. See AUDIT.md for status.
 
 هدف نهایی: نظریه عمومی کنترل‌پذیری طیفی کمانش سازه‌های جدارنازک چندجزئی با اتصال‌های گسسته، تحلیل میدان کامل، شناسایی مکانیزم‌های نامرئی و تعیین سقف عملکرد و طراحی معکوس بهینه. کار باید تحلیلی و closed-form باشد و صرفاً مطالعات پارامتری نباشد.
 
@@ -10,7 +10,8 @@ This thematic chronology reconstructs the available research conversation, not a
 | 1–16 (grouped) | Finite-rank observation perturbation; affine kernel elimination; inertia and visibility criteria, modal mixing and signed spectral softness; whole-surface two-free-edge bounds | Core standard operator theory; detailed assumptions required |
 | 17 | Exact stage text unavailable | Do not reconstruct by guessing |
 | 18 | Two-scale reported law: deficit ~ A/(R-1)^2+B/(M k_hat)+C/M^5; row/longitudinal allocation R~N^(1/3), M~N^(2/3) in finite-stiffness regime, R~N^(5/7), M~N^(2/7) rigid | Regime-specific candidate, notation and uniform proof need recovery |
-| 19–27 (grouped) | Development of full compatibility, boundary reactions, stiff connection limits and distributed budget; exact per-stage text unavailable | See theoretical summaries |
+| 19–23 (grouped) | Full compatibility and section kinematics | Earlier thematic account |
+| 24–27 | Trial ceilings, full-field co-located and eccentric four-angle sections, and near-ceiling stiffness demand | [Page-indexed analytical record](STAGES_24_28.md) |
 | 28 | Joint cardinality/stiffness bound reported: sigma_A-sigma_opt(N,K) comparable to N^-1+K^-1/3 for accessible boundary layers, nonzero governing reaction | Conditional, not a universal law; source text available separately |
 | 29–30 | Cell correction reported: 1.144714243 rho^(-1/3)+0.000746945815 rho^(2/3)+O(rho^(5/3)); stiffness allocation proportional to reaction amplitude^1.5 and count allocation ^0.75 in stated regime | Need original definitions and independent proof |
 | 31–40 (grouped) | Sharp stiffness, spacing and boundary-layer asymptotics; complementary-field relaxation | Exact stage text unavailable |
@@ -24,7 +25,8 @@ This thematic chronology reconstructs the available research conversation, not a
 | 52 | Matrix-valued aliasing, vector channel orders, finite-footprint effects, unilateral-contact lower-bound construction | Periodic result conditional; arbitrary vector layouts open |
 | 53 | Near onset contact budget slope, 1/3 ratio in zero-clearance limit, six-screw leading-order construction; constrained Schur/free-boundary formulation; Fourier complementarity cancellation | Model-specific results, full proof review pending |
 | 54 | Second-order budget Green residual, near-onset two-row persistence, non-atomic pressure and logarithmic/exponential contact-width law | Derived in conversation; conditional pending proof audit |
-| After 54 | Comprehensive Persian summary; audit of math, model, code, literature and publication prospects | Numerical results reproduced in previous turn; one concrete code defect found |
+| 55–58 | Connected support, arcsine force distribution, explicit width factor, harmonic cancellation and admissibility of the line-contact field in the overlap | [Derivation and branch hypotheses](CONTACT_PATCH.md) |
+| Historical audit after 54 | Comprehensive Persian summary; audit of math, model, code, literature and publication prospects | Numerical results reproduced in previous turn; one concrete code defect found |
 | Green-function follow-up | Explained one-sided third derivative jump, patch and regression tests; effects on contact, aliasing and coordinate reversal | Original benchmark.py not recovered in this turn; reference implementation provided |
 
 ## Research sequence

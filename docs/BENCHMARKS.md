@@ -47,3 +47,14 @@ Normalized φ(55)=10.672482167, φ(60)=10.704486508, φ(70)=10.777590509, φ(75)
 | C_contact (MPa) | .0004413615032 | .0003309596217 |
 
 Prior calculation used 65-digit pole subtraction, harmonics 2–1000 and Hurwitz-zeta tail; no interval certification. High harmonics contribute ~94.39% and ~96.76% to A2. These are evaluations of the proposed formulas, not independent proofs of global optimality. At σ_target=1.51, d≈.01616698, second-order/first-order ratio ~13.76 or 23.89, so do not extrapolate.
+
+## Recovered four-angle benchmarks
+
+| Model and quantity | Reported stress (MPa) | Interpretation |
+|---|---:|---|
+| Four co-located angles, optimized restricted trial | 65.361256 | Rayleigh upper bound |
+| Four co-located angles, all compatible modes | 65.34439913–65.34439914 | Source-reported first-load enclosure |
+| Separated mid-surfaces, nominal segment lengths | 92.956526 | Different kinematics and geometry |
+| Separated mid-surfaces, corrected segment lengths | 92.994687–92.994688 | Source-reported first-load enclosure |
+
+The [stage-by-stage record](STAGES_24_28.md) identifies the source pages, geometric stiffness assumptions, root screens and limits of the interval evidence. None of these four entries belongs to the two-plate benchmark at the top of this ledger.

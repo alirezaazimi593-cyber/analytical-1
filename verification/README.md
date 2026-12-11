@@ -1,9 +1,9 @@
-# Independent high-wave-number reference
+# Strip Green evaluator
 
-This is new reference code derived from the analytical equations, not the original missing benchmark.py. It handles positive compression with separated real roots in the high-q regime only. It does not implement q=0, critical poles, complex or repeated roots, or low-q switching.
-
-Install numpy and pytest; run from repository root:
+From the repository root, with Python, NumPy and pytest installed, run
 
     python -m pytest -q verification
 
-The tests check raw (not symmetrized) reflection, reciprocity, boundary continuity, independent homogeneous boundary BVP, high-q symbol, stable PSD and reproduction of the historical defect. Only small regression tests are intended, not full simulations. Test execution status is documented in this repository separately if performed.
+`green_matrix(q, sigma, points)` returns the unsymmetrized response at physical transverse stations. For the default mm–N units, q is in inverse mm and sigma and E are in MPa. Both functions accept finite points in the closed strip and nonzero signed q. The decay formula supports compression with $0\le\sqrt{\sigma t/D}/|q|<1$, including zero stress. The boundary matrix must be invertible. Close to a pole or at very long wavelengths conditioning limits floating-point accuracy.
+
+`boundary_force_response(q, sigma, points, edge)` independently imposes a unit force through the boundary shear equation. The historical left-edge defect is available only through the explicit regression flag on the matrix evaluator. [Analytical conventions](../docs/GREEN_FUNCTION.md) · [Test results](TEST_RESULTS.md)

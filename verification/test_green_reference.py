@@ -38,3 +38,33 @@ def test_high_q_symbols():
     G=green_matrix(q,SIG,P)
     np.testing.assert_allclose(4*D*q**3*G[2,2],1,rtol=1e-3)
     np.testing.assert_allclose(D*(1-.3)*(3+.3)*q**3*G[0,0]/2,1,rtol=1e-3)
+
+
+def test_repeated_root_and_tiny_compression():
+    from verification.green_reference import _parameters
+
+    _, _, _, _, kernel, _ = _parameters(.04, 0., 150., 1.5, 200000., .3)
+    for distance in [0., .125, 3.]:
+        expected = (1 + distance) * np.exp(-distance) / 4
+        np.testing.assert_allclose(kernel(distance, 0., 0), expected, rtol=1e-14)
+    np.testing.assert_allclose(kernel(0., 0., 3, 1) - kernel(0., 0., 3, -1), 1)
+    unloaded = green_matrix(.04, 0., P)
+    np.testing.assert_allclose(unloaded, unloaded.T, atol=1e-13)
+    for edge, column in [("left", 0), ("right", -1)]:
+        np.testing.assert_allclose(unloaded[:, column], boundary_force_response(.04, 0., P, edge), atol=1e-13)
+    for stress in [1e-40, 1e-25, 1e-15]:
+        np.testing.assert_allclose(green_matrix(.04, stress, P), unloaded, rtol=1e-12, atol=1e-14)
+
+
+def test_input_domains_match_for_matrix_and_edge_response():
+    import pytest
+
+    for q, stress, points, options in [
+        (0., 1., P, {}), (.04, -1., P, {}), (.04, 0., P, {"nu": 1.}),
+        (.04, float("nan"), P, {}), (.04, 0., [151.], {}), (.04, 0., [np.nan], {}),
+        (.04, 0., P, {"b": np.inf}), (.001, 1., P, {})
+    ]:
+        with pytest.raises(ValueError):
+            green_matrix(q, stress, points, **options)
+        with pytest.raises(ValueError):
+            boundary_force_response(q, stress, points, "left", **options)
