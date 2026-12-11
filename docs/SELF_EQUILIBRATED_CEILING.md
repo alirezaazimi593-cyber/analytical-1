@@ -98,3 +98,102 @@ The hybrid fractional construction cannot simply lose its frame/lever bed while 
 ### Numerical common-mode screen for the six-strip stress data
 
 For three copies at sigma_f and three at sigma_s from INVERSE_MECHANICAL, the bound (2) is (2sigma_0/(sigma_f+sigma_s)), approximately .964368654964. This is strictly less than 1 by the exact tuning inequalities sigma_f,s>sigma0, not by precision of the decimals. It applies when replacing the ideal elements by matching aligned normal difference connections, not to physical stacked offset face ports in §2. The tests compare (5) with independent generalized eigenvalues and height-origin invariance, and (8) with an even hyperbolic root and its full bending Rayleigh quotient.
+
+
+## 6. Noncoincident elastic and stress centroids: exact coupled transfer
+
+Keep the compatible subspace (3) with a common Poisson ratio, but choose the elastic centroid as z=0, so sum C_i z_i=0 without requiring sum S_i z_i=0. Define
+$$
+ C=\sum_i C_i,\quad \mu=\sum_i E_it_i/[2(1+\nu)],\quad
+ D=\sum_i(D_i+C_i z_i^2),\quad S_j=\sum_i S_i^{layer}z_i^j\ (j=0,1,2).
+$$
+Here S_i^{layer} is the prescribed axial resultant of layer i per unit load multiplier; S_0>0. The compatible elastic work separates membrane and bending exactly, while the geometric work in the harmonic phase convention U=i u is
+$$
+ G_q=q^2\int [S_0(|w|^2+|u|^2+|v|^2)
+ -2S_1\Re(q\bar w u+\bar\theta v)
+ +S_2(q^2|w|^2+|\theta|^2)]dy,\qquad\theta=w'.
+$$
+The sign follows from the actual layer displacements (u-z_i q w,v-z_i theta,w). In particular S_0 S_2>=S_1² by the layer stress weights. For the target B-lambda G, the work-conjugate displacement/traction state x=(w,theta,u,v), f=(P,M,T,N) satisfies
+$$
+ x'=A x+B_f f,\qquad f'=Vx-A^T f,
+$$
+where
+$$
+ A=\begin{pmatrix}0&1&0&0\\\nu q²&0&0&0\\0&0&0&-q\\0&0&\nu q&0\end{pmatrix},
+ \quad B_f=\operatorname{diag}(0,1/D,1/\mu,1/C),
+$$
+$$
+ \boxed{
+ V=\begin{pmatrix}
+ D(1-\nu²)q⁴-\lambda q²(S_0+S_2q²)&0&\lambda S_1q³&0\\
+ 0&[2D(1-\nu)-\lambda S_2]q²&0&\lambda S_1q²\\
+ \lambda S_1q³&0&[C(1-\nu²)-\lambda S_0]q²&0\\
+ 0&\lambda S_1q²&0&-\lambda S_0q²
+ \end{pmatrix}.}                                                    \tag{9}
+$$
+The definitions M=D(w''-nu q²w), T=mu(u'+qv), N=C(v'-nu q u) are unchanged. The work-conjugate shear is now \(P=[2D(1-\nu)-\lambda S_2]q²\theta+\lambda S_1q² v-M'\). This extra term must be included in the free boundary and matching conditions, not merely in the interior ODE. These equations follow by first variation of the compatible work; the canonical block symmetry makes the state Hamiltonian. At each free external end set f=0. For a uniform strip, with \(\mathcal H=\begin{pmatrix}A&B_f\\ V&-A^T\end{pmatrix}\),
+$$
+ \boxed{\det [\exp(b\mathcal H)]_{f,x}=0.}                          \tag{10}
+$$
+This solves the coupled transverse spectrum with no assumption of a separated membrane eigenmode. At S1=0 the determinant factors into the two previous branches (up to the state ordering). At zero harmonic G vanishes, so there is no positive load restriction from it.
+
+### 6.1 Sufficient high-harmonic and first-level screening
+
+For a segment of length b_j, define the membrane lower bound m_j(q)=min(C(1-|nu|),mu)/J(q b_j), using J(x)=1+x²+6/5+12/x² for 0<x<1 and 18.2 for x>=1 (subdivide as in SPECTRAL_CERTIFICATES). The full membrane work is at least q² m_j(q)(||u||²+||v||²). For q b_j>=1 put g=m_j(q)-lambda S0. If g>0, complete squares in u and v in the target lower bound. Define
+$$
+ a=D(1-\nu²)-\lambda S_2-\lambda² S_1²/g,\qquad
+ c=2D(1-\nu)-\lambda S_2-\lambda² S_1²/g.
+$$
+The resulting bound after dropping nonnegative completed squares is
+$$
+ Q_q\ge q²[(a q²-\lambda S_0)||w||²+c||w'||²].
+$$
+The same bound is valid with the small-q local m_j(q) if q b_j<1 and g>0. Strict inequalities \(a q²>\lambda S_0,\ c>0\) give positivity of all fields (retain the completed squares, so u,v cannot be nonzero with w=0). For all q>=q_M with q_M b_j>=1 this test is monotone in q² with fixed g,a,c; it screens the full high tail. More generally use the constant min of m_j(q_M) and min(C(1-|nu|),mu)/18.2 for all q>=q_M, by monotonic decrease of J on (0,1); this handles narrow segments. The segmentwise bound remains sufficient after imposing any compatible joint conditions. It is a sufficient test, not an assertion that all higher loads are excluded if the test fails.
+
+For a uniform strip the same bound on the codimension-one complex subspace int w dy=0 is positive if \(a q²-\lambda S_0+c(\pi/b)^2>0\) and g,c>0. This follows from the mean-zero Neumann Poincare inequality, with no traction condition imposed on the trial field. Thus at most one transverse eigenvalue can lie at or below a target satisfying these strict inequalities. Combined with a first positive root below that target and the high-tail test, this identifies the first compatible eigenvalue variationally. Numerical determination of a root is still not an interval enclosure.
+
+Example: two identical layers E=200000 MPa, nu=.3, t=1.5 mm, L=1000 mm, b=150 mm, z=(-.75,.75) mm, prescribed stresses (1.604218396814,1.493835473731) MPa treated here as exact decimal parameters of a new example, not the exactly tuned hybrid stresses. Then S0=4.6470808058175 N/mm, S1=-.124180788468375 N, S2=2.61398295327234375 N mm. At lambda=4.21 the membrane and completed-square tests above certify all |m|>=2 and the mean-zero-w subspace at |m|=1. The first characteristic root is approximately 3.85738851170034341. Independent integration of its reconstructed full field gives the same quotient. This is the compatible-subspace ceiling in load multiplier units for the two-layer example, not the critical load of a particular screw layout.
+
+## 7. Transfer at compatible folds and layer terminations
+
+For each oriented wall segment take a right-handed transverse frame t,n=e_x cross t, with the common longitudinal direction e_x. At a rigid fold the restricted displacement field has equal physical translations at the junction and equal small rotation theta about e_x (fixed angle fold). In the real axial phase frame, map a local reference line to a common junction at signed normal offset z by
+$$
+ S(z)=I-z q\,e_3e_1^T-z\,e_4 e_2^T
+$$
+in the one-based ordering x=(w,theta,u,v). It maps the local translations to (w,theta,u-zqw,v-ztheta). If the next frame t_+ is obtained by rotation phi of t_- about e_x, the common transverse components obey w_+=cos(phi)w_--sin(phi)v_-, v_+=sin(phi)w_-+cos(phi)v_-. The axial and theta components are invariant. Let R_phi denote this four by four orthogonal matrix. When the actual junction coincides with the two offset lines, the local displacement map and traction map are exactly
+$$
+ \boxed{J=S(z_+)^{-1} R_\phi S(z_-),\quad
+ x_+=Jx_-,\qquad f_+=J^{-T} f_-.}                           \tag{11}
+$$
+The equality of the two oriented tractions is from stationarity of the restricted energy and the opposite outward signs. This is a symplectic map because x_+^*f_+=x_-^*f_-; it is not a guessed transformation of bending moment alone. For general junctions with tangential offsets, compliant folds or different physical rotation constraints derive the corresponding displacement map from their actual kinematics instead of using (11).
+
+For a serial chain, multiply the segment transfers exp(b_j H_j) and the maps diag(J,J^-T) in physical order. Use the free-end determinant (10) for an open chain, or det(T-I)=0 for a closed chain with a consistently oriented return frame. For a branch node with p incident segments one can keep four common physical displacement/rotation variables and impose each incident segment's local displacement map and the sum of mapped outward tractions equal to zero. Together with both endpoint state vectors and each segment transfer equation this is a finite homogeneous linear system, whose nontrivial nullspace is the characteristic condition. There is no need to invert a segment force-displacement subblock at its poles. For q>0 the restricted elastic energy is coercive before constraints on each finite interval, so the characteristic system is a full-field variational spectral characterization on this specified compatible subspace. This construction assumes an actual compatible wall chain/network geometry. It gives a connector-independent upper ceiling only when the assumed fields annihilate every allowed connector observation, including its footprint and offsets. It is not a general characterization of the common kernel of arbitrary folded discrete connectors.
+
+## 8. Actual shifted two-plate reference with opposite face offsets
+
+Return to the periodic two plates of the original reference, E=200000 MPa, nu=.3, t=1.5 mm, L=1000 mm, transverse domains [0,150] and [130,280] mm, midsurface heights -t/2 and +t/2. Both longitudinal edges of each original sheet are free. Uniform axial stress is sigma on both sheets; the target multiplier in (9) is now sigma in MPa, with S_i^{layer}=t. Consider only matching relative face-translation observations on the common physical face z=0, with footprints fully inside the overlap. Assume no contact, no individual rotary stress work, no initial stress redistribution. Impose the invisible compatible kinematics (3) only on [130,150]; elsewhere each individual sheet has its independent full membrane and bending fields. This is a subspace of the original admissible full fields, not a new supported plate boundary condition. It is invisible for any allowed connector location/positive stiffness or shape in this class, before disk averaging. Consequently its first load is a global upper bound on every actual connected design.
+
+The compatible subspace is exactly represented by three successive intervals: single sheet 130 mm, compatible double sheet 20 mm, single sheet 130 mm. On a single sheet use its own midsurface for the local reference (D=D_single, C=C_single, S0=t, S1=S2=0). In the overlap use the central elastic centroid; then
+$$
+ \boxed{C_{\rm lap}=2C,\quad\mu_{\rm lap}=2\mu,\quad
+ D_{\rm lap}=8D,\quad S_0^{lap}=2t,\quad S_1^{lap}=0,\quad S_2^{lap}=2t(t/2)^2.}    \tag{12}
+$$
+In particular D_lap=2D+2C(t/2)^2=8D and the stress moment in (12) follows from the actual membrane fields on each sheet, not an independently imposed rotary-stress hypothesis. At y=130 the continuing lower sheet has x_single=S(-t/2)x_lap, so x_lap=S(t/2)x_single. At y=150 the continuing upper sheet has x_single=S(t/2)x_lap. The maps are the same S(t/2) in the propagation direction. All four displacements and work conjugate tractions match in the restricted variational space. The terminating sheet at either joint has no independent trace variation within that restricted space; its contribution is included in the total lap traction. Do not impose an extra individual zero traction at the artificial restricted-space junction. The original free-edge admissible space places no essential restrictions on these trials.
+
+Let E_s(130) and E_l(20) be the state transfers at stress sigma and q, and \(\mathcal J=\operatorname{diag}(S(t/2),S(t/2)^{-T})\). The first compatible stress is obtained from
+$$
+ \boxed{\det [E_s(130)\mathcal J E_l(20)\mathcal J E_s(130)]_{f,x}=0.}       \tag{13}
+$$
+At q=2pi/L the first positive root is numerically
+$$
+ \sigma_{\rm comp}=2.763533236918568964181\ {\rm MPa}.
+$$
+A 48-digit transfer calculation reconstructs the field from a nonzero free-left displacement vector in the kernel of the right traction block; the right traction residual and direct integration of the actual membrane and bending work on all three intervals agree with (13). The small calculation uses 24-point Gauss rules per interval. No matrix symmetrization or transverse modal truncation is used.
+
+The spectral selection is independently screened at sigma=2.8 MPa: on every interval the membrane bound is positive uniformly for all |m|>=1, using the local small-q bracket or 18.2 subdivision as appropriate. On every interval the bending coefficients \(a_j=D_j(1-\nu²)-2.8 S_{2,j}\), \(c_j=2D_j(1-\nu)-2.8 S_{2,j}\) are positive and \(a_j(2q)^2>2.8 S_{0,j}\); this excludes all higher harmonics. At m=1, w and theta are continuous across the layer junctions; use the global subspace int_0^280 w=0 and the bound
+$$
+ \min_j a_j\,q²-2.8\max_j S_{0,j}+\min_j c_j(\pi/280)^2>0
+$$
+to exclude every transverse level except possibly one. These strict inequalities can be verified directly from the given constants, independently of the characteristic root. Thus (13) with its first positive root below 2.8 specifies the first compatible spectrum; the decimal root and residual are multiprecision numerical checks, not interval-certified root existence in a printed decimal bracket. The eigenvalue can also be defined variationally without a numerical root selection.
+
+Therefore all original two-plate designs with these matching full vector face observations satisfy \(\sigma_{\rm cr}\le\sigma_{\rm comp}\). This upper ceiling is larger than the historical scalar opening-only compatible ceiling; the models differ because the relative tangential face observations impose additional membrane strains on the invisible subspace. Neither this result nor the inequality sigma_comp>1.51 proves that a particular connector design can reach 1.51 MPa. The common kernel of finite-radius disk observations may be larger than the pointwise compatible subspace, and the finite stiffness optimum is separate. The actual reference lapped geometry is solved here only for its compatible-subspace spectral ceiling. No ordinary screw-only fractional geometry or physical validation is asserted.
