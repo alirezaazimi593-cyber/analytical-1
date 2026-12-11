@@ -48,11 +48,17 @@ class Model:
         dp, dq = self.phi(y-75, j+1), self.phi(y-205, j+1)
         return mp.matrix([[-e*self.q*p, -e*self.q*q], [-e*dp, -e*dq], [p, -q]])
 
-    def V(self, e):
-        A0 = 2/self.mu
-        B0 = 2*(1/self.C-1/self.mu+e*e/self.D)
-        f = self.L**3/(360*mp.pi**2*self.a**3)
-        return mp.matrix([f*(4*A0/3+16*B0/15), f*(4*A0/3+4*B0/15),
+    def V(self, e, sigma):
+        # Translational membrane initial-stress work is principal order.
+        S = sigma*self.t
+        factor = self.L**3/(360*mp.pi**2*self.a**3)
+        def j(u, axial):
+            z = 1-u*u
+            if axial:
+                return u*u*z/(self.mu-S*z)+z*z/(self.C-S*z)+e*e/self.D*z*z
+            return z*z/(self.mu-S*z)+u*u*z/(self.C-S*z)+e*e/self.D*u*u*z
+        return mp.matrix([2*factor*mp.quad(lambda u: j(u, True), [-1,1]),
+                          2*factor*mp.quad(lambda u: j(u, False), [-1,1]),
                           self.L**5*(2/self.D)/(14175*mp.pi**2*self.a**3)])
 
     def certificate(self, e):
@@ -140,7 +146,7 @@ class Model:
         budget = mp.findroot(lambda B: B*(ta.T*gg(B))[0]-d, (d/sp, 2*d/sp))
         g = gg(budget)[3:6]
         Q = (g.T*g)[0]
-        V = self.V(e)
+        V = self.V(e, sigma)
         C4 = 32*budget**2*(V[0]*g[0]**2+V[1]*g[1]**2)/Q
         C6 = 128*budget**2*V[2]*g[2]**2/Q
         return R, (2*budget, C4, C6)
@@ -194,7 +200,7 @@ def test_fixed_target_disk_compliance(model):
     m = model
     d = mp.mpf('1e-9')
     refs = [('0.0003742275733799069050528', '0', '0.1295560225923189790765'),
-            ('0.0001282643135646614274513', '9.283935278629251792381e-8',
+            ('0.0001282643135646614274513', '9.283962367872299400811445e-8',
              '0.005216362791817290482812')]
     for e, expected in zip((mp.mpf(0), m.t/2), refs):
         R20, results20 = m.complement(d, 20, e)
