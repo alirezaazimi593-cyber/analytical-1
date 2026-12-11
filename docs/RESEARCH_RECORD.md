@@ -59,3 +59,7 @@ Global exposed-design vector/contact theorem with off-row corrections; boundary/
 ## Fourth continuation
 
 The finite effective design and relative count-dilation comparison in HIGHER_ORDER_DESIGN resolve the first nonzero higher-order exponent for a fixed prescribed-row mixed-power class; rational symbols yield rational exponents by real algebraic geometry. A six-port synthetic example gives the explicit 16/3 law and count fractions. Quadratic transverse exposure is covered by a new compact high-frequency transport proof. Retaining finite soft modes gives a uniform comparison without inverse small retained eigenvalues under stronger low-force positivity. Five new and seven previous tests passed together. See AUDIT for restrictions and remaining mechanical realization/validation.
+
+## Fifth continuation
+
+Mechanical exclusion and derivative sufficient criterion for fractional leading powers; full-domain vector two-strip free-location law at fixed interior disk radius, with analytically exposed symmetric rows and quantitative near-onset interval; uniform small lever-arm/count crossover; exact eight-state disk averaging and high-precision evaluation at a fixed tiny target. See MECHANICAL_REALIZATION, including exact distinction between fixed geometry and joint parameter fractional scaling. Six new and twelve previous tests passed together. The fixed-section fractional geometry remains an inverse mechanical realization problem.

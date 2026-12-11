@@ -108,3 +108,14 @@ For a cluster with D=diag(0,.7), V=[[.5,.3],[.3,1.8]], the exact leading scaled 
 ## Fourth continuation: synthetic fractional law
 
 In HIGHER_ORDER_DESIGN §6 take s=4,t=6,c_s=1, and c_f=1 for the recovery checks. The exact optimal count fractions are approximately (0.36699275,0.29460033,0.33840692), D(alpha)=75.10737501169619 and the limiting scaled excess at N^(16/3) is 9417.163731471563. A feasible asymptotic recovery in the real-count effective problem, with the fixed strict margin eps=5 in the A coordinate and L0=5000, gives scaled costs 9437.371748091648, 9432.983812804856, 9432.29288296653 at N=4096,16384,65536. These are feasible recovery costs above the exact limiting coefficient, not finite-N optima. The margin contributes 15 at the limiting scaled cost and can be sent to zero after N grows. At 256 and 1024 this chosen small margin did not dominate the fast alias; no finite-N claim is made there. The relative count comparison is an analytical proof, not inferred from fitting these values.
+
+## Fifth continuation: concrete vector reference with finite disk
+
+Newly specified bilateral vector model: same two free-edge periodic sheets as the original reference; 2 mm radius uniform disk observation/traction, allowed centers [135,145] mm, isotropic equal 3-displacement spring metric, translational-only prescribed prestress. Co-located e=0 and face-offset e=t/2 are different from scalar point opening. Independently recovered sigma0=1.49383302207126220752824 MPa. At d=1e-9 MPa fixed:
+
+| e (mm) | approximate d_cert (MPa) | K_* (N/mm) | C4 (N/mm) | C6 crossover (N/mm) |
+|---:|---:|---:|---:|---:|
+| 0 | 4.51500130e-9 | .000374227573379907 | 0 | .129556022592319 |
+| .75 | 4.51802784e-9 | .000128264313564661 | 9.28393527863e-8 | .00521636279181729 |
+
+The full six-by-six complementary harmonic response uses exact matrix disk multipliers, 60-digit transfer and negative pole subtraction, and 20/40 Gauss rules in the bounded same-disk triangle. Reciprocity and positive work checked. The leading cost for the e=0 model is C6 N^-6, for e=.75 is C4 N^-4; C6 there is only part of the relative crossover bracket, not an independently certified second term. Both count fractions tend to one half. These are high-precision numerical evaluations of an analytical idealization, not interval or experimental results. The tiny target increment is selected to satisfy the conservative sufficient radius, not a practical strengthening target. See MECHANICAL_REALIZATION §6.

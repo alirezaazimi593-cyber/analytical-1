@@ -300,3 +300,7 @@ $$
  \qquad \det=-d\varepsilon+u(\varepsilon-d).
 $$
 If \(\varepsilon\le d\), no finite u can stabilize the block (at equality the dark vector has zero energy but nonzero cross work). If \(\varepsilon>d\), the exact condition is \(u\ge d\varepsilon/(\varepsilon-d)\), which also ensures the first diagonal is positive. Thus near a closing positive target gap, simply projecting out the positive mode would predict the incorrect threshold u>=d. For R+W>0, u has the ceiling 1/(R+W); the required threshold may exceed it even when epsilon>d. This is a full retained two-mode result rather than a divergent complement inverse. It illustrates the additional visibility and feasibility obstructions; it is not the physical two-cover model of TWO_MECHANISMS.
+
+## Mechanical realization continuation
+
+MECHANICAL_REALIZATION §1 derives a necessary loss-of-strict-complementarity condition for an intermediate leading exponent, §§2–6 solve a concrete shifted two-plate vector model with global free location and fixed-e powers 4 or 6, and §7 gives an explicit local derivative sufficient criterion and sharp coefficient for a 4s/3 leading law in a three-row prescribed system. The previous abstract 16/3 example remains valid but is not a certified physical plate geometry. The new joint eccentricity/count 16/3 law is a distinct varying-geometry limit, not a fixed-section realization.
