@@ -55,3 +55,7 @@ The latest development identifies the active physical force exponent rather than
 ## Third continuation
 
 Global exposed-design vector/contact theorem with off-row corrections; boundary/nonunique continuous budget law; curvature-induced exponent example; uniform carrier-cluster squeeze; Bessel grid footprint transition; conditional folded interior transfer and nonparallel port rank; explicit work-conjugate eight-state compatible-wall transfer and high-mode estimates. Seven new independent tests passed; historical four-angle decimals and physical validation remain unresolved. See AUDIT for precise assumptions.
+
+## Fourth continuation
+
+The finite effective design and relative count-dilation comparison in HIGHER_ORDER_DESIGN resolve the first nonzero higher-order exponent for a fixed prescribed-row mixed-power class; rational symbols yield rational exponents by real algebraic geometry. A six-port synthetic example gives the explicit 16/3 law and count fractions. Quadratic transverse exposure is covered by a new compact high-frequency transport proof. Retaining finite soft modes gives a uniform comparison without inverse small retained eigenvalues under stronger low-force positivity. Five new and seven previous tests passed together. See AUDIT for restrictions and remaining mechanical realization/validation.

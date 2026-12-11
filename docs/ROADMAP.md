@@ -68,3 +68,12 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 4. Verify polynomial high-q endpoint resolvent and transformed physical channel ranks for actual folded geometry, including corner footprints and any rotary prestress in the leading symbol.
 5. Recover exact four-angle corner maps, period, materials and original prestress convention; use the new eight-state transfer and trace-moment tests to produce verified sector intervals. The original two decimal brackets remain unverified.
 6. Perform full FE/experimental validation only with the required authorization and source data, following VALIDATION_PROTOCOL. The local-cell to finite-member near-ceiling transfer is also still open.
+
+## After the all-leading-order reduction
+
+1. Use HIGHER_ORDER_DESIGN (1) with a fully specified vector thin-walled assembly to identify its actual exponent and coefficient; seek a mechanical realization of the fractional 16/3 mechanism rather than interpreting synthetic carrier matrices as a physical section.
+2. Extend relative count-dilation comparison to unrestricted sign-even mixed principal matrices without the PSD Mellin certificate, and obtain quantitative remainder estimates for subsequent coefficients.
+3. Extend all-leading-order equivalence from prescribed rows to free transverse optimization including degenerate continuous support, high-order flat exposure and auxiliary rows; verify a concrete global exposure witness. Quadratic exposure is already covered for the leading-scale theorem under the new C1 assumptions.
+4. Treat contact through footprints and changing contact active sets; no replacement of the cone by unrestricted linear variations.
+5. Analyze moving-radius arbitrary-layout optimization, folded corner symbols, finite-member near-ceiling transfer and joint thresholds where soft-mode retained budget bounds fail. The finite soft-mode reduction now treats closing finite complementary gaps under uniform assumptions, but not unbounded or infinite soft clusters.
+6. Recover the actual four-angle input and verify its sector trace intervals. Perform physical validation only with the required data and approval.

@@ -119,3 +119,7 @@ No single-mode approximation is needed. The finite-cluster hypothesis may includ
 ## 4. Scope
 
 Sections 1–3 establish the boundary/nonunique budget law at the universal principal scale, an explicit sharp curvature-induced next exponent, and a uniform carrier-cluster matrix law. They do not solve every higher-order degenerate multirow design or every closing complementary gap. The abstract curvature example is independent of the physical four-angle benchmark.
+
+## Higher-order continuation
+
+HIGHER_ORDER_DESIGN proves that under the paired-sign symbol and other stated hypotheses, a finite effective matrix design determines the first nonzero leading term even when the first-scale sensitivity of this file vanishes. Its §6 gives a fractional 4s/3 mechanism distinct from the curvature 2s example here. Its §8 extends comparison to finite soft modes retained explicitly rather than inverted as part of the positive complement. No all-order free-transverse equivalence or unconditional joint threshold law is implied.

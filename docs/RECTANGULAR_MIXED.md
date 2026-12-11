@@ -391,3 +391,7 @@ A fourth test uses a sign-odd mixed principal entry with a complex tangential co
 ## Subsequent extensions
 
 The free transverse and contact theorem under a global exposure certificate is in VECTOR_FREE_CONTACT (including a stronger active-scale result under quantitative growth). SINGULAR_DESIGNS removes the interior uniqueness assumption at the universal slow scale, demonstrates a curvature-induced next exponent and treats closing carrier gaps via a uniform matrix squeeze. FOOTPRINT_TRANSITION supplies the exact grid alias series for moving radius and conditional folded interior transfer; it does not establish arbitrary-layout optimality in the moving-radius limit. These later results supersede the corresponding open-status statements in this file only under their hypotheses.
+
+## Higher-order reduction
+
+HIGHER_ORDER_DESIGN §§1–5 strengthens the force-defect result to a uniform relative matrix comparison for every carrier force, including redundant forces and zero budgets, under paired-sign block diagonal principal sums or the positive Mellin density criterion. Relative count dilation transfers the first nonzero effective leading scale, not just an additive error at the slowest power. VECTOR_FREE_CONTACT §7 extends quadratic transverse exposure with C1 observation. See the new documents for exact hypotheses.

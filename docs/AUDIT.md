@@ -116,3 +116,15 @@ This supersedes the previous open-status wording about within-row genuinely coup
 | Physical validation | Existing protocol clarified | No physical data or FE run; not a validated engineering design method |
 
 Seven new small tests ran locally on a SHA-matched new test source. The six prior Python files were not changed; their 19-pass record is historical, not a new combined run. See verification/TEST_RESULTS.md.
+
+## Fourth continuation: higher-order leading-scale theory (base a704990)
+
+| Claim | New result | Scope / remaining qualification |
+|---|---|---|
+| General higher-order degeneracy for prescribed vector rows | HIGHER_ORDER_DESIGN §§1–3: effective finite-dimensional problem and relative count-dilation squeeze; first nonzero exponent rational and in [s_min,s_max] when symbol powers rational | Fixed data, separated row symbols, paired-sign block diagonal (or positive matrix Mellin density), bounded observations, strict feasibility and finite-frequency restricted positivity. No complete asymptotic series of actual discrete optimum. |
+| Fractional exponent with integer physical powers | §6: explicit sharp 4s/3 law, in particular 16/3 for powers 4 and 6; exact count allocation | Synthetic six-port/three-row periodic pencil, not yet a real section. |
+| Quadratic transverse exposure | VECTOR_FREE_CONTACT §7: sharp free-placement law even for beta=2, via compact high-frequency transport | Operator-norm C1 transverse observation, paired-sign block diagonal, prior exposure and cone assumptions. Higher-order flat exposure and contact at footprint remain open; no all-order equivalence for arbitrary transverse locations. |
+| Closing positive elastic-complement gap | HIGHER_ORDER_DESIGN §8: retain finitely many soft modes in finite Hermitian matrices and use uniform count squeeze | Uniformly coercive remaining complement and stronger low-frequency positivity on all permitted force directions. Uniform bounded budgets required. Joint relative leading law near a changing threshold or infinitely many soft modes not proved. |
+| Regression | Five new tests plus seven previous tests run together, 12/12 pass on SHA-matched local files | Earlier 19 tests unchanged and not rerun. Finite-N fractional recovery initially failed at 256 and 1024 with a small chosen asymptotic margin; valid at the larger tested counts. No FE or physical validation. |
+
+The earlier open-status entries for general next leading exponent of prescribed rows and beta=2 exposure are superseded only in these stated classes. Fixed physical disk footprints with both powers 4 and 6 fall within the symbol hypothesis, but actual carrier feasibility, rank and positivity must still be checked. No guarantee that all rational exponents in that interval can occur in an actual thin-walled structure. Four-angle source inputs, moving-radius global optimality, corner footprints and physical validation remain unresolved.

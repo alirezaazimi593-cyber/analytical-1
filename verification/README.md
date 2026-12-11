@@ -23,3 +23,5 @@ Use green_matrix(q, sigma, points, certified=True) to request rational entry enc
 The four additional checks in test_mixed_order.py exercise the coupled mixed-power theorems. They use only NumPy and pytest. The finite alias series used for the checks is truncated, not an interval certificate. See [RECTANGULAR_MIXED](../docs/RECTANGULAR_MIXED.md) for the analytical results and their assumptions.
 
 The new test_singular_designs.py adds seven small independent algebra/symbol checks. The disk Bessel integral comparison uses SciPy if installed (otherwise that single test is skipped); other new checks require only NumPy and pytest. No FE or full continuum solve is performed. The seven tests were run independently of the unchanged previous suite.
+
+Five further small checks are in test_higher_order.py: mixed-shape count dilation, exact fractional compression, feasible fractional recovery (stable Schur evaluation), quadratic-exposure high-frequency transport, and retained-soft-mode visibility threshold. They require NumPy and pytest. They were run together with test_singular_designs.py (12 passes); no full FE or large discrete optimization was run.
