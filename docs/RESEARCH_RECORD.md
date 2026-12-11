@@ -71,3 +71,7 @@ A fixed full-domain six-strip hybrid continuum realizes the 16/3 law by passive 
 ## Seventh continuation
 
 Sharp slow-stress detuning and count crossover in FRACTIONAL_DETUNING, including the constrained sextic coefficient and exact positive-detuning dual scaling, and the compatible-field ceiling and full transverse determinant of SELF_EQUILIBRATED_CEILING. The hybrid architecture's practical count and tuning limits are quantified without equating mathematical existence to physical observation. Six new and twenty recent tests passed together. A conventional screw-only fractional geometry and the critical crossover boundary at the sextic scale remain open.
+
+## Eighth continuation
+
+Inner N^-9/2 detuning scale, exact second oscillatory disk coefficient, refined grid comparison and sharp sextic arbitrary-layout law on h<=-H*. Coupled compatible Hamiltonian with nonzero first stress moment, rigid fold work map and full three-interval shifted lap with opposite offsets. Directed rational certificate of first compatible root at 2.7635332369185689–2.7635332369185690 MPa; no inference of target reachability. Six new and 26 recent checks passed. See AUDIT for the remaining h>-H* arbitrary-layout gap and physical realization limits.

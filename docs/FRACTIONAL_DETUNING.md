@@ -148,3 +148,7 @@ The new small tests use normalized analytical carrier matrices for recovery and 
 ### Numerical constrained allocation example
 
 At ell=-42 N/mm the constraint is active (D0<42<D(equal)). Evaluation of the monotone root equations in §4 gives alpha approximately (.34304343341710,.32337389912224,.33358266746066), and F approximately 32000835.37770314 N/mm. A sixth regression checks these KKT equations and the cost against the equal-count and D-minimizing counts. The initial synthetic joint recovery test with charged-diagonal scaled margin .1 failed at N=4096; the fast N^-6 loss was still too large. The final margin 3 yields feasible recoveries at N=4096,65536,1048576 and the test compares to the corresponding limiting cost including the added margin 9. The proof sends the margin to zero after N grows. Six new and twenty recent tests passed together (26/26); see verification/TEST_RESULTS.md. No finite-N exact optimum or interval proof follows from this recovery test.
+
+## Finer inner-boundary resolution
+
+INNER_DETUNING now resolves the exact boundary path and its N^-9/2 detuning neighborhood. For h<=-H* the arbitrary-layout coefficient is F* at scale N^-6. For h>-H* the exact grid result is proved but the sharp arbitrary-layout coefficient is not yet determined. This supersedes the open status of the exact boundary path in §§4,7 only with the stated finer detuning specification. A sequence merely satisfying delta_N N^4->-D0 may have an uncontrolled larger residual. No fixed-relative count squeeze is used as a finer-order theorem.

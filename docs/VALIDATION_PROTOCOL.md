@@ -33,3 +33,7 @@ The new MECHANICAL_REALIZATION benchmark is fully specified but idealized: fixed
 ## Sixth continuation: hybrid inverse model
 
 INVERSE_MECHANICAL supplies an exact fixed hybrid continuum benchmark, with an ideal rigid reaction frame, permanent weighted distributed lever beds, prescribed distinct uniform prestresses, and compound two-output stations. To validate it using FE one must reproduce these work-conjugate kinematics and count/cost definitions; replacing the beds or frame by ordinary screws is a different model. No full FE or experimental verification has been performed. PRESTRESSED_DISK_SYMBOL corrects the principal membrane coefficient for the full translational initial-stress model; numerical data use multiprecision with Gauss quadrature, not interval arithmetic.
+
+## Eighth continuation: compatible root enclosure
+
+The shifted reference with physical opposite face offsets has a rigorous rational first-root certificate on the fully compatible invisible subspace. To compare with a numerical model, the single-sheet/overlap/ single-sheet geometry, translational-only individual prestress work, actual face translations, induced overlap stress moment and work-conjugate shifts must all be reproduced. The certificate is not a finite-screw target guarantee. No FE was run. The exact grid inner-detuning law is mathematical for overlapping distributed observations; physical minimum pitch is not waived.

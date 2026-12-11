@@ -170,3 +170,16 @@ The earlier open realization item is resolved for the explicitly stated hybrid c
 | Regression | Six new and twenty recent tests run together, 26/26 pass, Git hash checked | Initial fixed small recovery margin failed at N=4096; corrected feasible recovery margin, disclosed. Oldest 19 not rerun; no FE, interval or physical validation. |
 
 The ordinary screw-only fixed fractional geometry remains open; the compatibility ceiling is a necessary filter for further inverse designs, not a construction of one. The hybrid example's fractional power is a strict mathematical leading limit in its stated count class, not a demonstrated practical scaling regime.
+
+## Eighth continuation: inner detuning and compatible spectra (base 5c91e3d)
+
+| Claim | New result | Scope / limitations |
+|---|---|---|
+| Pure-power inner detuning | INNER_DETUNING §1: delta_N=-D0 N^-4+h N^-9/2+o(N^-9/2) gives exact effective coefficient F*+J(h_+)^(4/3) at N^-6 | Fixed hybrid continuum, pure-power effective constraints. No automatic transfer at this accuracy. |
+| Actual disk oscillatory correction | §§2–3: stationary phase gives |m|^-9/2 term, including the shifted carrier phase; quantitative same-copy bed correction and grid Loewner tests | Independent scalar strip sectors with fixed fully interior disk, verified low-stress endpoint assumptions. Not general folded or coalescing-row symbols. |
+| Grid inner law and arbitrary layouts | §4: residue-dependent H*<0; exact grid coefficient F*+J((h+H*)_+)^(4/3); arbitrary-layout coefficient equals F* when h<=-H* | All-layout lower coefficient is only F* when h>-H*; matching oscillatory sampling bound remains open. Requires finer path specification, not just delta_N N^4->-D0. |
+| Noncoincident centroids and folded junctions | SELF_EQUILIBRATED_CEILING §§6–7: coupled Hamiltonian including stress first moment, shear term and work-conjugate rigid-fold map; high-tail test | Common nu within each stacked segment, actual compatible physical junction constraints, no general common-kernel equality. |
+| Shifted two-sheet compatible ceiling | §§8–8.1: three-region full membrane/bending compatible reduction with opposite offsets; rigorously enclosed first stress in (2.7635332369185689,2.7635332369185690) MPa | Pointwise invisible compatible subspace, actual disk kernel may be larger. No finite-stiffness attainable stress claim, no contact, no load redistribution. Does not replace scalar opening-only ceiling. |
+| Regression | Six new and 26 previous small tests pass together (32/32); new sources and five previous test hashes match | Oldest 19 tests not rerun. No FE or experiments. Only the shifted-lap root has new directed rational certification; other reported values use numerical evaluations. |
+
+The first actual arbitrary-layout sextic boundary path is now resolved under the stated finer detuning. A general nonequispaced second-symbol sampling theorem and an ordinary screw-only fixed fractional geometry remain open.
