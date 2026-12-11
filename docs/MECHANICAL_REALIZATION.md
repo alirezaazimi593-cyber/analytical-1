@@ -188,3 +188,84 @@ $$
 The same holds for any fixed e>0 in this small-offset family for sufficiently small d. Both laws are global among arbitrary allowed transverse and longitudinal station centers and positive weights, under the fixed-footprint mathematical design class. The limiting fractions assigned to the nearer endpoints are 1/2,1/2 since both row coefficients are equal and strictly positive. They do not assert exact uniformity of finite-N optimal layouts.
 
 At fixed e and fixed target, the exponents are therefore 6 or 4, not 16/3. The mechanical cause is exact decoupling at e=0, versus visible tangent force work on a *charged simple critical mode* at nonzero e. The absence of the larger uncharged critical space prevents the fractional mechanism of HIGHER_ORDER_DESIGN §6 in this certified near-onset regime.
+
+
+## 5. Uniform eccentricity/count crossover and its distinction from a fixed fractional power
+
+Fix one positive d smaller than the uniform onset radius of (11), decreasing it if necessary as below. Consider the compact lever-arm family \(0\le e\le e_{\max}=t/2\) with all other model data fixed. Write b(e), g(e), Q(e)=||g(e)||² for (8)–(9) at the right row. All are continuous, b,Q bounded above and strictly away from zero for this fixed d. The other parity and complement are uniformly stable: the inequalities in §3.1 can be made strict on the compact interval by taking d smaller than the positive minimum of the sufficient radii. The exposure constant in (10) may also be chosen uniformly positive using the same value/derivative margins. The disk observation and all the principal symbol estimates are uniform in e, because e only enters fixed bounded polynomial observation coefficients. There is no assertion of uniformity as d tends to zero simultaneously with N.
+
+The following formula holds with a **relative** remainder, uniformly for every sequence e=e_N in the compact interval:
+$$
+ \boxed{\begin{aligned}
+ K_N(e)-K_*(e)&=
+ [\mathcal C_4(e)N^{-4}+\mathcal C_6(e)N^{-6}](1+o(1)),\\
+ \mathcal C_4(e)&=32 b(e)^2\,g_t(e)^*V_t(e)g_t(e)/Q(e),\\
+ \mathcal C_6(e)&=128 b(e)^2\,V_n|g_n(e)|^2/Q(e).
+ \end{aligned}} \tag{15}
+$$
+Choose d small enough that the normal trace at the right row is bounded away from zero uniformly in e. This follows from the uniform O(d) bound in (9), since its fundamental value \(\Delta/\sqrt2>0\) is independent of e. Consequently the bracket is positive even at e=0. Formula (15) is a leading crossover law: at nonzero fixed e it does NOT determine an independent second term of the asymptotic series, since the o(1) relative remainder may be larger than N^-6.
+
+**Upper bound.** Let n=floor(N/2) and use n equally spaced stations on each of the two optimal rows. The paired-symbol upper test in HIGHER_ORDER_DESIGN gives a sufficient shift of the row compliance by (1+eta)W(n), with \(W_r(n)=\operatorname{diag}(n^{-4}V_t,n^{-6}V_n)\), uniformly for fixed eta>0 and all sufficiently large n. Reflection is preserved by this majorant. At b(e) the exact loss of the a_+ carrier quadratic form from adding W is
+$$
+ Z^*W^{1/2}(I+W^{1/2}U(b,R)W^{1/2})^{-1}W^{1/2}Z,\quad
+ Z=b(e)g_{\rm rows}(e).
+$$
+It equals \(Z^*WZ(1+O(\|W\|))\) uniformly, including when the slow force is small. This uses PSD work, not a norm estimate divided by a vanishing tangent component. The derivative of the scalar RHS of (8) with respect to the common budget is \(2Q(e)>0\), with a uniform lower bound. Its change for these small perturbations is o(1) uniformly by continuity on a compact set. Increasing the two common budgets until the active constraint is restored therefore costs \((1+\eta+o(1))2 b(e)^2[g_t^*V_tg_t n^{-4}+V_n|g_n|^2 n^{-6}]/Q(e)\). The other parity remains strictly stable. All retained carrier demands are covered by the grid test, as well as the affine balance. Replace n by N/2 with relative o(1) and let eta decrease to zero. This is the upper bound of (15) on the entire field.
+
+**Lower bound for arbitrary free locations.** Use the exact complex harmonic critical field of (9) on the bilateral full space; positivity on real fields is equivalent to that of its complexification. Write Delta=K_N(e)-K_*(e) for a near-optimal design's budget excess (the same argument applies to budgets approaching the infimum). Its excess is bounded by a constant multiple of the bracket of (15) by the upper bound. The variational completion in VECTOR_FREE_CONTACT §2 on the coercive band space V now has no cone restriction: the minimum over V is feasible as a trial for the stability inequality for every perturbation. The exact inequality, before division by the critical row work, is
+$$
+ Q(e)\Delta\ \ge\
+ \sum_i k_i[Q(e)-\|g_e(y_i)\|^2]
+ +\sum_i\|p_i-k_i e^{i\theta_i}g_e(y_i)\|^2/k_i
+ +\|L-L_*\|_{V'}^2 .
+$$
+Here L and L_* are the actual optimizing force and the continuous critical force loads on V, and the phase is theta_i=q x_i. All constants can be chosen uniformly because the family of witnesses and V coefficients is compact and bounded. Linear exposure gives sum k_i dist(y_i,{135,145})=O(Delta). The ideal row load \(L^0=\sum_i C_{y_{r(i)}}(\theta_i)^* k_i e^{i\theta_i}g_{r(i)}(e)\) has total difference from L_* of order O(sqrt Delta) in V'. Moving actual forces to the rows costs O(Delta) in that norm: use the Lipschitz observation, bounded g and the spring defect to estimate the distance-weighted force sum by \(C\sum k_i d_i+C(\Delta\sum k_i d_i^2)^{1/2}=O(\Delta)\). Replacing them by the ideal loads costs O(sqrt Delta) in total norm, but at high spatial frequencies its cost is at most \(\epsilon_M O(\sqrt\Delta)\) by the compact family of evaluations on V and the finite-dimensional port space, with epsilon_M->0 uniformly in e. This is the high-tail argument of VECTOR_FREE_CONTACT §7; it is simpler here since exposure is linear. Hence for any fixed small tolerance the high-frequency squared norm of L^0-L_* is bounded by (1+eta)Q(e)Delta, and the full norm by C Delta. Q(e) has a positive lower bound, so all relative comparisons are uniform.
+
+In m!=1 the ideal row moments are exactly \(b_{N,r}g_r(e)\mu_r(m-1)\) with positive purchased-weight probability measures. Their high-frequency work is bounded below by the uniform scaled principal Loewner comparison, and sign pairing eliminates the mixed odd term. At finitely many missing low frequencies m!=1, positivity of the V row compliance uniformly in e bounds the squared moments by C Delta. Truncate the Mellin integral at a sufficiently small positive T to absorb that finite sum into eta Q(e)Delta. Apply the scalar Hardy inequality to both power groups simultaneously, with each actual count padded to \(n_r=\max(N_r,\lfloor\sqrt N\rfloor)\). This gives, after choosing the comparison tolerances sufficiently small,
+$$
+ (1+\eta)Q(e)\Delta
+ \ \ge\ \sum_r b_{N,r}^2
+ \left[g_{r,t}(e)^*V_t(e)g_{r,t}(e)n_r^{-4}
+       +V_n|g_{r,n}(e)|^2 n_r^{-6}\right].
+$$
+Uniformity does not require dividing by \(g_{r,t}\), which vanishes at e=0. In particular the error budget is O(eta Delta), not O(eta N^-4). Padding ensures uniform relative convergence of the truncated moment integrals, even if an actual row count were small. For every near-optimal sequence e_N, use compactness of e_N and of bounded positive stiffness measures. Along any subsequence with e_N->e0, feasibility passes to a limit by uniform continuity of the observations in e and location. The limit cost is 2b(e0) and linear exposure and uniqueness of averaged budgets force each assigned budget to tend to b(e0). It follows that b_{N,r}/b(e_N)->1 uniformly along near-optimal sequences. Reflection gives identical row coefficients at current e, and Jensen's inequality gives \(\sum_r n_r^{-s}\ge 2[(N+2\lfloor\sqrt N\rfloor)/2]^{-s}\) for both s=4,6. Take the liminf relative to the positive bracket of (15), then eta->0. This proves the uniform leading law. In fact each leading-optimal sequence has half the count on each endpoint, since the two power groups individually have the same unique optimal fraction and at least one group supplies a nonvanishing fraction of the bracket along each subsequence.
+
+### 5.1 Small lever arm and the mechanical tangent-force condition
+
+Let \(C_m\) denote the two tangential relative membrane observation rows (both components on both stations), let \(R_m^{\rm mem}=C_m Q_{\rm mem}^{-1} C_m^*\) at harmonic 1, and let \(\mathcal S w\) denote the two rows of averaged slopes of \(w_1+w_2\) (the axial component is i q times the averaged value). Stationarity of the membrane fields at the symmetric critical mode gives exactly
+$$
+ Q_{\rm mem}u=-b(e) C_m^*g_{{\rm rows},t},\qquad
+ \boxed{g_{{\rm rows},t}=-e(I+b(e)R_m^{\rm mem})^{-1}\mathcal S w(e).} \tag{16}
+$$
+Here the membrane energy is strictly positive at harmonic 1 as established above. At e=0, \(w(0)\) is the normal-only critical field, and \(\mathcal S w(0)\ne0\) for sufficiently small fixed d, since its free axial row value is i q Sigma/sqrt2. The same nonzero observation holds uniformly in e for small d by the bounded complementary correction in (9) applied to this bounded slope operator. This proves nonzero tangent force for every e>0 in the compact family without a lower bound on e.
+
+The equation (8) has a simple scalar root, and its data are analytic in e (the port is linear in e, the stable complement itself is independent of e). Reflection and changing the sign of membrane displacements show that b(e), the normal/bending critical field and Q(e) are even in e, whereas the tangent trace is odd. Thus
+$$
+ g_t(e)=e\,\ell_t+O(e^3),\quad
+ \ell_t=-[(I+b(0)R_m^{\rm mem})^{-1}\mathcal S w(0)]_{\rm right\ row},\quad
+ \ell_t\ne0 .
+$$
+The last property follows from nonzero stacked slope, invertibility and symmetry making the two row norms equal. Let
+$$
+ A_e=\frac{32 b(0)^2\ell_t^*V_t(0)\ell_t}{Q(0)}>0,\qquad
+ A_n=128 b(0)^2 V_n>0.
+$$
+Then \(\mathcal C_4(e)=A_e e^2+O(e^4)\) and \(\mathcal C_6(e)\to A_n\). Equations (15)–(16) give the sharp regimes for any sequence e_N->0:
+$$
+ \boxed{
+ K_N(e_N)-K_*(e_N)\sim A_e e_N^2 N^{-4}+A_n N^{-6}.} \tag{17}
+$$
+For e_N N->0 the sextic term dominates; for e_N N->ell in (0,infty) the sextic coefficient becomes A_n+A_e ell²; for e_N N->infty the tangent term dominates. In particular taking \(e_N=\ell N^{-2/3}\), with a fixed positive length ell, gives the exponent \(16/3\) with coefficient \(A_e\ell^2\) relative to the continuous optimum of each member. This is a mechanically derived **joint parameter limit**, not the fixed-section fractional curvature law of HIGHER_ORDER_DESIGN §6. A real assembly with a fixed sheet thickness and face offsets has a fixed e. No geometry or stiffness modification as N varies may be hidden in a fixed-section exponent claim.
+
+### 5.2 A mechanical screening equation for the inverse realization problem
+
+For any collection of independent parallel flat facets with positive nonzero-harmonic membrane target energy, a block-diagonal purchased metric between normal and tangential ports, and common work-conjugate face translations, consider a critical harmonic with nonzero q. If its physical tangent force vanishes on all rows of positive budget, membrane equilibrium forces all nonzero-harmonic membrane displacements to vanish. On a connection between facets i,j, the remaining zero-tangent-gap equations are therefore
+$$
+ e_i \overline w_i=e_j\overline w_j,\qquad
+ e_i \overline {w_{i,y}}=e_j\overline {w_{j,y}} .
+$$
+Here signed e_i,e_j are the offsets of that port and the bars denote the same harmonic footprint averages, not average over an entire period. The first equation uses the nonzero factor i q. Normal gaps can still be nonzero. This gives a concrete mechanical test for a possible charged fast-only active field in §1.1. If any positively purchased row has an injective map from the relevant negative modes to these two slope observations and the target is sufficiently close to their isolated onset (bounded O(d) complementary correction), no nonzero fast-only critical field exists in that model.
+
+For the shifted reference pair, even one row of the overlap has the two by two slope-sum matrix with columns proportional to \((i q\bar\phi(z_1),\bar\phi'(z_1))\) and \((i q\bar\phi(z_2),-\bar\phi'(z_2))\). Its determinant has magnitude \(q(\bar\phi(z_1)\bar\phi'(z_2)+\bar\phi(z_2)\bar\phi'(z_1))>0\) on the compact permitted interval. Thus no hidden charged fast-only near-onset mode with opposite nonzero offsets is possible even by selecting other interior rows in this reference geometry. For arbitrary prescribed row sets, to use the small-correction argument also require that the optimal total budget is O(d); here the two slope channels at any single row already have full negative rank for fixed e>0, giving such a feasible continuous bound as d->0. This statement excludes zero slow work at an active field; the general higher-order theorem may then give a positive quartic coefficient for prescribed rows under its other hypotheses. The proof is not a global support/exposure theorem for a different geometry.
+
+To realize the fixed-section fractional mechanism, the inverse mechanical search must instead find a coupled structure with a sufficiently large critical kernel, a positively charged fast-only space satisfying the physical equations above (or their folded-frame analogues), and a simultaneously critical slow-visible direction outside every optimal multiplier range. Its full positive complement, strict feasibility, and the higher-order projected constraints analogous to (6) of HIGHER_ORDER_DESIGN must be checked. Exact or approximate matching of only a few eigenvalues is insufficient. The reference shifted pair fails this necessary test; no fixed thin-walled section with p=16/3 has been certified here.
