@@ -38,3 +38,5 @@ Six further tests: test_inner_detuning.py (five checks of effective inner recove
 ## Scalar unilateral-contact manuscript
 
 See [analytical_validation/CERTIFIED.md](analytical_validation/CERTIFIED.md) for the directed-interval scripts, mathematical derivation, reproduction commands, full raw output and limitations. The earlier floating scripts and onset-first diagnostic are distinct from the new fixed-target certificates. Use Python without -O. No FE/physical validation.
+
+[FINITE_STRIP.md](analytical_validation/FINITE_STRIP.md) describes the new conforming Hermite/Fourier solver, separate mesh/cutoff output, and twelve rational full-cone trial certificates. Run without -O. These are necessary instability bounds, not independently certified stable-side FE optima. No full shell/solid FE or experimental validation.

@@ -227,6 +227,32 @@ $$
 $$
 Taking $\epsilon\downarrow0$ subsequently gives $1/9$. The corresponding continuous-budget ratio tends to $1/3$. These are different observables. Neither number represents a strength multiplier or an instruction to install a connector at a free edge.
 
+### 8.4 Numerical verification and independent finite-strip check
+
+As a reproducible example, take $E=200000$ MPa, $\nu=0.3$, $t=1.5$ mm, $b=150$ mm, $o=20$ mm, $L=1000$ mm and $\epsilon=5$ mm. The free stress is enclosed in $[1.493833022071262207528240241235,1.493833022071262207528240241236]$ MPa. The independently evaluated mode satisfies both inequalities (5); $\mathfrak b$ is enclosed in $[0.048169369493087710475991673073,0.048169369493087710475991673074]$ and Appendix C gives $J\in[3.425935044965975,3.425935065170714]$. For the fixed target increment $d=10^{-6}$ MPa the full-continuum continuous optimum and leading coefficient are enclosed in
+$
+ K_\infty^\star\in[0.0415815093539472460031587,0.0415815093539472640377098]\ {\rm N/mm},
+$
+$
+ A_{\rm th}\in[0.0005422065726882747051,0.0005422065726884238205]\ {\rm N/mm}.
+$
+The directed-interval energy computation uses a point-contact relaxation for the stable bound and an explicitly repaired nonpenetrating full-domain trial for the unstable bound. It controls all longitudinal phases and the omitted harmonic tail. The phase-averaged continuous witness exposure and contact-free row-gap margins are positive uniformly for this geometry and $0<d\le10^{-6}$ MPa. For equal aligned grids of even $N/2$ points per row, calculate the discrete common-density budget independently at this same target. Define $R_N=N^3(K_N^{\rm grid}-K_\infty^\star)/A_{\rm th}$.
+
+| Total $N$ | Full-continuum directed interval for $R_N$ |
+|---:|---:|
+|8|11.904874341–11.904874342|
+|16|8.841207529–8.841207532|
+|32|5.700822949–5.700822961|
+|64|3.018066514–3.018066539|
+|128|1.577178758–1.577179006|
+|256|1.091954058–1.091955177|
+|512|1.002664330–1.002673270|
+|1024|0.999758017–1.000035627|
+
+A separate conforming Hermite–Fourier finite-strip calculation assembles the full-width element energies and uses no analytic Green response, previous stiffness budget or fitted asymptotic coefficient. Its fundamental is enriched by the exact free shape to resolve the small target increment. With 480 transverse cubic elements, the finite-strip ratios at $N=512,1024$ are approximately $(0.93251,0.78439)$ for maximum longitudinal index 512, $(0.98084,0.92656)$ for index 1024, and $(0.99514,0.97201)$ for index 2048. The gradual convergence, and the large pre-asymptotic ratios at small counts in the full-continuum calculation, are retained rather than fitted away. Twelve reconstructed finite-strip fields have been checked by rational polynomial integration and outward-rounded mode/stress arithmetic: nonpenetration holds throughout the overlap and their full target energies are strictly negative at the reported trial stiffnesses. These are independent one-sided instability certificates; they are not two-sided FE bounds on the difference of the two optima. At the finest reported finite-strip setting the absolute continuous-budget error still exceeds the high-count excess, so apparent agreement of the ratio alone is insufficient to certify FE accuracy.
+
+The complete derivations, numerical error checks, executable source, raw outputs, and reproduction commands are in [directed continuum verification](../verification/analytical_validation/CERTIFIED.md) and [independent finite-strip verification](../verification/analytical_validation/FINITE_STRIP.md). The numerical example checks the model and its sharp law, not physical screw transfer or an experiment. It does not certify finite-count optimality for arbitrary irregular layouts. Full shell/solid FE and physical measurements remain separate: the stiffness difference at $N=512$ is of order $4.05\times10^{-12}$ N/mm, extremely small relative to the continuous budget, and the ideal point model does not impose a practical minimum fastener pitch.
+
 ## 9. Discussion and conclusions
 
 The optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.

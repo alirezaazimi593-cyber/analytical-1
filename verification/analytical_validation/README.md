@@ -71,3 +71,7 @@ The theoretical A is computed *only after* the independent continuous and discre
 ## Superseding directed-interval results
 
 The fixed-target results in the floating diagnostics above are superseded by [CERTIFIED.md](CERTIFIED.md), which contains the analytic proof, exact commands, limitations, and links to the new code and logs. The archived preliminary scripts and selected raw logs remain available for comparison; not every historical intermediate stdout file is archived. No physical or FE run has been performed.
+
+## Independent element-energy follow-up
+
+[FINITE_STRIP.md](FINITE_STRIP.md) gives conforming transverse cubic Hermite/Fourier numerical checks and twelve independently verified rational full-cone trials. The earlier no-FE statement refers to the original spectral certificate; no shell/solid FE or physical test has been performed. The one-sided trial certificates must not be used to subtract two lower bounds and infer a certified discrete excess.
