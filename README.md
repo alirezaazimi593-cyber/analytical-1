@@ -53,3 +53,5 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 
 ## Inner detuning and certified compatible ceiling
 [INNER_DETUNING](docs/INNER_DETUNING.md) resolves the previously singular boundary on the finer N^-9/2 detuning scale. The actual disk has an oscillatory |m|^-9/2 slow compliance term, producing a residue-dependent sharp grid law. On the exact boundary path and a larger specified interval the grid upper and arbitrary-layout lower bounds match at exponent 6. [SELF_EQUILIBRATED_CEILING §§6–8](docs/SELF_EQUILIBRATED_CEILING.md) derives unequal-centroid coupled transfer, work-conjugate folded junction maps and an exact compatible-subspace spectrum for the physical-offset shifted lap. The first compatible stress is enclosed by directed rational arithmetic in (2.7635332369185689, 2.7635332369185690) MPa. This is a connector-independent upper bound, not the finite-stiffness optimum or a proof of target attainability.
+
+[Analytical manuscript: Optimal Connector Placement for Buckling of Overlapping Plates with Unilateral Contact](manuscripts/optimal-connector-placement.md)
