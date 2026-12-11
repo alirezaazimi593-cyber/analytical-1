@@ -70,3 +70,40 @@ $$
 Both carrier moments tend in magnitude to $b_*>0$. Bounded counts are impossible and the inequality then forces each $N_r$ to be at least a positive fraction of $N$. On a subsequence with count fractions $\alpha_r$, multiply by $N^3$ and send $\eta$ to zero. The lower coefficient is at least $\sum_r 2\zeta(3)\gamma_r b_*^2/\alpha_r^3$. Equal interior symbols give its unique minimum at $\alpha_1=\alpha_2=1/2$. The two-row grids attain that coefficient in the unrestricted class, proving the theorem. The count conclusion follows from strict convexity in the two fractions. Uniqueness of the positions at a finite count is a different question.
 
 If $|g|$ has a plateau or a vanishing endpoint derivative, (1) gives a weaker concentration scale. If tangential point observations are used on $H^1$, the continuity needed in (2) can fail. For active contact the dual identity acquires a cone constraint and pressure multipliers. The present unrestricted result has none of those three cases as a corollary.
+
+## 4. A quantitative sufficient bilateral onset radius
+
+The following is a conservative explicit certificate, not the largest possible onset interval. Use transverse energy B_q and G_q=t q^2 int |W|^2 without the common length factor. Let lambda2 be any lower bound for all positive free levels other than the first pair (both phases); choose dbar>0 with sigma0+dbar<lambda2 and alpha=1-(sigma0+dbar)/lambda2. On the stable transverse complement Q_d>=alpha B_q for d<=dbar. Write Delta=phi_h-phi_l>0, Sigma=phi_h+phi_l, gamma0=min F'>0. Define
+$$
+ U_0=[D_s(1-\nu^2)]^{-1/2}q^{-2},\quad
+ U_1=[2D_s(1-\nu)]^{-1/2}q^{-1},\quad
+ U_2=D_s^{-1/2}+|\nu|q^2 U_0,
+$$
+$$
+ U=U_0/\sqrt b+\sqrt b\,U_1,\qquad
+ V=U_1/\sqrt b+\sqrt b\,U_2.
+$$
+The completed bending square bounds the L2 norms of W,W',W'' by U0,U1,U2 times sqrt(B_q). The elementary one-dimensional estimate sup|f|<=||f||/sqrt(b)+sqrt(b)||f'|| then bounds single-sheet value and slope by U,V. For two sheets the relative observation C_y has norm <=sqrt(2) U, its derivative <=sqrt(2)V, and the stacked two-row C has norm <=2U in the B_q metric. The stable inverse row matrix in line normalization therefore has norm <=4U²/alpha, and |partial_y C_y Q_F^-1 C^* z|<=4UV/alpha for z=(-1,1).
+
+At the fundamental the two eigenvalues of the negative contribution to the target design matrix are Delta²/d and Sigma²/d. The positive-complement compliance is PSD and has norm <=4U²/alpha; reflection diagonalizes it in the same two parity directions. Thus the matrix is positive and its smaller eigenvalue is in the difference-row direction whenever d<alpha Delta²/(4U²) and d<alpha(Sigma²-Delta²)/(4U²). The unnormalized exact critical relative trace has the form
+$$
+ \frac{\Delta F(y)}{d}-C_y Q_F^{-1} C^*z .
+$$
+Its derivative stays strictly positive if d<alpha Delta gamma0/(4UV), and its row values are opposite by symmetry. Normalizing its positive right row value gives the exposed witness of section 1. Hence the proof of the free-location theorem holds throughout
+$$
+ 0<d<d_{\rm cert}:=
+ \min\{\bar d,\alpha\Delta^2/(4U^2),
+ \alpha(\Sigma^2-\Delta^2)/(4U^2),
+ \alpha\Delta\gamma_0/(4UV)\}.
+$$
+This is an explicit analytic sufficient radius using only the elementary transverse shape and the spectral screens. It covers all competing positions and weights, not just the grids. For less conservative evaluation one may use the exact parity eigenvalues and derivative of the full transfer kernel instead of the norm estimates.
+
+For b=150, o=20, epsilon=5, L=1000, E=200000, t=1.5, nu=.3 in the benchmark units, take lambda2=Et²(2q)²/12=5.92176264 MPa (the second transverse lower bound is larger) and dbar=lambda2/2-sigma0, alpha=1/2. Substitution using the reported first free root and normalized analytic shape gives Delta=.07310400127, Sigma=21.48207702, gamma0=.01461672176, U=15.34648772, V=.1089274664. The four entries of the minimum are approximately 1.4670483, 2.83644468e-6, .2449286, 7.99014651e-5 MPa. These evaluations used high-precision arithmetic, not directed rounding.
+
+One can avoid the historical root entirely for a coarser exact certificate. Set chi_min=sqrt(1-nu²), C0=cosh(sqrt(2)qb/2), A0=(chi_min-1+nu)/[(2-nu)C0], n0=2C0 sqrt(tq²b). In the even positive cosh representation with the slow coefficient set to one, the fast coefficient is between A0 and one by the moment condition; its normalization divisor is at most n0. The cosh power series gives
+$$
+ \Delta\ge (A_0/n_0) q^2[(b/2-\epsilon)^2-(b/2-o+\epsilon)^2]/2,\quad
+ \gamma_0\ge (A_0/n_0)q^2(b-o),\quad
+ \Sigma^2-\Delta^2\ge 4/n_0^2 .
+$$
+Here the benchmark's two evaluation coordinates are nonnegative; the squared coordinate difference is positive for any 0<epsilon<o/2 and o<b by reflection. Use dbar=lambda2/2-D_s q²/t (positive for this example), alpha=1/2, and substitute these three explicit lower bounds for Delta,gamma0,Sigma²-Delta² in the minimum. This exact root-free expression is approximately 9.57638e-8 MPa, hence d<9e-8 MPa is a deliberately rounded-down sufficient interval for this reference example (the expression itself is the certificate). The estimate is not evidence that the theorem fails at larger d. In particular a target of 1.51 MPa needs a sharper parity/derivative verification; no largest d_max is claimed.

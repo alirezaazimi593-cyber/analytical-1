@@ -30,7 +30,7 @@ The row compliance R^V_m in this norm is diagonal positive for all m, including 
 
 Let a feasible N-site design have weights k_i, stations X_i=(theta_i,y_i), and excess Delta=sum k_i-K*. Write C_N for evaluation on its sites and g_i(tau)=g_tau(X_i). We only need sequences Delta=O(N^-3) by the upper construction below. Define
 $$
- D_\tau=\sum_i k_i |g_i(\tau)|^2-K_*\psi_* \quad\hbox{with the second term replaced by }S_*[u_\tau].
+ D_\tau=\sum_i k_i |g_i(\tau)|^2-S_*[u_\tau].
 $$
 Here S_*[u_tau]=K*psi* exactly, since the rows are uniform. Each D_tau>=0 by feasibility and
 $$

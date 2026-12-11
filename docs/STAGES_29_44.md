@@ -271,3 +271,33 @@ The limit here is first N->infty at fixed tau=K/N³ and then tau->0, or matching
 ## What is ready for reuse?
 
 The circle inequality and the interior microproblem have short direct proofs above. The local Green kernel, cell formulation, scaling and trial bounds provide reproducible analytical inputs. The structural sharp asymptotic laws should remain conditional until the uniform localization and contact recovery estimates are verified independently. See [audit](AUDIT.md), [stage 28](STAGES_24_28.md), [full-field theory](STAGES_31_38.md) and [vector regularization](STAGES_45_46.md).
+
+## Stage 43 continuation: full cell thermodynamic limit and rigorous bounds
+
+Use the at-most-J station convention in the periodic local cell, with positive total stiffness rho and allowed nonnegative gap. Write C_J(rho) for either the optimized sign-average objective or the optimized maximum of the two sign compliances, consistently throughout. Both are nonincreasing in rho and J, since increasing any stiffness lowers each supremum. The existing replication identity for a given design is exact for each sign: rescale fields by k^-2, repeat the original cell k times, and average translations of a maximizing field to show the reverse inequality (concavity of the maximized functional and convexity of the admissible cone). Hence
+$$
+ C_{kj}(k^3\rho)\le C_j(\rho)/k .
+$$
+For theta>0 define T(theta)=inf_{j>=2} j C_j(theta j³). The exact full limit (not just a subsequence) is
+$$
+ \lim_{J\to\infty} J C_J(\theta J^3)=T(\theta).
+$$
+Indeed the lower bound by the infimum is immediate. For any fixed j>=2 take k=floor(J/j). Replicate a j-design k times and use the available budget theta J³>=theta(kj)³. Monotonicity in budget and the at-most-J convention give J C_J(theta J³)<= (J/k) C_j(theta j³). Pass to the limsup and then infimize over j. This resolves the nonmultiple-count issue without exchanging the small-theta and large-J limits. It is an exact variational characterization, not an elementary evaluation of T or the finite-member transition.
+
+A universal local count lower bound can be proved without assumptions on row layout or transverse depths. Project the sites on the longitudinal circle and let ell_i be the lengths of the intervals between successive distinct projections. Use the half-plane facet alone, with nonnegative relative gap W, choosing the sign of its physical displacement to agree with the gap. In each projected empty interval use
+$$
+ W=a_i\ell_i^2 f(X)\psi_c(Z),\quad f=X^2(1-X)^2,\quad
+ \psi_c=(1-Z)^2(1+cZ),\quad X,Z\in[0,1],
+$$
+zero outside. Here X is rescaled longitudinal coordinate and Z is rescaled depth; c=1 gives derivative -1 at zero, c=3 gives +1. These are nonnegative C^1 extensions on the interior cuts, with no condition on the actual free edge Z=0. All spring values vanish. The local energy A is bounded above by twice the bending integral of this single facet (definition in stage 29). Direct integration gives B_1=2(71-10nu)/525 and B_3=2(129+10nu)/525 for the unit profile. Since int f=1/30, maximize 2 a_i ell_i²/30-2 a_i² ell_i² B_c at a_i=1/(60B_c). The resulting compliance is at least ell_i²/(1800B_c). Sum disjoint intervals and use sum ell_i²>=1/J. Thus for the sign-average version
+$$
+ T(\theta)\ge c_{\rm av}:=\frac{1}{3600}(B_1^{-1}+B_3^{-1})>0,
+$$
+and for the robust maximum the lower bound is max(1/(1800B_1),1/(1800B_3)). For nu=.3 these constants are .001624702911467 and .002144607843137 respectively (not sharp). The constant formulas were independently integrated symbolically. If there is just one distinct projected site take the single interval wrapping around the circle; the same extension applies.
+
+The complementary cubic tests in stage 29 also give C_J(rho)>=(12/rho)^(1/3)/2 for *any* J, not just two, since their summed spring work bound uses only total rho. The equal-weight two-point upper bound and replication therefore give, for either objective,
+$$
+ \max\{A\theta^{-1/3},c_{\rm obj}\}\le T(\theta)
+ \le (3/(2\theta)+6H_F)^{1/3},\quad A=12^{1/3}/2 .
+$$
+Here the upper bound uses the historical stage-29 dual trial; its validity requires weak dual admissibility only, not attainment of the measure dual. It follows that T(theta)~A theta^-1/3 as theta->0, and the second correction is nonnegative and O(theta^2/3). As theta->infty the nonincreasing function has a positive finite limit between the stated bounds. This does not identify its exact rigid coefficient or the sharp second coefficient B_inf, nor does it transfer the cell function to finite folded members; the uniform localization proof of stages 39–44 is still needed.
