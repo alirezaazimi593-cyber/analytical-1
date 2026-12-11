@@ -43,3 +43,7 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 
 ## Mechanical realization, exclusion and eccentricity crossover
 [MECHANICAL_REALIZATION](docs/MECHANICAL_REALIZATION.md) gives a necessary active-space criterion for fractional powers, a fully specified vector two-strip benchmark with global free longitudinal/transverse placement, exact disk-averaged complementary transfer and a conservative onset radius. At fixed geometry its leading exponent is 6 without eccentricity and 4 with opposite face offsets; a uniform small-eccentricity/count crossover and an explicit derivative-level sufficient criterion for a fixed-section fractional 4s/3 law are proved separately. A 16/3 power in the joint lever-arm limit is not a fixed-section realization. The actual fixed physical fractional geometry remains open.
+
+## Fixed continuum inverse realization and symbol correction
+
+[INVERSE_MECHANICAL](docs/INVERSE_MECHANICAL.md) constructs a fixed six-strip hybrid continuum with the exact 16/3 leading law and explicit coefficient, using passive distributed lever beds, a rigid reaction frame and compound common-budget two-output stations. It proves a no-go result for the corresponding ordinary pairwise identical-copy coupling architecture; a conventional unsupported screw-only section remains open. [PRESTRESSED_DISK_SYMBOL](docs/PRESTRESSED_DISK_SYMBOL.md) corrects the membrane principal symbol when translational membrane initial-stress work is included, with elementary arctangent integrals and updated two-strip coefficients.

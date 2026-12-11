@@ -304,3 +304,7 @@ If \(\varepsilon\le d\), no finite u can stabilize the block (at equality the da
 ## Mechanical realization continuation
 
 MECHANICAL_REALIZATION §1 derives a necessary loss-of-strict-complementarity condition for an intermediate leading exponent, §§2–6 solve a concrete shifted two-plate vector model with global free location and fixed-e powers 4 or 6, and §7 gives an explicit local derivative sufficient criterion and sharp coefficient for a 4s/3 leading law in a three-row prescribed system. The previous abstract 16/3 example remains valid but is not a certified physical plate geometry. The new joint eccentricity/count 16/3 law is a distinct varying-geometry limit, not a fixed-section realization.
+
+## Fixed continuum realization
+
+INVERSE_MECHANICAL provides a full-domain fixed six-strip hybrid continuum for the fractional 16/3 law, with permanent elastic lever beds and compound stations. The two independent critical blocks occur at the same harmonic, so the derivative proof applies blockwise. The construction is not an ordinary screw-only unsupported section. PRESTRESSED_DISK_SYMBOL corrects the full translational-stress membrane principal constants; abstract leading-equivalence proof is unaffected.

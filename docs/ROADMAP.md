@@ -84,3 +84,10 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 2. Sharpen the explicit onset radius of the new vector reference using actual full disk Green derivative bounds; investigate a practically significant fixed target and physically admissible nonoverlap spacing. The numerical example at d=10^-9 MPa is within the conservative analytic formula, not a design-level load increase.
 3. Extend all-leading-order equivalence to free transverse degeneracies, unrestricted sign-even mixed principal matrices and contact through footprints. The new free-location uniform lever-arm crossover has a simple active orbit and does not solve those general problems.
 4. Retain the moving-radius arbitrary-layout optimum, corner symbol, finite-member near-ceiling transfer, four-angle source recovery and physical verification tasks. No claim of independent physical validation or literature priority.
+
+## After the inverse mechanical construction
+
+1. Solve the more restrictive inverse problem for an unsupported self-equilibrated thin-walled section with ordinary pairwise discrete screws and genuine continuous wall junctions instead of the ideal reaction frame and distributed lever bed. INVERSE_MECHANICAL proves existence in a fixed hybrid full-domain continuum and a no-go for the simple identical-copy pairwise graph architecture; do not relabel that hybrid model as an ordinary screw-only section.
+2. Quantify perturbation tolerance of the exact fractional degeneracy and crossover to ordinary powers when target stress or coupling is detuned. Treat physical device spacing and the cost of permanent couplings separately.
+3. Continue the general free-transverse/contact/moving-radius/folded-corner tasks; use the corrected prestressed membrane principal symbol whenever that geometric work is included.
+4. Preserve the four-angle input recovery and independent physical validation priorities. No full FE or experiment has been performed.

@@ -29,6 +29,8 @@ For nonunique continuous optima or vanishing rows this theorem does not determin
 
 ## 2. Principal symbols of a fixed circular footprint: different exponents
 
+**Scope correction:** the membrane constants in this section are for the unloaded membrane operator, or a model with geometric work only in bending. If translational membrane initial-stress work is retained, use [PRESTRESSED_DISK_SYMBOL](PRESTRESSED_DISK_SYMBOL.md); the powers, sign-odd mixed term and bending constant persist but the tangent coefficients change.
+
 Use the idealized distributed disk observation of STAGES_45_46 on independent full-plane isotropic facets in the common physical frame. Radius a>0 is fixed, both observation and source use the same uniform disk, and q is the longitudinal wave number. This is a principal full-plane result, not a finite strip with truncated disks or a vanishing footprint limit. Let Q=|q|, sgn=sign(q), A0=sum alpha_i, B0=sum(beta_i-alpha_i+e_i²/D_i), Bn=sum 1/D_i, Be=sum e_i/D_i. Here alpha=1/mu, beta=1/(lambda+2mu). With the derivative i q convention and relative tangent observation u-e grad w, the leading matrix for (g_x,g_y,g_n) is
 $$
  \frac{2}{\pi^2 a^3}
@@ -395,3 +397,7 @@ The free transverse and contact theorem under a global exposure certificate is i
 ## Higher-order reduction
 
 HIGHER_ORDER_DESIGN §§1–5 strengthens the force-defect result to a uniform relative matrix comparison for every carrier force, including redundant forces and zero budgets, under paired-sign block diagonal principal sums or the positive Mellin density criterion. Relative count dilation transfers the first nonzero effective leading scale, not just an additive error at the slowest power. VECTOR_FREE_CONTACT §7 extends quadratic transverse exposure with C1 observation. See the new documents for exact hypotheses.
+
+## Prestressed membrane correction
+
+PRESTRESSED_DISK_SYMBOL corrects the scope of the unloaded membrane principal constants of §§2,6,9. When translational membrane initial-stress work is retained its Fourier term is of order q², so the tangent leading coefficient includes sigma*t. The old repeated membrane decay roots are for S=0; the corrected scaled roots and the sufficient low-stress half-line coercivity test are in that document. No mathematical change to the force-defect, rectangular-carrier or mixed-power theorems is needed, provided their actual symbol data are used.

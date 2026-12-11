@@ -63,3 +63,7 @@ The finite effective design and relative count-dilation comparison in HIGHER_ORD
 ## Fifth continuation
 
 Mechanical exclusion and derivative sufficient criterion for fractional leading powers; full-domain vector two-strip free-location law at fixed interior disk radius, with analytically exposed symmetric rows and quantitative near-onset interval; uniform small lever-arm/count crossover; exact eight-state disk averaging and high-precision evaluation at a fixed tiny target. See MECHANICAL_REALIZATION, including exact distinction between fixed geometry and joint parameter fractional scaling. Six new and twelve previous tests passed together. The fixed-section fractional geometry remains an inverse mechanical realization problem.
+
+## Sixth continuation
+
+A fixed full-domain six-strip hybrid continuum realizes the 16/3 law by passive distributed lever beds and compound stations, using exact inverse stress tuning and the derivative criterion. It is not a conventional unsupported screw-only section. The corresponding identical-copy pairwise graph obstruction and a reflection-parity obstruction were derived. PRESTRESSED_DISK_SYMBOL corrects the membrane initial-stress leading term and the previous two-strip C4. Two new and eighteen recent tests passed together; see audit for physical and numerical limits.

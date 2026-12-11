@@ -116,6 +116,12 @@ Newly specified bilateral vector model: same two free-edge periodic sheets as th
 | e (mm) | approximate d_cert (MPa) | K_* (N/mm) | C4 (N/mm) | C6 crossover (N/mm) |
 |---:|---:|---:|---:|---:|
 | 0 | 4.51500130e-9 | .000374227573379907 | 0 | .129556022592319 |
-| .75 | 4.51802784e-9 | .000128264313564661 | 9.28393527863e-8 | .00521636279181729 |
+| .75 | 4.51802784e-9 | .000128264313564661 | 9.28396236787e-8 | .00521636279181729 |
 
 The full six-by-six complementary harmonic response uses exact matrix disk multipliers, 60-digit transfer and negative pole subtraction, and 20/40 Gauss rules in the bounded same-disk triangle. Reciprocity and positive work checked. The leading cost for the e=0 model is C6 N^-6, for e=.75 is C4 N^-4; C6 there is only part of the relative crossover bracket, not an independently certified second term. Both count fractions tend to one half. These are high-precision numerical evaluations of an analytical idealization, not interval or experimental results. The tiny target increment is selected to satisfy the conservative sufficient radius, not a practical strengthening target. See MECHANICAL_REALIZATION §6.
+
+## Sixth continuation: fixed hybrid fractional realization
+
+INVERSE_MECHANICAL specifies six identical strips, permanent positive lever beds (rho_f=rho_s=1 N/mm³), a rigid reaction frame, and three prescribed rows of compound normal/axial stations with b0=1 N/mm each. Exact scalar tuning sets sigma_f≈1.604218396814 MPa, sigma_s≈1.493835473731 MPa. Full-domain transfer gives R_f^c≈2.23582829721277e-5 mm/N and the prestressed axial disk alias V_s≈.5366285751159376 mm/N. The exact law is K_N-3 b0 ~ C N^-16/3, C≈91.82298963714274 N/mm, count fractions (.36699275,.29460033,.33840692). These are numerical evaluations of exact expressions, not FE, interval or fabrication data. The purchased unit has two outputs; the permanent frame and lever bed are outside the station budget. A conventional screw-only geometry remains unproved.
+
+Correction to fifth-continuation two-strip model: its full translational geometric work gives principal membrane stress dependence. V_t at e=0 is (.3902773197487583,.7073830157504294), and at e=.75 mm is (1.073257150226739,.8781279733699245) mm/N. C4 at e=.75,d=1e-9 is 9.2839623678722994e-8 N/mm, replacing 9.283935278629252e-8 computed with the unloaded membrane symbol. All continuous budgets, C6, and exponents are unchanged. See PRESTRESSED_DISK_SYMBOL.

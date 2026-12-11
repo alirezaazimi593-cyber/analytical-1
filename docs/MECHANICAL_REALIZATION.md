@@ -160,18 +160,12 @@ Indeed for B_r<B_lim the value perturbation is at most \(3M_0 B_r A_0'\), so two
 
 ## 4. Sharp discrete law for arbitrary locations in this model
 
-The complementary row high-frequency symbols of RECTANGULAR_MIXED apply to the fixed interior disks, with Be=e/D-e/D=0 in the leading full-plane symbol, and with all three port channels. Set
+The complementary row high-frequency symbols for the fixed interior disks are as in [PRESTRESSED_DISK_SYMBOL](PRESTRESSED_DISK_SYMBOL.md), with Be=e/D-e/D=0 in the leading mixed block, and with all three port channels. Unlike the unloaded membrane formula, the specified translational membrane initial-stress work retains the stress resultant S=sigma*t in the principal coefficient. Define J_x(S,e),J_y(S,e) by (1) there; the two identical sheets give
 $$
- A_0=2/\mu,\quad B_0=2(1/C-1/\mu+e^2/D),\quad B_n=2/D.
+ V_t(e)=\frac{2L^3}{360\pi^2 a^3}\operatorname{diag}(J_x(S,e),J_y(S,e)),
+ \qquad V_n=\frac{2L^5}{14175\pi^2 a^3D}. \tag{12}
 $$
-The zeta-weighted paired aliases in total-row stiffness normalization are
-$$
- V_t(e)=\frac{L^3}{360\pi^2 a^3}
- \operatorname{diag}(4A_0/3+16B_0/15,\ 4A_0/3+4B_0/15),
- \quad
- V_n=\frac{L^5 B_n}{14175\pi^2 a^3}. \tag{12}
-$$
-Both are strictly positive. Off-row scaled principal symbols vanish since the centers are separated and inside the two facets. Bounded prescribed translational prestress changes lower terms. These hypotheses hold uniformly on the compact e interval.
+Both are strictly positive. Off-row scaled principal symbols vanish since the centers are separated and inside the two facets. Bending translational prestress changes lower terms; membrane translational prestress does not. The low-stress membrane half-line bound and the corrected finite-strip transfer are verified in PRESTRESSED_DISK_SYMBOL §3. These hypotheses hold uniformly on the compact e interval. The fixed-load carrier transfer, all powers and the subsequent proof structure are unchanged by this correction.
 
 For the free-location theorem, choose the trial V space of fields supported within two disjoint transverse bands of half-width 3 mm about y=135,145, clamped in w,w_y and zero in membrane displacements on their boundaries. They contain the complete disks with positive margin. For m=0 Poincare gives coercivity; for nonzero m the membrane screen and the bending slope term \(2D(1-\nu)q_m^2\|w'\|^2\), with transverse Poincare on the bands, absorb the geometric work. For example \(2D(1-\nu)(\pi/6)^2/t\) alone exceeds the fixed target throughout (11). Uniform coercivity in the full elastic norm follows by retaining a positive fraction of those bounds and the remaining squares. All finite row force compliances on V are positive definite: disjoint disk supports and independent membrane tests remove the two tangential forces, then normal tests remove the remaining force on each row. At each m the transverse partial Fourier disk weight is nonzero arbitrarily near its support endpoints. At m=0 this uses the continuous limiting weight. The clamped-band principal symbols agree with the full-strip interior ones. For the upper proof the full complement Q_*|F includes the visible relative affine directions, and is coercive since the continuous row work controls that finite-dimensional nullspace; common invisible gauge directions are quotiented. The high-m inverse there differs from the unconnected inverse by the finite row spring correction, whose scaled relative norm tends to zero by the resolvent identity. These facts verify the V and complementary assumptions of VECTOR_FREE_CONTACT rather than assuming a finite truncated model. The bilateral critical set is a single harmonic/parity phase orbit, the complementary minimizers are linear with finite carrier support, and the quadratic growth assumption of §6 holds by the strict other-parity gap (d fixed). Thus no pressure regularity condition is needed. All global witnesses on this orbit have the same normalized observation work and coefficient. Reflection gives equal contributions on the two rows.
 
@@ -293,13 +287,13 @@ The reference evaluation uses d=10^-9 MPa, fixed before the count limit. Indepen
 | s_- | .461466695831 | .461466816331 |
 | d_cert (MPa) | 4.51500130e-9 | 4.51802784e-9 |
 | K_* (N/mm), at d=1e-9 | .000374227573379907 | .000128264313564661 |
-| C_4 (N/mm) | 0 | 9.28393527863e-8 |
+| C_4 (N/mm) | 0 | 9.28396236787e-8 |
 | C_6 (N/mm), crossover coefficient | .129556022592319 | .00521636279181729 |
 | min eigenvalue of R, approximate (mm/N) | 2.684028122e-8 | 7.913306752e-8 |
 
-V_n=28909.1991737 mm/N; the two tangential entries of V_t are (.390274188845,.707371967281) mm/N at e=0 and (1.073254019323,.878116924900) mm/N at e=.75 mm. The very small load increment is chosen to lie within the explicit conservative onset estimate, not to represent a practically significant strengthening target. The fixed-e leading laws at this d are respectively \(.129556022592319 N^{-6}\) and \(9.28393527863\,10^{-8} N^{-4}\) N/mm for the budget excess. The normal coefficient in the eccentric column is for the uniform crossover formula; at this fixed nonzero e it is not a proved second asymptotic coefficient.
+V_n=28909.1991737 mm/N; the two tangential entries of V_t are (.390277319749,.707383015750) mm/N at e=0 and (1.073257150227,.878127973370) mm/N at e=.75 mm. The very small load increment is chosen to lie within the explicit conservative onset estimate, not to represent a practically significant strengthening target. The fixed-e leading laws at this d are respectively \(.129556022592319 N^{-6}\) and \(9.28396236787\,10^{-8} N^{-4}\) N/mm for the budget excess. The normal coefficient in the eccentric column is for the uniform crossover formula; at this fixed nonzero e it is not a proved second asymptotic coefficient.
 
-A second sequential check, d->0 after extracting the coefficient at fixed d, gives \(b(e)/d\to1/s_+\), and \(C_6(0)/d^2\to1.2955601010376604\,10^{17}\), \(C_4(.75)/d^2\to9.283935047374942\,10^{10}\), with corresponding stiffness/stress² units. Do not interchange that near-onset limit with the count or lever-arm limit.
+A second sequential check, d->0 after extracting the coefficient at fixed d, gives \(b(e)/d\to1/s_+\), and \(C_6(0)/d^2\to1.2955601010376604\,10^{17}\), \(C_4(.75)/d^2\to9.283962136617315\,10^{10}\), with corresponding stiffness/stress² units. Do not interchange that near-onset limit with the count or lever-arm limit.
 
 The calculations are reproduced by verification/test_mechanical_realization.py. The free root and analytic disk multiplier were cross-checked against direct disk integrals. At d=10^-9 the 20- and 40-point Gauss rules in each triangular variable agree to the tolerances in the test; raw reciprocity norm is below 1e-20 and positive-work eigenvalues are checked without symmetrizing R. Numerical values use multiprecision with binary64 quadrature nodes, not outward rounding or interval enclosures. The proof of the sufficient radius is analytical, but its displayed decimal evaluation is not an interval certificate. The fixed target does not validate the larger historical scalar target. No full discrete/FE solve or experiment has been performed.
 
@@ -393,3 +387,7 @@ $$
 The central factor equals \(R_j^{1/2}(I+R_j^{1/2}K R_j^{1/2})^{-1}R_j^{1/2}\), so the Hessian is NSD, including singular R_j. Mixed derivatives follow by polarization. Thus the coordinate matrix of condition 2, its inverse direction h_C, and k_c can all be evaluated from the same closed carrier transfer data used for continuous stability. They require no finite differencing of close buckling eigenvalues. In §7 the paired principal sum must be block diagonal between the two exponent groups (or separately prove the relative projected-loss and row lower estimates used there); the general positive-Mellin criterion alone was not used for the stated proof.
 
 The two additional regressions verify k_c=4 directly in purchased-budget coordinates for the earlier synthetic example and verify the rectangular Hessian by independent multiprecision differentiation of the exact scalar quadratic work. The derivative criterion is still conditional, with no fixed physical geometry realizing it certified in this continuation.
+
+## Subsequent inverse construction and symbol correction
+
+The prestressed membrane principal constants in (12) and §6 have been corrected using PRESTRESSED_DISK_SYMBOL. The old unloaded numerical C4 is historical; the exact carrier data and C6 have not changed. INVERSE_MECHANICAL now realizes the derivative conditions of §7 in a fixed six-strip full-domain hybrid continuum using distributed positive elastic lever couplings, a rigid reaction frame, and compound two-output stations. The two critical blocks share one harmonic but are mechanically independent at every design. It is not an ordinary screw-only section. Its §7 proves an obstruction for the corresponding simple pairwise identical-copy architecture and a reflection-parity obstruction.

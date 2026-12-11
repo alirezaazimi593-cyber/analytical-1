@@ -143,3 +143,15 @@ The earlier open-status entries for general next leading exponent of prescribed 
 | Regression | Six new and twelve previous tests run together: 18/18 pass; verified hashes | One initial type-comparison failure (real-valued mpc compared with zero) corrected. Oldest 19 not rerun. No FE or experimental validation. |
 
 The preceding open-status item on an actual fixed-section fractional geometry remains open; it is now accompanied by exact necessary/sufficient tests and a solved nonfractional physical reference. The new two-strip benchmark is distinct from all historical scalar and four-angle benchmark tables. Its apparent joint-limit fractional exponent must not be used as evidence of fixed-section realization.
+
+## Sixth continuation: inverse mechanical design (base 30a434f)
+
+| Claim | Result | Qualification |
+|---|---|---|
+| Fixed full-domain fractional continuum | INVERSE_MECHANICAL §§1–5: exact six-strip construction, positive elastic beds, inverse scalar stress tuning, exact continuous optimum and derivative identities, sharp p=16/3 law | Ideal rigid reaction frame, permanent distributed lever couplings, distinct prescribed prestresses and compound common-budget two-output stations. Prescribed rows, arbitrary longitudinal layouts, no pitch cap. NOT a conventional screw-only unsupported assembly. |
+| Coefficient and allocation | Exact closed expression using scalar restrained-strip compliance and prestressed disk alias; approx C=91.82298963714274 N/mm and counts (.36699275,.29460033,.33840692) | Numerical transfer evaluation at 48 digits, 12/24 Gauss orders, not interval or FE. Printed stress approximations do not impose exact degeneracy. |
+| Ordinary pairwise obstruction | §7: connected identical-copy graph coupling at equal budgets has a simple lowest component sector; disconnected doublet lacks three independent derivative directions. Reflection opposite-parity obstruction also proved. | Only these stated architectures; no impossibility theorem for general folded/self-equilibrated screw structures. |
+| Correction | PRESTRESSED_DISK_SYMBOL: translational membrane prestress is principal order. Explicit stressed integrals, arctangent evaluation and sufficient finite-strip endpoint argument. Fifth-continuation C4 corrected to 9.2839623678722994e-8 N/mm. | Unloaded formulas remain correct in their own model. No effect on prior bending coefficients, exact finite-carrier transfers or abstract asymptotic powers. |
+| Regression | Two new tests, six corrected/reexecuted mechanical tests and twelve recent tests: 20/20 pass, Git source hashes matched | Oldest 19 not rerun; no FE, physical calibration or interval certificate. |
+
+The earlier open realization item is resolved for the explicitly stated hybrid continuum, not for ordinary thin-walled steel members with only screw connections. The numerical C4 correction supersedes its earlier unloaded value for the stated prestressed two-strip model.
