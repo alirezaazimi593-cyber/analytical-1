@@ -39,3 +39,13 @@ The status column identifies the evidence available in this repository. In parti
 | Vector/footprint theory (45–46) | Principal symbols and explicit disk formulas recorded | Independent regression, actual finite strip/edge footprints, prestress effects and physical validation |
 
 The new archival record does not upgrade earlier conditional global claims to theorems. In particular distinguish the fixed-target N^-3 budget law from the near-ceiling sequential correction K^(2/3)/N³. See the three intermediate-stage documents for assumptions and normalization.
+
+## New analytical completions (2026-12-11)
+
+| Claim | Status | Remaining scope |
+|---|---|---|
+| Same-depth relative strip quadrature at any fixed Z | Proved positive-moment representation in STAGES_29_44.md, stage 41 | Variable depths, contact and structural localization remain open |
+| Sharp fixed-target N^-s budget on one prescribed periodic scalar row | Proved in THEORY.md §8 for finite visible carrier set, positive complement, positive two-sided power tail; lower bound uniform over positions and positive weights | Full two-plate/four-angle admissible set, multiple rows, relative affine modes and actual complement hypotheses not certified; no general finite-N claim |
+| Maximal critical multiplicity and independent spring orthogonality | Exact off-pole inertia criterion and minimal-row constructions, THEORY.md §9 | Directional springs not isotropic bolts; full contact/nonlinear behavior not proved |
+
+Three small independent algebraic regression tests were executed for this update. No full FE or structural continuum solve was executed. These proofs do not upgrade the arbitrary-layout global plate N^-3 claim or the conditional contact/joint-limit claims above.

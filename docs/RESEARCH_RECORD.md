@@ -35,3 +35,7 @@ The problem moved from plate fields and discrete normal springs to an operator t
 
 ## Reported artifacts
 The earlier conversation reports a 22-page English Paper 1 manuscript, a LaTeX/reproducibility ZIP named Paper1_LaTeX_and_Reproducibility.zip, benchmark.py, ritz_check.py and audit scripts. Those original bytes were not recovered in this turn; do not claim they are in this repository. An earlier separate connector-invariance manuscript is not automatically the same Paper 1. The present archive preserves the documented numbers and equations, with source gaps flagged.
+
+## Analytical continuation of overlapping topics (not an archival stage number)
+
+The same-depth quadrature positive-moment condition is now proved for the specific stage-41 kernel. THEORY.md §8 proves the fixed-target sharp scalar-row coefficient uniformly over longitudinal layouts by a positive-moment minorant and a matching periodic construction. Section 9 consolidates the exact multiplicity and directional-spring orthogonality criterion from the overlapping chat. Neither proof closes the full arbitrary-layout plate/contact problem. See the updated AUDIT and verification record.

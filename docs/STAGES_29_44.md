@@ -174,7 +174,15 @@ H_\nu(Z)=[2\zeta(3)+c_0\mathrm{Li}_3(e^{-4\pi Z})
 +8\pi^2c_1 Z^2\mathrm{Li}_1(e^{-4\pi Z})]/(32\pi^3).
 $$
 
-Use the positive moment kernel or an independently checked inequality for the depth-dependent weights; polynomial prefactors times exponentials do not automatically form a positive moment sequence. The limiting depths 0 and infinity reduce to the proved pure |m|^-3 kernel.
+**Moment-sequence proof (completed 2026-12-11).** For fixed Z≥0 the positive-frequency coefficients are proportional to
+\[
+2m^{-3}+e^{-4\pi m Z}(c_0m^{-3}+4\pi c_1 Z m^{-2}+8\pi^2 c_1 Z^2m^{-1}).
+\]
+For physical -1<nu<1/2, c_0,c_1>0. Each term \(e^{-a m}/m^p\), p>0, is a positive moment sequence, since
+\[
+e^{-am}/m^p=\Gamma(p)^{-1}\int_a^\infty(u-a)^{p-1}e^{-mu}du.
+\]
+Use t=e^-u to insert this in the Hardy inequality. Consequently the stated same-depth quadrature minimum is EXACT for all fixed Z≥0 and n, with equal weights on equispaced nodes; the formula includes the edge limit and interior limit. This closes the positive-moment gap for this particular kernel, not the variable-depth edge kernel or the global structural localization. The fixed-target periodic scalar-row theorem with a general positive power-tail complement is now proved separately in THEORY.md, section 8.
 
 For fixed counts n_F,n_I in two rows separated by a, the flexible-cell expansion for the sign-average objective was reported as
 

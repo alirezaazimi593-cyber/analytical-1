@@ -69,3 +69,81 @@ The [uniform pair theorem](TWO_MECHANISMS.md) addresses a complementary direct p
 ## Intermediate derivations and proof dependencies
 
 For the detailed reconstruction of stages 29–46, use [STAGES_29_44.md](STAGES_29_44.md) for the near-compatible cell and sharp circular quadrature/interior microproblem, [STAGES_31_38.md](STAGES_31_38.md) for the observation Gramian and exact unilateral cluster deficit reduction, and [STAGES_45_46.md](STAGES_45_46.md) for full-plane vector symbols and finite-footprint alias formulas. Their analytical status and limit order are explicit. In particular the near-ceiling two-term law and fixed-target discreteness coefficient are distinct. Do not equate a local cell or periodic exact result with a global structural optimum without the uniform localization theorem.
+
+
+## 8. Sharp fixed-target discreteness on a prescribed periodic scalar row (new proof)
+
+This is a new analytical completion, not a recovered stage-51 transcript. It removes arbitrary-longitudinal-layout uncertainty on ONE prescribed row, including multiple critical harmonics. It does not prove arbitrary transverse placement, multiple interacting rows, contact, or a joint near-ceiling limit.
+
+Let the target form be invertible after only justified gauges/relative affine treatment. Its negative space has one visible direction per carrier \(j\in\mathcal M\), a finite set of integers (complexification of real sine/cosine pairs is allowed). Normalize its scalar row trace to \(e^{ij\theta}\), \(\theta=2\pi x/L\), and its negative energy to \(-d_j|u_j|^2\), \(d_j>0\). The positive complement is coercive, translation invariant, and its row compliance has absolutely convergent Fourier series \(R(\theta,\phi)=\sum_m r_m e^{im(\theta-\phi)}\), \(r_m\ge0\). Assume \(r_m>0\) for \(m\notin\mathcal M\), and
+\[
+r_m\sim\gamma |m|^{-s}\quad (m\to\pm\infty),\qquad s>1,\quad \gamma>0.
+\]
+The coefficients at the carrier frequencies are positive-complement compliances, NOT full indefinite Green coefficients. A zero coefficient outside the carrier set, an unobserved negative direction, unresolved affine kernel, or multiple independent negative directions with the same scalar trace harmonic is not covered.
+
+Set \(a_j=1/d_j-r_j>0\), \(a_*=\min_j a_j\), \(B_\infty=1/a_*\). This is the exact continuous minimum total stiffness: translation averaging of the feasible measure gives a uniform feasible measure of the same cost, and its Fourier equations require \(1/B\le a_j\) for every carrier. Let \(B_N\) be the infimum over at most N distinct points on this row, with positive independent spring weights (coincident points can be merged). Then
+\[
+\boxed{\lim_{N\to\infty}N^s(B_N-B_\infty)=2\gamma\zeta(s)B_\infty^2.}
+\]
+Here the target is fixed before N tends to infinity.
+
+**Proof of the global lower bound on this row.** At any feasible design write \(C_{ij}=e^{ij\theta_i}\), \(M=\operatorname{diag}(1/k_i)+R_N\), \(D=\operatorname{diag}(d_j)\). Section 3 gives \(C^*M^{-1}C\succeq D\). In particular C has full column rank and for each j,
+\[
+\min_{C^*p=e_j}p^*Mp=e_j^*(C^*M^{-1}C)^{-1}e_j\le 1/d_j.
+\]
+For such p put \(b_i=p_i e^{-ij\theta_i}\) and \(\widehat b(\ell)=\sum_i b_i e^{-i\ell\theta_i}\). Thus \(\widehat b(0)=1\), \(\widehat b(k-j)=0\) for all other carriers k. Cauchy–Schwarz gives \(\sum_i|p_i|^2/k_i\ge1/B\), \(B=\sum_i k_i\), and
+\[
+p^*Mp\ge1/B+r_j+\sum_{\ell\ne0}r_{j+\ell}|\widehat b(\ell)|^2.
+\]
+The coefficients b can be complex and signed. For \(0<t<1\), the Hardy model-space proof of stage 41 applies separately to both frequency signs, because each generating function has value one at zero even for complex b:
+\[
+\sum_{\ell\ge1}t^\ell|\widehat b(\pm\ell)|^2\ge t^N/(1-t^N).
+\]
+Using N rather than the actual node count only weakens the bound.
+
+For arbitrary \(\epsilon\in(0,1)\) there exists \(T>0\), independent of layouts and N, such that, at every \(\ell\ne0\) not constrained to vanish,
+\[
+r_{j+\ell}\ge (1-\epsilon)\gamma m_T(|\ell|),\quad
+m_T(n)=\frac1{\Gamma(s)}\int_0^T u^{s-1}e^{-nu}\,du.
+\]
+Indeed \(m_T(n)\le n^{-s}\), which handles the high frequencies by the assumed asymptotic; on the remaining finite set use strict positivity and \(m_T(n)\to0\) as T tends to zero. At constrained holes the Fourier coefficients vanish, so the minorant can be inserted there as well. Tonelli and the Hardy inequality yield the layout-independent lower bound
+\[
+\sum_{\ell\ne0}r_{j+\ell}|\widehat b(\ell)|^2
+\ge\frac{2(1-\epsilon)\gamma}{\Gamma(s)}
+\int_0^T\frac{u^{s-1}}{e^{Nu}-1}\,du.
+\]
+After scaling \(v=Nu\), the integral tends, after multiplication by \(N^s\), to \(\Gamma(s)\zeta(s)\). Choose a carrier achieving \(a_*\). Feasibility then requires \(1/B\le a_*-(2(1-\epsilon)\gamma\zeta(s)+o(1))N^{-s}\). Invert, then send epsilon to zero. This proof is uniform over clustered nodes and vanishing spring weights; no local spacing assumption is made.
+
+**Matching upper bound.** For equal stiffness and equally spaced nodes with N larger than the span of the carrier indices, the carrier columns belong to distinct discrete Fourier classes. The minimized compliance matrix is diagonal with entries
+\[
+1/B+r_j+\sum_{\ell\ne0} r_{j+\ell N}.
+\]
+Thus the exact uniform-grid budget is
+\[
+B_N^{\rm grid}=\max_j\left(a_j-\sum_{\ell\ne0}r_{j+\ell N}\right)^{-1}
+\]
+when all denominators are positive. Dominated convergence (the finite carrier set is fixed) gives \(N^s\sum_{\ell\ne0}r_{j+\ell N}\to2\gamma\zeta(s)\). This matches the lower bound. The theorem does not assert exact finite-N optimality of the grid for a general symbol.
+
+For a single carrier with an even demodulated moment sequence \(r_{j\pm n}=\int_0^1 t^n d\omega(t)\), the same proof without truncation gives the exact finite-N minimum \(B_N=(a_j-2\sum_{\ell\ge1}r_{j+\ell N})^{-1}\) if its denominator is positive. If nonpositive, no finite positive budget on N nodes works. The equally spaced equal-weight design attains the minimum.
+
+**Mechanical normalization.** For a fixed interior point-normal row of identical independent plates with relative bending rigidity \(D_r\), the principal Fourier coefficient of the relative trace is \(r_m\sim [4L D_r |2\pi m/L|^3]^{-1}\). Consequently \(\gamma=L^2/(32\pi^3D_r)\), \(s=3\), and, with \(\Lambda=B_\infty/L\),
+\[
+B_N-B_\infty\sim\frac{L^4\Lambda^2 H_I}{D_r N^3},
+\qquad H_I=\zeta(3)/(16\pi^3).
+\]
+For a justified edge principal symbol substitute its corresponding coefficient, but a boundary observation is not an admissible installed screw in the two-plate benchmark. The actual full plate needs a verified carrier/complement decomposition, positivity and relative affine treatment. A finite rectangular footprint with a sinc-squared multiplier and shifted singularities does not satisfy this positive power asymptotic; the local N^-4 spline theory from the other chat is a distinct conditional result. In particular do not infer N^-4 by merely setting s=4 here.
+
+## 9. Exact target multiplicity and spectral orthogonality (from the overlapping chat)
+
+For an invertible self-adjoint target form H with finite negative index r, bounded C of finite row dimension m, and SPD K on the active observation range, define N=-C H^{-1} C^*, J=K^{-1}-N. Two Schur congruences of the block matrix with blocks H, C^*, C, -K^{-1} give
+\[
+n_-(H+C^*KC)=r-n_-(J)-n_0(J),\qquad
+\dim\ker(H+C^*KC)=n_0(J).
+\]
+Thus a stable target with exact nullity p requires and suffices that \(n_0(J)=p,\ n_-(J)=r-p\). Here a critical-load interpretation also requires a positive geometric form on the target nullspace and the usual coercive elastic pencil; a gauge nullity is not a buckling mode.
+
+For maximal multiplicity p=r, J must be PSD of rank m-r. Hence all such positive stiffnesses satisfy \(K^{-1}=N+Y^*Y\succ0\), \(\operatorname{rank}Y=m-r\). When m=r this is the unique \(K=N^{-1}\) provided \(N\succ0\). If springs are scalar independent, this requires \(N_{ij}=0\) for i≠j and \(N_{ii}>0\), giving \(k_i=1/N_{ii}\). For m=3,r=2 and nonzero off-diagonal entries, rank-one completion requires \(N_{12}N_{13}N_{23}<0\) and positive denominators; \(1/k_i=N_{ii}-N_{ij}N_{ik}/N_{jk}\) for distinct indices. If N can be made entrywise nonnegative off diagonal by sign changes and its interaction graph is connected, a PSD J has at most simple zero by Perron–Frobenius; maximal degeneracy r≥2 is then impossible with independent scalar springs.
+
+For two vector observation sites each with a two-dimensional direction space, fix unit v at site 1. If \(z=N_{21}v\ne0\), choose \(w=J_2 z/\|z\|\), where \(J_2\) is the 90-degree rotation. This enforces \(w^TN_{21}v=0\). If both diagonal projected compliances are positive and r=2, the two independent directional stiffnesses are their reciprocals. This is a sufficient exact construction, not a claim of optimal orientation, feasibility for isotropic screws, or arbitrary multimode crossing. The separate four-channel example from the chat has different boundary conditions; its historical numerical results are not imported or rerun here. Pole targets and unilateral contact require different arguments.
+
+Small algebraic regressions are in verification/test_periodic_design.py.
