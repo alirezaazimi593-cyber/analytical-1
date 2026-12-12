@@ -4,6 +4,12 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
 
+## Free boundaries, feedback and moving pressure
+
+- [H18–H22](docs/UNIFORM_GRAPH_PLATES.md) give four analytic switches between five optimal supports for a small-contrast bilateral two-sheet family under uniform compression. The inputs include an open set and an equal-material example with unequal thicknesses. The two positive-area regimes have an inverse-square cost. The other three have an inverse-cube cost.
+- [G17–G20](docs/GENERAL_SPECTRAL_CONTROL.md) treat finite catalogues without lower bounds on the budget fractions. G21–G24 give the local second-order price of changing contact, including an explicit rotational term for a moving line and a prescribed-threshold slip law.
+- [C18–C19](docs/AREA_CERTIFICATES.md) and [manuscript §8.31](manuscripts/optimal-connector-placement.md) improve the area test and joint continuity for the original staggered unilateral pair. Its all-load sign is still open.
+
 ## Further analytical results
 
 | Question | Result and scope |

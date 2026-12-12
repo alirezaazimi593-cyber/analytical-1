@@ -428,3 +428,65 @@ for x in map(F,[0,1,2,3,5,9]):
     assert 4*(1+x)**3-27*x*x==(x-2)**2*(4*x+1)
 print("Feedback, bridge, transfer, Hessian, and area identities passed.")
 ~~~
+
+## Free-boundary, reaction and feedback identities
+
+The following standalone Python block passed using rational bounds. It brackets the leading detachment distance in H18 for the equal-material example, checks coefficient identities and the elementary G20, G23 and H22 factors. It does not compute the nonlinear finite-contrast branch or either reference geometry.
+
+~~~python
+from fractions import Fraction as F
+from math import factorial as fac
+from itertools import product
+
+# All Taylor sums have positive coefficients. For 0<x<=1.01
+# each tail ratio after index 18 is <1/2.
+def bounds(x,shift):
+    assert 0<x<=F(101,100)
+    def term(n):
+        return 2**n*x**(2*n+shift)/fac(2*n+shift)
+    lo=sum(term(n) for n in range(18))
+    assert term(19)*2<term(18)
+    return lo,lo+2*term(18)
+T=F(1,100)
+def CS(x):
+    l,h=bounds(x,0)
+    return ((l-1)/2,(h-1)/2),bounds(x,1)
+def phi(x):
+    (a,b),(c,d)=CS(x)
+    (e,f),(g,h)=CS(x+T)
+    _,(i,j)=CS(T)
+    lo=(a-x*x/2)/(d-x)
+    hi=(b-x*x/2)/(c-x)
+    assert 0<lo<=hi<x
+    return e-hi*h-(T+x-lo)*j,f-lo*g-(T+x-hi)*i
+assert phi(F(1,5))[1]<F(1,100)<phi(F(201,1000))[0]
+assert F(258,1000)<phi(F(1))[0]<phi(F(1))[1]<F(259,1000)
+# Exact formal coefficient identities through degree 20.
+def poly(shift):
+    return [F(2**((n-shift)//2),fac(n)) if n>=shift and (n-shift)%2==0 else F(0)
+            for n in range(21)]
+Z,S=poly(0),poly(1)
+C=[(x-(n==0))/2 for n,x in enumerate(Z)]
+V=[(x-(n==1))/2 for n,x in enumerate(S)]
+W=[(x-F(n==2,2))/2 for n,x in enumerate(C)]
+def mul(a,b,n):
+    return sum(a[i]*b[n-i] for i in range(n+1))
+for n in range(21):
+    assert mul(C,C,n)-mul(S,V,n)==((2*S[n-1] if n else 0)-4*C[n])/4
+    assert mul(C,S,n)-mul(V,Z,n)==((Z[n-1] if n else 0)-S[n])/2
+    if n<20:
+        assert (n+1)*W[n+1]==V[n]
+        assert (n+1)*V[n+1]==C[n]
+assert W[4]/V[3]==F(1,4)
+for y in map(F,[0,1,2,10]):
+    assert 2/(1+2*y)-1/(1+y)==1/((1+y)*(1+2*y))
+    assert 4/(1+2*y)**2-1/(1+y)**2==(3+4*y)/((1+y)**2*(1+2*y)**2)
+for a,b,p,t in product([F(1,3),F(2)],[-3,0,4],[F(2,7),F(5)],[F(1,8),F(1,17)]):
+    y=-t*b/a
+    lift=-(a*y*y/2+t*b*y)
+    assert 2*p*lift/t**2==p*b*b/a
+for d1,d2 in product([F(2),F(7)],repeat=2):
+    z=1/d1+1/d2
+    assert d1*(1/d1/z)**2+d2*(1/d2/z)**2==1/z
+print("H18-H22 transfer and enclosure, G20 and G23 checks passed.")
+~~~

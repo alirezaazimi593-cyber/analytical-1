@@ -634,9 +634,22 @@ $$
  \mathcal I_e=\sup_{\sigma_0<\sigma_\star<I(e)}
  \frac{k_0(\int_P f^{2/3}\,dy)^3}{w(k_0+K)^3}.
 $$
-This is dimensionless and between zero and $4/27$. A positive value is equivalent to an area band at some attainable stress. The bound $k_0 K^2/(k_0+K)^3$ controls both tails. On each compact intermediate interval the density is locally Hölder in $L^1$ with exponent $1/10$ in budget, and [C16–C17](../docs/AREA_CERTIFICATES.md) give converging two-sided bounds including changes of support. The sign of this statistic beyond the certified exclusions is unresolved for both geometries.
+This is dimensionless and between zero and $4/27$. A positive value is equivalent to an area band at some attainable stress. The bound $k_0 K^2/(k_0+K)^3$ controls both tails. On each compact intermediate interval the density is locally Hölder in $L^1$ with exponent $1/10$ in budget (improved to $1/6$ below), and [C16–C17](../docs/AREA_CERTIFICATES.md) give converging two-sided bounds including changes of support. The sign of this statistic beyond the certified exclusions is unresolved for both geometries.
 
 For comparison, [H12–H17](../docs/UNIFORM_GRAPH_PLATES.md) give full-width bilateral families with free edges for which positive area is **forced**, including a uniform-compression family with positive Poisson ratios and compulsory rows. Those constructions rely on signed variations and a different geometry. They cannot establish the sign of $\mathcal I_e$ in the unilateral problem.
+
+### 8.31 Separating area stiffness from rows under simultaneous changes of load and clearance
+
+Let $m_h$ be the convolution of the optimal transverse measure with the unit-mass tent of half-width $h$. Use the common density bound $U$ on a compact strict parameter rectangle. The estimate
+$$
+ d_h(y)=\min\{U,m_h(y-3h),m_h(y),m_h(y+3h)\}
+$$
+has $L^1$ error at most $h(8V_f+12V+8U)$ with the variation bounds of [C13](../docs/AREA_CERTIFICATES.md). A window containing a row next to a long inactive gap has a shifted companion inside the gap. The remaining nonexceptional atoms cost only $O(h)$ by the cubic Hermite estimates on short gaps. Consequently the two-sided bias in $\int d_h^{2/3}$ is $O(h^{2/3})$. For the sum $r$ of absolute clearance and stress changes in fixed normalized units, [C18–C19](../docs/AREA_CERTIFICATES.md) give
+$$
+ \|f_2-f_1\|_1=O(r^{1/6}),\quad
+ \left|\int f_2^{2/3}-\int f_1^{2/3}\right|=O(r^{1/9}).
+$$
+In particular the coefficient of the inverse-square law emerging from a row-only point is $O(r^{1/3})$. The estimate concerns the coefficient after the fixed-target count limit. It supplies no joint finite-count expansion.
 
 ## 9. Discussion and conclusions
 

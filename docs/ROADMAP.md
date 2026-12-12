@@ -122,3 +122,7 @@ The H1 connectivity issue is resolved by flow support reduction. H9 has a necess
 2. Evaluate strict-gap coupled cells beyond the arithmetic equality cases. The H10 series already specifies the general H1 coefficient. Determine which prescribed material data admit a mixed band without the inverse parameter selection of H12.
 3. Extend the signed G14 asymptotics to proportions approaching a face with changing rigid rank. Establish the physical incremental law for continuum prepressure and sliding when the prestate changes contact. Recover the actual member and fold data before numerical engineering claims.
 4. Independently check the analytic arguments, including weak-limit equality in A22 and the varying-force localization in H16.
+
+## Update after G17–G24, H18–H22 and C18–C19
+
+The preceding items 2 and 3 now have partial answers. [H21](UNIFORM_GRAPH_PLATES.md) covers a small-contrast two-sheet family, [G18–G19](GENERAL_SPECTRAL_CONTROL.md) treat changing fractions for bounded finite-catalogue feedback, and G23–G24 give explicit contact and slip prices under local hypotheses. Open work includes effective bounds for the contrast interval, independent multi-sheet inputs, unbounded feedback loads, general pressure-dependent friction with history, strict-gap cell values and the actual sign of C17 for the two staggered unilateral examples.

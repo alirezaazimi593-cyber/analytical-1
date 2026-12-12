@@ -138,3 +138,41 @@ The following finite enclosures converge from **both** sides.
 4. Choose $h$ small enough that the common C14 bias in the normalized statistic is below the desired tolerance, then refine at fixed $h$ until the remaining interval widths meet the tolerance. This is possible by step 3 and boundedness of the cube on the relevant range. Take the maximum of lower bounds, and for the upper bound also include the tail bound. Decrease $\eta$ and the requested tolerance to zero and intersect successive enclosures.
 
 Thus for each specified geometry C17 has a convergent real-number specification by finite inequalities and explicit scalar operations. A positive result has a finite witness. Zero may require the whole limit. The construction neither evaluates a positive witness nor proves the exact zero of C17 for the two examples. A21 gives an independent local exclusion near their rigid ceilings.
+
+## 7. Removing row contamination with three samples
+
+There is a faster two-sided test for the **original unilateral model**. It uses the lengths of the adjacent gaps behind C13. Keep the tent of §1, $m_h=\eta_h*\beta$ and use the zero extension of the density. Define
+$$
+ d_h(y)=\min\{U,m_h(y-3h),m_h(y),m_h(y+3h)\}.
+$$
+Then
+$$
+ \boxed{\|d_h-f\|_{L^1(\mathbb R)}\le h C_*,\quad
+ C_*=8V_f+12V+8U,\qquad
+ \left|\int d_h^{2/3}-J_0\right|
+ \le(w+2h)^{1/3}(h C_*)^{2/3}.}\tag{C18}
+$$
+In particular the bias on the structural integral is now of order $h^{2/3}$ even with positive rows. Unlike C14 it is two-sided.
+
+**Proof.** Each shifted average of $f$ differs from $f(y)$ by at most $|Df|([y-4h,y+4h])$ for almost every $y$. This controls the downward error since atoms are positive and $f\le U$. Exclude the $h$-neighborhoods of the at most four exceptional atoms of C13. They cost at most $8hU$ by clipping. If the unshifted window meets any atom at an endpoint of a clamped open gap of length at least $6h$, move the window center by $3h$ towards that gap. The entire shifted window lies strictly inside the gap, so the minimum is zero. If no such atom is present, all atoms contributing to the unshifted sample are nonexceptional and have only shorter adjacent gaps, or zero one-sided traces at accumulation. By [the two Hermite weights in §6](CONTACT_TRACE_REGULARITY.md) and the normalization of A16, the total mass of all such atoms is at most
+$2\sum_{l<6h}l\,\operatorname{Var}_{\rm gap}R\le12h V$.
+No enumeration of the actual gaps is needed. Their convolved mass costs at most this much in $L^1$. Integrate the common variation error by Fubini to get $8hV_f$. Finally the central window bounds the support to length $w+2h$ and the power inequality yields C18.
+
+Apply the LP bounds in §2 at all three shifted arguments (using zero outside the extended support). Take the clipped minimum of lower bounds and separately of upper bounds, integrate their powers and subtract or add the C18 bias. The monotonicity of minimum justifies this even though the three LP extremizers can differ. Fixed-width convergence follows from §2. Intersect with C15. In C17 one can use the same replacement inside each stress interval, with the same endpoint tails. This is an explicit improvement of the bias, not a numerical sign determination.
+
+## 8. A joint modulus for moving clearance and load
+
+For parameters in a compact rectangle strictly inside the attainable region and with fixed sheet geometry, set $r=|e_2-e_1|+|\sigma_2-\sigma_1|$ in fixed normalized units. Use common bounds in C13 and C18, and extend by zero to a common interval. Then
+$$
+ \boxed{\|f_2-f_1\|_1\le C r^{1/6},\qquad
+ |J_{0,2}-J_{0,1}|\le C' r^{1/9}.}\tag{C19}
+$$
+At fixed clearance one can replace $r$ by the absolute budget difference. At any zero-density point the area coefficient in D6 is consequently $O(r^{1/3})$.
+
+To prove it, first compare both designs to the optimum at the coordinatewise smaller clearance and smaller stress. Both are feasible competitors there. The excesses are $O(r)$ since the right derivatives U14 are uniformly bounded by compactness, bounded budgets, bounded first derivatives of the exposure and a positive lower bound on $M$. A continuous scalar function on an interval with upper right derivative bounded by $C$ has increments at most $C$ times the interval length: subtract a slightly steeper line, whose minimum cannot occur before the right endpoint, then let the extra slope vanish. Apply on each coordinate, using monotonicity for the other sign. At fixed clearance the excess is the budget difference itself.
+
+U6 with a common cutoff gives $\|\beta_2-\beta_1\|_{H^{-2}(\mathbb R)}\le C\sqrt r$ by the triangle inequality. The constants in the product argument are uniform on the rectangle by U14 and T1–T3 on a common interior band. The Fourier multiplier of the tent in angular frequency is $\operatorname{sinc}^2(h\xi/2)$, so for $0<h\le1$ the convolved difference has $L^2$ norm at most $C h^{-2}\sqrt r$. The difference of clipped minima is bounded by the sum of the three translated absolute differences. Bounded support and C18 now give
+$$
+ \|f_2-f_1\|_1\le 2h C_*+C h^{-2}\sqrt r .
+$$
+Choose $h=r^{1/6}$ for small positive $r$ and use the power inequality. This improves C16 and includes varying clearance. Constants are local and need not stay bounded on approach to a rigid ceiling.

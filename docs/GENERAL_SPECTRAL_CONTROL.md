@@ -307,3 +307,155 @@ $$
 The incremental cone has $m_Pu=0$, $m_Zu\ge0$ and no condition on $O$. In the same state and incremental space with $m_j=\ell_j$ this is the tangent cone intersected with the annihilator of $A_\mu x-b$. Thus redundant multipliers give the same cone. For other maps use specified consistent pressure data or require representation independence. The multiplier representation follows by separation in the finite gap image. This gives the stipulated second-variation test for linear constraints, with no extra curvature work.
 
 At fixed $(x,r)$ use G11's free adjoint with $b$ replaced by $b+\sum r_j\ell_j$ and this branch cone. Take the infimum over the branches and admissible $(x,r)$. For an ordered limit alternatively impose every strict positive quantity $\ge1/n$, bound the multiplier norm and cost by integers, then exhaust. On each capped branch use G13 adding the state equilibrium residual in dual norm and the scalar constraint violations to the penalty. Use dense bounded lists of $r$ and compute $x=A_\mu^{-1}(b+\sum r_j\ell_j)$ directly, leaving no infinite-dimensional state search. Compactness and continuity on each **fixed** branch justify the limit. A branch infimum need not be attained in the unclosed union. This construction treats finite changing contact conditions. A moving continuum contact zone with prepressure, curved constraints, friction or a nonlinear equilibrium path requires its own consistent tangent law.
+
+## 11. Exact-budget optimization with vanishing fractions and changing rigid rank
+
+We remove the proportion floor of G14 for a finite fixed catalogue. Strengths are in one normalized price unit. Use its free linear prestate, bilateral incremental space, bounded blocks, $A$ coercive, $B$ nonnegative with the finite-kernel gap of G1, and continuous linear recovery into compact symmetric forms. Assume $G(x_k)\ge0$ and a common finite stress cap $S$ containing the optimal first loads under discussion. A sufficient cap is a single $u\in\ker C$ with $\inf_k G(x_k)[u]>0$, giving $S=B[u]/\inf_k G(x_k)[u]$. Without a bound the results about finite capped loads apply to the truncated problem only. At a singular elastic design define the load by the largest $s\in[0,S]$ for which the form is nonnegative, as in G2.
+
+### 11.1. One fixed finite reduction for every face
+
+Let $E_L$ be the $A$-orthogonal complement of $\ker L$ in $W$. This is finite dimensional. The state differs from $x_\infty$ only in $E_L$, where its coordinates are rational functions of $k$ by the positive finite solve in §9.3. They stay in a bounded box by coercivity. Choose a finite-dimensional $E\subset V$ containing $\ker B$ and all incremental port representers, enlarged so on $F=E^\perp$
+$$
+ T(x,s)=(B-sG(x))|_F\ge a_0 I,\quad a_0>0
+$$
+for the whole closed state box and $0\le s\le S$. Indeed approximate each of the finitely many compact coefficient operators of $G$ on the affine state space by finite rank in norm and include their ranges and adjoint ranges, taking the summed tail below half the elastic gap after multiplication by the bounded coordinates and $S$. With $Q=B-sG(x)$ define
+$$
+ M(x,s)=Q_{EE}-Q_{EF}T^{-1}Q_{FE}.
+$$
+The exact test at **every** finite $k$, including zero blocks and modal poles, is
+$$
+ \boxed{ M(x_k,s)+\sum_i k_i (C_i|_E)^*(C_i|_E)\succeq0. }\tag{G17}
+$$
+This is the Schur square on $F$ where all connector maps vanish. Matrix entries of $M$ are real analytic in a neighborhood of the compact box by the resolvent series, with the uniform G6 truncation bound for the inverse. No finite-rank approximation replaces the spectrum in G17. Only the choice of the complementary space uses compact approximation. The full field is recovered by adding $-T^{-1}Q_{FE}u_E$ at equality.
+
+### 11.2. Convergent expansion of the optimized load
+
+Write $h=1/K$, $p_i=h k_i$. For exact cost use $\sum p_i=1$ and for a cap use $\sum p_i\le1$, always with $p_i\ge0$. On either simplex the maximum $s_*(1/h)$ is attained at each $h>0$ by compactness and closedness. For sufficiently small positive $h$ there is **one maximizing selection** and a common positive integer $m$ such that
+$$
+ \boxed{\quad s_*(1/h)=\sum_{n\ge0}d_n h^{n/m},\qquad
+ p_i(h)=\sum_{n\ge0}p_{in}h^{n/m}.\quad} \tag{G18}
+$$
+These series converge on a one-sided neighborhood. They need not describe arbitrary oscillating choices among ties.
+
+Here the external mathematical input is the one-variable globally subanalytic Puiseux theorem, as recalled in [R. Soufflet, *Asymptotic expansions of logarithmic-exponential functions*, Introduction, pp. 125–126](https://www.maths.tcd.ie/EMIS/journals/em/docs/boletim/vol331/v33-1-a6-2002.pdf). Specifically, a bounded real function definable in the ordered real field with restricted analytic functions has on a sufficiently small right interval a convergent expansion in nonnegative integer powers of a single fractional power of the argument. Only this globally subanalytic case is used.
+
+To verify applicability, retain bounded state coordinates as variables and multiply their finite equilibrium equations and G17 by $h>0$. All terms on the compact boxes are restricted analytic after affine rescaling. Positivity uses finitely many principal minors. The maximum is described by existence of a feasible point and nonexistence of a point with larger load, hence is definable by a first-order formula in this same structure. Break ties by taking successively the least feasible coordinate among maximizers. The fibers are compact at positive $h$ and this prescription uses only finitely many further quantifiers. Apply the stated theorem to each bounded output and take the least common multiple of denominators. This proves G18. The naive substitution $h=0$ into the multiplied equations can create spurious states and is not used.
+
+Each selected site is eventually absent, finite in the limit (possibly vanishing), or grows like $c_i K^{1-n_i/m}$ where $c_i>0$ and $0\le n_i<m$. Thus diverging sites may have **zero limiting budget fraction**. For either budget convention a nonconstant optimal branch has a leading nonzero rational power correction and is eventually monotone. For a cap the correction is nonpositive relative to its limit by nesting. If $s_*(K)=d_0-c K^{-\alpha}+o(K^{-\alpha})$ for a cap with $c,\alpha>0$, the inverse price is asymptotic to $(c/(d_0-s))^{1/\alpha}$ as $s\uparrow d_0$. When the capped optimum becomes constant, finite attainment replaces that inversion. G18 is an existence and structure theorem. It does not give an effective common denominator or a uniform radius for all input operators. For finite algebraic matrix input G17 can alternatively be evaluated by real polynomial quantifier elimination after clearing positive denominators.
+
+### 11.3. Which limiting load is being expanded?
+
+Under the additional assumption that $B$ is coercive, the constant term has a direct characterization. Compactify each $k_i$ to $[0,\infty]$ using $k_i/(1+k_i)$. At a point of this cube let $I$ denote the infinite indices and $b$ the finite strengths on the rest. Solve the prestate on $\bigcap_{i\in I}\ker L_i$ with the finite terms retained, obtaining $x_{I,b}$. Compute $d(I,b)$ by testing
+$$
+ B+\sum_{i\notin I} b_i C_i^*C_i-sG(x_{I,b})
+ \quad\text{on }\bigcap_{i\in I}\ker C_i
+$$
+up to the cap. Then
+$$
+ \boxed{d_0^{\rm exact}=\max_{I\ne\varnothing,b}d(I,b),\qquad
+ d_0^{\rm cap}=\max_{I,b}d(I,b).}\tag{G19}
+$$
+Along a sequence approaching a cube point, prestate energy bounds force all diverging observations to zero. Test equilibrium against constrained vectors to identify the weak limit. The state lives in a fixed affine finite-dimensional space, so convergence is strong. A constrained negative test gives the upper load limit. For $s<d(I,b)$ a sequence of unit negative tests would have a weak limit in the constrained subspace. Compactness of the recovered geometric operator and coercivity of $B$ prevent a zero limit. Lower semicontinuity would then contradict strict positivity on every nonzero constrained vector. The same proof allows already infinite indices by passing to a subsequence with a fixed subset of such indices. This gives continuity on the compact cube, including the capped case of no positive geometric work. Exact unbounded cost requires at least one infinite index in a subsequential limit. Conversely any such point is reached by keeping the finite strengths fixed and sharing the remainder among $I$. The capped problem also admits purely finite limits. This proves G19. Full locking need not be the maximizing face.
+
+**Explicit changing-rank example.** With independent state coordinates $x_i=1/(1+k_i)$ and a constant state component take $B=I_3$, $S=\operatorname{diag}(0,k_1,k_2)$ and $G=\operatorname{diag}(1+x_1-x_2/2,0,0)$. Its exact optimum spends everything on port one. Thus $d_0=2$ although locking both gives one. A nonzero geometric term on the last two coordinates small enough to keep their loads above two leaves the example unchanged.
+
+### 11.4. A sharp fractional allocation caused by feedback
+
+Use $A=I$, unit right-hand sides, state coordinates $1,(1+k_1)^{-1},(1+k_2)^{-1},(1+2k_2)^{-1}$ (the second installation buys two state entries with squared gains one and two). With the same $B,S$ as above take the sole nonzero geometric entry to be the linear combination with coefficients $(1,1,-1,2)$. Writing $y=k_2$, the reciprocal first load at exact cost $K$ is
+$$
+ 1+\frac1{1+K-y}+\frac1{(1+y)(1+2y)}.
+$$
+The variable part is strictly convex on $[0,K]$ by direct differentiation. For large $K$ its unique interior minimizer satisfies
+$$
+ (1+K-y)^{-2}=\frac{3+4y}{(1+y)^2(1+2y)^2}.
+$$
+This forces $y\to\infty$, $y/K\to0$, then $y^3/K^2\to1$. Substitution and inversion give
+$$
+ \boxed{k_2\sim K^{2/3},\qquad
+ s_*(K)=1-K^{-1}-\tfrac32 K^{-4/3}+o(K^{-4/3}).}\tag{G20}
+$$
+The second port has zero leading fraction but must diverge. Dropping it changes the limiting load, and imposing a positive fraction changes the first correction. Neither example requires stress varying with the incremental displacement.
+
+## 12. Continuum prepressure, moving contact and incremental sliding
+
+This section gives a local stability test at a solved prestate. The equilibrium multiplier and the test stress must correspond to the same physical loading protocol. We use a common state and incremental Hilbert space with affine kinematic constraints incorporated, and a **specified** incremental potential. Changes in geometry beyond the given second variation and general nonassociated Coulomb evolution are outside this result.
+
+Let $J$ be a fixed proper lower semicontinuous convex functional, including an indicator of admissible nonpenetration and possibly a convex dissipation potential for one increment with fixed history. Equilibrium is
+$$
+ A_\mu x+\zeta=b,\qquad \zeta\in\partial J(x),\qquad
+ A_\mu=A+\int L_p^*L_p\,d\mu .
+$$
+Here $b$ is the applied state load at the tested equilibrium. If geometric softening is included, prescribe the smooth tangent consistently with that equilibrium. In particular a purely quadratic prestate model alone does not generate a negative geometric stiffness. Assume the local energy increment has the expansion
+$$
+ \Pi(x+w)-\Pi(x)=J(x+w)-J(x)-\langle\zeta,w\rangle
+ +\tfrac12(B+S_\mu-sG(x))[w]+o(\|w\|^2)
+$$
+on feasible increments, with a uniform small remainder. Take $B$ coercive off a finite kernel, $S_\mu$ compact and $G(x)$ compact as in §10. For fixed $(x,\zeta)$ define
+$$
+ D_t(v)=2[J(x+tv)-J(x)-t\langle\zeta,v\rangle]/t^2,\qquad
+ P_{x,\zeta}(v)=\inf_{t_j\downarrow0,\ v_j\rightharpoonup v}
+ \liminf_j\{D_{t_j}(v_j)+B[v_j-v]\}.
+$$
+Both are nonnegative and the latter is positively two-homogeneous by rescaling $t$. Include infinite values. The weak relaxation retains the bending cost of corrections. It uses no connector measure at fixed $(x,\zeta)$.
+
+### 12.1. Exact second-order criterion and inverse budget
+
+Absence of a negative second-order sequence, meaning
+$\liminf_{w\to0,w\ne0}2[\Pi(x+w)-\Pi(x)]/\|w\|^2\ge0$, is equivalent to
+$$
+ \boxed{(B+S_\mu-sG(x))[v]+P_{x,\zeta}(v)\ge0\quad(v\in V).}\tag{G21}
+$$
+A negative normalized sequence has a weakly converging subsequence of unit directions. Split the bending norm at the weak limit, and use compactness of the other terms. This violates G21. Conversely a violation gives a bounded weakly convergent sequence with strictly negative scaled energy along a subsequence. Its limit cannot be zero, and dividing by its squared norms preserves a strict negative bound. If the inequality is strict for every nonzero $v$ there is uniform quadratic growth: any sequence failing growth would have a zero weak limit by the same argument, contradicting the elastic gap and finite kernel on unit directions. At equality still higher orders may decide nonlinear stability.
+
+For a fixed equilibrium pair use $H_x(p)=\sum_j|C_p v_j|^2+L_px\cdot L_p z$ and
+$$
+ D_{x,\zeta}=\sum_j(sG(x)[v_j]-B[v_j]-P_{x,\zeta}(v_j))
+ +(b-\zeta-Ax)z .
+$$
+The exact inverse cost for G21 is
+$$
+ \boxed{\inf_{x,\ \zeta\in\partial J(x)}
+ \sup_{\max_p H_x(p)\le1}D_{x,\zeta}.}\tag{G22}
+$$
+Use finite lists of finite-price directions and an unrestricted equilibrium adjoint $z$. At a fixed pair all constraints are linear in the common measure. Compact finite-intersection separation as in G11 gives G22, with no exchange of the two optimizations. For prescribed pressure or a prescribed load path restrict the outer pairs accordingly. This is a variational identity, not a universal elementary contact solver. When $J$ is a polyhedral indicator with finitely many gaps, bounded $D_t$ forces the tangent inequalities and annihilation of $\zeta$ in the limit. Each such direction itself stays feasible for small $t$ with zero price. This recovers §10.3.
+
+### 12.2. A closed bending correction on a moving line of contact
+
+Take a periodic strip with transverse coordinate $y$ containing zero in its interior. Write the incremental normal gap as $h(v)\in H^2$ with a bounded linear map to that space. Assume a bounded right inverse there, or a right inverse for functions localized near the line. Suppose the initial gap at the tested equilibrium is continuous, strictly positive away from the line on the closed strip, and
+$$
+ g_0(x_1,y)=\tfrac12 a(x_1)y^2+o(y^2),\qquad
+ a\ge a_*>0
+$$
+uniformly, with continuous periodic $a$. Use the indicator of $g_0+h(w)\ge0$ and normal reaction $\langle\zeta,v\rangle=-\int p(x_1)h(v)(x_1,0)\,dx_1$ with $p\in L^\infty$, $p\ge p_*>0$. The pressure is a line measure, not an area preload. Then
+$$
+ \boxed{
+ P_{x,\zeta}(v)=
+ \begin{cases}
+ \displaystyle\int\frac{p(x_1)}{a(x_1)}
+ |\partial_y h(v)(x_1,0)|^2 dx_1,& h(v)|_{y=0}=0,\\
+ +\infty,&\text{otherwise}.
+ \end{cases}} \tag{G23}
+$$
+The slope is a line trace in $H^{1/2}$, never a point slope. This is a positive effective rotational restraint created by motion of the contact line. Its contribution has units of work since $a$ is inverse length, $p$ is force per length and slope is dimensionless.
+
+**Lower estimate.** For any finite-price sequence put $h_j=h(v_j)$. Uniform convergence after extraction and feasibility force a nonnegative line trace. Bounded $2\int p h_j(\cdot,0)/t_j$ makes the limiting trace zero. Test nonpenetration at $y=t_j d(x_1)$ for an arbitrary bounded measurable $d$. In $L^1(dx_1)$,
+$$
+ h_j(\cdot,t_jd)=h_j(\cdot,0)+t_j d\,\partial_y h_j(\cdot,0)+O(t_j^{3/2}).
+$$
+This follows by the one-dimensional integral remainder and the uniform $L^2$ bound on second transverse derivatives. Divide the gap inequality by $t_j^2$, integrate against $2p$, and use weak convergence of slope traces. The price is at least $\int p(-2d\,\partial_y h-a d^2)$. Truncating $d=-\partial_y h/a$ proves the lower estimate.
+
+**Recovery.** First use smooth gap directions with zero trace, writing $b_1=\partial_y h(\cdot,0)$. Choose a smooth function $c>b_1^2/(2a)$ uniformly as close to this continuous threshold as desired. Add $t c(x_1)\chi(y)$ to the direction by the right inverse, with a smooth cutoff equal to one near the line. The new gap is nonnegative for small $t$. Indeed for bounded $y/t$ divide by $t^2$ and use the strictly positive quadratic $a(y/t)^2/2+b_1(y/t)+c$. For larger $|y|/t$ near the line the quadratic gap dominates the linear term, and elsewhere the original gap has a positive minimum. The bending price of the correction vanishes and the reaction price tends to $2\int pc$. General zero-trace directions follow by strong $H^2$ approximation near the line. For example mollify, then subtract the smoothed line value by a bounded trace lift $H^{3/2}\to H^2$ preserving smooth data. In Fourier mode $n$ use a compactly supported smooth bump $\chi((1+|n|)y)$ equal to one at zero, with norm squared bounded by $C(1+|n|)^3$. Localize the difference before using the assumed right inverse. A diagonal choice proves G23. For finitely many separated lines with independent local lifts, prices add by disjoint cutoffs and the same lower tests.
+
+For constant $a,b_1$ the minimum of $ay^2/2+t b_1 y$ is $-t^2 b_1^2/(2a)$ at $y=-t b_1/a$. Thus the uncorrected critical-cone test would miss exactly $p b_1^2/a$ per unit length in the second variation. With fixed line data, G23 is a compact quadratic form on the closed zero-gap subspace by compactness of the slope trace into $L^2$. It can be added to $B$ for the bilateral analysis there. If the line moves with design, it must be recomputed at each outer state.
+
+### 12.3. Convex slip with a prescribed shear threshold
+
+Let the friction contribution to $J$ be $\int \tau_f |s_0+Tw|$ in incremental coordinates, where $T$ is a compact linear tangential map into vector $L^2$ on a finite interface, $\tau_f\ge0$ is bounded, and $s_0$ is the current relative slip increment from fixed history. Use a subgradient $\xi_f$ equal to $\tau_f e$ on the sliding set $S$, $e=s_0/|s_0|$, and $|\xi_f|\le\tau_f$ on its complement $Z$. Include $T^*\xi_f$ in $\zeta$. Assume $|s_0|\ge c>0$ on $S$. For slip alone the price is
+$$
+ \boxed{P_f(v)=\int_S\frac{\tau_f}{|s_0|}
+ (|Tv|^2-(e\cdot Tv)^2),\quad
+ \tau_f|Tv|=\xi_f\cdot Tv\ \text{a.e. on }Z.}\tag{G24}
+$$
+A violation of the equality costs infinity. On $Z$ the price integrand is exactly twice the nonnegative difference divided by $t$. Strong convergence of the slips forces the condition. On $S$ the second derivative of the Euclidean norm gives the displayed projection. For weakly convergent directions the slips converge strongly in $L^2$ and almost everywhere along a subsequence. Fatou gives the lower bound. Constant directions recover it by dominated convergence using $0\le |s_0+y|-|s_0|-e\cdot y\le 4|y|^2/|s_0|$, from Taylor inside the half-radius ball and the triangle inequality outside.
+
+With G23 the lower prices always add. Equality follows if the normal corrections and smoothing lifts used in G23 leave $T$ unchanged on $Z$, or if $Z$ is null. Otherwise use the joint G21 price since independent recoveries need not be compatible. This treats a Tresca-type convex incremental potential at a prescribed threshold. It does not freeze a varying unknown Coulomb limit inside a purported conservative Hessian.

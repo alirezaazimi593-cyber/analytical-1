@@ -87,3 +87,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## From the graph example to uniform stress, state feedback and unilateral exclusion
 
 [H10–H11](GRAPH_PLATE_DESIGN.md) reduce arbitrary H1 graphs to their transmitting components and sharpen H9 to an arithmetic equivalence. [H12–H17](UNIFORM_GRAPH_PLATES.md) supply the uniform-load mixed-support construction, local coefficient and prescribed-Poisson alternative. [G11–G16](GENERAL_SPECTRAL_CONTROL.md) give a state-dependent dual, signed multimode correction, folded slip reduction and lineality test. [Manuscript §§8.29–8.30](../manuscripts/optimal-connector-placement.md) record exact cut occupation and a whole-load area statistic for the original problem. See the [audit](AUDIT.md) for which results remain conditional and the [benchmark record](BENCHMARKS.md) for the scope of the executed checks.
+
+## Free-boundary and feedback continuation
+
+[H18–H22](UNIFORM_GRAPH_PLATES.md) classify small-contrast two-sheet supports with free boundaries. [G17–G24](GENERAL_SPECTRAL_CONTROL.md) treat changing ranks and continuum incremental prices. [C18–C19](AREA_CERTIFICATES.md) give a three-sample correction for unilateral row contamination and a joint modulus. See the [claim ledger](AUDIT.md) for the separate assumptions.

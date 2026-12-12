@@ -185,3 +185,155 @@ $$
 In fact the first three derivatives match at the collar entrance. At the tip $\phi_i''=\nu_i\phi_i$ and $\phi_i'''=(2-\nu_i)\phi_i'$ since $(t_i^*)^2=6/(2-\nu_i)$. Throughout the collar $0\le\phi_i''/\phi_i\le\nu_i$ by monotonicity of $r^2/(1+c r^4)$ when $c r^4<1$. The load ratio is strictly positive and at most $1+24/(5\cdot 9)<4(1-\nu_i^2)$ because the quartic amplitude is below $1/5$ and $(t_i^*)^2\ge3$. Thus higher harmonics pass the strict test.
 
 Set $d_i=0$ temporarily in the band. Each $\phi_i$ is a stationary fundamental field of its single sheet. Apply H15 to this one sheet without springs. The outward derivatives are nonnegative, the derivative coefficient is at least $(1-2\nu_i)\phi_i^2$, and the only fundamental zero is a multiple of $\phi_i$. Restoring $d_i$ adds precisely the H1 potential on the band where every $\phi_i=1$. Thus the carrier tests, matrix sufficiency, reaction identities and component gaps in H1–H2 and H10 hold with transverse profiles $\phi_i$. The local lower perturbations lie inside the flat part, and the tensor calculation of §5 preserves H5 for every sheet. The mean harmonic is unchanged. This proves H17. The same argument works with different outer wing lengths if every collar fits and the installation band is common. H12–H16 and H17 relax different data restrictions. H17 retains a shaped axial resultant, while H12–H16 use uniform axial resultants with correlated material data.
+
+## 8. A free boundary selected by the prescribed material data
+
+We now allow the saturated band to detach from the outer rows. This removes the equality tuning of H13 on an **open set** of two-sheet data. Use §1 with one bilateral edge. The Poisson ratios and the two constant axial resultants are inputs. The output contains four line masses and a proper central area band. All lengths in the transfer below are in the $s$ coordinate.
+
+Take input germs $\delta_i=\tau\lambda_i+O(\tau^2)$, $\nu_i=\tau c_i+O(\tau^2)$, $D_i=D_i^0+O(\tau)$ analytic at zero, with $D_i^0,c_i>0$, $\lambda_1<0<\lambda_2$ and $D_1^0\lambda_1+D_2^0\lambda_2>0$. Equivalently the scaled inputs $(D_i,\delta_i/\tau,\nu_i/\tau)$ can be treated as independent parameters near these leading values. Define
+$$
+ t=\frac{-D_1^0\lambda_1}{D_1^0\lambda_1+D_2^0\lambda_2},\quad
+ a=(t+1,t),\quad \kappa=-D_1^0\lambda_1 a_1=D_2^0\lambda_2 a_2,\quad
+ P_0=\kappa(1/D_1^0+1/D_2^0).
+$$
+For $u=\sqrt2$ put
+$$
+ S(x)=\sinh(ux)/u,\quad C(x)=(\cosh(ux)-1)/2,\quad
+ V(x)=(S(x)-x)/2,\quad W(x)=(C(x)-x^2/2)/2 .
+$$
+Thus $W'=V,V'=C,C'=S$. Define $j(x)=W(x)/V(x)$ for $x>0$, $j(0)=0$, and
+$$
+ \Phi(x)=C(T+x)-j(x)S(T+x)-(T+x-j(x))S(T),\qquad
+ \xi=(a_1c_1-a_2c_2)/P_0 .
+$$
+The input screen and leading half-width are
+$$
+ \boxed{\Phi(0)<\xi<\Phi(B),\qquad
+ x_0=\Phi^{-1}(\xi),\qquad b_0=B-x_0.} \tag{H18}
+$$
+This is a sufficient test, not a classification outside the interval. Both endpoints of the screen are explicit. The monotone inverse is a scalar transcendental root with bisection brackets of length $B2^{-n}$ after $n$ steps.
+
+**Monotonicity proof.** The ratio $C/V$ decreases strictly since
+$C^2-SV=[ux\sinh(ux)-2(\cosh(ux)-1)]/4>0$ by the power series. Hence $V(x)/C(x)$ increases, and $j(x)$ is its average with positive weight $C$ over $(0,x)$. Thus $0<j(x)<V(x)/C(x)<x$ and $j'=1-jC/V>0$. Differentiation gives
+$$
+ \Phi'=j\{(C(x)/V(x))[S(T+x)-S(T)]-\cosh(u(T+x))\}>0 .
+$$
+Indeed after multiplication of the braces by $V(x)$ the coefficients of $\cosh(uT)$ and $S(T)$ are respectively $CS-V\cosh(ux)=(x\cosh(ux)-S)/2$ and $2(C^2-SV)$, both positive. Also $j(x)=x/4+O(x^3)$ and $\Phi(0)=C(T)-TS(T)<0$.
+
+### 8.1. Exact equations and invertibility
+
+At nonzero $\tau$ solve for five unknowns $z,h,p,r,x$, starting at $z=t$, $x=x_0$. Write $b_*=B-x$. Start the common central transfer of §2 at amplitudes $(z+1,z)$, curvature $\tau h$, slopes and third derivatives zero. Use its weighted common equation only until $b_*$. Beyond that point solve the homogeneous individual equations all the way to $H$. At $b_*$ and $B$ keep the first three state entries continuous and apply third derivative jumps
+$$
+ -\tau p(1/D_1,-1/D_2),\qquad
+ -\tau r(1/D_1,-1/D_2)
+$$
+respectively. In addition to the two free moment and two free shear conditions impose $U_1(B)-U_2(B)=1$. Divide all five residuals by $\tau$. Their singularities are removable since the zero-order transfers are constant for all five unknowns. No fitted edge restraint enters these equations.
+
+In the limiting shear equations the weighted sum is
+$-H[D_1^0\lambda_1(z+1)+D_2^0\lambda_2 z]$. Its derivative fixes $z$. With this sum zero the central curvature increment is $h\cosh(us)$. The first shear equation gives $p+r=\kappa(T+x)$. The gap increment on the unloaded connector interval $s=b_*+y$, $0\le y\le x$, is
+$$
+ P_0\{W(y)-(p/\kappa)V(y)\}.
+$$
+Indeed its equation is $\mathscr L g_1=P_0$ with zero initial value, slope and curvature and initial third derivative $-P_0p/\kappa$. Thus the return condition fixes $p=\kappa j(x)$ and $r=\kappa(T+x-j(x))$. The two tip curvature increments equal
+$$
+ h\cosh(uH)-\lambda_i a_i C(T+x)
+ -\frac{\epsilon_i}{D_i^0}[p S(T+x)+r S(T)],\qquad
+ (\epsilon_1,\epsilon_2)=(1,-1).
+$$
+Set these equal to $a_i c_i$. Their difference is H18 and either remaining equation fixes $h$. This triangular elimination proves nonsingularity: the successive pivots are nonzero by the weighted sum assumption, the first shear coefficient, $V(x_0)>0$, $\Phi'(x_0)>0$ and $\cosh(uH)>0$. By the analytic implicit function theorem these equations determine a unique nearby branch. The coefficient recursion of §2 applies to the five **divided** residuals. This is uniform on compact subsets of the strict input region by finite covering and local uniqueness.
+
+### 8.2. Global certificate, uniqueness and sharp count cost
+
+Let $g=U_1-U_2$. In the central interval $g=1$. In the open gap interval the first-order correction is strictly negative since $j(y)<j(x_0)$ there. To make the sign uniform up to both ends use $v=y/x$ and divide $(g-1)/\tau$ by $v^3(1-v)$. The exact zero jets at the inner end and the return condition make this quotient continuous jointly in $v,\tau$, including the endpoints. Its limit is strictly negative at zero by the initial third derivative and at one by $V(x_0)j'(x_0)>0$. Therefore $0<g<1$ between the central band and the outer row. Both amplitudes remain positive. There is no exposure restriction outside the permitted strip.
+
+With $s=q(y-b/2)$ and physical area $dz_{\rm ph}=dx_{\rm phys}\,dy$ the unique optimum is
+$$
+ \boxed{\begin{aligned}
+ d\mu_*={}&1_{|s|<b_*}k_A(s)\,dz_{\rm ph}\\
+ &+q^3\tau\,dx_{\rm phys}
+ \sum_{\pm}\{p\,\delta_{b/2\pm b_*/q}(dy)+r\,\delta_{b/2\pm B/q}(dy)\},\\
+ k_A(s)={}&-q^4D_1(\mathscr L U_1+\delta_1 U_1)
+          =q^4(\tau\kappa+O(\tau^2)).
+ \end{aligned}} \tag{H19}
+$$
+All five parts are positive. The jump signs give stationarity for the two phases as in H14. Stability follows from H15 since the derivative coefficient tends uniformly to $a_i^2$, the tip terms of size $O(\tau)$ are absorbed by the trace bound, the two sheets are connected on positive area, and the higher-mode screen holds by continuity. The two distinct outer rows control the relative affine motions. Thus no untested mode is omitted. Summed phase exposure is $g^2\le1$, equal to one exactly where stiffness is installed. Equality of any competitor's cost forces support there, then polarization of the two zero fields as in H14 forces the entire measure since the jump in displacement between sheets is one on this set. This proves global uniqueness, including against longitudinally varying measures.
+
+The exact cost is $(2L/q)\int_0^{b_*}k_A(s)\,ds+2Lq^3\tau(p+r)$, with leading value $2Lq^3 H\tau\kappa$. The area and line fractions tend respectively to $(B-x_0)/H$ and $(T+x_0)/H$. At each fixed small positive $\tau$,
+$$
+ \boxed{\lim_{N\to\infty}N^2(K_N-K)=
+ \mathcal Q_2(1/D_1+1/D_2)
+ \left[\frac{2L}{q}\int_0^{b_*} k_A^{2/3}\,ds\right]^3 .} \tag{H20}
+$$
+For the lower bound in §5 use clamped tests inside the central open band only. Outside it the unused exposure subtracts a nonnegative slack from the summed available excess. For the upper bound discretize all four rows by the same sublinear count construction of §5 and restrict the smooth area rules and their reserve to the central band. On every installation the carrier difference is exactly one times its phase. Thus the direct error, residual and strengthening proof of H16 applies. Count density is proportional to $k_A^{2/3}$ there. In particular the ordered limit of the coefficient divided by $\tau^2$ is $\mathcal Q_2(1/D_1^0+1/D_2^0)q^8\kappa^2[2L(B-x_0)/q]^3$. As $\xi\uparrow\Phi(B)$ with the other leading factors fixed, this last expression vanishes cubically in $\Phi(B)-\xi$ by the positive derivative. No uniform transition for simultaneous $N,\tau,\xi$ limits is implied.
+
+### 8.3. Equal material constants and prescribed uniform stress
+
+Take $B=1$, $T=1/100$, $\lambda_1=-1$, $\lambda_2=2$, $D_1^0=D_2^0$ and $c_1=c_2=1/25$. Then $t=1$, $P_0=4$, $\xi=1/100$. The rational enclosure in [Benchmarks](BENCHMARKS.md) verifies H18 and $0.200<x_0<0.201$. For any fixed $E,\sigma,q>0$, use the same Young modulus and $\nu=\tau/25$ on both sheets and thicknesses
+$$
+ t_i=\sqrt{\frac{12(1-\nu^2)\sigma}{E q^2(1-\tau\lambda_i)}} .
+$$
+The identities $D_i=Et_i^3/[12(1-\nu^2)]$, $n_i=\sigma t_i$ give exactly the prescribed $\delta_i=\tau\lambda_i$. The different thicknesses are fixed before optimizing. The strict screen and local invertibility also allow small independent changes of the scaled material and load inputs. This provides an equal-material, uniform-stress existence result with different thicknesses and positive clearance. It does not certify a particular finite value of $\tau$, identical thicknesses, or a unilateral staggered lap.
+
+## 9. Five regimes and the exact switching curves at small contrast
+
+The construction actually classifies the two-sheet problem locally across the entire scaled mismatch axis. Use the exact scaled parameters $\lambda_i=\delta_i/\tau$, $c_i=\nu_i/\tau$ and the actual $D_i$ in §8's definitions of $t,a,\kappa,P_0,\xi$. Fix $B,T,D_i,\lambda_i,c_2$ and vary $c_1=(P_0\xi+a_2 c_2)/a_1$. The following assertion is uniform on any **fixed compact** mismatch interval as $\tau\downarrow0$ with the strict leading sign assumptions of §8. Only inputs with $0<\nu_i<1/2$ are used physically. The construction can be continued mathematically through bounded negative scaled $c_1$ when a switching value falls outside the physical interval. It also holds locally uniformly in the other parameters away from degeneracy.
+
+Put $Z(y)=\cosh(uy)$ and $\Psi(y)=C(y)-yS(y)$. There are four ordered analytic switching values $\xi_i(\tau)$ with initial values
+$$
+ \boxed{\begin{aligned}
+ \xi_1(0)&=\Psi(H),&\xi_2(0)&=\Psi(T),\\
+ \xi_3(0)&=\Phi(B),&
+ \xi_4(0)&=C(H)-H S(T)-Z(H)W(B)/C(B).
+ \end{aligned}} \tag{H21}
+$$
+In the table a cut is $s=\pm B$, an inner row is $s=\pm b_*$, and the center is $s=0$. Each positive-length area interval has strictly positive density throughout its interior.
+
+| Mismatch at the actual $\tau$ | Unique support | Count exponent |
+|---|---|---|
+| $\xi\le\xi_1$ | center only | 3 |
+| $\xi_1<\xi<\xi_2$ | central area and its two inner rows | 2 |
+| $\xi=\xi_2$ | full permitted area and both cuts | 2 |
+| $\xi_2<\xi<\xi_3$ | central area, its two inner rows and both cuts | 2 |
+| $\xi_3\le\xi<\xi_4$ | center and both cuts | 3 |
+| $\xi\ge\xi_4$ | both cuts only | 3 |
+
+This is a classification in a small-contrast family. No monotonic progression in applied stress for an arbitrary fixed geometry is assumed. Below we specify the exact switches by transfers, including the points where a support component disappears.
+
+### 9.1. Parametrization and leading signed gaps
+
+Use the two free moment and two shear equations divided by $\tau$ as before. In a half-strip a center row of half strength $q^3\tau p$ means initial third derivatives $-\tau p(1/D_1,-1/D_2)$, since even extension doubles the jump. Each cut has strength $q^3\tau r$. In row-only solutions start the second derivatives at $\tau(h+P_0 b',h)$, writing $b'$ for a scalar curvature parameter, not a derivative of the width. Use central amplitudes $(z+1,z)$ unless specified otherwise. On free pieces use the individual homogeneous propagation. Determine $c_1$ as an output and thus determine $\xi$. In all charts below the unknown common amplitude $z$ is fixed to first order by the weighted shear sum, a remaining point reaction by the first shear, $h$ by the second moment and $c_1$ by the first moment. All pivots are nonzero by §8. When another equation is needed it is stated explicitly. The signed gaps below are limits of $(g-1)/(\tau P_0)$.
+
+1. **Center only.** Set $r=0$ and prescribe $b'\le0$. To leading order $p=\kappa H$, the signed gap on $[0,B]$ is $b'C(y)+W(y)-HV(y)$ and $\xi=\Psi(H)+b' Z(H)$. The gap correction is strictly negative away from zero because $j(y)<y\le B<H$. The exact first switch is the value at $b'=0$.
+
+2. **Area without cut rows.** Use the central transfer up to $B-x$, $0\le x\le B$, prescribe $r=0$ and solve for $p$. Now $p=\kappa(T+x)$ at leading order. On the interval from the inner row to the cut the signed gap is $W(y)-(T+x)V(y)$, $0\le y\le x$. It is negative for $y>0$. The leading mismatch is $\Psi(T+x)$, strictly decreasing since $\Psi'(y)=-y Z(y)$. The endpoint $x=B$ matches chart 1 at zero curvature difference. At $x=0$ the row lies on the cut, defining the exact second switch.
+
+3. **Area with both cut rows.** Prescribe $x\in[0,B]$ in §8. In place of solving for $x$ solve for $c_1$. Divide the return equation by $\tau x^3$ using the triple zero at the inner end. At $x=0$ use analytic continuation. The additional pivot in $p$ is $-P_0 V(x)/(\kappa x^3)$ in the limit, nonzero even at zero. Thus $\xi=\Phi(x)+O(\tau)$ analytically through both endpoints. At $x=0$ the divided equation gives exactly $p=0$, so $r$ now supplies the same entire cut reaction as in chart 2. At $x=B$ the two inner rows become one center row, defining the third switch.
+
+4. **Center and cuts.** Use $z+1,z$ at zero. Prescribe the fraction $v=p/(p+r)$ and impose $g(B)=1$, solving also for $b'$. At leading order $p+r=\kappa H$ and
+$$
+ b'=\frac{vH V(B)-W(B)}{C(B)},\qquad
+ \xi=C(H)-H S(T)+b' Z(H)-vH[S(H)-S(T)] .
+$$
+The additional pivot is $P_0 C(B)>0$ in the return equation after shear elimination. The range is from $v=0$ to the **actual** chart 3 terminal fraction, equal to $j(B)/H+O(\tau)$. The latter gives exactly $b'=0$ by uniqueness. The derivative of the leading $\xi$ in $v$ is negative by the positive braces in §8's derivative of $\Phi$. The signed gap $b'C(y)+W(y)-vH V(y)$ is linear in $v$. At the upper limiting fraction it is negative on $(0,B)$ by §8. At zero fraction it is negative there because $W/C=(W/V)(V/C)$ is strictly increasing. At $v=0$ only the cuts carry force. This defines the fourth switch.
+
+5. **Cuts only.** Set $p=0$, prescribe $l\ge0$ and change the central amplitudes to $(z+1-\tau P_0 l,z)$. Impose $g(B)=1$. To leading order $r=\kappa H$, $b'=(l-W(B))/C(B)$ and $\xi=C(H)-H S(T)+b' Z(H)$. The signed gap is the zero-fraction profile of chart 4 plus $l(C(y)/C(B)-1)$. It is negative on $[0,B)$ for $l>0$. The mismatch increases strictly with $l$.
+
+### 9.2. Why this remains a partition at positive contrast
+
+The transfers and all divided equations above are analytic at zero. Use compact parameter ranges covering the chosen mismatch interval, extending the finite charts a little across their endpoints. Invertibility of the displayed leading systems gives analytic solutions with convergence of their parameter derivatives of every fixed order. At a shared endpoint the same physical transfer solves both systems, so local uniqueness identifies the actual values. The leading slopes in charts 1, 2, 4 and 5 stay strictly signed. Chart 3 has a vanishing initial slope. Here $\partial_x\xi(0,\tau)=0$ **exactly**: holding $z,h,c_1$ fixed, shortening the central propagation by $x$ and replacing its last length by free propagation changes the state at $B$ to first order only in the third derivatives. The difference there has zero $D$-weighted sum by the common equation. The first variation of $p$ also changes only those same opposite force coordinates since $p(0)=0$. A change of $r$ cancels both variations, while $p'$ is fixed by the divided return equation independently of $r$. This solves the linearized system with $c_1'=0$. Since $\Phi''(0)=Z(T)/2>0$, analytic continuity gives strict increase for small $x>0$ and then on the remaining compact interval. The strict order in H21 follows from these leading monotonicities and $T>0$. This proves coverage and gives exact switching series by the implicit recursion of §2.
+
+For sign preservation at moving endpoints the following details matter. The first two charts have negative cubic term at the emitting row, uniformly so in chart 2 since $T>0$. Chart 1 also has nonpositive initial curvature difference. In chart 3 the actual $p$ is positive for $x>0$ by its zero at zero and leading slope $\kappa/4$ there. In §8's return quotient divide additionally by $x^4$ when using $y=xv$. The Taylor series starts at $x^4$ since $p=O(x)$. At $x=0,\tau=0$ the normalized signed gap is $-v^3(1-v)/24$, so division by $v^3(1-v)$ preserves strict negativity through that corner. Chart 4 has $b'\le0$ exactly by the positive derivative in $v$ and its exact terminal zero. Near that end the center cubic term is uniformly negative. Elsewhere the quadratic term is strictly negative. At $B$ the return slopes of both limiting profiles are positive by strict positivity of $j'(B)$ and $(W/C)'(B)$, hence so are all intermediate slopes. Chart 5 has negative curvature near $l=0$, a nonpositive initial mismatch and positive return slope. Away from these endpoint neighborhoods all signs follow by compactness. The amplitudes stay positive and the signed gap stays above $-1$ in physical units ($g$ is uniformly close to one). All stated nonzero reactions stay positive by continuity and the exact zero-fraction parametrizations.
+
+H15 now supplies stability and the phase certificate proves global uniqueness in every chart. For a center-only installation the relative affine tilt vanishing at the center has zero geometric work and survives in the mean harmonic. Keep it in the feasibility test. It is decoupled and invisible to the center grid in the recovery, so use the complementary inverse only on its orthogonal complement. For the other charts distinct levels control both affine coefficients. Every comparison is at fixed input before the count limit.
+
+### 9.3. Sharp cost on the row side of the switches
+
+On every positive area chart use H20, with the actual interval and existing rows. On the remaining charts write $m_i$ for the **total** stiffness of each distinct positive row (twice the half reaction at the center times $L$). Then
+$$
+ \boxed{\lim_{N\to\infty}N^3(K_N-K)
+ =\frac{\zeta(3)L^2}{16\pi^3}(D_1^{-1}+D_2^{-1})
+ \left(\sum_i\sqrt{m_i}\right)^4.} \tag{H22}
+$$
+Here are the changes needed to [U7–U9](ALL_TARGET_DISCRETENESS.md). Near-minimal measures converge weakly to the unique optimum by compactness. In disjoint fixed bands around the rows interpolate all actual points in each band by U7, with a smooth transverse cutoff equal to one near its row. For each phase perturb the two sheets by opposite shares of the interpolant times that phase and $-s_i/N^3$, with shares $D_j^{-1}/(D_1^{-1}+D_2^{-1})$ on sheet $j$. The difference of the two shares with their signs gives unit gap change. Summing phases removes their squared factors. The continuous first variation vanishes and the continuous row integral of each interpolant is zero. The competing linear term times $N^3$ tends to $-2\sum_i s_i m_i$ by interpolation, weak concentration, $g=1$ at the rows and the uniform sup bound. The base term is at most the cost excess. Compact support removes each Poisson determinant. Derivatives on phase or cutoff cost $o(N^3)$ before perturbation scaling by U7's first derivative bound and Cauchy–Schwarz. Thus if the limiting band fractions are $\alpha_i$ the quadratic contribution after scaling is at most $\sum_i s_i^2\alpha_i^3/[H_I L^2(D_1^{-1}+D_2^{-1})]$, $H_I=\zeta(3)/(16\pi^3)$. Optimize the $s_i$ and then the fractions to obtain H22, including an infinite lower bound for a missing fraction.
+
+For recovery use uniform grids with fractions proportional to $\sqrt{m_i}$. Carrier products integrate exactly. The complementary inverse on high longitudinal harmonics has diagonal row response $L^2(D_1^{-1}+D_2^{-1})/(32\pi^3|n|^3)$ to leading order and negligible cross terms by the interior rescaling in U9, applied separately to the two sheets. The two compliances add because the forces are opposite. Fixed continuous row work is a bounded finite matrix perturbation producing only second-order resolvent errors at high harmonics. Summing the two shifted alias tails as in U9 gives half the right side of H22 per unit phase at scale $N^{-3}$. The first carrier block couples only to these high aliases. Norm convergence on the gapped complement and proportional strengthening as in H5 give the upper bound, with the invisible center tilt left decoupled. No assertion of a uniform count remainder across a switch is made.

@@ -278,3 +278,10 @@ The external preprint and the inherited analytical arguments have not been indep
 | [G15–G16 and §10](GENERAL_SPECTRAL_CONTROL.md) | Linear folded compatibility, frictionless contact and bounded elastic transfer. G16 requires prescribed stress and a rigid cluster in the lineality. | Finite moving contact constraints use a prescribed consistent critical cone. Arbitrary continuum prepressure evolution and dissipative friction remain outside the model. No original four-angle input has been inferred. |
 
 Exact algebraic checks are in [Benchmarks](BENCHMARKS.md). They do not validate every compactness, localization or branch argument. Independent mathematical and physical review remains outstanding.
+
+## Free boundaries, vanishing fractions and continuum contact
+
+- [H18–H22](UNIFORM_GRAPH_PLATES.md) assume a full-width bilateral pair and strict scaled signs at small positive contrast. H21 thresholds at zero are limiting values. Use the divided transfer equations at actual contrast. The equal-material example uses different thicknesses. Neither a numerical validity radius nor an extrapolation to typical steel Poisson ratios is asserted. The shifted unilateral benchmark has different kinematics.
+- [G17–G20](GENERAL_SPECTRAL_CONTROL.md) use a finite fixed catalogue, free linear state and compact linear stress recovery. G18 uses an external Puiseux theorem and a bounded stress interval. G19 adds elastic coercivity. No general algorithm for the first nonzero fractional power is claimed.
+- G21–G24 treat absence of negative second-order sequences for an assumed potential. G23 assumes a positive line pressure, a quadratic opening and local liftability. G24 requires a prescribed threshold and separation of nonzero sliding increments from zero. Combining the two explicit prices requires compatible recoveries. There is no general nonassociated friction evolution theorem here.
+- [C18–C19](AREA_CERTIFICATES.md) improve the original unilateral modulus on compact strict rectangles and leave C17 unevaluated. The exact checks in [Benchmarks](BENCHMARKS.md) do not replace independent review.
