@@ -495,3 +495,62 @@ The F15 certificates give the exact fixed-target law $K_N^\star-K\sim4H_I L^2 K^
 ## 11. Segment variance improvement (F18)
 
 [FINITE_COUNT_CLOSURE.md §1](FINITE_COUNT_CLOSURE.md) uses the exact Hilbert-space variance identity and a stable ramp trial to sharpen F15 without changing the cone or the ceiling enclosures. New directed endpoints are 0.019662 and 0.013938 MPa for the two reference geometries. Both are strict row-only intervals. The sign outside them remains unresolved. The script segment_variance_certificate.py reuses the certified F16 convexity and F17 bounds and evaluates the new expression with outward intervals.
+
+
+## 12. Direct segment-average inverse and joint opening bound (F19)
+
+Keep A1, F14–F18, fixed positive clearance and the two extreme rows. Use J,T,C,Z,tau,m(v) of F16 and H=w/(2b). Let t,s be independent uniform variables on [-1,z], -1<z<=1, with point-mass limit at z=-1. The averaged stable slope functional is L_z=E ell_(Ht), with ell_v(W)=[W'(c-bv)+W'(c+bv)]/2. Put Cbar_z=E C(Ht), mbar_z=E m(Ht). Polarization of the F16 covariance, averaging the four observation/source pairs, gives exactly
+$$
+ \|L_z\|_*^2=\frac b{D_s}\left[
+ e_1^TT(\tau)\bar C_z Z\bar C_zT(1-\tau)e_2
+ -\frac14\mathbb E\,e_1^T(T(H|t-s|)+T(H|t+s|))e_2
+ \right]+\bar m_z^2/d_U .
+$$
+Both absolute distances occur once in the causal sum, with zero contribution at coincidence. The sign of the removed negative pole is positive. No convexity or variance comparison is required here. At the reference upper stress the two characteristic squared roots of J are positive since sigma_U<D_s q²/t_sheet. The causal entry is the divided difference of r sinh(rv) with respect to r² at those roots, starting with v and having nonnegative higher coefficients. Hence e_1^T T(v)e_2>=v for v>=0, also in the coincident-root limit. Direct integration gives E|t-s|=(1+z)/3 and E|t+s|=1-z+8(z_+)³/[3(1+z)²], with the endpoint limit. Define
+$$
+ c_z=\tfrac13-\tfrac z6+
+ \begin{cases}0&z\le0,\\2z^3/[3(1+z)^2]&z>0.\end{cases}
+$$
+Thus a stable compliance majorant is
+$$
+ P_z^+=\frac b{D_s}[e_1^TT(\tau)\bar C_z Z\bar C_zT(1-\tau)e_2-Hc_z]+\bar m_z^2/d_U .
+$$
+The closed series
+$$
+ \bar C_z=\sum_{j\ge0}\frac{H^{2j}J^{2j}}{(2j)!}\mu_{2j}(z),
+ \qquad\mu_{2j}(z)=\frac{1-z+z^2-\cdots+z^{2j}}{2j+1}
+$$
+also applies to the even hyperbolic expansion of mbar. In particular mu_2j(-1)=1. Put B_z=w mbar_z, A_z=w sqrt(P_z^+), or use independent lower and upper enclosures respectively. The two segment means of half the fundamental derivative have lower bounds (B_z-A_z X)/w and (B_-z-A_-z X)/w. Both must be positive. Multiplying their corresponding bounds on difference and sum, for u=y-e=w(1+z)/2,
+$$
+ \tfrac12(f(e)^2-f(y)^2)\ge
+ 2u(w-u)(B_z-A_z X)(B_{-z}-A_{-z}X)/w^2 .
+$$
+Use the actual critical field and let h_0=1-(X²+Y²)/d. In addition to F14, the full A9 denominator implies
+$$
+ \Lambda_R\ge(d/\beta)(1-d/\Gamma)/(1-d/d_U),\qquad
+ r\le\sqrt{\beta/2}\min\{h_0,\sqrt{j(d)h_0}\},\quad
+ j(d)=\frac{1-d/d_U}{1-d/\Gamma}.
+$$
+Indeed 2 Lambda_R r²=d h_0; replacing the true d_I by its upper bound d_U weakens the inverse budget bound in the correct direction. The F15 chord argument now makes any interior tie/excess require the segment product to be at most C_f Y min(h_0,sqrt(j(d) h_0)). At fixed v=X/sqrt(d) maximize separately over a=Y²/d in [0,1-v²]: the maxima of sqrt(a)(1-v²-a) and sqrt(a(1-v²-a)) are 2(1-v²)^(3/2)/(3sqrt(3)) and (1-v²)/2. Since j decreases in d, a sufficient test on the full strict interval [d_l,d_h] is positivity of both factors and
+$$
+ \boxed{\begin{split}
+ &(B_z-A_z\sqrt{d_h}v)(B_{-z}-A_{-z}\sqrt{d_h}v)\\
+ &> C_f\sqrt{d_h}\min\left\{\frac{2(1-v^2)^{3/2}}{3\sqrt3},
+ \frac{\sqrt{j(d_l)}(1-v^2)}2\right\}
+ \end{split}}\tag{F19}
+$$
+for 0<=z,v<=1. Reflection covers negative z. Strict F19, like strict F15/F18, also gives strict negative inward exposure slopes: the other-harmonic squared-norm increase is at most 2r t_y+t_y² with t_y=u(w-u)sqrt(2/(3w D_s a_h))Y. Divide by inward distance at the cut and pass to the endpoint. The quadratic term tends to zero, and the strict product bound makes the linear fundamental deficit exceed the remaining term.
+
+The directed [script](../verification/analytical_validation/segment_joint_certificate.py) uses A1, the inherited free-root and F17 ceiling brackets, degree 38 transfer with entrywise remainder 2*3^39/39!, and j=0,...,8 for averaged even factors. With norm J<=3 and |mu|<=1 the averaged transfer remainder is at most r_*=2(3H)^18/18!, and the free-mode mean remainder at most m(0)r_* by positivity and the two hyperbolic arguments <=3H. Product error is bounded by
+$$
+ 2 e^{3H} r_*\{(b/D_s)\|e_1^TT(\tau)\|_1\|Z\|_\infty
+ \|T(1-\tau)e_2\|_\infty+m(0)^2/d_U\}.
+$$
+It is below 10^-12 in slope compliance units. The polynomial stable smooth product cancels the pole coefficientwise, and the positive free-mode tail is dropped only for a lower bound. Exact rational closed rectangles in z,v are split and accepted only with a strict directed interval margin at 65 digits, using d_l in j and d_h elsewhere. [Output](../verification/analytical_validation/segment_joint_certificate_results.txt):
+
+| (o,e) mm | new strict row endpoint MPa | inherited d_I bounds MPa | accepted boxes | margin floor times 10^14 |
+|---|---:|---:|---:|---:|
+|20,5|0.019720|0.020833 / 0.021055|2016|6315|
+|40,10|0.014020|0.015688 / 0.016048|1407|1174|
+
+The two F18 endpoints serve as left endpoints of the new tests; the lower ceiling bounds ensure strict attainability. Hence F3/U1 prove unique extreme-pair optimum, zero area and the sharp U2 fixed-target coefficient through the new endpoints. Failure of the sufficient test above them is not a counterexample. The remaining C17 signs and exact first transition are not determined.
