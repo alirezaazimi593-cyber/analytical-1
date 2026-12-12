@@ -233,3 +233,64 @@ The new results separate the exact full-interval symmetry, design-variable elimi
 ## Subsequent support theorem
 
 [Fixed-target count law](ALL_TARGET_DISCRETENESS.md) proves uniqueness of the full continuous measure and gives U12–U14 without the odd screen. [Contact trace and support](CONTACT_TRACE_REGULARITY.md) excludes singular continuous stiffness and bounds the sum of square roots of atomic masses. The earlier scalar minimax reduction remains useful under A1. The newer proof does not evaluate the first transition for the original two finite clearances.
+
+## 8. Strict curvature of the exact price and a single-field inverse parameter
+
+Here $\sigma$ denotes total stress, $d_c=I(e)$ the common ceiling, $G[u]=1$ unless a carrier normalization is specified, and $K(\sigma)$ the optimum for either $Y=P$ or $Y=R$. Write $M$ for the maximum of a supporting mixture on $Y$. The following strengthened supporting inequality does **not** need A1. On the entire strict interval there is $c>0$, depending on the fixed geometry, such that at any two targets
+$$
+ \boxed{ M(K(\sigma')-K(\sigma))
+ \ge \sigma'-\sigma+c(\sigma'-\sigma)^2 . }\tag{A28}
+$$
+
+**Proof.** Let $V_C$ consist of all variations continuous across the full overlap in the sense $Cv=0$ there, with common gauges removed. It is a linear space of two-sided variations at every admissible field. On this space $B$ is coercive by the affine kernel test. For a critical field $u$ at the old design,
+$(B-\sigma G)(u,v)=0$ on $V_C$ by both signs of stationarity. Test the new feasible design at $u+t v$. The cross term is $-2t(\sigma'-\sigma)G(u,v)$ and the quadratic coefficient is at most $B[v]$. Optimizing the scalar gives a lower bound $(\sigma'-\sigma)^2\|G(u,\cdot)\|_{(V_C,B)^*}^2$ for the new form on $u$.
+
+This dual norm is bounded away from zero for **all** fields with $G=1$ and $B\le I(e)$. Otherwise remove sheetwise affine parts for this compactness argument only, retaining $G,B$ and the functional unchanged. The weak limit has $G=1$, $B\le I(e)$ and annihilates $V_C$. Separate tests on the two nonoverlap wings imply $u_{i,x}=0$ there, by periodicity. Common tests in the overlap give $u_{1,x}+u_{2,x}=0$ there. For each nonzero longitudinal Fourier coefficient the two transverse functions therefore have opposite values on the overlap, and both vanish with their first derivatives at its endpoints by continuation from the respective wings. Integration of the determinant on this clamped strip gives $B\ge D_s q^2 G/t>I(e)G$ by FZ §2, a contradiction. This argument uses both nonempty wings. Averaging the optimized bound over the supporting mixture and using its inequality at the new sites proves A28. No common eigenvector of two different systems was assumed.
+
+In particular $K$ is strictly increasing and locally strongly convex, even if the active support changes. Indeed $M$ is uniformly bounded above on compact strict intervals by cone coercivity and positive mass. Adding A28 in both directions proves strict decrease of every supporting $M$ as stress increases. A28 also gives a quadratic error certificate for inversion by a supporting tangent. It applies to the original two benchmarks.
+
+### 8.1. Smooth price through arbitrary support changes under A1
+
+Under the strict screen A1, both $K_P$ and $K_R$ are locally $C^{1,1}$ jointly in clearance and stress at strict targets. In particular the stress derivative is $1/M$ and $M$ is unique. The argument below does not require differentiating a contact boundary. For a varying clearance use a neighborhood in which the strict A1 screen holds, as is possible at strict certified margins by continuity of its trial bounds.
+
+By §1 every critical field is the unique even field up to translation and normalization, plus possibly an odd zero-work tilt invisible at the midpoint. In a supporting mixture the tilt can be removed: average over the interchange with half-period shift and translations, so its squared contribution is a nonnegative multiple of $(y-o/2)^2$ and the cross term cancels. If present it is invisible on the entire support and changes neither $G$ nor installed work. Thus the even field alone has the supporting property with the same $M$ after $G=1$ normalization. This proves uniqueness of $M$, including for a midpoint-only optimizer. Both A1 benchmarks therefore have a single normalized even exposure for this purpose.
+
+For details of regularity choose a base clearance and use a smooth increasing transverse diffeomorphism mapping its permitted interval to the nearby one, equal to identity near the physical edges and off the overlap. It can be identity plus the clearance change times a fixed smooth function odd about the midpoint and taking values $+1,-1$ at the old cuts. Transport both sheets by the same map. This preserves the contact cone, even symmetry and the common phase. Use fixed gauge representatives in the base space (physical common affine gauges may change under pullback). In detail one may first keep the unreduced fields, then select a fixed closed complementary subspace to the base common affines. The pulled-back common gauges remain transverse to that subspace for small changes by invertibility of the two-dimensional projection. Choose the complement invariant under translations and signed reflection. Common affine subtraction changes neither gap nor forms.
+
+Fix the even fundamental carrier pair at the base geometry by two real linear constraints prescribing its cosine and sine coefficients as in §1. These functionals annihilate longitudinal means. A nearby critical field can be normalized on this same affine slice by translation and positive scaling: the fundamental projection is nonzero at the base and stays bounded away from zero by the compactness in U14 and the free gap. In the fixed slice put
+$$
+ T(u)=\max_{y\in Y_{\rm base}}\langle (Cu)^2\rangle_x,\qquad
+ F_\theta(u)=Q_\theta[u]/K_\theta+T(u),
+ \qquad\theta=(e,\sigma).
+$$
+Here $Q_\theta$ is the pulled-back full form. The allowed slice and $T$ are fixed. $Q_\theta$ is locally smooth in operator norm by the chain rule and change of variables using up to second derivatives of the map. $K_\theta$ is locally Lipschitz by U14 and the uniform bounds there, or by testing transported fields in both directions as in U14 (also for two fixed cut labels). Each $F_\theta$ has minimum zero by feasibility and the even supporting field just identified.
+
+There is uniform strong convexity on this slice. In a difference of two fields the base carrier is absent. The base free form controls the squared norm off relative affines by the stable gap. In the even space the remaining relative affine direction is constant opening. For every fixed allowed level, adding its mean squared gap to $Q_\theta/K_\theta$ controls this constant uniformly by the trace bound on the remaining field. The bound persists by operator continuity and compactness of the levels. The maximum of quadratics with a common positive convexity modulus has that same modulus. Thus for minimizers $u_1,u_2$ the two strong growth bounds, added with the fixed $T$ canceled, give
+$$
+ c_0\|u_1-u_2\|_{H^2}^2
+ \le (Q_1/K_1-Q_2/K_2)[u_2]-(Q_1/K_1-Q_2/K_2)[u_1]
+ \le C|\theta_1-\theta_2|\|u_1-u_2\|_{H^2}.
+$$
+This proves local Lipschitz dependence in the transported coordinates. The same holds after normalization by the transported $G$. The minimum-zero identities, tested at each other's minimizers, squeeze the differential to
+$$
+ \boxed{ K'_\theta[\dot\theta]=-\dot Q_\theta[u_\theta]/T(u_\theta),
+ \qquad K_\sigma=1/M \quad(G_\theta[u_\theta]=1). }\tag{A29}
+$$
+Here $\dot Q$ differentiates the transported quadratic form at a fixed test. The envelope follows directly by subtracting $Q_\theta+K_\theta T$ at the two minimizers, using local Lipschitz continuity and $T>0$. The right side is locally Lipschitz. This gives the claimed regularity including at support changes. It does not imply a continuous second derivative.
+
+### 8.2. Exact one-field representation and endpoint exponent
+
+Use [G30–G31](GENERAL_SPECTRAL_CONTROL.md) for the same dictionary. For $0<r<M_{\rm free}:=\lim_{\sigma\downarrow\sigma_0}M(\sigma)$ under A1 there is a unique $\sigma$ with $M(\sigma)=r$. Indeed A28–A29 give strict decrease and continuity, and divergence of the price at the finite ceiling forces $M\to0$. At this value
+$$
+ \boxed{D_Y(r)=d_c-\sigma+K_Y(\sigma)r
+ =d_c-\min_{\substack{u\in H,\ G[u]=1\\
+ \max_{y\in Y}\langle g_u^2\rangle_x\le r}} B[u].}\tag{A30}
+$$
+Any single field in this minimum tests the longitudinally uniform optimal design, giving $B\ge\sigma-Kr$. The normalized even critical field gives equality. For G30 with pointwise observations its translated orbit can be replaced by finite uniform phase averages converging uniformly by continuity. A tiny excess over $r$ can be removed by mixing with a rigid test of zero exposure. Thus finite lists give the same supremal value. Conversely every list obeys the same bound by testing the design. The scalar inverse parameter is strictly ordered even when the maximizing **locations** are not. For $r$ strictly inside this interval $D_Y'(r)=K_Y(\sigma(r))$ by the unique supporting price, or by squeezing with the two nearby supporting lines. This derivative also follows without assuming differentiability of the inverse map.
+
+In particular for both geometries and both allowed sets, FZ2 and G31 give
+$$
+ \boxed{ D_Y(r)\sim\frac43
+ \left(\frac{9LD_r S(e)^3}{2}\right)^{1/4} r^{1/4}. }\tag{A31}
+$$
+This is an equivalent small-observation law for **stress loss** at prescribed squared gap, in the normalization $G=1$. The list version follows without A1. It fixes the leading coefficient but cannot distinguish the two support classes at the next order. In particular it cannot by itself decide the all-load transition or C17.

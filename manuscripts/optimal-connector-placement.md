@@ -651,6 +651,39 @@ $$
 $$
 In particular the coefficient of the inverse-square law emerging from a row-only point is $O(r^{1/3})$. The estimate concerns the coefficient after the fixed-target count limit. It supplies no joint finite-count expansion.
 
+### 8.32 Strict curvature, a gap-controlled inverse and support changes
+
+For the extreme rows or the whole strip, any normalized supporting maximum $M$ at stress $\sigma$ satisfies
+$$
+ M(K(\sigma')-K(\sigma))\ge\sigma'-\sigma+c(\sigma'-\sigma)^2,\qquad c>0 .
+$$
+The [proof of A28–A31](../docs/ALL_LOAD_PLACEMENT.md) perturbs critical fields by fully compatible variations. If all their geometric cross terms vanished, only a clamped antisymmetric gap could carry longitudinal work, at a load above the compatible ceiling. Under the strict symmetry screen of §8.8, satisfied by both examples, $K$ has locally Lipschitz first derivatives in stress and clearance. In particular $M=1/K_\sigma$ decreases strictly. In fixed transported coordinates strong convexity on the normalized carrier slice gives Lipschitz field dependence even through changes of the active support. Consequently [C20](../docs/AREA_CERTIFICATES.md) improves the respective exponents in §8.31 to $1/3$, $2/9$ and $2/3$ under the screen.
+
+For $G=1$ let $D_Y(r)$ be the difference between the rigid ceiling and the least bending energy attainable with mean squared gap at most $r$ at every allowed transverse level. For both examples near $r=0$,
+$$
+ D_Y(r)\sim \frac43\left(\frac{9LD_rS(e)^3}{2}\right)^{1/4}r^{1/4}.
+$$
+This equivalent form of the rigid-limit law holds for both allowed sets. Equality of their leading terms does not decide the sign of the area statistic in §8.30.
+
+### 8.33 How much stiffness can remain in the interior?
+
+Use the longitudinal and supporting average of §8.24, writing it as $[\,\cdot\,]$. The quantity $Z=2[g_y^2]+[g_x^2]-\psi''/2$ is convex on the open permitted interval. Its curvature measure satisfies
+$$
+ Z''=[g_{yy}^2+2g_{xy}^2+g_{xx}^2-\sigma t\,g_x^2/(2D_r)]\,dy+
+ M\,d\beta/(D_r L).
+$$
+A compact cutoff gives an explicit upper bound $C D_r L/h^3$ on all stiffness at transverse distance at least $h$ from both cuts, independent of the total budget. Combining this estimate with exact cut occupation in §8.29 gives $C_2=o((I(e)-\sigma)^{-5})$ for the fixed-target inverse-square coefficient. See [A24–A27](../docs/AREA_FORMATION.md) for constants, the plateau curvature test and the order of limits.
+
+### 8.34 Contact checks and physical connectors have different costs
+
+Impose nonpenetration only at $m$ chosen points but retain the complete displacement space and arbitrary positive connector measures. Write $K_m^{\rm check}$ for the best budget over the check locations as well. With $J_c$ the integral of the supporting mean gap against the optimal transverse mass, [U15–U17](../docs/ALL_TARGET_DISCRETENESS.md) give
+$$
+ \liminf_{m\to\infty}m^3(K_m^{\rm check}-K)
+ \ge\frac{H_I L^2 J_c^2}{D_r M}>0,\qquad
+ K_m^{\rm check}-K=O((1+\log m)/m).
+$$
+Every finite point-check set raises the continuous optimum strictly. The lower proof interpolates the checks with a phase-dependent admissible perturbation. The upper proof repairs a sampled minimizing field using its bounded reaction measure and free-edge Fourier estimates. These bounds do not determine the sharp contact-check exponent. In particular the count $m$ cannot automatically be identified with the number $N$ of installed springs. Restricting the trial displacement space at the same time could change the sign of the error.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.

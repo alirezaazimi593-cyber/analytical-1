@@ -490,3 +490,47 @@ for d1,d2 in product([F(2),F(7)],repeat=2):
     assert d1*(1/d1/z)**2+d2*(1/d2/z)**2==1/z
 print("H18-H22 transfer and enclosure, G20 and G23 checks passed.")
 ~~~
+
+## One-sided price, moving gap and interior cutoff checks
+
+The following Python block passed with rational arithmetic. It checks the modal curvature identity, the shell constant, the fourth-root normalization, the sign-restricted square, the exact supporting point for a quadratic gap, and the U15 weight bound. These are algebraic checks, not confirmation of the functional limits.
+
+~~~python
+from fractions import Fraction as F
+from itertools import product
+# A24 at one Fourier frequency. a,b,c,d are the first four jets.
+for k,i in product(range(5),range(1,8)):
+    a,b,c,d=[F(i**j+2*k,j+3) for j in range(4)]
+    lam,spring=F(3,4),F(7,5)
+    fourth=2*k*k*c+(lam*k*k-k**4-spring)*a
+    z2=2*(c*c+b*d)-(c*c+2*b*d+a*fourth)+2*k*k*(b*b+a*c)
+    assert z2==c*c+2*k*k*b*b+(k**4-lam*k*k+spring)*a*a
+# A26 integration, A31 conjugate power
+assert 128*(F(49,5)-F(14,3)+1)==F(11776,15)
+assert 2/(1-F(1,8))==F(16,7)
+assert (F(4,3)**4)*3==F(4**4,3**3)
+# G27 one-sided test and G32-G34, m=2
+for a,b,c,x,y,z in product([F(1),F(3)],repeat=6):
+    delta=F(1,7)
+    k=a*a/delta-c
+    assert delta*x*x-2*a*x*y+2*b*x*z+(c+k)*y*y == (
+        delta*(x-a*y/delta)**2+2*b*x*z)
+for n in range(8,40):
+    y=F(1,n)
+    opt=2*y
+    delta=(3*opt-opt**2)/2
+    T=(2*opt-opt**2-delta)/y**4
+    assert 2-2*opt==2*T*y*(opt*y-y*y)
+    for j in range(50):
+        b=F(j,25)
+        assert 2*b-b*b-delta-T*(b*y-y*y)**2==-(1+T*y*y)*(b-opt)**2
+    assert max(opt*j*y-(j*y)**2 for j in range(n+1))==y*y
+    assert max(opt*F(j,n+1)-F(j,n+1)**2 for j in range(n+2))<y*y
+assert (2*F(2,3)-1)/(F(1,4)*F(2,3)**2)**2==27
+# U15: sampled values and average quadratic coefficient of the interpolated test
+for h,M,z in product([F(1,2),F(1)],[F(1),F(2)],[F(0),F(1,3),F(1)]):
+    a=z*h/M
+    assert 0<=1-2*a*h+a*a*M<=1
+    assert h-a*M==(1-z)*h
+print("A24/A26/A31, G27/G32-G34 and U15 identities passed.")
+~~~

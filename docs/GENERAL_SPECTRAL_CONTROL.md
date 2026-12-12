@@ -459,3 +459,188 @@ $$
 A violation of the equality costs infinity. On $Z$ the price integrand is exactly twice the nonnegative difference divided by $t$. Strong convergence of the slips forces the condition. On $S$ the second derivative of the Euclidean norm gives the displayed projection. For weakly convergent directions the slips converge strongly in $L^2$ and almost everywhere along a subsequence. Fatou gives the lower bound. Constant directions recover it by dominated convergence using $0\le |s_0+y|-|s_0|-e\cdot y\le 4|y|^2/|s_0|$, from Taylor inside the half-radius ball and the triangle inequality outside.
 
 With G23 the lower prices always add. Equality follows if the normal corrections and smoothing lifts used in G23 leave $T$ unchanged on $Z$, or if $Z$ is null. Otherwise use the joint G21 price since independent recoveries need not be compatible. This treats a Tresca-type convex incremental potential at a prescribed threshold. It does not freeze a varying unknown Coulomb limit inside a purported conservative Hessian.
+
+## 13. A sharp rigid-limit theorem for one-sided modes
+
+Return to prescribed stress and G1 with a closed **convex** cone $H$, $0<d<\infty$. No rigid mode need belong to the lineality. Use
+$$
+ Q=B-dG,\qquad X=\bigcap_p\ker C_p,\qquad
+ \mathcal R=\{u\in H\cap X:Q[u]=0,\ G[u]=1\}.
+$$
+This set is nonempty and compact by §1 and convergence of bending energy. The sign convention is $a_-=\max(-a,0)$. Define the one-sided price
+$$
+ \boxed{\Gamma_-=\min_{\eta\ge0}\{\eta(P):
+ S_\eta[v]\ge (Q(u,v)_-)^2\quad
+ \text{for all }u\in\mathcal R,\ v\in H\}.} \tag{G25}
+$$
+Use infinity for infeasibility. In particular, the reaction is tested only on accessible directions, only its destabilizing sign is charged, and one installation must dominate all the rigid minimizers.
+
+### 13.1. General lower bound and endpoint obstruction
+
+For $\delta>0$ put $Q_\delta=Q+\delta G$ in this section. A feasible design $\mu$ at $d-\delta$ must obey
+$$
+ S_{\delta\mu}[v]\ge (Q_\delta(u,v)_-)^2-\delta Q_\delta[v]
+ \quad(u\in\mathcal R,\ v\in H). \tag{G26}
+$$
+Indeed minimize on $a u+v$ for $a\ge0$. The quadratic coefficient is $\delta$ and the spring cross term vanishes. Hence $\liminf_{\delta\downarrow0}\delta K(d-\delta)\ge\Gamma_-$ by compactness of bounded rescaled measures. If $\Gamma_-=\infty$, the scaled price diverges. At the endpoint even one negative cross term rules out a finite design. The separation proof of G2 gives
+$$
+ \Gamma_-=\sup\left\{\sum_j (Q(u_j,v_j)_-)^2:
+ u_j\in\mathcal R,\ v_j\in H,\ \max_p\sum_j|C_pv_j|^2\le1\right\}
+$$
+over finite lists. Under G16 both signs of each rigid combination are allowed and projection off the rigid span preserves feasibility, so maximizing over $u$ gives exactly the squared reaction norm in G16.
+
+A useful sufficient hypothesis for a matching upper bound is the following pair of estimates, with $\|Cv\|$ the Euclidean norm of a finite port stack.
+
+1. Every $w\in H$ splits as $x+v$ with $x\in H\cap X$, $v\in H$ and $\|v\|\le c\|Cw\|$.
+2. Every $x\in H\cap X$ has $z\in H\cap X$ with $Q[z]=0$ and $\|x-z\|\le c\sqrt{Q[x]}$. The choice $z=0$ is allowed.
+
+We prove both below for every finite family of homogeneous linear contact constraints, including dependent constraints and unrestricted directions. They are not postulated for a continuum obstacle.
+
+### 13.2. Finite contact constraints give both estimates
+
+Take $H=\{w:\ell_i w\ge0,\ i=1,\ldots,n\}$ with bounded linear functionals and a finite catalogue of $m$ finite-dimensional ports. Equalities can be imposed by opposite pairs. Use a fixed coercive Hilbert metric. For the first estimate project onto the span of all scalar contact and port representers. The orthogonal remainder is in $X$ and in the lineality. Subdivide the projected polyhedral cone by the signs of each scalar coordinate of $Cw$. Each resulting polyhedral cone has finitely many generators, including both signs for a basis of any lineality. For example split off the lineality, intersect the pointed part with a strictly positive linear functional at height one and take the vertices of that bounded section. A strictly positive functional is obtained by summing its defining inequalities on the pointed part. In a nonnegative generator representation assign to $v$ exactly the generators with nonzero observation. Their weighted observation one-norms add without cancellation within the orthant. Thus $\|v\|\le\max_g(\|g\|/\|Cg\|_1)\|Cw\|_1$ over the finitely many visible generators. Everything else belongs to $H\cap X$. This also works for a zero-dimensional image.
+
+For the second estimate let $F=X\cap\bigcap\ker\ell_i$. The form $Q|_F$ is nonnegative with finite kernel and a coercive complementary block $T$ by G1 compactness. Decompose $X$ into this coercive block and a finite-dimensional complement containing the kernel. Eliminate the coercive coordinate by completing its square as in G6. Contact depends only on the remaining coordinate $y$ since variations in $F$ are free. In bounded invertible coordinates the problem on $H\cap X$ now has form
+$$
+ Q[x]=T[f]+M[y],\qquad y\in P_0,
+$$
+where $P_0$ is a finite polyhedral cone and $M$ is nonnegative there. We give details of the error bound for this last form to avoid assuming a smooth isolated rigid mode.
+
+Write $y=\sum b_i g_i$ in fixed generators of $P_0$, $b_i\ge0$. Whenever the current positive support admits a nonzero nonnegative coefficient vector $c$ supported there with $M[\sum c_i g_i]=0$, subtract the largest multiple of $c$ leaving the coefficients nonnegative. Fix one such $c$ in advance for each eligible support. Each step deletes at least one index. Thus
+$$
+ y=y_0+\sum_j a_j z_j,\quad a_j\ge0,\quad M[z_j]=0,
+$$
+with $z_j$ from a fixed finite list of feasible zeros. A generator combination giving the zero vector causes no problem. On the remaining support the form in coefficient space is strictly positive on the compact nonnegative unit sphere, so $\|y_0\|\le C\sqrt{M[y_0]}$ uniformly over the finitely many supports. For any feasible zero $z$, $M(z,w)\ge0$ on $P_0$ by testing $z+t w$ at small positive $t$. Consequently $M[y_0]\le M[y]$ and $2a_i a_j M(z_i,z_j)\le M[y]$ for each pair. Delete the smaller coefficient in every pair with strictly positive pairing, taking the union of deletions. Every deleted coefficient is at most $C\sqrt{M[y]}$ since the list is finite. The remaining sum has zero form, with pairwise zero cross terms. This proves the second estimate by taking $f=0$ for the approximating zero and undoing the bounded coordinate change. If $Q[z]=0$ and $z\ne0$ then $G[z]>0$ by the common-kernel hypothesis.
+
+### 13.3. Sharp price, exact endpoint criterion and inverse load
+
+For either the two estimates above or their proved polyhedral case,
+$$
+ \boxed{\begin{gathered}
+ K(d-\delta)=\Gamma_-/\delta+O(1),\\
+ K(d)<\infty\quad\Longleftrightarrow\quad
+ Q(u,v)\ge0\quad(u\in\mathcal R,\ v\in H)
+ \quad\Longleftrightarrow\quad\Gamma_-=0 .
+ \end{gathered}} \tag{G27}
+$$
+First, for $u\in\mathcal R$, $Q(u,x)\ge0$ for $x\in H\cap X$ by the one-sided test. The first splitting estimate and compactness of $\mathcal R$ now give $Q(u,w)_-\le C\|Cw\|$, so a finite uniform purchase is feasible in G25. The minimum is attained.
+
+For a bounded-error lower bound, apply G26 to the visible remainder $v$ of any $w$. Since $Q(u,w)_-\le Q(u,v)_-$ and $\|v\|\le c\|Cw\|$, the change from $Q_\delta$ to $Q$ in the squared negative part and the final term in G26 together cost at most $C\delta\|Cw\|^2$. Adding $C\delta$ on every port to $\delta\mu$ therefore makes G25 feasible. This yields $K\ge\Gamma_-/\delta-mC$.
+
+For the converse use $w=x+v$ as above, write $x=z+b$ by the second estimate and let $t=\sqrt{G[z]}$, $l=\|Cw\|$, $a=\sqrt{Q[x]}$. Then $\|b+v\|\le C(a+l)$ and $\|z\|\le Ct$. For a minimizing $\eta$ in G25 put $s=\sqrt{S_\eta[v]}=O(l)$. Boundedness of the forms gives
+$$
+ Q_\delta[w]\ge a^2-2ts-C(al+l^2)+\delta t^2-C\delta t(a+l).
+$$
+Here $Q(x,v)=Q(z,v)+Q(b,v)$ and the entire $Q[x]$ was retained. Absorb the $a$ terms by completing a square. For small $\delta$ this leaves
+$$
+ \delta(1-C_1\delta)t^2-2t(s+C_1\delta l)-C_1 l^2
+ \ \ge\ -s^2/\delta-C_2 l^2
+$$
+using $s=O(l)$. Thus $\eta/\delta$ plus a fixed strength on each port suffices, proving G27. If $\Gamma_-=0$, use the same fixed purchase and pass to $\delta=0$. Necessity was proved in §13.1. These estimates use a fixed dictionary and fixed contact constraints before taking the limit.
+
+For positive price the best load at budget $K$ satisfies $d-\Gamma_-/K+O(K^{-2})$ by inversion. Every limit of optimal rescaled purchases $\delta\mu_\delta$ solves G25. Uniqueness of the limiting allocation requires a unique optimizer there. With a finite catalogue and a count cap, apply the result to each permitted subset satisfying the kernel hypothesis, keeping the largest ceiling and then the smallest coefficient among ties. The cone need not contain either sign of a rigid mode jointly with its opposite.
+
+### 13.4. Finite algebraic evaluation with the entire elastic complement
+
+The coefficient has a finite reduction. On $F$ of §13.2 eliminate just the coercive part at $d$ on all of $V$, keeping the finite kernel, contacts and observed coordinates. Call the remaining quadratic form $M$, the remaining cone $P$ and the lift at zero eliminated coordinate $J$. All contacts and all port maps depend only on the retained coordinates. Every rigid zero has eliminated coordinate zero. Its pairing with any discarded coordinate vanishes by the square decomposition. Thus G25 is the minimum of $\sum k_i$ over $k_i\ge0$ subject to
+$$
+ \sum_i k_i |C_i Jv|^2\ge (M(u,v)_-)^2,\quad
+ u,v\in P,\quad CJu=0,\quad M[u]=0,\quad G[Ju]=1 . \tag{G28}
+$$
+The last three equations restrict only $u$. This finite quantified polynomial system can be tested by real quantifier elimination for algebraic reduced entries. For a general field model the entries still require the complementary inverse (G6 series) and the rigid spectral input. At any other target, apply the same reduction if $Q_s|_F\ge0$. A negative direction on $F$ rules out the target. The residual matrix must be nonnegative on $P$, which can also be checked by the finite face procedure: intersect each face span with the unit sphere and retain eigenvectors lying in that face. A negative minimum on the cone is stationary in the relative interior of its minimal face, so this test is exact, including repeated eigenvalues.
+
+**Independent contact example.** Let $H=\mathbb R_+^3$, $G[x,y,z]=x^2$,
+$$
+ B=d x^2-2a xy+2b xz+c y^2+e z^2,\qquad C_1=y,\ C_2=z
+$$
+with $a,b,c,e>0$ and $d>a^2/c+b^2/e$. The rigid normalized field is $(1,0,0)$ with no negative counterpart. The reaction on the cone is $-ay+bz$, so $\Gamma_-=a^2$ and $K(d-\delta)=(a^2/\delta-c)_+$ exactly by eliminating $y,z\ge0$. Allowing both signs gives $(a+b)^2$ for the bilateral leading coefficient. Reversing the sign of the $xy$ term makes the endpoint attainable without purchase in the cone despite a nonzero bilateral reaction.
+
+### 13.5. Convergent correction through changes of contact face
+
+The bounded remainder in G27 has a limit for every fixed finite polyhedral problem above. For sufficiently small $\delta>0$ and some positive integer $n$,
+$$
+ K(d-\delta)=\Gamma_-/\delta+c_0+\sum_{j\ge1}c_j\delta^{j/n}. \tag{G29}
+$$
+Use G17 on $0\le s\le d$ with prescribed $G$, adding all contact representers to the retained finite space. Eliminated fields have zero contact and observation. The reduced cone is fixed and polyhedral, the reduced matrix $M_s$ analytic across the closed interval. For $p_i=\delta k_i$ require the form of $\delta M_{d-\delta}+\sum p_i H_i$ to be nonnegative on the unit section of that cone, where $H_i$ are the retained port Gram matrices. By G27 restrict the $p_i$ to a common compact box. This is a restricted analytic formula with a finite-dimensional universal quantifier, even if several faces become critical. The minimum of $\sum p_i$ and one lexicographic minimizing vector are definable as in G18. The one-variable Puiseux theorem cited there gives a convergent series for $\delta K$. Since $\delta K=\Gamma_-+O(\delta)$, every term strictly between exponents zero and one vanishes. Division proves G29. If $\Gamma_->0$, the best load is $d-\Gamma_-/K-\Gamma_-c_0/K^2+o(K^{-2})$. If $\Gamma_-=0$, $c_0=K(d)$ by G2.
+
+One may compute $c_0$ by the limit of $K(d-\delta_j)-\Gamma_-/\delta_j$ with $\delta_j=d\,2^{-j}$ using G28 and the finite cone test. This supplies no uniform denominator or certified stopping time. For finitely many subsets with the same best ceiling compare the leading price, then the constant, then the first differing Puiseux coefficient on a common fractional scale. Analyticity gives eventual identity if all coefficients agree. Thus finitely many candidate subsets cannot have infinitely many strict optimality exchanges accumulating at this ceiling.
+
+## 14. An exact rate criterion for arbitrary closed cones
+
+In the original setting of G1, $0<d<\infty$, let $s(t)$ be the best load at budget at most $t$. Use finite lists from G2, including arbitrary lengths, and let
+$$
+ D(r)=\sup\{d-b_U:g_U=1,\ \max_P h_U\le r\},\qquad r\ge0.
+$$
+This is the largest loss of rigid stress compatible with a given budget of squared observations in normalized tests. The normalization and the maximum apply to the whole list. Optimizing directions separately would generally change the answer. A rigid trial gives $D\ge0,D(0)=0$. Concavity follows by concatenating two scaled lists, and $D$ is nondecreasing and bounded above by $d$. One has
+$$
+ \boxed{\begin{aligned}
+ d-s(t)&=\sup_{r\ge0}(D(r)-tr),\\
+ D(r)&=\inf_{t\ge0}\{d-s(t)+tr\},\\
+ K(d-\delta)&=\sup_{r>0}(D(r)-\delta)_+/r .
+ \end{aligned}}\tag{G30}
+$$
+The first equality follows from the direct formula of §2. Since $s(t)\to d$, its upper bound on $D(r)$ gives continuity at zero. A finite supporting slope of the concave graph at every $r>0$ is nonnegative, giving the second identity there and the limit at zero. The third follows by testing the first inequality against $\delta$. In particular $K(d)=D'_+(0)$ with infinite slope permitted.
+
+For any $p>0$ and $C>0$ one has the **two-way** rule
+$$
+ \boxed{ K(d-\delta)\sim C\delta^{-p}
+ \quad\Longleftrightarrow\quad
+ D(r)\sim(p+1)(C/p^p)^{1/(p+1)}r^{1/(p+1)}. }\tag{G31}
+$$
+In the forward direction invert the monotone budget by squeezing between prices $(C\pm\epsilon)\delta^{-p}$. Minimize the resulting bounds $((C\pm\epsilon)/t)^{1/p}+tr$ at large $t$ in G30. Bounded $t$ cannot minimize as $r\downarrow0$ since the endpoint is unattained. Conversely with $D\sim A r^\alpha$, $0<\alpha<1$, the third formula gives $K\sim\alpha A^{1/\alpha}(1-\alpha)^{(1-\alpha)/\alpha}\delta^{-(1-\alpha)/\alpha}$ by optimizing power bounds at $r^\alpha=\delta/[(1-\alpha)(A\pm\epsilon)]$. The portion away from zero contributes only a bounded amount. These arguments do not differentiate a remainder. A fixed power is not required for G30.
+
+### 14.1. A continuous contact set with one port and a nonclassical exponent
+
+Even finite-dimensional elastic fields and a single purchased observation can violate the conclusion of G27 if there are infinitely many normal inequalities. Let $w=(a,b,c)$,
+$$
+ H=\{c+a|y|^m-b y\ge0\quad(-1\le y\le1)\},\quad
+ Cw=c,\quad G[w]=a^2,\quad
+ B[w]=d a^2-2ab+b^2+e c^2,\qquad d>1,\quad e>0 .
+$$
+Use $m>1$. These are homogeneous linear inequalities in the coordinates. If interpreted as an $H^2$ strip gap independent of the longitudinal coordinate take $m>3/2$. This is a reduced mechanical example, not the full staggered plate problem. At $c=0$ only $a\ge0,b=0$ are possible, so the ceiling is $d$. At $a=-1$, $c\ge1+|b|$ by the endpoints, so the negative branch is stable at all sufficiently high prices. At $a=1$ it suffices to consider $b\ge0$ by reflection. The least feasible opening is
+$$
+ c(b)=\max_{0\le y\le1}(b y-y^m)
+ =\begin{cases} A_m b^\gamma,&0\le b\le m,\\ b-1,&b\ge m,\end{cases}
+\quad \gamma=m/(m-1),\quad A_m=(m-1)m^{-\gamma}.
+$$
+The needed total quadratic coefficient $e+k$ is the supremum of $(2b-b^2-\delta)_+/c(b)^2$. On $b\ge m$ it is bounded. On $0<b<m$ the maximum for small $\delta$ is at the smaller root of
+$(\gamma-1)b^2-(2\gamma-1)b+\gamma\delta=0$, since the larger root tends to $m+1$. Consequently
+$$
+ \boxed{K(d-\delta)\sim
+ A_m^{-2}\frac{(2\gamma-1)^{2\gamma-1}}{\gamma^{2\gamma}}
+ \delta^{-(2\gamma-1)},\qquad 2\gamma-1=\frac{m+1}{m-1}.}\tag{G32}
+$$
+For $m=2$ this gives $27\delta^{-3}$. The rigid field is one-sided. The ratios $b/c(b)$ diverge, so the first splitting estimate of §13.1 fails and G25 is infinite. The order here is generated by the continuous contact geometry alone.
+
+### 14.2. What is lost by sampling contact?
+
+Sample the same inequalities at $y=jh$, $|j|\le n$, $h=1/n$, including zero. For $a=1,c=0$ one now has $|b|\le h^{m-1}$, so the sampled ceiling is exactly
+$$
+ d_h=d-2h^{m-1}+h^{2m-2}.
+$$
+For $n>1$ at this ceiling a finite price cannot suppress the one-sided negative derivative in $b$ by quadratic opening work. In fact $c_h(b)=\max_{0\le j\le n}(b jh-(jh)^m)$ equals $h(b-h^{m-1})$ just to the right of $h^{m-1}$. At fixed $h$ the divergence as the load approaches $d_h$ from below is $(1-h^{m-1})^2/[h^2(d_h-s)]$ by maximizing the resulting quadratic ratio, with bounded contribution farther away. The inverse first power is thus an artifact of keeping the sample set fixed.
+
+More precisely, let $h/\delta^{1/(m-1)}\to\lambda$ as $\delta\downarrow0$. If $2\lambda^{m-1}>1$ the target is eventually impossible. For $0<2\lambda^{m-1}<1$,
+$$
+ \lim \delta^{2\gamma-1} K_h(d-\delta)=
+ \sup_{t>1/2}\frac{2t-1}
+ {[\max_{j\ge0}(tj\lambda-(j\lambda)^m)]^2}. \tag{G33}
+$$
+At $\lambda=0$ replace the denominator's maximum by $A_m t^\gamma$, recovering G32. For the proof put $b=\delta t$. On compact $t$ intervals the scaled opening converges uniformly by finite maximization for positive $\lambda$ and ordinary mesh convergence for zero. The denominator is bounded away from zero at $t=1/2$ under the strict screen. For large $t$ and $b\le m$ round the continuous maximizer down to a grid point. Its ratio to the optimal location is at least $1/2$ once $t$ is sufficiently large, giving $c_h(b)\ge c_m b^\gamma$ with a fixed positive constant. The scaled tail is therefore $O(t^{1-2\gamma})$ and $b\ge m$ is harmless by the endpoint. This proves the limit. For positive $\lambda$ the coefficient is evaluated by checking the endpoints of the linear pieces and stationary points of a linear numerator divided by an affine square. The tail estimate gives a stopping bound.
+
+At $2\lambda^{m-1}=1$ the scaled price diverges, with infeasible costs counted as infinity. For fixed $t>1/2$ near $1/2$ the limiting maximum is $\lambda(t-1/2)$ and the ratio becomes unbounded as $t\downarrow1/2$. The actual feasibility at each finite stage is decided by $d_h$ and its endpoint obstruction. Thus even for a single connector the order of contact refinement and the rigid limit matters.
+
+### 14.3. When a finite contact check is already exact
+
+For $0<\delta$ sufficiently small let $b_\delta$ be the smaller root in §14.1, $y_\delta=(b_\delta/m)^{1/(m-1)}$ and $s=d-\delta$. For a uniform mesh including both endpoints and zero,
+$$
+ \boxed{K_h(s)=K(s)\quad\Longleftrightarrow\quad
+ y_\delta\in h\mathbb Z .}\tag{G34}
+$$
+Necessity follows by testing $b_\delta$: the maximizer defining the opening is unique, so missing it makes the denominator strictly smaller or zero while the numerator is positive. For sufficiency put $T=e+K(s)$. The quadratic
+$$
+ 2b-b^2-\delta-T(b y_\delta-y_\delta^m)^2
+$$
+is strictly concave and has zero value and derivative at $b_\delta$ by the continuous optimality equation. Also $2b-b^2-\delta\le0$ whenever $b\le y_\delta^{m-1}$ for small $\delta$, since $y_\delta^{m-1}=b_\delta/m\sim\delta/(m+1)$. Thus the single contact inequality at $y_\delta$ suffices on the positive branch. Zero and both endpoints keep the other branches harmless as above. In fact **four** contact checks at $-1,0,y_\delta,1$ suffice for the exact price, however close to the ceiling, if locations can depend on the target. This is an exact reduction of the contact constraints of this example, not a prescription of four springs.
+
+The same argument determines when G33 equals the continuum coefficient. For positive feasible $\lambda$ put $Y_*=(m+1)^{-1/(m-1)}$. Equality holds precisely when $Y_*/\lambda$ is a positive integer. Necessity uses the unique continuum maximizer at $t=m/(m+1)$ and its unique supporting location $Y_*$. For sufficiency the single denominator term $(tY_*-Y_*^m)^2$ is positive for $t>1/2$ and its ratio is maximized at that same $t$. Thus a nonzero scaled spacing need not introduce any leading penalty, but an arbitrary one generally does.

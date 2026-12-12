@@ -138,3 +138,85 @@ $$
 Indeed $\Delta\sim cS\ell$, $K=2LD/\ell^3$, $a^3=6$ and A22 give $\Delta/(3KM)\to1$ and $-b_\partial\psi'(e)\to S$. Insert these uniform estimates into U14 before taking the limit. This proves the directional result even at ties. No differentiation of an asymptotic equivalence or exchange of a clearance limit with a stress limit is needed.
 
 For the two manuscript examples $(o,e)=(20,5),(40,10)$ mm, the existing strict exposure bounds in §§8.4–8.5 already exclude area **throughout** $0<\sigma-\sigma_0\le10^{-6}$ MPa. A21 separately excludes all off-cut support within each fixed multiple of $\ell$ near the ceiling for both examples. If a positive band persists along a sequence approaching the ceiling, its nearest distance from the cuts divided by $\ell$ must diverge and its mass is $o(K)$. These are restrictions on a possible interior band. Neither implies its existence or absence over the remaining loads.
+
+## 7. A convex transverse quantity on the entire permitted interior
+
+Work in the original unilateral setting with the whole interval available. Put $q=2\pi/L$, $\lambda=\sigma t/(2D)$ and $\kappa=1-\lambda/q^2$. By [FZ §2](FIXED_CLEARANCE_CEILING.md), $\kappa\ge\kappa_*=1-I(e)t/(2Dq^2)>0$ for the entire fixed-clearance range. For any supporting mixture define
+$$
+ \begin{aligned}
+ W&=2[g_y^2]+[g_x^2],\qquad Z=W-\psi''/2,\\
+ E&=[g_{yy}^2+2g_{xy}^2+g_{xx}^2-\lambda g_x^2].
+ \end{aligned}
+$$
+With the same longitudinal average as A15,
+$$
+ \boxed{ Z''=E\,dy+\frac M{DL}\,d\beta,\qquad
+ E\ge [g_{yy}^2+2g_{xy}^2+\kappa g_{xx}^2]\ge0. }\tag{A24}
+$$
+Thus $Z$ is convex even in the gaps, and the jump of its slope is $M b_i/(DL)$ at each interior row. For a symmetric mixture $Z$ decreases towards the center on the left half and increases on the right half (weakly in each case). Neither endpoint atom is included in the distributional identity.
+
+**Proof.** For a smooth compact transverse test $w$, change the relative gap by $t_0 w g$ using opposite half displacements. Both signs of small $t_0$ preserve the entire obstacle, including its contact set. The bilinear Poisson determinant integrates to zero by periodicity and compact support of the variation. The cross term with the mean displacement cancels because the sheets are identical. The two terms containing $w'$ are $2w'[g_{yy}g_y+g_{xy}g_x]$ and the $w''$ term is $w''[g_{yy}g]$. Integrating once and using $[g_{yy}g]=\psi''/2-[g_y^2]$ gives
+$$
+ 0=\int w E-\int w''W+\tfrac12\int w''''\psi+
+ \frac M{DL}\int w\,d\beta .
+$$
+Here $\psi=M$ on the support. Longitudinal Fourier Poincaré gives the lower bound on $E$. No derivative of the pressure and no separation of spring and contact are used. One can use piecewise smooth $C^3$ compact cutoffs with bounded fourth derivative by approximation, also touching the permitted endpoints with all jets through order three zero.
+
+On a positive plateau $J$ this becomes
+$$
+ \boxed{ W''=E+\frac M{DL} f
+ \ \ge\ \frac{W^2}{M(4+1/\kappa)}+\frac M{DL} f . }\tag{A25}
+$$
+Indeed $[g g_{yy}]=-[g_y^2]$ there and $[g g_{xx}]=-[g_x^2]$. Apply Cauchy–Schwarz and $(2a+b)^2\le(4+1/\kappa)(a^2+\kappa b^2)$. Thus a positive band requires strict convexity of this derivative energy. For $y$ in its interior and $R=\operatorname{dist}(y,\partial J)$ one obtains
+$$
+ W(y)\le \frac{M(4+1/\kappa)}{6R^2}
+ \mathrm B(1/6,1/2)^2 ,
+$$
+where $\mathrm B$ denotes Euler's beta function. In the direction with nonnegative initial derivative multiply the inequality by $2W'$ and integrate to get $W'^2\ge2(W^3-W(y)^3)/(3M(4+1/\kappa))$. The available length cannot exceed the integral up to infinite height. Use $\int_1^\infty (t^3-1)^{-1/2}dt=\mathrm B(1/6,1/2)/3$. Zero initial height needs no estimate.
+
+For any $a<c<b$ in the permitted interior let $G_{a,b}(c,y)=(\min(c,y)-a)(b-\max(c,y))/(b-a)$ on $[a,b]$. The chord of $Z$ at $c$ minus $Z(c)$ equals $\int G_{a,b}(c,y)(E\,dy+M\,d\beta/(DL))$. Thus three function values bound all mass on any compact subinterval by the chord deficit divided by the minimum kernel there, times $DL/M$. Subtracting the elastic integral gives exact weighted mass. This is an independent consistency test for A16.
+
+## 8. Absolute interior budget bounds independent of the total purchase
+
+Let $d_P(y)=\operatorname{dist}(y,\partial P)$ and $w_P=o-2e$. For $0<h\le w_P/2$ the following holds at **every** strict stress:
+$$
+ \boxed{\beta\{d_P\ge h\}\le\frac{16}{7} C_b\,\frac{DL}{h^3},\qquad
+ \int_{d_P\ge h} f^{2/3}\,dy\le
+ \frac{2(C_b DL)^{2/3}}{1-2^{-5/3}}h^{-5/3}.}\tag{A26}
+$$
+One explicit constant is
+$$
+ C_b=(9/8)^4\left[\left(1+\frac1{4\kappa_*}\right)
+ \frac{11776}{15}+144+336\right].
+$$
+A certified upper bound $\sigma_U<D_s q^2/t$ on $I(e)$ may replace $I(e)$ in $\kappa_*$. These constants are deliberately conservative. There is also a version without a preliminary ceiling bound below.
+
+To prove this, replace $[g_y^2]$ by $\psi''/2-[g g_{yy}]$ in the weak identity of §7. Completing squares gives for nonnegative cutoffs
+$$
+ \begin{aligned}
+ \frac M{DL}\int w\,d\beta
+ &=\int \{\tfrac12w''''\psi-wE-2w''[g g_{yy}]+w''[g_x^2]\}\,dy\\
+ &\le M\int\left\{\tfrac12(w'''')_+
+ +\frac{(w'')^2}{w}+\frac{(w''_+)^2}{4\kappa_* w}\right\}dy .
+ \end{aligned}
+$$
+Use $[g_x^2]\le\sqrt{\psi[g_{xx}^2]}$ and $\psi\le M$ only on the permitted strip. A zero denominator at a cutoff end is interpreted by the interior limit. In particular the normalized maximum cancels, however small it becomes. For a bound independent of the unknown $\kappa_*$, instead combine the two terms in $[g_x^2]$ before applying Cauchy–Schwarz. Then $(w''_+)^2/(4\kappa_* w)$ can be replaced by $(w''+q^2 w)_+^2/(4w)\le(w'')^2/(2w)+q^4w/2$.
+
+Use $w=(1-((y-c)/r)^2)_+^4$ with its closed support in $P$. In unit variables $t=(y-c)/r$, $(w_{tt})^2/w=64(7t^2-1)^2$ and $w_{tttt}=144-1440t^2+1680t^4$. The integrals of the first expression and half the positive part of the second are respectively $11776/15$ and at most $144+336$. The physical scale is $r^{-3}$. In the ceiling-free version take $1+1/(4\kappa_*)$ equal to $3/2$ in the constant and add $(qw_P/2)^4$ **inside** the brackets, since $r\le w_P/2$ and $\int_{-1}^1 w\le2$.
+
+On the left half use distance coordinates $v=y-e$ and a shell $s\le v\le t=\min(2s,w_P/2)$. Choose center and radius $(s+t)/2$ in these coordinates. Then the entire shell lies in the central third in scaled distance, hence $w\ge(8/9)^4$ and its mass is at most $C_b DL/s^3$. Its area integral is at most $s^{1/3}(C_b DL/s^3)^{2/3}$ by Hölder. Double for the reflected half and sum the geometric series $s=2^j h$ up to the midpoint, allowing endpoint overcount. This proves A26. In particular a diverging total purchase cannot produce unbounded mass on any fixed interior compact set.
+
+## 9. The area prefactor near the rigid ceiling
+
+Let $C_2(\sigma)=\mathcal Q_2 L(\int_P f^{2/3})^3/D$ denote the **fixed-target** inverse-square coefficient of [D1](SHARP_AREA_DISCRETENESS.md), zero on the row-only branch. Combining A21 with A26 gives the stronger assertion
+$$
+ \boxed{\int_P f^{2/3}=o((DL)^{2/3}\ell^{-5/3}),\qquad
+ C_2=o(DL^3\ell^{-5})=o(\Delta^{-5}) .}\tag{A27}
+$$
+Indeed use $h=R\ell$ in A26 for any fixed $R>0$. By A21 the omitted collars carry no diffuse mass eventually. Divide by the displayed scale, take upper limits, then send $R$ to infinity. FZ2 gives $\ell\asymp\Delta$. This improves the exponent six obtainable from Hölder and $K=O(\Delta^{-3})$. In terms of the normalized statistic of [C17](AREA_CERTIFICATES.md), its high-budget integrand is $o((K/k_0)^{-4/3})$ at fixed geometry and fixed $k_0$. This conclusion is compatible with complete absence of the area branch.
+
+For comparison only, let $C_{3,\partial}=H_I L^2(\sqrt{\beta(\{e\})}+\sqrt{\beta(\{o-e\})})^4/D$. Then $C_{3,\partial}\sim 4H_I L^2 K^2/D$ by A21 and
+$$
+ \frac{L}{\ell}\frac{C_2}{C_{3,\partial}}\longrightarrow0 .
+$$
+Thus the two formal terms $C_2/N^2$ and $C_{3,\partial}/N^3$ can balance only at $N\ell/L\to\infty$ if $C_2>0$ along the sequence. This ratio is a comparison of coefficients. It does not prove that the two terms add in a mixed design, a uniform finite-count expansion, or the sign of C17 for either reference geometry.

@@ -126,3 +126,7 @@ The H1 connectivity issue is resolved by flow support reduction. H9 has a necess
 ## Update after G17–G24, H18–H22 and C18–C19
 
 The preceding items 2 and 3 now have partial answers. [H21](UNIFORM_GRAPH_PLATES.md) covers a small-contrast two-sheet family, [G18–G19](GENERAL_SPECTRAL_CONTROL.md) treat changing fractions for bounded finite-catalogue feedback, and G23–G24 give explicit contact and slip prices under local hypotheses. Open work includes effective bounds for the contrast interval, independent multi-sheet inputs, unbounded feedback loads, general pressure-dependent friction with history, strict-gap cell values and the actual sign of C17 for the two staggered unilateral examples.
+
+## After the one-sided reaction and sampling results
+
+[G27–G29](GENERAL_SPECTRAL_CONTROL.md) resolve the rigid price for finite homogeneous contact constraints and finite catalogues. Continuous contact can violate that rate even in three coordinates. Determine the sharp point-check cost between U15 and U16, and whether a joint optimum can saturate U17. For the original examples use A24 and A28–A31 as additional restrictions in the C17 sign question. A27 excludes one scale of growth but permits a smaller positive band. A uniform mixed expansion and independent review remain needed.

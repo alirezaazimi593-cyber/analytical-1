@@ -176,3 +176,30 @@ $$
  \|f_2-f_1\|_1\le 2h C_*+C h^{-2}\sqrt r .
 $$
 Choose $h=r^{1/6}$ for small positive $r$ and use the power inequality. This improves C16 and includes varying clearance. Constants are local and need not stay bounded on approach to a rigid ceiling.
+
+## 9. Stronger joint estimate for both A1 reference geometries
+
+On compact strict parameter rectangles where [A1 and A29](ALL_LOAD_PLACEMENT.md) hold, let $\rho=|\sigma_2-\sigma_1|+|e_2-e_1|$ in fixed units. With the same zero extensions,
+$$
+ \boxed{
+ \|\beta_2-\beta_1\|_{H^{-2}(\mathbb R)}\le C\rho,\qquad
+ \|f_2-f_1\|_1\le C\rho^{1/3},\qquad
+ |J_{0,2}-J_{0,1}|\le C\rho^{2/9}.}\tag{C20}
+$$
+In particular $C_2=O(\rho^{2/3})$ near a zero-area design. These are local upper rates, not sharp transition exponents. C19 remains the bound without the spectral screen.
+
+Here is the additional step beyond C19. Pull each measure back to the fixed interval in A29, denoting it by $\widehat\beta_\theta$. Use its normalized even field $u_\theta$ in the same coordinates. Fix one smooth cutoff equal to one on the base permitted interval and compact in the overlap. For $p\in H^2(\mathbb R)$ vary the relative opening by the product of the cutoff, $p$ and $g_\theta$, using opposite half displacements. Denote this linear map of $u_\theta$ by $V_p u_\theta$. Both signs are admissible at small amplitude. It is bounded on the full product space with norm at most $C\|p\|_{H^2}$ by the two-dimensional $H^2$ product estimate. No normalization of this variation is needed. The actual installed quadratic form is nonnegative on the whole cone and zero at $u_\theta$. Thus
+$$
+ M_\theta\int p\,d\widehat\beta_\theta=
+ -Q_\theta(u_\theta,V_pu_\theta).
+$$
+The right side is Lipschitz by A29's strong field estimate. $M_\theta$ is positive and locally Lipschitz. This proves the first bound on the base interval. Pushing back costs $O(\rho)\|p\|_{H^2}$ by bounded mass, the uniform derivative bound for $p$, and bounded pullback norms. Local constants can be made uniform on compact rectangles by finite covering. In the last estimate of §8 replace $\sqrt r$ by $\rho$ and choose $h=\rho^{1/3}$. C18 and the power inequality give C20. For fixed clearance alone the same improved first estimate follows by using the quadratic supporting-line remainder of A29 in the two-sign argument of U6.
+
+### 9.1. Another high-load tail for C17
+
+For any certified empty collar of width $h\le w/2$ except for endpoint rows, put $C_{\rm sh}=2C_b^{2/3}/(1-2^{-5/3})$ from [A26](AREA_FORMATION.md). The C17 integrand is bounded by
+$$
+ \frac{k_0}{w(k_0+K)^3}
+ \min\{w K^2,\ C_{\rm sh}^3(DL)^2 h^{-5}\}.
+$$
+More generally split at $h$ and add $(2h)^{1/3}m_h^{2/3}$ to the bound $C_{\rm sh}(DL)^{2/3}h^{-5/3}$ for $J_0$, where $m_h$ bounds the **off-cut** mass in the two collars. With no collar information one may instead insert $K$ for $m_h$. A21 gives the little-oh improvement A27 at the ceiling, without supplying a numerical stress at which a specified collar first becomes empty. These formulas preserve the distinction between a rate and an effective interval certificate.

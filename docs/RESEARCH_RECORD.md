@@ -91,3 +91,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Free-boundary and feedback continuation
 
 [H18–H22](UNIFORM_GRAPH_PLATES.md) classify small-contrast two-sheet supports with free boundaries. [G17–G24](GENERAL_SPECTRAL_CONTROL.md) treat changing ranks and continuum incremental prices. [C18–C19](AREA_CERTIFICATES.md) give a three-sample correction for unilateral row contamination and a joint modulus. See the [claim ledger](AUDIT.md) for the separate assumptions.
+
+## One-sided reaction and contact sampling continuation
+
+[General control](GENERAL_SPECTRAL_CONTROL.md) now separates finite cone reactions from continuous-contact exponents. [The manuscript](../manuscripts/optimal-connector-placement.md) adds §§8.32–8.34 on the exact price, interior support and the distinct counts of contact checks and physical springs. [C20](AREA_CERTIFICATES.md) improves the joint density modulus under A1. The sign of C17 is not claimed.

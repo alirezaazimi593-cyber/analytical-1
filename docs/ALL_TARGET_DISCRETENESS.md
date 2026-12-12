@@ -232,3 +232,79 @@ The functional $\mathcal A$ in U12 is lower semicontinuous under weak convergenc
 ## 11. Scope
 
 The two-row interval law holds without locating any transition. For the free strip, U1–U2 are a support-dependent theorem, not evidence that a diffuse branch, a third row or a particular transition stress occurs in either reference geometry. In the density case see [Formation and persistence](AREA_FORMATION.md), [Planar constant](PLANAR_CUBATURE_CONSTANT.md) and [Sharp area coefficient](SHARP_AREA_DISCRETENESS.md) for the local criterion and the sharp prefactor. In the row case U2 gives the exact coefficient with a convergent analytical rule for its continuous input. No uniform remainder as clearance vanishes, as levels merge, or as the target approaches the rigid ceiling is asserted.
+
+## 12. Sampling contact is a separate inverse problem
+
+Keep the full staggered two-sheet setting of §1, fixed clearance and strict target, and the whole permitted connector interval. Replace only the constraint $g\ge0$ by checks at a set $Z$ of at most $m$ points anywhere in the closed overlap. Keep **all** plate fields as tests. Let $K^{\rm check}_m$ be the infimum over the check locations and over arbitrary nonnegative connector measures. Check sites carry no purchased stiffness and need not coincide with springs. Relaxing nonpenetration enlarges the test cone, so the price can only increase. The direction of this inequality need not hold for a simultaneous displacement discretization.
+
+For any supporting U4 mixture put $h(y)=\mathbb E g_u(x,y)$ and
+$J=\int h\,d\beta$. Both $h$ and $\psi$ are independent of $x$. One has $J>0$ since $g\ge0$ everywhere and $\psi=M>0$ on the support. Then
+$$
+ \boxed{\quad K_m^{\rm check}>K\ \ (m<\infty),\qquad
+ \liminf_{m\to\infty}m^3(K_m^{\rm check}-K)
+ \ \ge\ \frac{H_I L^2 J^2}{D M}>0 .\quad}\tag{U15}
+$$
+No A1 symmetry screen, pressure density, prescribed contact curve or separation between checks is needed. The bound is one-sided. It need not be the true exponent or coefficient.
+
+**Proof.** Use the real cylinder interpolant $p$ of U7 at the check sites, padding by repetitions or arbitrary points to $m\ge1$. Fix a smooth transverse cutoff $\chi$ compact inside the physical overlap, equal to one on $P$ and between zero and one. Take a smooth scalar cutoff $0\le\zeta\le1$, zero below $M/4$ and one above $M/2$. Define
+$$
+ a(y)=\chi(y)\zeta(\psi(y))\,h(y)/\psi(y)
+$$
+with zero at a vanishing denominator. This function belongs to $H^2$ by longitudinal averaging, the $H^2$ product bound, compactness of U4 fields and smooth composition away from zero. On the full cylinder put $F_u=1-a g_u$, extending the product by zero. Then
+$$
+ \mathbb E F_u^2=1-(2\chi\zeta-\chi^2\zeta^2)h^2/\psi\le1 .
+$$
+Use the virtual relative displacement $v_u=1-pF_u$ by adding opposite halves restricted to the two physical domains. Denote this pair by $V_u$. At each check $v_u=a g_u$, so $u-t V_u$ passes all checks for $0\le t\le(1+\|a\|_\infty)^{-1}$. This variation is designed for the enlarged test cone. It need not preserve the actual obstacle.
+
+Take any check-feasible design $\mu$ of mass $K+\epsilon$. It is also feasible for the true cone. By U5 its summed excess energy on the mixture is at most $M\epsilon$ and $\int (M-\psi)d\mu\le M\epsilon$. The elastic and geometric mixed terms in $\mathbb E Q(u,V_u)$ vanish. The constant relative opening has zero work, and for the product with $p$ all expected coefficients multiplying derivatives of $p$ are longitudinally invariant by the uniform translations in U4. Each derivative has zero longitudinal mean in distributions. This can equivalently be seen by translating the fixed interpolant in the averaged bilinear expression and using its zero average in $H^2$ on bounded strips. Thus
+$$
+ \mathbb E Q_\mu(u,V_u)
+ =\int [h-p(h-a\psi)]\,d\mu=J+o(1)
+ \quad(\epsilon\to0)
+$$
+uniformly over check locations. Indeed $h-a\psi=0$ on $P$ where $\psi\ge M/2$, the complementary mass is at most $2\epsilon$, $\|p\|_\infty\le8$, and U6 gives weak convergence to $\mu_*$. This cancellation avoids estimating a high-frequency integral by weak convergence alone.
+
+For bounded masses the quadratic work obeys
+$$
+ \mathbb E Q_\mu[V_u]\le
+ \frac{D m^3}{H_I L^2}+O(m^{5/2}+1).
+$$
+To verify the constant, drop the negative geometric term and bound the spring term by the uniform sup bounds. Bound the sheet bending energies by their extensions to the entire cylinder, using positivity of the bending density. The two half changes give $D=D_s/2$. The cylinder determinant of $pF_u$ integrates to zero by periodic integration and $H^2$ approximation, since U7 and its zero longitudinal mean control the lower norms as well. The leading Hessian term $F_u D^2 p$ has averaged squared norm at most the U7 bound. The other terms have norm $O(m+1)$ by the derivative and sup estimates of U7 and fixed compact support of $ag_u$. This proves the estimate including its cross error.
+
+For fixed $m$, a sequence with $\epsilon\to0$ would contradict
+$0\le M\epsilon-2t(J+o(1))+t^2 O_m(1)$ at a sufficiently small fixed positive $t$. The zero-check case follows by inclusion. For the scaled bound take any sequence with bounded $m^3\epsilon$ and use $t=J H_I L^2/(D m^3)$ in the same inequality with the displayed leading cost. This proves U15 also for infima not attained. Its coefficient is invariant under common rescaling of the critical fields. The pressure enters through total mean opening work, without requiring point pressure evaluation.
+
+### 12.1. Convergence from above and the two counts
+
+For the original problem retain both periodic sheets and their physical longitudinal free edges. We obtain
+$$
+ \boxed{K_m^{\rm check}-K=O\big((1+\log m)/m\big).}\tag{U16}
+$$
+Use a rectangular periodic grid of the whole overlap of spacing at most $h=O(m^{-1/2})$ in fixed units, including its two transverse endpoints, with at most $m$ vertices. The following repair estimate is uniform for **arbitrary** connector layouts of mass bounded above and bounded away from zero in the permitted strip.
+
+If the layout fails the sampled test, take a first sampled minimizer with $G=1$, load $0\le s_m<\sigma$. Such a minimizer exists by compactness. Bending bounds the remainder from sheetwise affine fields in $H^2$ and hence in sup norm. The grid enforces lower bounds on the relative affine part at both physical overlap edges. Bounded spring work supplies an upper bound at some point a fixed positive distance from both edges. This bounds the two affine coefficients after common gauges. Thus weak limits preserve the cone and normalization.
+
+The first variation of $B+S_\mu-s_mG$ is represented, after removal of the common factor two, by nonnegative reactions at active check sites. Indeed it is nonnegative towards every feasible field since the quadratic form is nonnegative on the sampled cone and vanishes on the minimizer. Finite linear inequality duality gives the representation. Testing a unit relative opening gives total reaction $\int g\,d\mu\le\sqrt{\sigma\mu(\mathcal P)}$. The signed loads on each sheet, reaction minus spring work density $g\,d\mu$ up to orientation, therefore have uniformly bounded total variation, even if reactions concentrate at physical edges.
+
+For clarity the resulting displacement interpolation bound holds up to the free edges. For a longitudinal Fourier coefficient $W$ of either sheet with $k=2\pi |n|/L$ large use $r=k(y-y_{\rm left})$ and denote the rescaled coefficient by $U$. The modal energy after division by $D_s k^3$ controls $\|U\|_{H^2(0,kb)}^2$ uniformly by positivity of the bending tensor and the relative $O(k^{-2})$ prestress. The right side is bounded by $Ck^{-3}\|U\|_\infty$ since the Fourier measure has bounded variation, including endpoint terms. Unit-interval embedding therefore gives $\|U\|_{H^2}\le C k^{-3}$. In the open rescaled interval
+$$
+ U''''=2U''-(1-s_m t/(D_s k^2))U+\rho_k,\qquad
+ \|\rho_k\|_{\rm TV}\le C k^{-3}.
+$$
+On every unit interval, including intervals adjacent to the ends, $(U'')''$ has total variation at most $C k^{-3}$. Twice integrate that measure to leave an affine function whose coefficients are bounded by its local $L^2$ norm. This gives $\|U''\|_\infty\le C k^{-3}$ uniformly without imposing an interior formula at an edge load. The finitely many low modes, including the mean, obey the corresponding fixed bound by the original $H^2$ estimate and the same integrated equation on fixed intervals. Hence
+$$
+ \|W_n\|_\infty\le C(1+|n|)^{-3},\qquad
+ \|W_n''\|_\infty\le C(1+|n|)^{-1}
+$$
+in physical coordinates. Constants absorb the fixed longitudinal Fourier normalization.
+
+Use the positive bilinear grid interpolant of the sampled gap. Modes through $|n|\le h^{-1}$ have total second pure derivative sup bounds $O(1+|\log h|)$ in both directions. Successive one-dimensional linear interpolation thus costs $O(h^2(1+|\log h|))$. The remaining series and its positive interpolant cost $O(h^2)$ by the first bound. The interpolant is nonnegative. Consequently adding a **constant** relative opening of $O(h^2(1+|\log h|))$ repairs the minimizer on the whole physical overlap with no change in $B,G$. Cauchy–Schwarz bounds the cost in spring work by the same order.
+
+Mix the true optimizer with a fixed finite-cost layout feasible at a higher target $\sigma+\eta<I(e)$ in proportion $C_0 h^2(1+|\log h|)$. On the repaired unit field this gives a margin at least $C_0 h^2(1+|\log h|)\eta$. The repair constants can use common bounds on the two budgets. Taking $C_0$ large enough contradicts failure of the sampled test. This proves U16. Boundary checks are not installed springs.
+
+If at most $N$ physical springs are also allowed write the joint optimum $K_{N,m}^{\rm check}$. At a fixed target take the higher-target design to have a fixed finite number $n_0$ of springs by G1, and mix with a near optimum for $N-n_0$ springs. The same proof gives
+$$
+ \boxed{\max(K_N^\star,K_m^{\rm check})
+ \le K_{N,m}^{\rm check}\le K_{N-n_0}^\star+O((1+\log m)/m) .}\tag{U17}
+$$
+The constants are uniform for large $N,m$ at fixed inputs. Consequently to keep the total excess $O(N^{-p})$ for $p=3$ on rows or $p=2$ on area, necessarily $m=\Omega(N^{p/3})$. A sufficient condition for the exact **same** leading coefficient as continuous contact is $m/[N^p(1+\log m)]\to\infty$. If the desired coefficient is $C_p>0$, necessarily $\liminf m/N^{p/3}\ge(H_I L^2 J^2/(D M C_p))^{1/3}$. These separate bounds leave a gap. They neither add the two cost coefficients nor give a sharp simultaneous refinement law.

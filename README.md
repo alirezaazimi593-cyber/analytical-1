@@ -10,6 +10,12 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 - [G17–G20](docs/GENERAL_SPECTRAL_CONTROL.md) treat finite catalogues without lower bounds on the budget fractions. G21–G24 give the local second-order price of changing contact, including an explicit rotational term for a moving line and a prescribed-threshold slip law.
 - [C18–C19](docs/AREA_CERTIFICATES.md) and [manuscript §8.31](manuscripts/optimal-connector-placement.md) improve the area test and joint continuity for the original staggered unilateral pair. Its all-load sign is still open.
 
+## One-sided rigid modes and contact resolution
+
+[General price G25–G34](docs/GENERAL_SPECTRAL_CONTROL.md) · [Plate estimates A24–A27](docs/AREA_FORMATION.md) · [Strict curvature A28–A31](docs/ALL_LOAD_PLACEMENT.md) · [Contact checks U15–U17](docs/ALL_TARGET_DISCRETENESS.md) · [Manuscript §§8.32–8.34](manuscripts/optimal-connector-placement.md)
+
+For finite homogeneous linear contact constraints and a finite connector catalogue, the destabilizing sign of the rigid reactions determines the endpoint and the sharp inverse price even when rigid modes cannot be reversed. A continuous contact set can instead require cubic or other powers with just one spring. In the staggered plate model every finite set of pointwise nonpenetration checks raises the optimal budget when the full displacement space is retained. The original reference cases have a strictly ordered exposure parameter and a stronger [joint continuity estimate](docs/AREA_CERTIFICATES.md). Actual occurrence of a positive band over their whole load interval remains unresolved.
+
 ## Further analytical results
 
 | Question | Result and scope |
