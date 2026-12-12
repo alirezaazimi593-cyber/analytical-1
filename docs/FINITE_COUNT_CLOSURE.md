@@ -454,3 +454,52 @@ $$
 For |r|/theta sufficiently large, the uniform positive quadratic gap dominates the bounded linear direction and bounded theta² correction. Edge collars use the positive inward slope and the trace-zero neighborhood from X18, and the compact remaining region has positive g. In the expansion the extra term 2 A(u,w) tends to sum int p_i b_i²/(2a_i) as the tolerance decreases. Feasibility at the biased price gives the opposite liminf inequality for the coefficient, by taking the smooth density limit and completing the square in H_c. This proves X20. Its exact inverse can be evaluated by increasing smooth trial subspaces in E_Z, or by a convergent Galerkin Riesz construction with the bounded curve-trace form; it need not equal the finite unconstrained Green inverse. The coefficient is positive by the multiplicative variation (its trace and normal derivative vanish at these curves). No such interior-curve geometry has been shown for the reference loads, and X20 does not apply to flat contact patches with higher-order detachment or arbitrary nonsmooth active sets.
 
 These results resolve the quadratic bias limit on the inherited small-load edge-contact branch and give general sharp analytical expressions under the stated contact geometry hypotheses. They also specify exactly the remaining obstruction on the unrestricted finite-load branch: radial density or a second-order recovery with the correct curvature form must be proved for its actual zero set. Neither C^{1,1} sensitivity nor a finite discretized pressure supports a universal second derivative. No numerical coefficient or new actual high-load topology is claimed.
+
+
+### 10.5. Closed onset limit of the odd-count coefficient (X21)
+
+Keep the inherited small-positive-load branch of X18, with the free fundamental simple in each sheet, the strict onset geometry inequalities and the separated physical edge contacts. Use the normalization $G[u_d]=L$, which leaves X18 unchanged because both its squared functional norm and $M$ scale by the square of the critical-field amplitude. In this subsection write $\mathfrak b=2\Delta_0^2+\Delta_\epsilon^2$, $\rho=1-2\epsilon/o$, and
+$$
+ \Sigma_0=\phi(b/2)+\phi(b/2-o),\qquad
+ \Sigma_\epsilon=\phi(b/2-\epsilon)+\phi(b/2-o+\epsilon).
+$$
+The sums and differences use the same normalized free eigenfunction as CONTACT. Put
+$$
+ J_0=2\rho\Delta_0\Sigma_0+\Delta_\epsilon\Sigma_\epsilon,\qquad
+ B_0=2\rho^2\Sigma_0^2+\Sigma_\epsilon^2-\mathfrak b.
+$$
+Then $B_0>0$ by the inherited odd stability inequality $\Sigma_\epsilon^2>\mathfrak b$, and
+$$
+ \boxed{\lim_{d\downarrow0}\frac{C_{\rm odd}(d)}{d}
+       =\frac{2LJ_0^2}{\mathfrak b^2 B_0}.}\tag{X21}
+$$
+The order of limits is the odd count tending to infinity at fixed positive $d$, followed by $d\downarrow0$. This is not a joint count-load approximation with a uniform remainder.
+
+**Proof.** The symmetric critical field with fixed cosine carrier is invariant under reflection in $x$ and under the combined interchange/reflection of the sheets and a half-period shift. This follows by uniqueness in the fixed-carrier minimization. The two edge intervals are centered at their limiting cosine extrema $0,L/2$ respectively: reflection and the connected shrinking support imply these centers. The functional $\ell_d$ is odd under the combined symmetry and even under longitudinal reflection; the form and the trace-zero space in X18 are invariant. Orthogonal symmetry projection therefore restricts its Riesz representative to this sector without changing its norm. The low free energy directions in that sector consist of the opposite fundamental cosine amplitudes $w_A$ with gap $\Sigma(y)\cos(qx)$ and the relative tilt $w_T$ with gap $2y/o-1$. Here $G[w_A]=L$, $\Sigma(y)$ is the sum of the two local free transverse shapes, and the tilt has zero bending and geometric energy. All other directions in this sector have a fixed free spectral gap after common gauge removal. This follows from the single-sheet fundamental isolation and the free affine decomposition; the even carrier and constant relative opening are in the other sector, and the sine is removed by longitudinal reflection.
+
+Write $v=a w_A+c w_T+f$. With $K(d)/d\to2L/\mathfrak b$, the leading installed form divided by $d$ on the low directions is
+$$
+ L\left[-a^2+\frac{2}{\mathfrak b}
+                   (a^2\Sigma_\epsilon^2/2+c^2\rho^2)\right].
+$$
+This is positive definite since $\rho>0$ and $\Sigma_\epsilon^2>\mathfrak b$. The stable form controls $\|f\|_{H^2}^2$ uniformly. The spring cross terms between low and stable directions are bounded by $O(d)(|a|+|c|)\|f\|_{H^2}$ and are absorbed by a vanishing fraction of the low and stable bounds. Consequently $H_d[v]/d\le1$ implies bounded low coefficients and $\|f\|_{H^2}=O(\sqrt d)$. Every subsequential limit of vectors in the trace-zero space satisfies $c=a\Sigma_0$, by continuity of the traces at the limiting contact points. With $w_*=w_A+\Sigma_0w_T$, the lower energy bound is
+$$
+ \liminf H_d[v]/d\ \ge\ L a^2 B_0/\mathfrak b .
+$$
+The two row gaps of $w_*$ are $\Sigma_\epsilon\cos(qx)\mp\rho\Sigma_0$. Using the row gaps $\Delta_0\mp\Delta_\epsilon\cos(qx)$ of $u_0$, direct integration yields $\ell_0(w_*)=-J_0$. Thus $\ell_d(v)\to-aJ_0$, by strong convergence of the base field and compactness of the traces. Taking the supremum of $\ell_d(v)^2$ under the above unit energy condition gives the upper bound for $d\|\ell_d|_{E_Z}\|_{H_d^{-1}}^2$.
+
+For the matching lower bound start from $w_*$. Its gap trace vanishes quadratically in longitudinal distance at both limiting contact centers (the cosine has zero derivative). If $W_d$ is the larger contact interval width, choose a cutoff radius $r_d$ containing these intervals, tending to zero with $r_d^2=o(d)$; the inherited exponential width law permits, for example, $r_d=2\sqrt{L W_d}$. Remove the edge gap traces of $w_*$ on the intervals by multiplying them by smooth longitudinal cutoffs supported within radius $r_d$ and lifting the corrections with a smooth transverse cutoff of the same radius. Only the edge trace is removed, not the full local gap. The correction amplitude is $O(r_d^2)$, its derivatives of order at most two are $O(r_d^{2-j})$, and its support area is $O(r_d^2)$, so its $H^2$ norm is $O(r_d)=o(\sqrt d)$. The lifts act on the actual full sheets, including both sides of the interior line of the continuing sheet. Symmetry projection preserves the corrected zero traces and the required sector; it does not change the leading low direction. This gives an admissible direction in the X18 trace-zero subspace with
+$$
+ H_d[v]/d\to L B_0/\mathfrak b,\qquad \ell_d(v)\to-J_0 .
+$$
+(The cross term with the original low direction in the free form is zero at $\sigma_0$, and its remaining terms are $O(d)\|v-w_*\|$.) Therefore
+$$
+ d\|\ell_d|_{E_Z}\|_{H_d^{-1}}^2\to \frac{\mathfrak b J_0^2}{L B_0}.
+$$
+Substitute this identity, $M_d\to\mathfrak b/2$, and $K(d)/d\to 2L/\mathfrak b$ into X18. This proves X21 without solving a nonzero-load contact interval or taking a derivative of its unknown width.
+
+Using the inherited directed free-mode bracket, the script [odd_onset_coefficient.py](../verification/analytical_validation/odd_onset_coefficient.py) gives the following outward brackets on the numerical value of $C_{\rm odd}/d$ in the stated N, mm and MPa convention:
+- $(o,\epsilon)=(20,5)$ mm: $[27679.658707,27679.658710]$;
+- $(o,\epsilon)=(40,10)$ mm: $[9860.211715,9860.211718]$.
+
+These are onset limits, not values at a prescribed positive load, and they inherit the small-load contact branch and the free-root certificate. The sign and normalization of the quadratic curvature term in X20 and the moment correction in D12 are checked separately by exact rational arithmetic. Neither verification substitutes for the continuum proofs.

@@ -1,0 +1,2 @@
+Exact primitive mean and energy: 0, 1/720
+Exact variable-cell moment, arbitrary final-row count, and contact-curvature identities passed.
