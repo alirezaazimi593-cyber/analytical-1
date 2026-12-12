@@ -150,3 +150,9 @@ Base 88f76878e34af9d99cae9e1bf5c38d04afb3a45f. [U24–U28](SHARP_CONTACT_SAMPLIN
 ## Finite-pitch and spectral coverage derivations
 
 Base e8f0069121835af5440096ad67ea3e85746b20b2. [Finite pitch](FINITE_PITCH_CONTACT.md) uses P18, U24–U28, the free and continuing trace lifts and a new logarithmic moment cancellation. [U40–U42](ALL_TARGET_DISCRETENESS.md) use A1, A29 and U6. [General spectral coverage](GENERAL_SPECTRAL_CONTROL.md) uses dual separation and positive-block minimization. [A32–A34](AREA_FORMATION.md) follow from compact transverse transport of the full relative gap. The rational checks in [Benchmarks](BENCHMARKS.md) are local algebra checks. No numerical C17 evaluation, FE study or independent validation was used.
+
+## Continuation from the finite-pitch and coverage results
+
+Base 68a5a8e7f3271811ca5ec93b79c3f15549223c43. The [sparse limit and finite series](FINITE_PITCH_CONTACT.md) use U24–U39, the explicit free carrier normalization of [Five steps](FIVE_STEPS.md), separated Green transfers and a paired midpoint lower test. [U49–U50](ALL_TARGET_DISCRETENESS.md) use A1, U7, U22 and U40 with an independent slack estimate. [F13](FINITE_LOAD_PLACEMENT.md) uses F11, A9, the original free mode bracket and the full transverse derivative metric. The two rational scripts and output scope are recorded in [Benchmarks](BENCHMARKS.md).
+
+[G39–G46](GENERAL_SPECTRAL_CONTROL.md) specify constitutive laws for this continuation, derive their projection and isolation tests and give abstract spectral counterexamples and a local covering reduction. The force signs use resisting shear, as specified in G39. No Coulomb parameters or actual pressure histories of the four-angle member were supplied or inferred. No external empirical data, fitted constants, independent formal verification or priority claims were introduced.

@@ -629,6 +629,8 @@ Its strictly negative initial derivative and strict drop thereafter exclude ever
 
 ### 8.30 A whole-interval question for the two geometries
 
+Section 8.41 enlarges the two intervals on which the area statistic is known to vanish.
+
 For $(o,e)=(20,5)$ and $(40,10)$ mm the strict exposures in §§8.4–8.5 and uniqueness exclude an area component for $0<\sigma_\star-\sigma_0\le10^{-6}$ MPa. For a test over **all** strict loads set $w=o-2e$, choose any reference stiffness $k_0>0$ and use
 $$
  \mathcal I_e=\sup_{\sigma_0<\sigma_\star<I(e)}
@@ -734,6 +736,8 @@ The bracket produces a $z^{5/2}$ opening law close to the tip and a quadratic ti
 
 ### 8.37 Sharp transition coefficient and optimal staggering
 
+Section 8.39 extends the elementary range below and includes the odd-mode correction for sparse checks.
+
 For $r=mW/L\to r_0\in(0,\infty)$ in §8.36, [U29–U39](../docs/FINITE_PITCH_CONTACT.md) give
 $$
  K_{N,m}^{\rm check}-K
@@ -757,6 +761,53 @@ $$
 [U40–U42](../docs/ALL_TARGET_DISCRETENESS.md) prove the conversion using the limiting checked cone even when the spring support changes. [G35–G38](../docs/GENERAL_SPECTRAL_CONTROL.md) reduce a finite checked design to a spectral matrix test at arbitrary loads. The general assembly assumptions alone admit different count exponents as the dimension of the unstable space changes.
 
 For the separate question of a positive area band, [A32–A34](../docs/AREA_FORMATION.md) give a transverse conservation law. It allows the residual test in §8.24 to be evaluated using derivatives through order two and an integrated constant. The sign for either reference geometry is still undetermined.
+
+### 8.39 The sparse limit and a formula joining all pitch ratios
+
+Under the symmetric onset hypotheses of §§8.36–8.37 set $h=L/m$, $Z=\kappa P^2 h^2$, $r=W/h$ and
+$$
+ \gamma=\frac{\Sigma_0^2}{\Sigma_\epsilon^2-\mathfrak b},\qquad
+ J_+=\max(0,\log(1/r)).
+$$
+The odd free carrier is strictly stable for each small positive $d$, but its inverse work grows like $1/d$. If $r\to0$, a first-moment error excites this sine with opposite signs on the two edges. Higher harmonics add a logarithmic slope compliance. Accounting for both gives the joint equivalent
+$$
+ \begin{aligned}
+ K_{N,m}^{\rm check}-K
+ &=X+\frac ZM\left\{\mathcal C(r)-
+ \frac{J_+^2}{2[(1+2\gamma)\log m+2\gamma J_+]}\right\}
+ +o\left(X+\frac ZM\mathcal F(r)\right).
+ \end{aligned}
+$$
+Here $X$ is the physical spring term of §8.36. For $r\to0$, $d\log m\to t<A$ the check coefficient in units $ZJ_+/M$ tends to $3/2-(A-t)/(2(t+2\gamma A))$. The correction vanishes as $t\uparrow A$. Equal pitch and a half-pitch shift after patch alignment still attain this limit, with opposite pressure-centroid shifts clipped at the bracketing sites. The lower bound pairs the midpoints of the two gaps containing a common auxiliary coordinate. Their difference has zero mean on blocks with common endpoints, canceling linear work from a nonuniform spring purchase.
+
+[U43–U48 and U51–U52](../docs/FINITE_PITCH_CONTACT.md) prove this result, extend the elementary interval of §8.37 to $r\le8\exp(-13/6)$, and give an absolutely convergent series for every fixed $r>0$ with an explicit truncation error. For large ratios $\mathcal C(r)\sim 8\zeta(3)\log r/(\pi^4 r)$. The series uses finite lists which can be very large. It does not specify a single optimal pattern in the whole intermediate region.
+
+### 8.40 Contact reactions beyond separated inverse-square-root tips
+
+Under A1 at fixed target the direct deficit in §8.38 is asymptotic to the optimal error in reproducing translated reactions on the checks, including work against the actual gap. Specifically, with $E$ the carrier complement, $T=S_\mu-S_{\mu_*}$ and $p_\theta$ the translated true reaction, the phase cost when $Q_\mu|_E$ is coercive is
+$$
+ \min_{\omega\ge0,\ \operatorname{supp}\omega\subset Z}
+ \left\{\|C^*(p_\theta-\omega)+T(u_\theta,\cdot)\|_{(E,Q_\mu)'}^2+
+ 2\int g_\theta\,d\omega\right\}-T[u_\theta].
+$$
+Take the worst phase, then minimize at the continuous budget as in [U49](../docs/ALL_TARGET_DISCRETENESS.md), which also retains any invisible tilt. This fixed-load expression permits arbitrary reaction supports.
+
+For square-integrable nonzero pressures $p_i$ on finitely many separated horizontal lines away from the spring rows, under U50's gap and slope hypotheses, the additional leading cost of checking contact is
+$$
+ \frac{L^3}{Mm^3}\left(\sum_i (H_i\|p_i\|_2^2)^{1/4}\right)^4 .
+$$
+Here $H_i=H_e$ on a physical edge and $H_i=H_I/D_r$ on an interior line. The formula permits irregular closed pressure supports on the lines. The logarithm of §8.35 is absent because the squared pressures are integrable. For general assemblies even a single negative direction can admit arbitrary algebraic exponents greater than one, logarithmic corrections or geometric decay [G45](../docs/GENERAL_SPECTRAL_CONTROL.md).
+
+### 8.41 Larger certified intervals of purely atomic design
+
+For the two reference members the following are sufficient ranges for unique optimality of the extreme row pair on the entire permitted strip.
+
+| Overlap and clearance (mm) | Certified positive stress increment (MPa) |
+|---|---:|
+| $(20,5)$ | $0<d\le0.01635$ |
+| $(40,10)$ | $0<d\le0.01065$ |
+
+The proof bounds the slope of the fundamental gap by a Neumann kernel on the stable derivative space. All remaining harmonics are estimated together by the $L^2$ norm of their departure from the chord joining the two rows. They share a single energy budget with the fundamental correction. A lower bound on the required stiffness further limits the row opening. [F13](../docs/FINITE_LOAD_PLACEMENT.md) gives the inequalities and [the exact rational enclosure](../verification/analytical_validation/chord_certificate.py) evaluates the margins. On both intervals the area statistic vanishes pointwise and the unrestricted leading spring cost is $4H_I L^2 K^2/(D_r N^3)$ at each fixed target. The result does not imply strictly open gaps at the springs or specify where the first change of support occurs above these intervals.
 
 ## 9. Discussion and conclusions
 

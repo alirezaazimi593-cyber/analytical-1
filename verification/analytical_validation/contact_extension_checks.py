@@ -1,0 +1,73 @@
+"""Exact checks for U43-U52, F13 algebra, G39-G46."""
+from fractions import Fraction as F
+from itertools import product
+from math import factorial
+if not __debug__:
+    raise RuntimeError("assertions required")
+
+# Pairing of shifted grids with opposite means.
+for rho,gamma in product([F(0),F(1,7),F(3),F(100)], [F(1),F(11,10),F(7)]):
+    delta=gamma*(1+rho)
+    H=rho+2*delta
+    w=1/(2*H)
+    alpha=1+1/H
+    for j in range(21):
+        t=F(j,20)
+        def second(lo,hi,mean):
+            assert lo<=mean<=hi
+            return (mean-lo)*(hi-mean)+mean**2
+        v=min(t,1-t,w)
+        both=second(-t,2-t,-v)+second(-1-t,1-t,v)
+        assert both+2*H*v*v<=F(3,2)-w
+        assert both+2*H*v*v==(F(3,2)-w-2*(t-F(1,2))**2 if v==w else 1+2*(H-1)*v*v)
+    assert 8*(3-alpha)/12+alpha/6==F(3,2)-w
+    assert rho/H**2+2*delta/H**2==1/H
+    for J in [F(1),F(13,7),F(5)]:
+        logm=rho*J
+        assert J/(2*H)==J**2/(2*((1+2*gamma)*logm+2*gamma*J))
+
+# U47 local potential and tangent comparisons
+def partial(x,n):
+    return sum(x**i/factorial(i) for i in range(n))
+assert partial(F(11,30),4)>F(10,7)
+assert partial(F(13,10),5)>F(10,3)
+assert partial(F(13,3),9)>48
+for c in [F(2,3),F(1),F(7,3)]:
+    assert c*(8*c+8)>4
+    for i in range(5,21):
+        x=F(i,10)
+        for j in range(1,2*i+1):
+            y=F(j,10)
+            lhs=(8*x*x+y*y)*(c+1-1/x)
+            rhs=9*c+(16*c+9)*(1-1/x)+2*c*(1-1/y)
+            assert lhs>=rhs and ((lhs==rhs)==(x==y==1))
+    for u,w in product([F(0),F(1,5),F(1)],[F(1,6),F(2)]):
+        assert c*((1-u)*w*w+u*(1+w)**2-u-w*(2*u-1))==c*w*(1+w)
+# F13 and U50
+for b,a,d,x in product([F(1,5),F(3)],repeat=4):
+    assert (b-a*x)**2-(b*b-a*a*d)*(1-x*x/d)==(b*x-a*d)**2/d
+assert sum(F(c**4,1)/F(c,6)**3 for c in [1,2,3])==6**4
+# G43 and G44. Same final input, different reaction.
+def slide(s,d):
+    s=min(max(s,d-F(3,2)),d+F(1,2))
+    t=(d-s)*F(4,3)
+    return s,t,1+t/2
+assert slide(F(0),F(0))==(0,0,1)
+assert slide(slide(F(0),F(9,5))[0],F(0))==(F(3,10),F(-2,5),F(4,5))
+for ds in product([F(-2),F(0),F(9,5),F(4)],repeat=4):
+    s=F(0)
+    for d in ds:
+        old=s
+        s,t,p=slide(s,d)
+        assert abs(t)<=p and t*(s-old)==p*abs(s-old)
+    A=[d-F(3,2) for d in ds]
+    B=[d+F(1,2) for d in ds]
+    assert s==max(min(0,min(B)),max(min(A[j],min(B[j:])) for j in range(4)))
+# G45
+for n in range(1,10):
+    tau=lambda i:F(1,4*16**i)
+    assert sum(tau(i) for i in range(1,n+1))+F(1,60*16**n)==F(1,60)
+    x=tau(n)
+    cost=lambda z:3*z*z+sum((F(1,2**(2*i+1))+2**i*(1-z))**2 for i in range(1,n+1))
+    assert cost(F(1))-cost(1-x)>=x
+print("Sparse slopes, staggering, chord, pressure, history and tail checks passed.")

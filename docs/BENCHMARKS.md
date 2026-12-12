@@ -635,3 +635,16 @@ for v in [F(-3,2),F(0),F(5,3)]:
     assert 2*(a+v)**2+3*(b-v)**2==y*y/F(5,6)+5*v*v
 print("U37-U39, A32-A34 and G37 identities passed")
 ~~~
+
+## Chord bound, reaction coefficients and pressure-dependent histories
+
+Run from the repository root with Python 3 and assertions enabled.
+
+~~~sh
+python verification/analytical_validation/chord_certificate.py
+python verification/analytical_validation/contact_extension_checks.py
+~~~
+
+The standalone [chord certificate](../verification/analytical_validation/chord_certificate.py) uses fractions, integer square roots with denominator $10^{24}$, the alternating Machin expansion for $\pi$ and degree-34 positive hyperbolic series with twice the first omitted exponential majorant. Its inputs include the previous free stress bracket in [finite load bounds](../verification/analytical_validation/finite_load_bounds_results.txt) and rounded-up F11 limits. For the odd isolation use the existing [all-range screen](../verification/analytical_validation/all_range_screen_results.txt). The resulting lower integer bounds in units $10^{-9}$ for F13 are **14607** and **67791**. These refer to the normalized algebraic margin, not a stress increment.
+
+The [identity checks](../verification/analytical_validation/contact_extension_checks.py) cover clipped staggered probabilities and second moments, the two-compliance split, Jensen factors, U47 tangent algebra, the chord square identity, count allocation, Coulomb projection histories and a geometric reaction tail. Both standalone checks passed. The earlier U37–U39, A32–A34 and G37 block was rerun and passed. No full finite-element calculation, optimization over trial contact patterns or empirical fit was used.

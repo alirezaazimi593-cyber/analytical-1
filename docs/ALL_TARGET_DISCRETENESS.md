@@ -361,3 +361,88 @@ Only the directed distance occurs. A fixed closed check set supports the exact c
 Necessity follows by the limiting checked cone argument above applied to every translated critical field. Its reaction is unique on continuous gap tests and supported on every Hausdorff limit. Compactness upgrades this inclusion to the directed condition. Conversely on any limiting set containing $\mathcal S$, match an arbitrary nonzero even carrier by a scaled translate $u$ and write the field as $u+v$. The complementary form on $v$ is nonnegative by A1. Its linear pairing with $u$ is nonnegative by the reaction identity since the field is checked on the support. With zero projection only the complementary form remains. Thus $\mu_*$ works on every such limiting cone, and normalized zeros have positive spring work $KM$ as in the proof above. Increase its mass by any fixed positive fraction and approximate the resulting measure weakly by permitted positive atoms within the growing count. If sampled feasibility failed on a subsequence, normalized violating fields would have bounded bending and spring work. The affine compactness argument above applies because each limiting set contains $\mathcal S$, which meets both sides in the midpoint-only case. A weak limit would have nonpositive increased form at unit normalization, contradicting the strictly positive work at zeros. Let the fraction tend to zero. This proves U42. The fixed-set assertion follows by the same necessity argument and the direct sufficiency at $\mu_*$. With coverage, $K_{N_j,Z_j}^{\rm check}-K$ and the associated direct stress loss obey U40 whenever the former is positive.
 
 In particular the entire overlap needs asymptotically dense checks exactly when the reaction projection fills the transverse interval. On an edge-only branch arbitrary checks far from both edges cannot replace missing coverage of either active edge. This criterion concerns convergence of prices, not the sharp rate of that convergence.
+
+## 14. A sharp reaction-error equivalent without a contact topology assumption
+
+Continue under A1 and U40 at a fixed strict target with $G[u]=1$. This gives a coefficient in terms of the **known continuous solution** and approximation of its translated reactions. It does not require estimating a difference of two spectral roots. The rate need not be a power. Use fixed units. Write $u_\theta$ for the normalized critical translates, $p_\theta$ for their positive gap reaction, $Q_*=Q_{\mu_*}$ and $E$ for the kernel of the even fundamental projection. In particular
+$$
+ Q_*(u_\theta,v)=\int Cv\,dp_\theta,\qquad
+ g_\theta=Cu_\theta,\qquad \int g_\theta\,dp_\theta=0.
+$$
+Here $C$ takes the gap on the entire overlap. First suppose the spring optimum has two or more distinct transverse levels, so $Q_*|_E$ is coercive by A1. A modification below covers the only remaining case.
+
+Consider competing layouts of **exactly** mass $K$, at most $N$ springs (or unrestricted), and at most $m$ checks $Z$. Set $T=S_\mu-S_{\mu_*}$. Restrict to $\|T\|\le c_*/2$ in the Hilbert form norm, where $c_*$ is a fixed lower gap on $E$. Define
+$$
+ \begin{aligned}
+ D_\theta(\mu,Z)&=\min_{\omega\ge0,\ \operatorname{supp}\omega\subset Z}
+ \left\{\left\|C^*(p_\theta-\omega)+T(u_\theta,\cdot)
+          \right\|_{(E,Q_\mu)'}^2+2\int g_\theta\,d\omega\right\},\\
+ R(\mu,Z)&=\sup_\theta\{D_\theta(\mu,Z)-T[u_\theta]\},\qquad
+ R_{N,m}=\inf_{\mu,Z}R(\mu,Z).
+ \end{aligned}
+$$
+Then, along every joint count path of U40,
+$$
+ \boxed{\sigma-s_{N,m}(K)\sim R_{N,m},\qquad
+ K_{N,m}^{\rm check}-K\sim R_{N,m}/M.}\tag{U49}
+$$
+For an individual layout the term $2\int g_\theta\,d\omega$ prices using checks where the actual gap is positive. Taking just a distance to the reaction support loses this contribution. The negative direct term is essential with longitudinally modulated purchases. At fixed $\mu_*$ this formula uses only the squared dual error plus slack. The optimized formula allows simultaneous changes in spring locations and strengths.
+
+**Proof.** At a fixed phase the displayed difference equals the negative minimum of $Q_\mu[u_\theta+v]$ over $v\in E$ with $C(u_\theta+v)|_Z\ge0$. Introduce multipliers $2\omega$, minimize the coercive quadratic and use the stationarity identity above. The signs follow from subtracting the checked gaps. Strict feasibility follows by a constant opening. Equivalently project onto the finite intersection of half-spaces in the $Q_\mu$ metric. Its projection normal belongs to the cone of finitely many active normals by finite-dimensional separation on their span. This proves attainment and the formula for every finite list of checks. For fixed sites the minimum in $D_\theta$ uses a positive semidefinite Gram matrix and nonnegative weights. Its value follows by enumerating faces and solving the linear stationarity equations with the complementary inequalities. The inverse can use a single continuous Green operator on $E$ and the convergent series in $-Q_*^{-1}T$ with norm at most $1/2$. Only translated reaction pairings vary with phase.
+
+The normalized carrier projection fixes a positive lower bound $G[u_\theta+v]\ge g_*>0$ by the free harmonic decomposition. The phase mean of $T[u_\theta]$ is nonpositive by U4. Thus $R\ge0$. Any field with nonzero carrier amplitude is a positive multiple of one of these tests. The zero projection is stable by coercivity. Therefore the actual stress loss $b=\sigma-s(\mu,Z)$ satisfies $0\le b\le R/g_*$. Nonnegativity uses the continuous optimum and the fact that checks relax the cone.
+
+If $b\to0$, U40's compactness proof gives $\mu\rightharpoonup\mu_*$ and $\|T\|\to0$ by compact traces. Every normalized $G=1$ negative or zero test then has subsequential limit equal to a normalized translate, possibly plus an invisible affine in the exceptional case below. Its carrier projection thus converges in magnitude to the prescribed magnitude. This statement is uniform by contradiction on subsequences. In the slice of prescribed amplitude every negative test consequently has $G=1+o(1)$. Dividing by this $G$ proves $b=(1+o(1))R$ for these individual designs. Take direct near-optimizers first, which eventually satisfy the restriction on $T$ and give $R_{N,m}\to0$. Then take near-minimizers of $R$, which have $b\to0$ by the elementary bound. Infima can be approached to vanishing relative error by positivity from U15 and U40. This proves U49. Prescribed converging check sets work by the same argument.
+
+**Midpoint-only springs.** Let $l$ be a nonzero relative affine tilt invisible at the midpoint. Split $E=E_0\oplus\mathbb R l$ with $E_0$ a closed complement containing the constant opening, and use the gap restriction only on $E_0$. In the phase formula take the supremum also over $z\in\mathbb R$. Replace $u_\theta,g_\theta,E$ there by $u_\theta+zl,g_\theta+zCl,E_0$, respectively, keeping $p_\theta$ fixed. Indeed $Q_*(l,\cdot)=0$. The linear slack may now have either sign. For fixed $z$ strict feasibility still holds. If there is a negative checked test with zero projection, adding large positive multiples of it to $u_\theta$ keeps the same projection and makes the infimum $-\infty$, so $R=+\infty$. Otherwise the previous bound applies. For $b\to0$ the two-sided affine control and normalization of U40 give exactly the same passage to the limit. This proves U49 also in this case. No artificial tilt stiffness is introduced.
+
+There is an ordered finite interpretation of the outer infimum. For a fixed design and phase use the preceding Gram rule, and in the tilt case maximize the piecewise quadratic value over its finitely many $z$ intervals (the face equations and inequalities are affine in $z$). One may also use the primal negative infimum with dense fields and strictly positive checked traces, by the constant opening repair. It makes $R$ lower semicontinuous jointly in layouts and check coordinates, since each strictly checked test persists in a neighborhood. For a direct nested evaluation on the compact restricted design set, use dense slice tests $w_i=u_{\theta_i}+v_i$ with $v_i\in E$. Take the maximum of zero and the first $n$ continuous functions
+$$
+ \min(1,n[\min_Z Cw_i]_+)\,[-Q_\mu[w_i]]_+ .
+$$
+For no checks the first factor is one. This increases to $R$ and its compact minima increase to the minimum by subsequence compactness. Compute each continuous minimum by a dense layout list on the **unrestricted mass simplex** with a penalty $j(\|T\|-c_*/2)_+$ and let $j\to\infty$ first at fixed $n$ after dense minimization. The norm is continuous by compact traces and is a limit of finite unit-test maxima. This specifies the rate for arbitrary pressure support by ordered limits, without a uniform power or a finite stopping guarantee.
+
+## 15. An explicit rate for square-integrable pressure on separated lines
+
+The logarithm in U18 need not occur. Retain hypotheses 1–2 of [Sharp contact sampling](SHARP_CONTACT_SAMPLING.md) at fixed load, with the carrier projection taken on the free fundamental pair as there. Replace hypothesis 3 by these conditions:
+
+* The reaction is $\sum_i p_i(x)\,dx\,\delta_{y_i}$ on finitely many distinct lines separated from the spring levels. Each $0\le p_i\in L^2(\mathbb T_L)$ is nonzero. The lines can be physical overlap edges or strictly inside. Additional gap zeros may carry no reaction.
+* For a physical edge line use a $C^1$ gap with strictly positive inward derivative near its pressure support. For interior lines no slope assumption is imposed. For the lower bound at a physical edge when the zero set is larger, localize the longitudinal tests in the indicated slope neighborhood.
+
+Define
+$$
+ A_i=\begin{cases}
+ A_F&\text{physical edge},\\
+ 1/(4D)&\text{interior},
+ \end{cases}
+ \qquad H_i=\frac{2\zeta(3)A_i}{(2\pi)^3},\qquad
+ c_i=H_i L^3\|p_i\|_2^2/M .
+$$
+Use unaveraged longitudinal integrals for the norms. Then
+$$
+ \boxed{K_{N,m}^{\rm check}-K=C_N N^{-3}
+ +\frac{(\sum_i c_i^{1/4})^4}{m^3}
+ +o(N^{-3}+m^{-3}).}\tag{U50}
+$$
+Omit the first term for unlimited springs. When the check contribution has positive limiting share the counts in arbitrarily small disjoint collars have fractions $c_i^{1/4}/\sum c_l^{1/4}$. There is no interval or finite-tip decomposition of the pressure support in this result.
+
+**Lower estimate.** Use the independent U18 spring test. For an interior line take a fixed smooth periodic function $T$ approximating $p_i$ in $L^2$ and the U7 projected cylinder interpolant $q_i$ through **all** checks in its collar. Use relative gap $(1-q_i)\chi_i(y)T(x-\theta)$ with a smooth cutoff equal to one at the line and supported inside the collar. Its value vanishes at every check. Use opposite half displacements. The translated mean pressure pairing is $\int p_i T$ by zero mean of $q_i$ at each height. There is no spring work in this collar. The averaged squared bending bound is
+$$
+ \frac{D n_i^3}{H_I L^3}\int T^2+O_T(n_i^{5/2}+1),
+$$
+by U7, product expansion and compact transverse support, where $n_i$ counts checks in the collar. Here $H_I/D=H_i$ exactly. The translated multiplier can have either sign.
+
+On a physical edge use the lift in U18 §3 with $T$ fixed smooth supported in the positive-slope neighborhood and safety subtraction $m^{-6}$ on the **whole** line. Its averaged energy divided by $m^3$ is at most $(n_i/m)^3\int T^2/(H_iL^3)+o(1)$ by the same Fourier estimate. To handle additional gap zeros outside this neighborhood, multiply the lifted field by a smooth longitudinal cutoff translated with $T$, equal to one on its support, between zero and one, with support in the slope neighborhood. For this cutoff choose transverse collar width sufficiently small that the inward inequality holds throughout the support. The leading Hessian term can only decrease in the positive bending metric. Lower derivative terms are $o(m^3)$ by the uniform $L^2$ bound of the lift and interpolation with its $O(m^{3/2})$ Hessian norm. At projected sites the trace before cutoff is negative by the safety margin. The U18 Poisson estimate for the inward change uses only the $O(1)$ sup norm and $O(m)$ Lipschitz bound of the trace here. Thus subtracting the lift at a fixed multiple of $m^{-3}$ passes all checks, also after multiplication by the cutoff since the original gap is nonnegative. The average linear contribution is $\int p_i T+o(1)$. Such smooth approximants exist by compactness of the pressure support inside the slope neighborhood.
+
+Optimize the scalar multiples of $m^{-3}$, then let $T\to p_i$. For fractions $\alpha_i$ this costs at least $\sum_i c_i/\alpha_i^3$ in the scaled price, with an infinite bound for any vanishing fraction. The collars can be fixed before taking the limit. Minimizing over the simplex gives U50 and its allocation.
+
+**Recovery and slack on irregular zero sets.** On each line use uniform grids of step $h_i=L/n_i$ with the stated fractions. Use the unmodified positive linear interpolation assignment of U22, including at grid nodes outside the zero set. Write $g_i$ for the unshifted trace. Then $g_i\in H^3(\mathbb T_L)$. Indeed each high harmonic is a diagonal compliance $O(|k|^{-3})$ times the corresponding pressure coefficient, plus separated transfer from the other pressure lines and spring levels. The free high blocks are invertible. The same three-order bound follows by rescaled energy and trace, and all right-hand sides have square-summable coefficients by the $L^2$ hypotheses and bounded displacement on the spring rows. Finitely many remaining modes do not affect this conclusion.
+
+The trace and its first two derivatives vanish almost everywhere on $\{p_i>0\}$ by contact and the Sobolev level-set property, and so does its third derivative almost everywhere there. In fact the first two derivatives and the trace vanish on the **closed support** of $p_i\,dx$ by continuity. The third derivative vanishes almost everywhere on that closed set by applying the level-set property to the second derivative. For any cell meeting the support, Taylor integration from a support point gives a nodal value bounded by $C h_i^{5/2}\|g_i'''\|_{2,\rm cell}$. The assigned mass is at most $h_i^{1/2}\|p_i\|_{2,\rm cell}$. Hence total slack is bounded by
+$$
+ C h_i^3\|p_i\|_2\,\|g_i'''\|_{L^2(\{\operatorname{dist}(\cdot,\operatorname{supp}p_i)\le h_i\})}
+ =o(h_i^3)
+$$
+uniformly in translation. This step is needed since the check points themselves can have strictly positive gap.
+
+For the squared residual, first approximate each fixed $p_i$ by a finite trigonometric sum. U22 gives $H_i h_i^3\|p_i\|_2^2$ to leading order by the separated symbol of U23, using the continuing profile on both sheets at an interior line. Pass to $L^2$ by the uniform interpolation bound of U22 and the triangle inequality on the norm. All bounded modes have residual $O(h_i^2)$ at fixed load. Thus the separated spring and check terms add as in U23. Completion of the square with proportional additional stiffness proves U50. If some separated physical edge lines instead satisfy the genuine nonzero tip hypotheses of U18, those lines alone determine the leading logarithmic check term. Allocate $m/(\log m)^{1/4}$ sites per remaining square-integrable line, which costs $o(m^{-3}\log m)$ on each and uses $o(m)$ sites in total. Use the lower tests just on the singular lines for that leading equivalent.

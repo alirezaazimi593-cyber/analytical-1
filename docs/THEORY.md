@@ -202,3 +202,14 @@ For the staggered plates [A28–A31](ALL_LOAD_PLACEMENT.md) give strong price cu
 ## Finite-ratio and all-target results
 
 [U29–U39](FINITE_PITCH_CONTACT.md) express the transition coefficient through the centered positive rules for a logarithmic kernel. The common phase and the permitted longitudinal spring modulation both enter the proof. [U40–U42](ALL_TARGET_DISCRETENESS.md) instead fix the load and characterize the requisite sampled set by the reaction projection. [G35–G38](GENERAL_SPECTRAL_CONTROL.md) give a multi-component criterion in the full negative space, including zero modes, and an obstruction to a common power law. [A32–A34](AREA_FORMATION.md) give an independent second-derivative formulation of the band criterion.
+
+## 17. Which rates depend on the contact mechanism?
+
+[U52](FINITE_PITCH_CONTACT.md) joins the sparse, finite and dense regimes in one onset equivalent. With $J_+=\max(0,\log(L/(mW)))$, the dimensionless finite-ratio coefficient needs the subtraction
+$$
+ \frac{J_+^2}{2[(1+2\gamma)\log m+2\gamma J_+]},
+ \qquad \gamma=\frac{\Sigma_0^2}{\Sigma_\epsilon^2-\mathfrak b}.
+$$
+It comes from allowing opposite first moments of the edge reaction rules. At fixed target [U49–U50](ALL_TARGET_DISCRETENESS.md) use pressure error in the complementary energy norm and the slack at the chosen checks. [G45](GENERAL_SPECTRAL_CONTROL.md) shows exactly why topology and negative dimension alone cannot replace the reaction data. For the original plates a separate [chord certificate](FINITE_LOAD_PLACEMENT.md) excludes any area contribution over extended finite-stress ranges.
+
+The fixed-cone energy tests are separate from the history-dependent residual of [G39–G44](GENERAL_SPECTRAL_CONTROL.md). In a sliding patch perturbations of the radius $fp$ contribute to the tangent. Under one scalar coupled compliance the whole loading history enters through two moving interval endpoints. Their running extrema give a closed expression even with repeated reversals.

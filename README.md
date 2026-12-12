@@ -4,6 +4,15 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
 
+## Latest analytical results
+
+- [Manuscript §§8.39–8.41](manuscripts/optimal-connector-placement.md) and [F13](docs/FINITE_LOAD_PLACEMENT.md) certify a pure pair of extreme rows for $0<\sigma-\sigma_0\le0.01635$ MPa at $(o,e)=(20,5)$ mm and through $0.01065$ MPa at $(40,10)$ mm. Both are sufficient intervals. The sign of the whole-load area statistic outside them remains open.
+- [U43–U48, U51–U52](docs/FINITE_PITCH_CONTACT.md) include the odd-mode correction in the sparse limit, extend the elementary staggered optimum through $8\exp(-13/6)$ and specify an absolutely convergent series with finite terms and error bounds at every positive ratio.
+- [U49–U50](docs/ALL_TARGET_DISCRETENESS.md) give the fixed-target reaction equivalent under A1 and an explicit coefficient for square-integrable line pressures. [G45–G46](docs/GENERAL_SPECTRAL_CONTROL.md) prove that even fixed negative dimension does not select a universal exponent.
+- [G39–G44 and §16.5](docs/GENERAL_SPECTRAL_CONTROL.md) treat pressure-dependent friction in specified histories, including switches, an exact scalar continuous-time law and a continuum obstruction. The distinction between a residual singularity and a conservative buckling load matters.
+
+[Verification record](docs/BENCHMARKS.md) · [Assumptions and unresolved issues](docs/AUDIT.md)
+
 ## Free boundaries, feedback and moving pressure
 
 - [H18–H22](docs/UNIFORM_GRAPH_PLATES.md) give four analytic switches between five optimal supports for a small-contrast bilateral two-sheet family under uniform compression. The inputs include an open set and an equal-material example with unequal thicknesses. The two positive-area regimes have an inverse-square cost. The other three have an inverse-cube cost.
@@ -198,6 +207,6 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 
 [Manuscript §§8.37–8.38](manuscripts/optimal-connector-placement.md) now separate three results.
 
-- [U29–U39](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-7/2)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers.
+- [U29–U39 and U47](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-13/6)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers.
 - [U40–U42](docs/ALL_TARGET_DISCRETENESS.md) characterize convergence for prescribed checks at every fixed strict A1 target. [G35–G38](docs/GENERAL_SPECTRAL_CONTROL.md) give the spectral coverage criterion and a finite matrix test for general assemblies.
 - [A32–A34](docs/AREA_FORMATION.md) reduce the positive-band residual to second derivatives and a conserved transverse quantity. The actual signs for the two reference geometries remain open.

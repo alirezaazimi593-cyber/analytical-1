@@ -203,3 +203,7 @@ $$
  \min\{w K^2,\ C_{\rm sh}^3(DL)^2 h^{-5}\}.
 $$
 More generally split at $h$ and add $(2h)^{1/3}m_h^{2/3}$ to the bound $C_{\rm sh}(DL)^{2/3}h^{-5/3}$ for $J_0$, where $m_h$ bounds the **off-cut** mass in the two collars. With no collar information one may instead insert $K$ for $m_h$. A21 gives the little-oh improvement A27 at the ceiling, without supplying a numerical stress at which a specified collar first becomes empty. These formulas preserve the distinction between a rate and an effective interval certificate.
+
+### 9.2. A smaller stress range for the whole-load statistic
+
+At fixed $k_0$ in C17 the entire contribution from $0<\sigma-\sigma_0\le d_*$ is exactly zero for $d_*=0.01635$ MPa at $(o,e)=(20,5)$ mm and $d_*=0.01065$ MPa at $(40,10)$ mm by [F13](FINITE_LOAD_PLACEMENT.md). Start the compact stress enclosure at $\sigma_0+d_*$, using the lower free-stress bracket and rounding the start down if needed. No low-budget tail allowance is then needed for these examples. Retain the high-load bound of §9.1. This is an exclusion, not a determination of the sign of the supremum over the remaining loads.

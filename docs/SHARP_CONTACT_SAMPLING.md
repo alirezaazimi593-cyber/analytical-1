@@ -295,8 +295,12 @@ $$
  W_{\rm as}=4L\exp\!\left[-\frac{A}{d}-\frac{\beta}{\kappa}
  -\frac{a_1}{\kappa m_1}+\frac{a_0m_2}{\kappa m_1^2}\right].
 $$
-One may replace $W$ by $W_{\rm as}$ in U24–U28 wherever it occurs in the **count scales** and in the leading equivalent $C_Z\sim32H_e L^3 m_1^2d^2/(\pi^2 M W)$. Indeed $W/W_{\rm as}\to1$ and the absolute logarithmic derivative of $\mathcal F$ is at most one on either side. The local physical gap estimate U26 still refers to actual endpoints. These results leave the sharp prefactor at bounded $mW/L$, general contact sets away from onset, and the reference area-formation tests open.
+One may replace $W$ by $W_{\rm as}$ in U24–U28 wherever it occurs in the **count scales** and in the leading equivalent $C_Z\sim32H_e L^3 m_1^2d^2/(\pi^2 M W)$. Indeed $W/W_{\rm as}\to1$ and the absolute logarithmic derivative of $\mathcal F$ is at most one on either side. The local physical gap estimate U26 still refers to actual endpoints. The sharp prefactor at bounded $mW/L$ is derived separately in §§7.6–7.7 and the linked proofs. The reference area test remains open outside the intervals of [F13](FINITE_LOAD_PLACEMENT.md).
 
 ### 7.6. Subsequent coefficient and coverage results
 
 [U29–U39](FINITE_PITCH_CONTACT.md) now give the coefficient for every strictly positive finite limiting ratio, an elementary optimum up to $8\exp(-7/2)$ and a further vanishing-ratio equivalent at the exponential threshold. [U40–U42](ALL_TARGET_DISCRETENESS.md) characterize all-target convergence under A1 using the translated reaction support.
+
+### 7.7. Subsequent sharp continuations
+
+[U43–U48, U51–U52](FINITE_PITCH_CONTACT.md) give the remaining sparse constant and combine all ratios under this section's hypotheses. [U49–U50](ALL_TARGET_DISCRETENESS.md) supply a general A1 reaction formula and the separated square-integrable line theorem, including irregular zero sets. These conclusions have different orders of limits.

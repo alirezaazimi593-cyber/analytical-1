@@ -260,3 +260,7 @@ $$
  \min_{[a,b]}\left(\tfrac52 U+2T-\tfrac32 V-J\right)>H_{\rm in}.
 $$
 In particular the reverse weak inequality throughout the interior excludes every positive band. On a positive band $f$ equals A34, while atoms still enter through the original jump conditions. This reformulation uses second derivatives and one integrated scalar. It neither assumes nor proves that either reference geometry satisfies the exclusion inequality. It provides an independent check on C17 computations and the clearance sensitivity.
+
+## 11. An independent exclusion using the free fundamental
+
+[F13](FINITE_LOAD_PLACEMENT.md) excludes interior maxima for the optimal extreme pair through increments $0.01635$ and $0.01065$ MPa in the two reference geometries respectively. Thus A18 cannot hold there. This strengthens the low-stress exclusion in §6 while leaving its high-stress assertion intact. No strict lower bound on the pointwise gap at a spring is needed. See [C17 and §9.2](AREA_CERTIFICATES.md) for the reduced interval still requiring a sign determination.

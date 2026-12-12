@@ -206,6 +206,214 @@ $$
 $$
 Indeed the two total lengths are $2T$ and $T$, and the union has at most as many intervals as the two lists together. Apply U35 on each fixed block to use this maximum, then Jensen across blocks. Their mean density is at most $1+2/R+O(1/T)$, up to a vanishing end fraction. Let the physical limit precede $T\to\infty$, $R\to\infty$ and $\epsilon\downarrow0$. This proves U39, including the spring term by the same independent band argument.
 
-## 6. Interpretation
+## 6. Scope of U29–U39
 
-U29–U31 determine the coefficient for every strictly positive finite limiting ratio by converging bounds. U37 is elementary on a nonempty interval and U39 handles one further simultaneous limit. For $J$ comparable to $\log m$ or larger the affine cutoff in §5.2 no longer has negligible cost. U24 still gives the order there. The present results do not determine arbitrary-load contact topology, the reference C17 signs, or sharp constants for arbitrary multi-component mechanisms.
+U29–U31 determine the coefficient for every strictly positive finite limiting ratio by converging bounds. U37 is elementary on a nonempty interval and U39 handles one further simultaneous limit. For $J$ comparable to $\log m$ or larger the affine cutoff in §5.2 no longer has negligible cost. Sections 7–10 below account for the cost of those slopes, extend the elementary interval and join the three asymptotic regimes. For fixed targets see [U49–U50](ALL_TARGET_DISCRETENESS.md).
+
+## 7. The sharp coefficient on the entire unresolved sparse side
+
+Retain the hypotheses of §1 and the normalization $G[u_0]=L$ of [Five steps](FIVE_STEPS.md). Put $J=\log(h/W)$ and suppose **only** $W/h\to0$, $m\to\infty$, $d\downarrow0$ (also $N\to\infty$ when restricted). Define
+$$
+ \rho=\frac{\log m}{J},\qquad
+ \gamma=\frac{\Sigma_0^2}{\Sigma_\epsilon^2-\mathfrak b}>1,\qquad
+ \delta=\gamma(1+\rho),\qquad
+ H=\rho+2\delta,\qquad
+ B_s=\frac32-\frac{1}{2H}.
+$$
+Here $\Sigma_0,\Sigma_\epsilon$ are the sums of the two free shape values at an overlap endpoint and at the near row. The strict odd screen and convex shape give the inequality for $\gamma$. Then
+$$
+ \boxed{K_{N,m}^{\rm check}-K
+ = X+\frac{ZJ}{M} B_s+o(X+ZJ/M).}\tag{U43}
+$$
+In particular the $3/2$ coefficient in U39 is recovered for $\rho\to\infty$. At $d\log m\to t<A$ the limiting value is
+$$
+ B_s\to\frac32-\frac{A-t}{2(t+2\gamma A)} .
+$$
+There is a finite correction even at $t=0$. The same aligned staggering as U37 attains the result. The optimizing pressure replacement in the proof generally **does not** preserve the first moment of either patch separately.
+
+It suffices by U39 and subsequences to take $\rho$ bounded. Thus $dJ\asymp1$, $F=\kappa PJ\asymp1$ and $ZJ=PFh^2\asymp d h^2$. Use U26a about the patch centers to obtain $g_\theta/(F h^2)\to x^2/2$ locally uniformly at offset $hx$ along either edge. For $|x|\ge R$ and $h|x|$ small, U26 bounds the same ratio below by $c x^2$ for any sufficiently large fixed $R$. Reflection in the longitudinal phase origin preserves the fixed-carrier minimization, which is strictly convex off that carrier. Hence the contacts are centered at the cosine extrema by uniqueness, confinement and the one-patch hypothesis. The second center is a half-period away. Use aligned offsets in everything below.
+
+### 7.1. Two slope compliances
+
+Allow two probability rules of bounded scaled support and means $b_i$ relative to those centers. Write $\eta_i$ for the centered physical pressure minus its rule, in **probability** units. The errors on the two sheets are applied to the gap. The squared inverse work on the carrier complement $E$ of [U18](SHARP_CONTACT_SAMPLING.md), divided by $ZJ$, is
+$$
+ \rho(b_1^2+b_2^2)+\delta(b_1-b_2)^2+o(1).\tag{U44}
+$$
+For the high modes the inverse symbol is $A_F|\xi_n|^{-3}(1+o(1))$ with the separated off-diagonal negligible as in §4. Up to $|n|\le m$ the Fourier difference is $i h\xi_n b_i+O(h^2\xi_n^2)$ in centered coordinates. The two signs and $1/L$ yield $(A_F/\pi)P^2h^2 b_i^2\log m$, with $O(P^2h^2)$ Taylor and tail errors. A relative symbol error tending to zero costs $o(P^2 h^2\log m)$ by splitting at a fixed cutoff. These statements are uniform on bounded support. The pressure mean is zero by symmetry.
+
+The only low coordinate with a first-order pairing and inverse of order $1/d$ is the odd free sine with gap $\Sigma(y)\sin(q(x-\theta))$ and geometric work $L$. The two slopes are $q\Sigma_0$ and $-q\Sigma_0$. Its installed work is
+$$
+ Ld\,c_o+o(d),\qquad c_o=\Sigma_\epsilon^2/\mathfrak b-1>0.
+$$
+Here $x$ inside the sine is the physical axial coordinate. The uniform rows decouple sine and cosine and the longitudinal mean. Eliminating the uniformly gapped complement at this harmonic costs $O(d^2)$ in the work and $O(dPh)$ in the linear pairing. The cosine pairings are $O(Ph^2)$ and the mean vanishes. Thus the odd sine contributes $P^2h^2 q^2\Sigma_0^2(b_1-b_2)^2/(Ld c_o)$ at leading order. Indeed
+$$
+ \frac{q^2\Sigma_0^2}{\kappa Ld c_o J}
+ =\gamma(1+\rho)+o(1)
+$$
+by $a_0=q^2\Delta_0$, $m_1=L\Delta_0/\mathfrak b$ and $d(J+\log m)\to A=a_0/(\kappa m_1)$. This proves U44 including the normalization of the low-mode correction. Omitting that sine or discarding its sign at the second edge changes the optimum.
+
+### 7.2. Upper bound
+
+Use staggered grids of scaled pitch two and offset one, rounding the counts as in U39. For a common center $t\in[0,1]$ between successive union sites, the bracketing pairs are $[0,2]$ and $[-1,1]$. Assign probabilities so their relative means are $b_1=-v$, $b_2=v$, where $w=1/(2H)$ and $v=\min(t,1-t,w)$. The clipping keeps both means in the indicated pairs and $0<w<1/4$. Reflect or exchange the labels on the next interval. Rounding changes the scaled lengths and chosen means by a factor $1+o(1)$.
+
+Twice the slack divided by $ZJ$ is the sum of the centered second moments up to $o(1)$. On the two bracketing pairs it is
+$$
+ 1+2t-2t^2-2v+o(1).
+$$
+U44 adds $2Hv^2+o(1)$. On $0\le t\le w$ the total leading expression is $1+2(H-1)t^2$, increasing up to $w$. On $w\le t\le1-w$ it is $B_s-2(t-1/2)^2$. The remaining part follows by reflection, giving supremum $B_s+o(1)$. The check residual has norm $O(\sqrt{ZJ})$. Its low sector pairs negligibly with the U27 spring residual by the low-mode estimate there, and the high-sector cross work is $o(MX+ZJ)$ by the separated inverse argument of U24. Proportional strengthening and completion of the square as in U24 §7.4 prove the upper bound. No longitudinal modulation is required.
+
+### 7.3. Phase control for arbitrary purchased measures
+
+By U24 it remains to treat $MX=O(ZJ)$ and feasible designs of excess $O(dh^2)$. Let $u_\theta$ be the translated actual continuous critical field at fixed carrier amplitude. Write $Q_\mu$ for the competing form, and $v_\theta$ for the unit odd sine just used. The mass concentration in U24 §7.2 gives equal limiting transverse masses for $\mu/d$ at the two rows. We shall use, uniformly in phase,
+$$
+ \begin{aligned}
+ Q_\mu[v_\theta]&=Ld c_o+o(d),\\
+ Q_\mu(u_\theta,l)&=P(l_1+l_2)+o(d)\quad\text{for bounded relative affine gaps }l,\\
+ C(\theta)&=Q_\mu(u_\theta,v_\theta),\qquad
+ \sup_\theta |C'(\theta)|=o(d).
+ \end{aligned}\tag{U45}
+$$
+Here $l_i$ are the gap values at the physical cuts $0,o$.
+
+For details, $A_0(\theta)=Q_\mu[u_\theta]\ge0$ has mean $O(dh^2)$ by exposure. It is a phase-independent constant plus the spring term. Its phase derivatives up to order seven are $O(d)$ by U35. Hence $A_0/d\to0$ uniformly. On any weak limiting measure of $\mu/d$ denote the two row measures by $\lambda_1,\lambda_2$. With the near base gap $\Delta_0-\Delta_\epsilon\cos$ and the far one $\Delta_0+\Delta_\epsilon\cos$, the first Fourier coefficient of $\lambda_2-\lambda_1$ and the second of $\lambda_1+\lambda_2$ vanish by this constant-work identity. The latter proves the sine-square assertion. To check the other moments, use the signed odd cosine variation with gap
+$$
+ (2y/o-1)\Sigma_0+\Sigma(y)\cos(q(x-\theta)).
+$$
+At the free limit it preserves both endpoint zeros and full nonnegativity for all sufficiently small signed amplitudes as in U24. Its free cross work is zero. The limiting purchased cross work divided by $d$ must be zero, since the limiting free trial is tight and the signed trials are feasible at every phase. In this statement one tests the **free** perturbed trials directly, whose whole free quadratic work is $-Ld(1+t^2)$. The coefficient of the first harmonic in the cross term is $(\Delta_0\Sigma_\epsilon+\rho_e\Delta_\epsilon\Sigma_0)(\lambda_1+\lambda_2)^{\wedge}_1$, with $\rho_e=1-2e/o$, and the second is proportional to $(\lambda_2-\lambda_1)^{\wedge}_2$. Both prefactors are nonzero. Consequently both first and second moments vanish separately on each row. Affine pairing now follows from $P\sim Ld\Delta_0/\mathfrak b$. Odd sine pairing divided by $d$ tends to zero with its derivative by the same moments, free orthogonality and the smooth separated row convergence in U35. This proves U45 without assuming a uniform longitudinal purchase.
+
+In fact $A_0$ varies by $o(dh^2)$ across any fixed number of pitches. Truncate the phase series at $h^{-2/5}$ in fixed units as in U35. The tail is $O(dh^{12/5})$ and variation of retained terms is $O(dh^2 h^{1/5})$ on such a block. The same holds for $A$ after the independent spring-band tests, whose first phase derivative is $O(d^2N^{-3})$ for the change. Its mean is at most $M(K_{\rm trial}-K)-(1-o(1))MX$ in the limiting optimization of those tests. During localization keep their coefficients fixed as in U35. Their gap amplitude is $O(dN^{-3})$ and their supports avoid both edge collars. Their cross work with the odd sine of amplitude $O(h)$ is $O(h d^2N^{-3})$ by the free eigenrelation and bounded spring mass. The affine cross work is smaller.
+
+### 7.4. Sharp primal slopes and a midpoint inequality
+
+Take a fixed long block in aligned scaled coordinates. Subdivide both projected lists further by artificial nodes, including both ends, to keep gaps bounded by a fixed $R$. For a uniform auxiliary coordinate $z$ in this block let $m_i(z)$ be the midpoint of its enclosing gap of length $l_i(z)$ on line $i$. Evaluate the actual trial at center $t=(m_1+m_2)/2$ and put $s_i=m_i-t$, so $s_2=-s_1$. At every projected check in that gap system, in coordinates $x$ relative to $t$,
+$$
+ c_i+s_i x\le x^2/2-\epsilon,\qquad
+ 2c_i=l_i^2/4-s_i^2-2\epsilon.
+$$
+Indeed $|x-s_i|\ge l_i/2$. For use at block ends keep projected checks from the neighboring blocks too. An outside point is no closer to the midpoint than the artificial end. We subtract this affine trace at physical amplitude $Fh^2$. The intercept is a single relative affine gap across the two sheets interpolating $Fh^2 c_i$ at the two ends. Its quadratic cost is $O(dh^4)$ by its zero free energy, and U45 gives the correct intercept work even if $d\ll h^2$.
+
+Realize the slope vector $s=(s_1,-s_1)$ by two parts. Use local slopes $s^{\rm loc}=(\rho/H)s$ and odd slopes $s^{\rm odd}=(2\delta/H)s$. For the first, at each edge use the trace $F h\,s_i^{\rm loc} p_m(x_{\rm phys})$ with physical distance to that center and
+$$
+ p_m(x)=\frac1{q H_m}\sum_{n=1}^m\frac{\sin(n q x)}{n^2},
+ \qquad H_m=\sum_{n=1}^m1/n .
+$$
+Use the two exact collar lifts of U18 §3. Then $p_m(hx)/h\to x$ uniformly on bounded sets by the sine Taylor bound and $H_m\sim\log m$. The trace Lipschitz bound is one, its normal lift derivatives are uniformly bounded by absolute summation, and its squared work is at most $1/(\kappa H_m)+O(H_m^{-2})$ by the two Fourier signs in that lift. For the second use $F h\,s_1^{\rm odd}v_\theta/(q\Sigma_0)$. Its edge values vanish at the centers and its slopes have the required signs. These tests pass every actual check for small $h$: use the strict margin on bounded scaled intervals, quadratic growth outside, and the inward derivative bound for projected checks in the fixed collars. The perturbation has physical gradient $O_R(h)$ there. Elsewhere use the positive base margin. At the affine intercept the normal variation is $O_R(h^2)$.
+
+The local linear pressure work is zero by oddness and the collar supports, via stationarity with the actual continuous reaction. The free cross work of the local lift with the odd sine is $O_R(dh^2/H_m)$ by its free eigenrelation. All remaining quadratic cross terms are negligible because the local lifts avoid purchases and the affine gap has zero free cross term. By U45 the total slope cost divided by $ZJ$ is bounded above by
+$$
+ \frac{|s^{\rm loc}|^2}{\rho}+
+ \frac{|s^{\rm odd}|^2}{2\delta}+o(1)
+ =\frac{|s|^2}{H}+o(1).
+$$
+The first expression uses the actual positive $\rho$, so its first term tends to zero if $\rho\to0$. The possible **linear** odd work of uncontrolled sign is a constant times $h\,s_1 C(\theta)$ with bounded multiplier independent of $z$. Its block average is $o(dh^2)$ because each midpoint error $m_i-z$ integrates to zero on every whole gap and $C$ varies by $o(dh)$ on the block by U45. This cancellation is why one averages the paired midpoint tests before estimating that term.
+
+Consequently the block mean of $A/(ZJ)$ is bounded below, up to $4\epsilon+o(1)$, by the uniform $z$ average of
+$$
+ (l_1^2+l_2^2)/4-\frac{\alpha}{2}(m_1-m_2)^2,\qquad
+ \alpha=1+1/H<3/2 .
+$$
+Use the phase flatness of §7.3 to replace the value at the selected $t$ by that block mean. With block length $T$ and union gap lengths $y$, the mean of $(m_i-z)^2$ is $\sum_{\text{gaps on line }i}l^3/(12T)$ on each line. The mean of $((m_1+m_2)/2-z)^2$ is at least $\sum y^3/(12T)$ by centering separately on every union gap. The parallelogram identity thus gives a lower bound
+$$
+ \frac{3-\alpha}{12T}\sum_{\rm both}l^3+
+ \frac{\alpha}{6T}\sum_{\rm union}y^3
+ \ \ge\ \frac{2-\alpha/2}{\lambda^2}
+ =\frac{B_s}{\lambda^2}, \tag{U46}
+$$
+where $\lambda$ is the combined interval count divided by $T$. The last step uses total lengths $2T,T$ and Jensen. Average over blocks (choose equal lengths tending to any fixed large $T$), use convexity in $\lambda$, and bound the mean density by $1+2/R+O(1/T)$. First take the physical limit at fixed $R,T,\epsilon$, then let both lengths increase and $\epsilon$ decrease. Together with the independent spring gains this proves U43. In particular a bound on the cost of a compact affine cutoff alone would miss a finite part of the sparse coefficient.
+
+
+## 8. A larger elementary interval
+
+The elementary formula in U37 extends to the following interval.
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2),
+ \qquad 0<r\le8\exp(-13/6).}\tag{U47}
+$$
+The equality pattern among attaining periodic mixtures is unchanged. Write $c=\log(8/r)-3/2\ge2/3$.
+
+Here is a sharper bracketing lemma. On a gap of length $l$, the two ends minimize the single-line energy for every center inside if $c_l\ge W_0(1/\mathrm e)$, where $W_0$ is the positive real Lambert function. Translate and scale the endpoints to $0,1$ with right weight $u$. After division by $l^2/2$, subtract from the potential at $-w$, $w>0$, the affine extension of its two endpoint values. The difference is
+$$
+ c_l w(1+w)+(1-u)w^2\log w+u(1+w)^2\log(1+w).
+$$
+For $w<1$ the worst negative contribution divided by $w(1+w)$ is $-w\log w/(1+w)$, maximized at $\log w=-1-w$. The other side follows by reflection. The affine minorant proves optimality by expanding around the two-site rule and using U33 on the difference. Conversely for a smaller $c_l$ an added site at the maximizing offset and sufficiently small **positive** $u$ gives strict improvement by a small mass transfer at fixed mean. This is a sharp universal threshold for this local lemma. Individual periodic patterns may admit a weaker condition.
+
+Repeat U38 with $x\ge7/10$. Here $c+\log x\ge 2/3+\log(7/10)>3/10>W_0(1/\mathrm e)$. The strict inequalities follow from the first four terms of $\exp(11/30)$ and the first five of $\exp(13/10)$ respectively. In the tangent comparison use
+$$
+ (8x^2+y^2-9)(1-1/x)
+ \ge 8(x-1)^2-4|x-1||y-1|
+$$
+since $y\le2x$ and $(y+1)/x<4$. Together with $c[8D(x)+D(y)]$ this is positive except at $x=y=1$ by $c(8c+8)>4$. For $x<7/10$ the right side of U38 times twelve is at most
+$$
+ 48e^{-3-2c}+9c-(16c+9)3/7+4c/7 .
+$$
+This particular upper estimate grows for large $c$, so it must be used only while $c$ is small. For $2/3\le c\le1$ it is strictly negative by $48e^{-13/3}<1$ and $(19-27)/7<-1$. For $c\ge1$ use the lemma already for $x\ge1/2$ since $1-\log2>3/10$, and the original negative tangent for $x<1/2$, bounded above after multiplying by twelve by $48e^{-5}-7c-9$. The same square estimate works for $x\ge1/2$ with $(y+1)/x\le4$. The length averages in U38 finish U47. The bracketing rule on the staggered grids attains the bound.
+
+## 9. An explicit series for all positive finite ratios
+
+This removes continuous minimizations, implicit cell radii and unspecified refinement schedules from the evaluation of U31. The cost of the resulting finite sums can be very large. The formula concerns the limiting coefficient. A rate for the physical remainder in U29 would require further estimates.
+
+Write $a=r\exp(3/2)/4$, $k(x)=x^2\log(|x|/a)/2$, $D=a^2\exp(3)/4$. Then $k(x)\ge x^2-D$ by minimizing $k(x)-x^2$. The nonnegative function $k_+=\max(k,0)$ is convex. A fallback pattern uses both lines of pitch four, density $1/2$, with price at most $B_0=1+r^2/8+|k(4)|$ by the bracketing rule. Thus $\mathcal C\le B_0$.
+
+### 9.1. A uniform finite radius
+
+For patterns of price $\le B$ let
+$$
+ g=\sqrt{2(B+D)},\quad b=2+g,\quad
+ U=8(B+D)+k_+(2\max(b,4a)),\quad
+ R=2+b+2(U+D)+2\sqrt{B+D}.
+$$
+Every gap on either line has length $\le g$. Indeed for a rule at its midpoint, with centered random coordinate $X$, the energy is at least $2\mathbb E X^2-D$. There are anchors in $[-b,-2]$ and $[2,b]$ for every center. A minimizing rule at that center can be chosen inside $[-R,R]$.
+
+To verify the last assertion start with a finite minimizing rule from §2. Its potential $V(z)=\mathbb E k(z-X)$ has an affine minorant on the allowed sites touching every charged site, of intercept $v=\mathbb E k(X-X')$ at zero. For the bound it suffices to impose this on the finite support plus the anchors. This follows by first variation and the elementary dual of the linear minimum with fixed mass and mean. One has $-D\le v\le B$ and $V(z)\ge z^2-D$. Also $\mathbb E k_+(X)\le\mathbb E k_+(X-X')\le B+D$ by Jensen with an independent copy. For $|z|\le b$ and $|X|\ge\max(b,4a)$ one has $k_+(z-X)\le8k_+(X)$ by doubling. The remaining range is covered by the constant in $U$. Hence the slope of the affine minorant has magnitude at most $U+D$. It cannot touch $V$ for $|z|>R$. This bound applies to a singleton optimum as well.
+
+### 9.2. The finite expression
+
+Take $0<\epsilon\le1/2$ and use the following parameters.
+$$
+ B=4 B_0^2/\epsilon,\qquad
+ T=\left\lceil 8RB_0/\epsilon\right\rceil+1,\qquad
+ C=T+R+2b+10,\qquad
+ H=10(1+C)^3(1+a+a^{-1})^2 .
+$$
+Here $R,b$ use this $B$. Both $|k|$ and $|k'|$ on $[-2C,2C]$ are at most $H$. For small arguments use $u|\log u|\le1/\mathrm e$ on $[0,1]$ with $u=|x|/a$, and for large ones $\log u\le u$. Put $n=\lceil100H/\epsilon\rceil$ and $h_0=1/n$.
+
+* Enumerate all pairs of nonempty subsets of the $nT$ mesh points in $[0,T)$, repeated with period $T$. On each line and at each mesh center use only mesh sites at relative distance $\le R+2$ with anchors on both sides at distances between one and $b+1$. Discard the pattern if either anchor is absent anywhere on this center mesh. The anchors are required to exist, but need not carry mass.
+* Form the list of all bracketing two-site rules with their exact barycentric weights and any centered singleton. Let $d_0$ be the list length at this line and center. Take all convex combinations with coefficients nonnegative integer multiples of $1/\lceil100 H d_0/\epsilon\rceil$ summing to one. Minimize U30 over this finite list. Use the two-line sum and the maximum over mesh centers, **adding** $8H/n$ to the resulting pattern price.
+* Include the fallback pattern at price $B_0$. Take the minimum over feasible individual prices and all pairs of prices interpolated linearly to density one when the two densities straddle one. Denote this finite expression by $V(\epsilon)$. A minimum or maximum of two numbers uses $(u+v\mp |u-v|)/2$.
+
+Then
+$$
+ \boxed{0\le V(\epsilon)-\mathcal C(r)\le 4\epsilon,\qquad
+ \mathcal C(r)=V(2^{-1})+
+ \sum_{j=1}^{\infty}\left[V(2^{-j-1})-V(2^{-j})\right].}\tag{U48}
+$$
+The series converges absolutely, with error at most $4\,2^{-j}$ when stopped at $V(2^{-j})$. Integer selection, comparisons, arithmetic, square roots and elementary exponentials and logarithms suffice at each stage. There is no assertion that this series reduces to a single elementary function for every $r$.
+
+**Proof of the enclosure.** At an off-mesh center take the nearest mesh center, and mix the selected rule with at most $1/n$ of an anchor on the required side to shift the mean exactly. Pair distances are unchanged by re-centering. The resulting change of energy is at most $4H/n$ per line by the total variation bound for the product of two probability measures. This proves the lower inequality for $V$.
+
+Conversely take a finite mixture within $\epsilon/4$ of U31, of total price below $2B_0$. Replace patterns more expensive than $B$ by the fallback. This reduces the price and raises mean density by at most $B_0/B$. For each remaining original pattern choose a uniformly translated interval of length $T$. Copy all sites in the interval enlarged by $R$ on both sides, round to nearest mesh, then reduce modulo $T$ and merge duplicates on each line. The expected combined density before merging is $(1+2R/T)$ times the original density by translation averaging. Every mesh center still sees the two anchors and the rounded optimal rule because of the copied margins. The rule energy changes by at most $2H/n$ per line under rounding. Repair its shifted mean with at most $1/n$ of a rounded anchor at cost at most $4H/n$. The resulting finite probability vector of prescribed mean is a convex combination of the enumerated singleton and bracketing rules. The extreme points of two independent moment constraints have at most two positive entries. Round its mixture fractions by rounding down and distributing the deficit in mesh units. The sum of absolute coefficient errors is at most $2d_0/\lceil100 H d_0/\epsilon\rceil$. The energy changes by at most $4\epsilon/100$. Including the added margin the two-line price increases by less than $\epsilon$. All site differences used above are inside the definition of $H$.
+
+Only finitely many rounded patterns can occur. Their induced mixture with the fallback has mean density at most $1+B_0/B+2R/T$. If the excess is $z>0$, mix in fraction $z/(1/2+z)$ of the fallback at price increase at most $2B_0 z\le\epsilon$. Minimization among one or two patterns can only reduce the price. This proves the stated conservative $4\epsilon$ estimate. The uniform geometric error proves absolute convergence by the triangle inequality.
+
+
+## 10. A single formula along arbitrary count paths
+
+U48 makes $\mathcal C$ continuous on $0<r<\infty$. On any compact subinterval choose common upper bounds for $B_0,D,g,b,U,R$ and then common mesh parameters, taking $H$ large enough for all $a,a^{-1}$ there. The finite expressions are now continuous functions of $r$ on a fixed finite list, with uniform error. Furthermore
+$$
+ \boxed{\mathcal C(r)\sim\frac{8\zeta(3)}{\pi^4}\frac{\log r}{r}
+ \quad(r\to\infty).}\tag{U51}
+$$
+Indeed given any sequence $r_j\to\infty$, first hold $r_j$ fixed in U29 for unrestricted springs. Choose $d_j$ sufficiently small and $m_j$ the nearest integer to $Lr_j/W(d_j)$ so that the actual ratio is within $1/j$ of $r_j$, $d_j<1/j$, and the scaled price $M(K_{m_j}^{\rm check}-K)/Z$ differs from $\mathcal C(r_j)$ by at most $\log(r_j)/(jr_j)$ for large $j$. This is possible by U29 at each fixed $j$. Now U25 applies along this sequence. Use $C_Z\sim32H_eL^3P^2/(\pi^2 M W)$ and $32H_e/(\pi^2\kappa)=8\zeta(3)/\pi^4$. This diagonal proof uses no uniform remainder in the finite-ratio theorem.
+
+For $r=mW/L$ set $J_+=\max(0,\log(1/r))$ and
+$$
+ \mathcal B(r,m)=\mathcal C(r)-
+ \frac{J_+^2}{2[(1+2\gamma)\log m+2\gamma J_+]} .
+$$
+For $m>1$ and **any** simultaneous path in the symmetric onset regime,
+$$
+ \boxed{K_{N,m}^{\rm check}-K
+ = X+\frac ZM\mathcal B(r,m)+
+ o\left(X+\frac ZM\mathcal F(r)\right).}\tag{U52}
+$$
+Use U47 and U43 at zero, continuity and U29 at each finite positive limit, and U51 and U25 at infinity. Every sequence has a subsequence in one of these three regimes. The leading check factor is comparable to $\mathcal F$ along those subsequences, so U52 is a relative equivalent for the total excess. The physical parameters and strict symmetric onset hypotheses are fixed before taking these limits. Neither U51 nor U52 determines the microscopic optimizer for every finite $r$.

@@ -107,3 +107,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Finite-pitch transition, all-load coverage and transverse transport
 
 [Manuscript §§8.37–8.38](../manuscripts/optimal-connector-placement.md) connect the new [cell coefficient](FINITE_PITCH_CONTACT.md), [all-target price conversion](ALL_TARGET_DISCRETENESS.md), [spectral criterion](GENERAL_SPECTRAL_CONTROL.md) and [second-order residual](AREA_FORMATION.md). Existing single-dollar lines surrounding display blocks were restored to double-dollar delimiters. See [audit](AUDIT.md) for unresolved scope.
+
+## Contact resolution and pressure feedback
+
+[F13](FINITE_LOAD_PLACEMENT.md) gives larger verified row-only intervals for both original examples. [U43–U48 and U51–U52](FINITE_PITCH_CONTACT.md) close the symmetric sparse coefficient and supply an explicit finite-term series at all finite ratios. [U49–U50](ALL_TARGET_DISCRETENESS.md) derive the general A1 reaction equivalent and the integrable-square pressure law. [G39–G46](GENERAL_SPECTRAL_CONTROL.md) treat pressure feedback with memory and establish fixed-dimension count counterexamples. See [manuscript §§8.39–8.41](../manuscripts/optimal-connector-placement.md), [arithmetic checks](BENCHMARKS.md) and [scope](AUDIT.md).

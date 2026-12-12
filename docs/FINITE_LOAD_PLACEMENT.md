@@ -227,6 +227,8 @@ Thus no layout can guarantee an increment above 0.0356491789100708 MPa for the r
 
 ## 7. What exactly ends the two-row optimal interval?
 
+The bounds here come from F1–F12. Section 9 strengthens both lower endpoints using an independent estimate.
+
 Let d_inv=sigma_inv-sigma0 and define the first end of the finite globally optimal two-row regime as
 $$
  d_{\rm end}=\inf\big(\{0<d<d_{\rm inv}:{\cal D}(d)>0\}\cup\{d_{\rm inv}\}\big).
@@ -283,3 +285,90 @@ New results: exact global exposure-mixture criterion, single-orbit loss test, cl
 ## Fixed-target count law beyond the band certificate
 
 [Fixed-target count law](ALL_TARGET_DISCRETENESS.md) and [Contact trace and support](CONTACT_TRACE_REGULARITY.md) replace the need for a contact-free row neighborhood and a strict transverse exposure slope in the discrete asymptotics at fixed target. The original explicit sufficient ranges above remain valid. On the free strip a continuous optimum consisting of exactly two reflected rows has the same coefficient even if contact reaches them. Under restriction to the two extreme rows the conclusion holds with the restricted budget throughout the attainable open interval.
+
+## 9. A chord certificate over a substantially larger interval
+
+Use the A1 screen, the complete free complement of §§2–3 and the common rigid ceiling of [FZ §2](FIXED_CLEARANCE_CEILING.md). Assume $d_U\ge d_{\rm inv}$, $d_U<\Gamma$, $0<d<d_U$, and retain the fixed positive clearance. The new test does not require the small-load denominator of F6 or a contact-free band. Define
+$$
+ \begin{aligned}
+ w&=o-2\epsilon,\quad y_c=b-o/2,\quad
+ b_f=w\phi'((b-o)/2),\quad
+ \alpha=1-(\sigma_0+d)/s_1,\quad c_1=2(1-\nu),\\
+ a&=1-\nu^2,\qquad k=q\sqrt{c_1/a},\\
+ G_1(x,y)&=\frac{\cosh(k\min(x,y))\cosh(k(b-\max(x,y)))}
+ {\alpha D_s a k\sinh(kb)},\\
+ B_*^2&=\max_{t=0,w/2}
+ \frac{G_1(y_c-t,y_c-t)+2G_1(y_c-t,y_c+t)+G_1(y_c+t,y_c+t)}4,\\
+ a_f^2&=w^2B_*^2,\qquad
+ a_h=1-\frac{\nu^2}{1-(\sigma_0+d)t_{\rm sheet}/(4D_s q^2)},\\
+ C_f&=\sqrt{\frac{\beta w^3}{3D_s a_h}},\qquad
+ \eta=(1-d_U/\Gamma)/d_U,\qquad d_p=\min\{d,1/(2\eta)\}.
+ \end{aligned}
+$$
+Here $t_{\rm sheet}$ is the thickness and $a_h$ and its defining denominator must be positive. The two-point maximum in $B_*$ means evaluation at **two endpoints only**. A sufficient condition valid for every $0<d'\le d$ is
+$$
+ \boxed{\mathcal M(d):=b_f^2-a_f^2 d-
+ \tfrac12 C_f\sqrt{d_p(1-\eta d_p)}>0.}\tag{F13}
+$$
+It implies $d<d_{\rm inv}$, unique unrestricted optimum on the two extreme rows and zero diffuse coefficient throughout that interval.
+
+### 9.1. Fundamental derivative and energy splitting
+
+Use the even carrier normalization of §2. The critical field is even by A1, unique at fixed phase, and symmetric in the axial coordinate about that phase by uniqueness, so the fundamental gap amplitude $f_1=2g_1$ is real and odd in $y-o/2$. Write $X_1$ for the stable fundamental energy norm of §3 and $Y^2=X_0^2+X_h^2$. In the fundamental bending density complete the square in $q^2W$, retaining $a|W''|^2+c_1 q^2|W'|^2$. For $p=W'$ the inverse of the resulting derivative metric multiplied by $\alpha D_s$ has Neumann kernel $G_1$ on sheet coordinates $[0,b]$. Indeed its derivative has jump $-1/(\alpha D_s a)$ and vanishes at the two exterior ends. It is an evaluation bound on all $H^1$ slopes, so no extra condition on the projected slope is needed.
+
+For the stable gap coefficient the derivative adds the two reflected slopes at $y_c\pm t$. The norm of their average is bounded by $B_*$ because the squared norm in the formula is convex for $0\le t\le w/2$. Use the product formula for cosh. The two diagonal terms sum to a constant plus a positive multiple of $\cosh(2kt)$ and the mixed one is proportional, up to a constant, to $\cosh(k(b-2t))$. Since $X_1=2\sqrt{Q_1[W_1]}$, the fundamental amplitude satisfies
+$$
+ f_1'(y)\ge \frac2w(b_f-a_f X_1).
+$$
+The free derivative lower bound uses the positive cosh coefficients of $\phi$. At the rigid minimum, if $d_{\rm inv}\le d$, the same decomposition gives $X_1^2\le d_{\rm inv}$, since $G[u_0]=L$ and the gap and spring work vanish on $P$. The derivative would be strictly positive by F13, impossible for a gap identically zero on $P$. Here the rigid field has a nonzero even carrier by A1 and the free complementary gap, as in [A7](ALL_LOAD_PLACEMENT.md). This proves strict attainability independently of F6. In particular $b_f^2>a_f^2 d$ alone suffices for that assertion.
+
+### 9.2. Vector chord in all other harmonics
+
+At an actual increment $d'\le d$ take the critical field of the extreme pair with transverse row density $\Lambda_R$. Write $r^2=\psi(\epsilon)$ with longitudinal averaging. Then
+$$
+ X_1^2+Y^2+2\Lambda_R r^2=d',\qquad
+ \frac1{\Lambda_R}\le\frac{\beta}{d'}(1-\eta d').
+$$
+The second inequality follows from [A9](ALL_LOAD_PLACEMENT.md) by replacing $d_{\rm inv}$ by $d_U$ and using $(1-s)/(1-\lambda s)\le1-(1-\lambda)s$ for $s=d'/d_U$ and $\lambda=d_U/\Gamma$. This uses a lower bound on required purchase, with the correct direction for an upper bound on opening.
+
+Set $v=g-f_1\cos(qx)$ in the translated phase. Use the Hilbert norm of $L^2(dx/L)$ in $x$. Completing the square in the longitudinal amplitude of each higher frequency retains at least $D_s a_h |W''|^2$ per sheet. The mean satisfies the same estimate. Thus
+$$
+ \|v''\|_{L^2(P;L^2_x)}\le\sqrt{2/(D_s a_h)}\,Y .
+$$
+For $u=y-\epsilon$ use the Dirichlet chord remainder on $[0,w]$, whose kernel has $L^2$ norm $u(w-u)/\sqrt{3w}$. The two endpoint norms are equal by symmetry. Consequently
+$$
+ \|v(y)\|-\|v(\epsilon)\|
+ \le u(w-u)\sqrt{2/(3wD_s a_h)}\,Y .
+$$
+On the other hand the derivative bound and midpoint oddness give
+$$
+ \tfrac12(f_1(\epsilon)^2-f_1(y)^2)
+ \ge 2(b_f-a_f X_1)^2 u(w-u)/w^2.
+$$
+Indeed multiply the lower bounds on the difference and sum of the absolute amplitudes on the nearer half. If $\psi(y)\ge r^2$ at an interior point, $\|v(y)\|$ must reach at least $\sqrt{r^2-f_1(y)^2/2}$. Subtract $\|v(\epsilon)\|$ by rationalizing the two square roots with denominator at most $2r$. The last two inequalities would imply
+$$
+ (b_f-a_fX_1)^2
+ \le C_f\,Y\sqrt{1-(X_1^2+Y^2)/d'}\sqrt{1-\eta d'}
+ \le \frac{C_f}2\sqrt{d'(1-\eta d')}(1-X_1^2/d').
+$$
+Use $2uv\le u^2+v^2$ in the last step. But
+$$
+ (b_f-a_fX_1)^2-(b_f^2-a_f^2d')(1-X_1^2/d')
+ =(b_fX_1/\sqrt{d'}-a_f\sqrt{d'})^2.
+$$
+F13 contradicts the necessary inequality, including $X_1^2=d'$ by strict positivity of $b_f-a_fX_1$. Thus the row exposure strictly dominates everywhere inside. F3 and U1 prove uniqueness, and U2 gives the sharp row coefficient without a pointwise spring gap hypothesis.
+
+### 9.3. Two certified reference ranges
+
+For the original material, period and width in §5 the following bounds use the free-root bracket of §5, the A1 margins, and F11 rounded **up**. The [rational verification](../verification/analytical_validation/chord_certificate.py) bounds all other constants directly by the Machin identity, positive Taylor series with tails and integer square roots. No contact solution, quadrature of pressure or fit enters this certificate.
+
+| $(o,\epsilon)$ mm | $d_U$ MPa | $d$ MPa | lower bound on $\mathcal M(d)$ in the fixed normalization |
+|---|---:|---:|---:|
+| $(20,5)$ | 0.03565 | 0.01635 | $0.000014607$ |
+| $(40,10)$ | 0.04433 | 0.01065 | $0.000067791$ |
+
+In particular $d_{\rm end}\ge0.01635$ and $0.01065$ MPa respectively, improving §7. For both examples
+$$
+ K_N^\star-K\sim\frac{4H_I L^2 K^2}{D_r N^3}
+$$
+at each fixed positive increment through its stated endpoint. These bounds supersede the shorter exposure-only intervals in the earlier records. They do not extend a contact-free-row assertion. No positive-area solution can occur before or at either endpoint. This leaves only $d<d_{\rm inv}$ **above** the corresponding endpoint to test in C17. Failure of F13 is not a witness of area support.

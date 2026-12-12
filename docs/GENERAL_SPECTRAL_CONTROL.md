@@ -705,3 +705,165 @@ $$
 where $\theta_{p,m}$ is the least angular covering radius of $m$ points on the unit sphere in $p$ dimensions. The price is infinite at radius at least $\pi/2$. Indeed the smallest feasible squared opening at fixed direction is the squared positive part of the largest dot product. The worst direction proves the formula and compactness attains the best radius. For $p=1$ both signs suffice exactly. For $p=2$ the largest cyclic gap gives $\theta_{2,m}=\pi/m$, so the sharp coefficient is $(s-b)\pi^2$ at exponent two. For $p\ge2$ cap area is proportional to $\int_0^\theta\sin^{p-2}t\,dt$, comparable to $\theta^{p-1}$ at small angles. Covering gives the lower count bound and a maximal separated set gives the reverse bound by disjoint half caps. The exponent is $2/(p-1)$. For a prescribed radius the condition is a finite quantified polynomial test on dot products with unit vectors, yielding nested bounds on the optimal cosine by bisection.
 
 These examples can be orthogonally summed with any coercive stable field block invisible to checks and ports. They show that the assumptions of §1 cannot give one universal contact count exponent. They do not identify a particular folded member with a spherical contact law. Moving prestress, frictional history and unbounded slope ports are outside G35–G38.
+
+## 16. An incremental Coulomb history with pressure feedback
+
+G21–G24 are energy statements. Actual sliding with an unknown normal reaction generally has a nonsymmetric tangent. Here we specify the loading convention and derive a separate full-field test for that problem. We also give a continuous-time case with an exact return law. A terminal stress tensor alone does not determine a frictional state.
+
+### 16.1. Equilibrium at an arbitrary number of load steps
+
+Use a real Hilbert space of the compatible fields in §10 with fixed supports and bounded normal and tangential maps $N,T$ at finitely many interfaces or patches. Each normal result is scalar, each tangential result a vector. Multiple points per interface and different vector dimensions are allowed. Use physical force-displacement pairing or fixed positive diagonal changes of units applied dually. For step $j$ write $x_j$ for displacement, $p_j$ for compressive normal reactions and $t_j$ for the **resisting** shear magnitudes with sign, so the friction force is $-T^*t_j$. Suppress $j$ on fixed operators. Given the previous state, take
+$$
+ \begin{aligned}
+ 0&=F_j(x_j;\mu)-N^*p_j+T^*t_j,\\
+ g_j&=g^0_j+Nx_j,\qquad v_j=T(x_j-x_{j-1})-d_j,\\
+ p_j&=[p_j-\alpha g_j]_+,\qquad
+ t_{ji}=\Pi_{f_{ji}[p_{ji}]_+}(t_{ji}+\beta v_{ji}).
+ \end{aligned}\tag{G39}
+$$
+Here $d_j$ is imposed incremental tangential travel, $\alpha,\beta>0$ convert length to force, $f_{ji}\ge0$ is the friction coefficient and $\Pi_R$ is projection onto the closed Euclidean ball of radius $R$. Normal projection is componentwise. At each step coefficients and maps are known or are evaluated consistently from an augmented state. Positive part in the radius defines the residual also off the solution set. The equations mean $g,p\ge0$, $gp=0$, $|t|\le fp$ and $t\cdot v=fp|v|$ at each patch. This follows immediately from radial projection, including $p=0$ and $v=0$. Thus dissipation is nonnegative. The update uses a net increment during a step. It does not identify an unresolved reversal within that step.
+
+For $F_j=A_{j,\mu}x-b_j$ with coercive $A_{j,\mu}$ the **exact** condensed response is
+$$
+ \binom{g_j}{Tx_j}=\binom{g^0_j}{0}
+ +D A_{j,\mu}^{-1} b_j+
+ D A_{j,\mu}^{-1}D^*\binom{p_j}{-t_j},\qquad D=\binom NT .
+$$
+This eliminates the plate fields through the linear equilibrium equation. No minimization over friction forces has been used. Reconstruct $x_j$ by the same inverse. With finite installation blocks this inverse uses G13's finite correction, or the geometric series of G6 for bounded positive operators. Green reciprocity applies to the elastic compliance when the base tangent is symmetric. The subsequent friction update need not be reciprocal.
+
+At fixed history one may prescribe a different compact geometric form at every step, for example the stress recovered from that step in §10. For an actual tangent test use the consistent derivative of $F_j$ at that equilibrium. A separately specified linearized buckling experiment with stress frozen at that state must be labelled as such. In neither case may one silently substitute the unconnected prestress.
+
+### 16.2. Exact first-order isolation test, including stick and slip switches
+
+Let $\mathcal F$ stack the three residuals in G39, with the last two written as left minus right, and make all previous-state dependence explicit. Assume the smooth equilibrium rows are Fréchet differentiable and their diagonal derivatives are isomorphisms plus compact operators, as for the gapped bending form with compact geometric work. Use a finite number of steps. The following margin is for local isolation of a **state and reaction history**, in fixed equivalent norms:
+$$
+ \boxed{\liminf_{\Delta\to0,\ \Delta\ne0}
+ \frac{\|\mathcal F(X+\Delta)-\mathcal F(X)\|}{\|\Delta\|}>0
+ \quad\Longleftrightarrow\quad
+ \mathcal F'(X;Y)=0\ \Longrightarrow\ Y=0.}\tag{G40}
+$$
+It tests a first-order loss of this bound. It does not assert nonlinear bifurcation, dynamic stability, or the existence of a potential. If self-equilibrated reaction changes are possible, also report whether the null directions have nonzero displacement. For perturbation of the last step with the earlier history fixed, keep only the last residual and set previous increments to zero.
+
+The derivative is explicit. Write $u,\pi,\theta$ for displacement, pressure and shear changes. The equilibrium row is $F'_j u-N^*\pi+T^*\theta$ plus any specified earlier-state derivatives. For the normal row subtract from $\pi$ the derivative of positive part at $p-\alpha g$ on $\pi-\alpha Nu$. This derivative acts as identity, zero or positive part according as the base argument is positive, negative or zero. For the tangential row subtract the following derivative from $\theta$. Put $z=t+\beta v$, $w=\theta+\beta T(u_j-u_{j-1})$, $R=f[p]_+$ and $r=f([\,\cdot\,]_+)'(p;\pi)$ for one patch. For $z\ne0$ write $e=z/|z|$. Then
+$$
+ \Pi'(z,R;w,r)=
+ \begin{cases}
+ w,&|z|<R,\\
+ r e+(R/|z|)(I-ee^T)w,& |z|>R,\\
+ w-e(e^T w-r)_+,&|z|=R>0,\\
+ \Pi_r(w),&z=0,\ R=0 .
+ \end{cases}\tag{G41}
+$$
+For a differentiable coefficient depending on a separate history variable include $[p]_+\,df$ in $r$. At zero radius use admissible one-sided directions. The formulas follow from $\min(1,R/|z|)z$ and homogeneity at the origin. The term $r e$ is the normal-to-shear feedback that would disappear on freezing the pressure. For continuously varying frames or gaps include their derivatives as well in both equilibrium and kinematic rows.
+
+To prove G40, a nonzero null direction contradicts the bound by taking positive multiples. Conversely normalize a violating sequence to unit directions. Extract convergence of all finite reaction coordinates and weak convergence of the fields. The first equilibrium row makes the isomorphism applied to the first displacement direction converge strongly because its compact part converges strongly. Proceed in time order, including any continuous linear earlier-state terms. Thus the full directions converge strongly to a unit direction. Radial and positive-part projections are locally Lipschitz jointly in their arguments (use nonexpansiveness at fixed radius and the radius difference at fixed argument). Their displayed directional derivatives therefore pass to these converging directions. This gives a nonzero null direction and proves G40.
+
+For a finite exact test at any specified pole, write an equilibrium derivative as $A_j$ and all forcing on its right as $b'_j$. Require $b'_j\perp\ker A_j^*$ and write $u_j=A_j^\dagger b'_j+e_j$, $e_j\in\ker A_j$. The range is closed and both kernels finite. Precondition by the isomorphism and use compactness to exclude unit approximate null vectors orthogonal to the kernel, and likewise for the adjoint. Restrict the inverse to the closed range. A geometric series on the positive $A_j^*A_j$ block there gives a convergent inverse on the complement. With the full history one may use the triangular block operator in one such reduction. The remaining unknowns are reaction coordinates and kernel coefficients. G41 and the condition that at least one coordinate or kernel coefficient is nonzero are finite algebraic tests at the indicated Green entries. If reactions are uniquely determined by displacements they need no separate interpretation. For an active-state interval with a fixed smooth sliding branch the resulting homogeneous equations are linear and the loss test reduces to a rank drop, with kernel compatibility retained. A symmetric inertia count in place of that rank test is unjustified.
+
+### 16.3. Inverse design over paths
+
+With fixed contact maps, suppose $F_j(x;\mu)=F_j^0(x)+\int L_{jp}^*L_{jp}x\,d\mu(p)$. Given a candidate trajectory satisfying the last two equations of G39, require the first equations at **all** steps with the same design. For an additional prescribed conservative test at any steps use quadratic demands $D_{ji}$ on lists of eligible directions $u_{ji}$ with purchased works $|C_{jp}u_{ji}|^2$ as in G22. Set
+$$
+ \begin{aligned}
+ h(p)&=\sum_{j,i}|C_{jp}u_{ji}|^2+
+ \sum_j L_{jp}x_j\cdot L_{jp}z_j,\\
+ b_*&=\sum_{j,i}D_{ji}+
+ \sum_j\langle N^*p_j-T^*t_j-F_j^0(x_j),z_j\rangle .
+ \end{aligned}
+$$
+With unrestricted adjoints $z_j$, the minimum mass is
+$$
+ \boxed{\inf_{\text{eligible histories}}\ \sup_{\max h\le1} b_* .}\tag{G42}
+$$
+The symbol $p$ in $h$ is the installation location, distinct from the indexed pressures. This is G11's compact separation of all state equalities and work inequalities at once. It describes existence of a path satisfying the imposed history policy. It is not a worst-history statement when multiple paths are possible. If the imposed test is the nonconservative G40 itself, do **not** replace that test by a quadratic demand in G42.
+
+For G40, a finite catalogue, linear coercive prestate and finitely many steps, the inverse problem also has a direct finite quantified form when the tangent Green entries and loading data are algebraic or supplied by finite polynomial relations. Use nonnegative purchases with sum $\le K$, G39 at every step, and exclude a nonzero solution of G40–G41 at each required test. For a robust specification quantify over **every** permitted history after requiring at least one. The tangential radial equations use an auxiliary nonnegative norm variable and its square, with the zero case separate. Existence and universal statements are then real polynomial formulas. Their one-variable projection in $K$ gives the infimum and distinguishes an open lower endpoint. For a whole stress interval quantify also over that interval when the input has the same finite description. This hypothesis does not hold automatically for an arbitrary analytic continuum Green operator. Without it the fixed-state pole and direction tests still hold. Norm-continuous state-dependent prestress alone gives no history-independent endpoint formula.
+
+### 16.4. Exact continuous loading with coupled pressure and scalar slip
+
+For one free normal and one tangential coordinate take the positive definite condensed compliance
+$$
+ \begin{pmatrix}a&b\\ b&c\end{pmatrix},\qquad
+ g=n+ap-bt,\quad s=l+bp-ct,\quad
+ a>f|b|,\quad f>0 .
+$$
+Here $n,l$ are the unconstrained normal gap and tangential position and $s$ is the actual slider position. Contact implies $p=(bt-n)/a$. If $n\ge0$ the bound $|t|\le fp$ forces $p=t=0$ and $s=l$. If $n<0$, the free solution is impossible and
+$$
+ t_-\le t\le t_+,\quad
+ t_-=\frac{fn}{a+fb},\quad t_+=\frac{-fn}{a-fb},\qquad
+ s=d-c_*t,\quad d=l-bn/a,\quad c_*=c-b^2/a>0 .
+$$
+The exact return for previous position $s_0$ is
+$$
+ \boxed{s=\operatorname{clip}(s_0,d-c_* t_+,d-c_* t_-),\qquad
+ t=(d-s)/c_* .}\tag{G43}
+$$
+Below the interval the position must increase, hence $t=t_+$, and above it the position decreases, hence $t=t_-$. Inside, sticking is possible and unique. This proves the formula including endpoint ties. For $n\ge0$ use the singleton interval $[l,l]$ and the open-state forces above.
+
+For absolutely continuous prescribed input let $[A(t),B(t)]$ denote these intervals, with time now the argument rather than a shear. Start at any consistent $s(0)$. The exact continuous solution for the rate law is
+$$
+ \boxed{s(t)=\max\left\{
+ \min\left(s(0),\min_{[0,t]}B\right),
+ \max_{0\le u\le t}\min\left(A(u),\min_{[u,t]}B\right)
+ \right\}.}\tag{G44}
+$$
+Indeed finite composition of clips gives the same identity with mesh extrema by distributivity of min and max. Uniform continuity yields the limit, uniformly in the terminal time using truncated meshes. The change between two times is bounded by the sum of the variations of $A,B$ there by the discrete bound, giving absolute continuity. At any time with $s<B$, continuity leaves the upper wall inactive in a neighborhood, so the position is locally nondecreasing. Similarly $s>A$ gives locally nonincreasing motion. These are the scalar Coulomb rate conditions, with no rate restriction at a singleton. For two solutions, whenever $s_1>s_2$ one has $\dot s_1\le0\le\dot s_2$ a.e., proving uniqueness. Piecewise affine wall data need only endpoint clips on each affine segment by the same formula. For more general data uniform perturbations of the walls and initial position by at most $\epsilon$ perturb the solution by at most $\epsilon$ by G44. With a known time modulus this gives explicit enclosures. Dependence on design is through the actual compliance and free motion.
+
+**History cannot be removed.** Take $a=c=f=1$, $b=1/2$, $n=-1$ and $s(0)=d(0)=0$. Then $t_-=-2/3$, $t_+=2$ and $c_*=3/4$. Keeping $d=0$ ends at $(s,t,p)=(0,0,1)$. Increasing $d$ to $9/5$ and returning to zero ends at $(3/10,-2/5,4/5)$ despite identical final applied data. In a separately specified scalar transverse test with positive elastic work $(1+k)w^2$ and compressive work $\sigma p w^2$, the two terminal critical stresses are $1+k$ and $5(1+k)/4$. Even a single patch therefore precludes a universal critical stress depending only on the terminal load and installation. This example uses a prescribed pressure-to-stress recovery, not a calibrated member.
+
+The small-coupling restriction is substantive. For $a=1,b=2,c=5,f=1,n=1,l=0,s_0=-4$, the open solution has $s=0$. Another solution has $t=p=1$, $g=0$, $s=-3$ and positive sliding. The compliance is positive definite. Thus without a path-selection law even **one** finite step can be multivalued. No conservative universal potential or unique history can be inferred from positive elastic energy alone.
+
+
+### 16.5. A continuum obstruction and a displacement-only test
+
+The choice of multiplier norm matters in passing to continuum contact. Let $N:V\to L^2(S)$ be compact on a positive-area patch, with an active pressure bounded below by a positive constant, zero gap there, and strict sticking $fp-|t|\ge c>0$, $v=0$ there. Take bounded friction coefficient and no other dependence on this pressure in the equilibrium row except $-N^*p$. The history residual in G39 with the $L^2$ multiplier norm **cannot** have the G40 lower bound on this last step. Indeed take pressure perturbations supported in the patch, with $L^2$ norm $\epsilon_j\downarrow0$, equal to $\epsilon_j$ times a uniformly bounded orthonormal sequence (split a nonatomic patch repeatedly into equal halves and use the successive signs). The constitutive residual stays exactly zero. Compactness gives equilibrium residual $o(\epsilon_j)$. Even an injective $N^*$ need not supply the missing bound. This is not evidence of a displacement instability.
+
+One way to obtain a valid continuum displacement test is to specify a compliant interface. For example replace normal complementarity by $p=k_n[-g]_+$ and let
+$$
+ t=\Pi_{fp}\big(t_{\rm old}+k_t v\big).
+$$
+Use bounded nonnegative coefficients, compact $N,T$ into the corresponding $L^2$ spaces, fixed previous data, and smooth equilibrium derivative an isomorphism plus compact. The current pressure and resisting shear are now outputs at each step. Then G40 holds for the displacement residual alone, using
+$$
+ \pi=k_n([\,\cdot\,]_+)'(-g;-Nu),\qquad
+ \theta=\Pi'(t_{\rm old}+k_t v,fp;k_t Tu,f\pi).
+$$
+For finitely many coupled steps include the earlier variations of $t_{\rm old}$ and $v$. To prove it, the pointwise projection differences are bounded by a constant times the increments in vector and radius. For a fixed $L^2$ direction dominated convergence gives the directional formula, and strong changes of the direction pass by the same Lipschitz bound. On normalized weakly convergent displacement directions compactness makes all trace directions converge strongly. The constitutive differences divided by the perturbation size therefore converge strongly in $L^2$. Back substitution in the isomorphism forces strong convergence of the field directions as in G40. This proves the test even with moving stick and slip sets for this incremental law. It introduces normal compliance and tangential memory. No equivalence to hard continuum Coulomb contact or exchange of limits in stiffness and time step is presumed.
+
+## 17. An exact count law at fixed negative dimension and fixed contact index space
+
+The variation of dimension in G38 is unnecessary for disproving a universal rate. Consider $V=\mathbb R^2\oplus\ell^2$ with coordinates $(x,z,y)$, $G=x^2$, $B=b x^2+2z^2+\|y\|^2$ for $b>0$, and a single purchased spring $kz^2$. Take positive nonincreasing sequences $c_i\le1$ with $c_i\to0$ and $w_i$ with $\sum w_i\le1/2$. Put
+$$
+ a_i=1+c_i^2w_i,\quad \tau_i=c_i^2 w_i^2,\quad T_n=\sum_{i>n}\tau_i,\qquad
+ s=b+3+T_0 .
+$$
+The compact contact dictionary consists of
+$$
+ z\ge-2x,\qquad z\ge x,\qquad z+c_i y_i\ge a_i x\quad(i=1,2,\ldots).
+$$
+The infinite list converges in operator norm to the second constraint. Unit opening in $z$ is strict. The purchased form has **one** negative coordinate at every $k\ge0$ and all other coordinates have a uniform gap. For every $m\ge2$ the exact prices are
+$$
+ \boxed{K=1,\qquad K_m^{\rm check}-K=T_{m-2}.}\tag{G45}
+$$
+
+For $x=1$ and $z\ge1$ the minimum positive cost for a chosen set $I$ of numbered checks is $(2+k)z^2+\sum_{i\in I}(a_i-z)_+^2/c_i^2$. It is increasing there since the negative derivative contribution is bounded by $2\sum w_i$. At $z=1$ the series is convergent. For $x=-1$, the first constraint already supplies at least eight units, exceeding $3+T_0$. Thus the full price and the upper bound with both unnumbered checks and the first $m-2$ numbered ones follow. Omitting $z\ge-2x$ permits the negative test $x=-1,z=y=0$. With both unnumbered checks the largest $m-2$ terms are optimal.
+
+It remains to rule out omitting only the limit check $z\ge x$. With no numbered check this fails immediately. Otherwise let $j=\max I$, $n=|I|\le m-1$ and put $z=1-\tau_j$, $x=1$. Relative to $z=1$ the positive cost drops by
+$$
+ 2\tau_j(2+k-\sum_{i\in I} w_i)
+ -\tau_j^2(2+k+\sum_{i\in I}c_i^{-2})\ \ge\ \tau_j .
+$$
+Indeed $\tau_j\le1/4$ and $\tau_j\sum_{i\in I}c_i^{-2}\le n w_j^2\le1/4$. Hence the last selected constraint contributes at most what would be lost by deleting it while restoring the limit check. This proves the lower bound and G45.
+
+For any $\gamma>1$ choose $a>0$, $b_1>1$ with $2a+2b_1=1+\gamma$, $c_i=i^{-a}$ and $w_i=C i^{-b_1}$ with $C$ small enough. Then $K_m-K\sim C^2 m^{-\gamma}/\gamma$ by integral comparison. The same topology and dimension admit geometric convergence with $c_i=2^{-i}, w_i=2^{-i-1}$, giving $T_n=16^{-n}/60$. A non-power law follows already from $w_i=C i^{-b_1}/\log(i+1)$. The equivalent gains the factor $1/\log^2 m$ by bounding the tail first on $[m,Rm]$ and then beyond $Rm$. Even a common power with an unspecified coefficient therefore cannot cover all G35 problems at a fixed negative dimension. The examples are spectral counterexamples. They do not assign these exponents to the reference physical sheets.
+
+### 17.1. The leading constant for the spherical class
+
+For completeness, let $d=p-1\ge1$ and let $n_d(t)$ be the least number of Euclidean unit balls covering a cube of side $t$ in $\mathbb R^d$. Centers may be clamped into the cube by projection. Define $q_d=\inf_{t>0}n_d(t)/t^d$. With $S_d=2\pi^{(d+1)/2}/\Gamma((d+1)/2)$ one has
+$$
+ \boxed{\lim_{m\to\infty}m^{2/d}(K_m-K)
+ =(s-b)(S_d q_d)^{2/d},\qquad
+ \frac{n_d(t)}{(t+2)^d}\le q_d\le\frac{n_d(t)}{t^d}.}\tag{G46}
+$$
+The upper ratio converges to $q_d$ by tiling a large cube with copies of any fixed cube and bounding the rounding factor by $\lceil T/t\rceil^d$. For the lower ratio average the count in a moving subcube of side $t$ enlarged by one in every direction inside a cube of side $T$. Every interior placement needs at least $n_d(t)$ centers in the enlarged window, and each center contributes volume at most $(t+2)^d$ in the integral over placements. Divide by $(T-t)^d$ and pass to infinity. Thus integer $t$ and quantified polynomial covering tests give explicit converging bounds, with $q_1=1/2$ recovering G38.
+
+Here are details for transferring the cube constant. Partition the sphere into the radial projections of the faces of a centered cube, then subdivide each face into small cubes. On each slightly enlarged subchart use linear coordinates orthonormal for its metric at the center. For any $\epsilon>0$ sufficiently small subdivisions make the spherical distances lie between $1\pm\epsilon$ times coordinate distances there. For the upper bound integrate the derivative along the straight segment. For the lower bound compare the chord to the central derivative using its uniform variation. The area Jacobian lies between $(1\pm\epsilon)^d$. The coordinate regions are parallelepipeds. For the upper count cover each by finitely many small coordinate cubes of total volume arbitrarily close to its own, using unit-cube grid refinements scaled down. The boundaries have zero volume. For the lower count take a finite union of slightly shrunken interior cubes covering arbitrarily nearly the same volume, separated from one another and the chart boundaries. At sufficiently small angular radius $r$ no ball meets two of these separated cubes and each relevant center lies in its enlarged chart. Apply the Euclidean cube limit at coordinate radius $r/(1+\epsilon)$ above and $r/(1-\epsilon)$ below. Sum, close the volume gaps, and send $\epsilon$ to zero. The covering number is asymptotic to $S_d q_d r^{-d}$. Monotone inversion and $\tan r\sim r$ give G46. No conjectured optimal lattice covering is used.
