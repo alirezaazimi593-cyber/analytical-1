@@ -336,3 +336,114 @@ Independent scalar maximizations give 4H_I L² K²/D_r, proving X14 by the upper
 ### 9.4. Exact closed-limit evaluation of the bias and remaining problem
 
 At fixed small theta and trial mass k near K use the even free pair as carrier but retain its full complement, including odd modes. At fixed carrier phase write the target form c+2l(v)+H[v], with H the installed coercive complementary form. Shift by H^-1 l to give c-||l||_(H^-1)^2+||w||_H². With finite contact constraints on w, use the Green Gram matrix of the relative gap evaluations, including the unequal uniform row works in H. Projection onto their Riesz span reduces the norm with no change of constraints. A5's finite convex quadratic dual applies without free-affine balance since both relative affine coordinates are controlled in H. The coefficients are analytical projected transfer inverses and convergent Fourier sums including the zero-mode affine block. The finite minima increase to the true minimum by coercivity and dense contact tests, and repaired checked minimizers give upper trials using uniform trace continuity and a vanishing constant opening. The zero of that minimum in total mass is locally unique by positive installed work, and gives K_b(theta). X15 also gives its exact integral sensitivity. No contact topology or plate FE approximation is assumed. The growing Green programs and the quadratic bias limit at zero have not been evaluated. X14 is a sharp residual with exact closed-limit subtraction; it is not a two-term power expansion with an evaluated odd leading coefficient. All limits fix the target first. General mixed equal-strength recovery, a moving near-ceiling bias and the remaining reference C17 sign are outside this result.
+
+
+## 10. Exact quadratic bias coefficient: radial directions and curvature of contact (X17–X20)
+
+Retain the fixed strict target, symmetric optimal extreme pair, strict cut exposure/slopes and full coercive complement of X14. Let E be that complement of the even free carrier pair, H the restriction to E of the installed symmetric form A=Q+K S_0, with no half factors. Fix the critical phase and normalize u by G[u]=1. For any two fields define
+$$
+ S_0(w,v)=\tfrac12\{\langle Cw\,Cv\rangle_e+
+                         \langle Cw\,Cv\rangle_{o-e}\},\quad
+ S_1(w,v)=\tfrac12\{\langle Cw\,Cv\rangle_e-
+                         \langle Cw\,Cv\rangle_{o-e}\}.
+$$
+Thus the biased form is Q+k(S_0+theta S_1); at u, S_0[u]=M>0 and S_1[u]=0. Write ell(v)=2S_1(u,v), the difference functional of §8. Use the fixed carrier phase normalization throughout the bias expansion, so all changes of u lie in E. The relative affine coordinates remain in E. A smooth gap-zero field with any prescribed even-carrier projection exists in the reference: the two equal sheet cosines constant across the width have nonzero projection onto the positive even free shape, and their sine translates give the second coordinate. This permits removal of an unwanted projection from a gap-preserving lift below.
+
+### 10.1. General bounds and the exact critical-cone criterion
+
+Let Z={Cu=0} on the full closed overlap and define the closed critical cone
+$$
+ {\cal C}=\{v\in E:Cv\ge0\text{ on }Z,\ A(u,v)=0\}.
+$$
+The first condition is exactly the tangent cone to the fixed-carrier feasible set: necessity follows by continuity of the evaluation maps; for sufficiency add an arbitrarily small constant relative opening to v. Its gap becomes positive near Z by compactness, so u plus sufficiently small positive multiple of the modified direction is feasible on the whole overlap. Let R_0 be the radial zero-work directions, namely v in E with A(u,v)=0 and u+s v feasible for some s>0. Their norm closure C_rad is a closed convex cone contained in C. In all cases the sharp bounds are
+$$
+ \boxed{
+ \frac{\|P_{{\cal C}_{\rm rad}}^H(-K H^{-1}\ell/2)\|_H^2}{M}
+ \le\liminf_{\theta\downarrow0}\frac{K_b(\theta)-K}{\theta^2}
+ \le\limsup_{\theta\downarrow0}\frac{K_b(\theta)-K}{\theta^2}
+ \le\frac{\|P_{\cal C}^H(-K H^{-1}\ell/2)\|_H^2}{M}.}\tag{X17}
+$$
+P denotes projection in the indicated Hilbert norm and H^{-1}ell its Riesz representative in E. In particular if C_rad=C, or just if the upper projected vector belongs to C_rad, the quadratic coefficient exists and is the common value. This is a critical-cone projection, not the unconstrained complementary inverse.
+
+**Proof.** By X15 and strong convexity at fixed carrier, at the exact critical price K_b(theta) the biased critical field has form u+theta v_theta, with v_theta bounded in E. Indeed its fixed-carrier H² difference is O(theta), and the price difference delta=K_b(theta)-K is O(theta²). Expansion of the polarized quadratic form, uniformly on bounded v, gives
+$$
+ \theta^{-2}Q_{K_b(\theta),\theta}[u+\theta v]
+ =2 A(u,v)/\theta+H[v]+K\ell(v)+M\delta/\theta^2+O(\theta).
+$$
+For v=v_theta the left side is zero, A(u,v_theta)>=0 since A is nonnegative on the cone and A[u]=0, and the other terms are bounded. Hence A(u,v_theta)=O(theta). A weak limit is in C by uniform gap convergence and the normal identity. Weak lower semicontinuity of H and continuity of ell give the upper bound in X17 along any subsequence realizing the limsup. For every v in R_0, the left side for u+theta v is nonnegative by feasibility at the biased price, and the first term vanishes; this gives the lower bound after taking the supremum over R_0 and its closure. Completing the square and the projection identity onto a closed convex cone (the residual is orthogonal to the projected vector by variation along its ray) give the two norms in X17. Evenness of K_b extends a one-sided quadratic limit to both signs. Positivity is also guaranteed by X16; the simple multiplicative odd direction of §8 gives the positive lower bound there. This proof does not assert that C is polyhedric for the H² obstacle.
+
+The normal A(u,v) has a positive measure representation on Z. For the full energy space the inequality A(u,v)>=0 holds for every nonnegative-gap direction v by cone addition; for Cv=0 both signs show equality. Test a unit relative opening r and use v+||Cv||_infty r and -v+||Cv||_infty r to bound |A(u,v)| by A(u,r)||Cv||_infty. Thus the functional on the gap range extends to continuous functions with the same norm and value on the constant one, so the extension is positive. Riesz representation yields a finite positive p with A(u,v)=int Cv dp; A[u]=0 and g>=0 imply support in Z. Equivalently use the already proved contact normal identity of CONTACT_AFFINE. No point slope of a two-dimensional H² field is an observation.
+
+### 10.2. Exact coefficient when contact is confined to regular edge intervals (X18)
+
+Suppose the *whole* zero set Z consists of finitely many closed intervals on the two physical overlap edges. Merge touching intervals. Require support p=Z, not merely containment, and a uniform positive inward derivative bound near these intervals (it suffices that g(x,y_edge+r)>=g(x,y_edge)+c r locally for c>0 in inward coordinates). These are exactly the near-onset type of contact in SHARP_CONTACT_SAMPLING §1 with P18 positivity. Pressure can be unbounded or singular at a tip. Then the critical cone is the linear subspace
+$$
+ E_Z=\{v\in E:Cv=0\text{ on every contact interval}\}.
+$$
+Indeed Cv>=0 on Z and zero positive-measure normal work imply Cv=0 on its support by continuity. Moreover the radial closure equals E_Z. Here is the density argument, including contact tips.
+
+On each physical edge, the relative trace of v is in H^(3/2) of the longitudinal circle, and is zero on the closed intervals of Z on that edge. Functions in this trace space supported in the complement of those intervals can be approximated in H^(3/2) by smooth functions whose supports have positive distance from the intervals. For a proof partition with smooth cutoffs into the finitely many closed gaps between intervals, using a periodic seam in an interval; each piece, extended by zero, already belongs to H^(3/2)(R) since the original trace was zero on the intervening open intervals. Compress its support strictly into the gap by a small affine dilation about its midpoint. Translations and dilations tend strongly to identity in H^(3/2) by Fourier approximation. Then mollify at smaller distance. The case of a whole contact edge has trace identically zero, and an empty contact edge has no restriction. This avoids an unjustified assertion about pointwise derivatives at a contact tip.
+
+Approximate the two full sheet fields by smooth fields in H², then correct their two gap traces to the smooth approximating traces just constructed. The correction tends to zero in H² by a bounded trace lift. For example in a fixed disjoint collar of each edge lift an x harmonic of gap trace f_k by the profile exp(-k_phys² r²) with fixed smooth transverse cutoff, using opposite half changes on the two sheets and including a fixed lift for the mean. The squared H² norm is bounded by C sum (1+|k_phys|)^3 |f_k|² by scaling; the continuation across a line on the continuing sheet is smooth. This proves the required right inverse including the actual free edges. Correct any carrier mismatch by a smooth compatible gap-zero field. We obtain smooth fields in E tending to v whose gap traces vanish on neighborhoods of all contact intervals. For each such fixed field the inward gap change has magnitude at most C_v r where its edge trace vanishes. Near the contact intervals the original gap has lower bound c r and is nonnegative on the edge. Hence u+s v remains feasible there for sufficiently small positive s. On the compact remainder of the overlap the original gap has a positive minimum, and again sufficiently small s works. The pressure pairing vanishes exactly. These fields are in R_0, proving the equality of radial and critical cones.
+
+Consequently in this case there is the exact coefficient and leading odd-count law
+$$
+ \boxed{
+ C_{\rm odd}:=\lim_{\theta\to0}\frac{K_b(\theta)-K}{\theta^2}
+ =\frac{K^2}{4M}\|P_{E_Z}^H H^{-1}\ell\|_H^2>0,\qquad
+ \lim_{\substack{n\to\infty\\n\ {\rm odd}}}
+ n^2(K^{=,\rm free}_{n,=}-K)=C_{\rm odd}.}\tag{X18}
+$$
+The second equality follows from X14. The inverse-cube residual of X14 still requires subtracting the full K_b(1/n); X18 alone gives no O(theta³) remainder in the bias.
+
+**Closed Green representation.** At nested dense contact points z_j of Z let c_j(v)=Cv(z_j), let R_j=H^{-1}c_j and R=H^{-1}ell. Set (G_m)_{ij}=c_i(R_j), (b_m)_i=c_i(R). Then
+$$
+ \|P_{E_Z}^H R\|_H^2
+ =\lim_{m\to\infty}\{\|R\|_H^2-b_m^T G_m^\dagger b_m\}.
+$$
+The finite expression is the exact projection norm with the first m trace equalities (use the Moore-Penrose inverse if dependent); these closed subspaces decrease to E_Z, so projections converge strongly by the Hilbert projection theorem, or directly by weak compactness and convergence of norms. The values decrease to the coefficient; radial smooth trial directions give increasing lower bounds by the variational quotient ell(v)^2/H[v]. All entries are projected strip Green sums, including the finite affine block and row inversion. No pressure-density evaluation is necessary once the base critical field and contact intervals are known.
+
+For the two reference geometries this theorem applies at every sufficiently small fixed positive load increment for which the already derived global confinement, interval selection and P18 positive pressure (CONTACT_AFFINE, FIVE_STEPS, CONTACT_PATCH and SHARP_CONTACT_SAMPLING §1) apply. Their strict onset geometry and A1 screens are the inherited ones. P18 has R->1 uniformly, so the pressure support is the entire intervals. This gives existence and an exact convergent analytical expression for the previously missing odd leading coefficient on that near-onset branch. It does not certify a quantitative upper endpoint for that branch, or give its numerical value at a prescribed load, and the inherited contact-interval proof remains subject to independent review.
+
+### 10.3. Finite isolated contacts (X19)
+
+Another exact case is a zero set consisting of finitely many isolated points, anywhere on the closed overlap. This need not be the actual reference contact set at positive load. The normal p is a nonnegative atomic measure supported there. Then C_rad=C, with equality and inequality point traces as in X17; no positive inward slope is required.
+
+First approximate any critical direction by smooth fields, repairing finitely many trace values with smooth disjoint local lifts so the values at the contact points are exactly the original ones. The repairs tend to zero by continuity of the evaluations. For a point where that value is positive no further change is needed. At a point where the value is zero remove the local smooth gap in a shrinking disk by a logarithmic cutoff chi_eps that is one on radius eps², zero outside radius eps, and satisfies |grad chi|<=C/(r |log eps|), |D² chi|<=C/(r² |log eps|) in the transition. Such a cutoff follows by smoothing a function of log r with bounded first/second derivatives on the rescaled log interval, constant near its endpoints. In that disk the smooth gap is O(r), with bounded first/second derivatives. Multiplying it by chi_eps costs o(1) in H²: the leading two cutoff derivative terms have squared integrals O(1/|log eps|), and the remaining term is supported on vanishing area. At an overlap edge use a smooth local extension of the smooth gap and the same whole-disk estimate for opposite half changes restricted to the sheets. Keep all disks disjoint. Correct the carrier with the compatible lift. The resulting direction has zero gap on a neighborhood of every zero-value contact point and positive gap near the other points. Away from those neighborhoods g has a positive minimum. It is therefore radial, with exactly zero pressure work, and can approximate v by choosing the cutoff scale after the smooth approximation. This proves the density. The use of logarithmic capacity is essential: a fixed-shape shrinking cutoff applied to a linear gap has an O(1) second-derivative cost in two dimensions.
+
+With all contact points loaded, X18's matrix formula is now finite, using their complete list instead of a dense limit. With unloaded points add their inequalities; the projection is a finite positive quadratic active-set problem with equality at the loaded points and nonnegative trace at the others. This gives X17's exact coefficient including that case. It is not a claim that positive-load reference contact reduces to points.
+
+### 10.4. A curvature contribution for nondegenerate interior contact curves (X20)
+
+For an alternative specified contact geometry, allow finitely many disjoint smooth closed interior curves Gamma_i, separated from each other and from the edges. In addition allow the edge intervals of X18. Assume these constitute the entire zero set; p has full support there, and on each interior curve has bounded positive density p_i(s) with respect to arc length. In a two-sided tubular coordinate r normal to the curve require the uniform expansion
+$$
+ g(s,r)=a_i(s)r^2+o(r^2),\qquad a_i(s)\ge a_0>0
+$$
+with continuous a_i. No pointwise normal derivative of an H² field is used; only its L² trace on a smooth curve. The exact critical subspace is again E_Z, the fields with zero gap trace on all these sets. Define the augmented positive form on it
+$$
+ H_c[v]=H[v]+\sum_i\int_{\Gamma_i}
+           \frac{p_i(s)}{2a_i(s)}\,|\partial_n Cv|^2\,ds.
+$$
+Then the coefficient is
+$$
+ \boxed{C_{\rm odd}=\frac{K^2}{4M}
+                \|\ell|_{E_Z}\|_{H_c^{-1}}^2.}\tag{X20}
+$$
+This has a genuine additional normal-compliance penalty. In this case radial critical density need not hold: on a quadratic contact curve any feasible radial direction with zero trace must also have zero normal trace, whereas E_Z permits a nonzero normal trace. For example locally g=r² and a zero-work direction r satisfy the tangent constraint but not radial feasibility. The trace of the normal derivative on a curve is continuous in H², so merely flattening it in an arbitrarily thin strip is not a density proof.
+
+**Lower energy bound.** At the biased critical field u+theta v_theta from X17, take a weak limit v in E_Z. For any bounded smooth scalar z(s) on a curve, apply nonpenetration at r=theta z(s). Taylor integration of the H² gap of v_theta in the normal variable has L²_s remainder O(theta^(3/2)) because its H² norm is bounded in the smooth tube; this follows from Cauchy-Schwarz on each normal segment. Divide the inequality by theta² to obtain after integrating against the bounded p_i
+$$
+ \liminf_{\theta\downarrow0}\frac{1}{\theta}
+       \int_{\Gamma_i} p_i Cv_\theta(s,0)\,ds
+ \ge -\int_{\Gamma_i} p_i(a_i z^2+z\,\partial_n Cv)\,ds.
+$$
+The normal traces converge strongly in L² after subsequence, by the H^(1/2) trace bound and compactness on the curve. The Taylor remainder divided by theta in the direction term tends to zero in L². Maximizing the right over smooth z by density gives int p_i |partial_n Cv|²/(4a_i). Sum over all curves; edge contributions to A(u,v_theta)/theta are nonnegative because the gap at original contacts is nonnegative. The factor two in the expansion of X17 gives precisely H_c. Weak lower semicontinuity now implies the limsup price coefficient is at most sup_{v in E_Z}[-H_c[v]-K ell(v)]/M.
+
+**Matching second-order recovery.** Smooth directions in E_Z with traces vanishing on neighborhoods of the edge intervals are dense in E_Z: use the trace correction of X18, and for each interior smooth closed curve correct the trace to zero by a bounded local H^(3/2)-to-H² lift in tubular coordinates. The same Fourier Gaussian lift in a periodic arc coordinate, with a transverse cutoff, proves this bound; smooth coordinate changes preserve H² on the fixed tube. Correct the carrier as above. These approximants also converge in H_c since the normal trace bound and p_i/a_i boundedness control its extra term. For a fixed smooth such v write b_i=partial_n Cv on Gamma_i. Choose a smooth w in E with trace on each curve strictly above b_i²/(4a_i) by a positive tolerance and within twice that tolerance of it, by uniform smooth approximation of the continuous function and a smooth lift. Give w zero gap in the edge collars. A compatible carrier subtraction preserves those properties. The trial u+theta v+theta² w is feasible for small theta: near a curve g=a_i r²+o(r²) and Cv=b_i r+O(r²), so for bounded r/theta the leading expression is
+$$
+ a_i(r/\theta)^2+b_i(r/\theta)+Cw(s,0)
+ \ge\text{positive tolerance}.
+$$
+For |r|/theta sufficiently large, the uniform positive quadratic gap dominates the bounded linear direction and bounded theta² correction. Edge collars use the positive inward slope and the trace-zero neighborhood from X18, and the compact remaining region has positive g. In the expansion the extra term 2 A(u,w) tends to sum int p_i b_i²/(2a_i) as the tolerance decreases. Feasibility at the biased price gives the opposite liminf inequality for the coefficient, by taking the smooth density limit and completing the square in H_c. This proves X20. Its exact inverse can be evaluated by increasing smooth trial subspaces in E_Z, or by a convergent Galerkin Riesz construction with the bounded curve-trace form; it need not equal the finite unconstrained Green inverse. The coefficient is positive by the multiplicative variation (its trace and normal derivative vanish at these curves). No such interior-curve geometry has been shown for the reference loads, and X20 does not apply to flat contact patches with higher-order detachment or arbitrary nonsmooth active sets.
+
+These results resolve the quadratic bias limit on the inherited small-load edge-contact branch and give general sharp analytical expressions under the stated contact geometry hypotheses. They also specify exactly the remaining obstruction on the unrestricted finite-load branch: radial density or a second-order recovery with the correct curvature form must be proved for its actual zero set. Neither C^{1,1} sensitivity nor a finite discretized pressure supports a universal second derivative. No numerical coefficient or new actual high-load topology is claimed.
