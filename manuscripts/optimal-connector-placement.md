@@ -303,6 +303,29 @@ There is also an exact finite-load placement criterion below the invisible ceili
 
 For the invisible ceiling, nonpenetration and zero gap at the two interior rows imply zero normal derivative there. Replacing the gap on the strip between rows by zero while retaining the common displacement preserves the full cone and reduces target energy below the clamped-strip level. Under the stated spectral isolation screen this proves equality of the invisible ceilings for two rows and arbitrary permitted connector measures. A compatible cosine field constant across the overlap and quadratic on the nonoverlapping wings yields an explicit two-by-two Rayleigh upper bound on this common ceiling. For the reference geometry no design can attain a target increment strictly above $0.0356491789100708$ MPa; for the second geometry the corresponding upper bound is $0.0443275868914473$ MPa. These are upper bounds on absolute attainability, not observed interior placement transitions. The exact first transition within the attainable range is still unresolved. The supplement gives an a posteriori exposure-error criterion for certifying that transition and includes the executed interval source and raw results.
 
+### 8.8 All-load inverse design and the unattainable ceiling
+
+The [all-load supplement](../docs/ALL_LOAD_PLACEMENT.md) gives a sufficient symmetry screen for the entire attainable interval, a design-variable elimination, and a constructive exact closed-limit criterion for the first placement transition. Let $\sigma_U=\sigma_0+d_U$ be an upper bound on the common invisible ceiling, with $\sigma_U<\min(s_1,s_2)$. Put $S_{\min}=2\phi((b-o)/2)$ and $A_1^2=b/[(1-\sigma_U/s_1)D_s\,2(1-\nu)q^2]$. The screen
+$
+ S_{\min}^2>\mathfrak b+4d_U A_1^2
+$
+ensures that the odd carrier is strictly stable for every symmetric continuous design with at least the necessary budget $2Ld/\mathfrak b$, throughout the attainable interval. A pure invisible affine tilt for a midpoint-only design has zero geometric work and is harmless for this stability test. Both reference geometries pass the screen with directed lower margins exceeding 454 and 447, respectively. In particular the two-row critical orbit cannot undergo an odd-carrier crossing at any attainable target in these geometries.
+
+Normalize the even free carrier to $u_0$, write $g=g_0+Cf+a\ge0$, and let $X_d^2=(B-\sigma_\star G)[f]/L$ on the stable affine-free complement. Define $V_Y(d,r)$ as the minimum of $X_d^2$ under full nonpenetration and $\|g(\cdot,y)\|_{L^2(dx/L)}\le r$ at every $y\in Y$. For $Y=R$ the set comprises the two extreme rows; for $Y=P$ it is the whole permitted transverse strip. Convex minimax eliminates the continuous stiffness distribution exactly, giving under the screen
+$
+ K_Y(d)=L\sup_{r>0}\frac{(d-V_Y(d,r))_+}{r^2},
+ \qquad K_P=K_\infty^\star .
+$
+Nested dense linear contact and longitudinal norm tests give monotonically converging finite Gram-matrix expressions for $V_Y$, with entries from the projected analytical Green kernel, and hence decreasing upper budget bounds. Repaired admissible polynomial trials give increasing lower budget bounds. A strictly positive budget advantage $K_R-K_P$ is detected eventually by a strict lower-row/upper-global comparison; since the advantage is continuous below the ceiling, rational target loads suffice in an exact countable-infimum representation of the first transition. Without the screen, a finite polynomial positive-measure LP dual gives a general monotone closed-limit representation of both budgets, but the difference of its two lower endpoints is not itself certified. These are constructive closed-limit formulas, not evaluated transition values or a proof that an interior transition exists.
+
+The ceiling itself has the unique scalar characterization $V_R(d_{\rm inv},0)=V_P(d_{\rm inv},0)=d_{\rm inv}$ within the stable interval. It cannot be attained by finite stiffness: test a common strip-invisible ceiling minimizer plus a small positive multiple of the feasible free carrier. The cross bending/geometric work is negative and the spring penalty starts only at quadratic order. The same trial gives a universal lower bound for every feasible layout below the ceiling,
+$
+ K_\infty^\star(d)\ge \frac{2L}{\mathfrak b}
+ \left[d+\frac{d^2(1-d_{\rm inv}/\Gamma)}{d_{\rm inv}-d}\right],
+ \qquad \Gamma=\min(s_1,s_2)-\sigma_0 .
+$
+Thus the required budget diverges at least inversely with distance from the ceiling. The complementary energy inequality further yields $d_{\rm inv}\ge \mathfrak b^2/(J_{\rm up}+\mathfrak b^2/\Gamma)$. The resulting directed ceiling brackets are $[0.0006771550846428,0.0356491789100708]$ MPa for $(o,\epsilon)=(20,5)$ and $[0.0018822801897909,0.0443275868914473]$ MPa for $(40,10)$. No matching upper divergence exponent or actual first placement transition has been established. The executed checks concern the symmetry screen and these scalar bounds; the full Gram-matrix continuation remains to be evaluated.
+
 ## 9. Discussion and conclusions
 
 The optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
