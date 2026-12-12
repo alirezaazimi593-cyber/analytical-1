@@ -554,3 +554,44 @@ It is below 10^-12 in slope compliance units. The polynomial stable smooth produ
 |40,10|0.014020|0.015688 / 0.016048|1407|1174|
 
 The two F18 endpoints serve as left endpoints of the new tests; the lower ceiling bounds ensure strict attainability. Hence F3/U1 prove unique extreme-pair optimum, zero area and the sharp U2 fixed-target coefficient through the new endpoints. Failure of the sufficient test above them is not a counterexample. The remaining C17 signs and exact first transition are not determined.
+
+
+## 13. Effective contact-grid Green certificate (F20–F21)
+
+This gives a finite-stage error for A5–A6 and the a posteriori exposure bounds of §7 on the screened symmetric two-row branch. Fix 0<d<d_I and finite Lambda_max. Use the fixed even carrier u_0 with G[u_0]=L, the stable affine-free f, and the relative constant opening. Let E(Lambda) be the exact fixed-carrier minimum of
+$$
+ e_\Lambda(u)=-d+X_d(f)^2+2\Lambda\langle g(e)^2\rangle_x .
+$$
+Let E_h(Lambda) be its relaxed minimum when contact is checked only at a finite set of covering radius h in both longitudinal periodic and transverse coordinates over the whole closed overlap. Keep the continuous uniform row work exactly. Use the same even projection and symmetrize the checking set if desired. For 0<Lambda<=Lambda_max the complementary installed norm controls both f and the relative constant. Both minimizers exist and are unique. Shift by the unconstrained complementary minimizer so that the objective is a constant plus a squared Hilbert norm. Orthogonal projection onto the Riesz span of the finite contact gap evaluations preserves all constraints and reduces the norm. Thus E_h is exactly a finite convex Green-matrix active-set problem as in A5, but without a free-affine balance since row work is in the norm. The Fourier inverse with row observations is obtained by finite-rank inversion in each frequency and by the affine mean block. No discretization of the plate energy is needed.
+
+The free feasible trial gives X_d=0 and 2<g_0(e)^2>=beta, so at a checked minimizer
+$$
+ X_d^2+2\Lambda\langle g(e)^2\rangle_x\le\Lambda\beta,\quad
+ B[u]/L\le B_*=\sigma_0+\Lambda_{\max}\beta(\Gamma+\sigma_0)/(\Gamma-d).
+$$
+The bending bound follows from free carrier orthogonality in B,G and Q_0[f]>=Gamma G[f]. The two sheets have B>=D_r(1-nu) int_overlap |D²g|². In signed longitudinal Fourier indices j!=0 put k=|j|q, l=min(o,1/k),
+$$
+ a_j=l^{-1/2}/k^2+\sqrt l/(\sqrt2 k),\qquad
+ b_j=l^{-1/2}/(\sqrt2 k)+\sqrt l .
+$$
+By average plus integrated derivative over any interval of length l containing the observation, |g_j|<=a_j sqrt(E_j), |g_j'|<=b_j sqrt(E_j), where E_j=int_0^o (|g_j''|²+2k²|g_j'|²+k⁴|g_j|²). Reflection makes the mean coefficient's derivative zero at the midpoint, so its variation over distance h is at most h sqrt(o E_0), E_0=int |g_mean''|². The unknown relative constant cancels. Parseval and Cauchy–Schwarz give the common gap modulus
+$$
+ \omega(h)=\sqrt{\frac{B_*}{D_r(1-\nu)}}
+ \left[oh^2+\sum_{j\ne0}
+ \min\{2a_j,(ka_j+b_j)h\}^2\right]^{1/2}.
+$$
+For ko>=1 the a_j and b_j equal (1+1/sqrt(2)) times k^-3/2 and k^-1/2 respectively. Integral tails give explicit bounds; splitting at k~1/h proves omega=O(h sqrt(1+|log h|)) in fixed units. No two-dimensional point slope is evaluated.
+
+At a checked minimizer the gap is >=-omega throughout the overlap. Lift by this constant relative opening, preserving the fixed carrier and incurring no free work. Its pre-lift row rms was at most sqrt(beta/2), so the energy of the repaired, fully feasible trial is at most E_h+Eerr, with
+$$
+ \boxed{0\le E(\Lambda)-E_h(\Lambda)\le
+ {\cal E}_h=4\Lambda_{\max}\sqrt{\beta/2}\,\omega(h)
+ +2\Lambda_{\max}\omega(h)^2.}\tag{F20}
+$$
+This is a continuum relaxation error; the numerical evaluation of the Green matrix itself requires its own series-tail and arithmetic bounds.
+
+For the budget root choose Lambda_max>Lambda_R(d). By A5–A7 there exists a finite stage n_0 with V_R,n_0(d,0)>d, and by right continuity positive r_0,eta with V_R,n_0(d,r_0)>d+eta. Include those finite contact tests in every covering. Every field passing these checks whose row rms is <=r_0 satisfies the finite norm constraints at that stage, and therefore has target energy >eta. In particular any minimizing field with energy <=eta has rms >r_0. The exact E is strictly negative below the critical root and strictly positive above: a zero above would require a minimizing field with zero row work by testing at the critical root, contradicting A7. F20 ensures E_h has a zero Lambda_h for sufficiently fine covering; continuity and monotonicity plus the positive row rms make the zero unique. Since E_h<=E we have Lambda_h>=Lambda_R. If Eerr<eta, the exact minimizing field at Lambda_h has rms >r_0. Testing it at Lambda_R and using 0<=E(Lambda_h)<=Eerr yields
+$$
+ \boxed{0\le\Lambda_h-\Lambda_R\le {\cal E}_h/(2r_0^2).}\tag{F21}
+$$
+The budget error is 2L times this. The repaired checked field has energy <=Eerr at the true critical Lambda_R (its row work is nonnegative). The a posteriori F13–F14 bounds of §7 now apply with Eerr and the positive lower bound for Lambda_R from F21. A strict positive interior exposure excess, or strict row dominance with strict negative inward slopes, is consequently certified after finite refinement: use the derivative bound in fixed cut collars and the exposure bound on the compact remainder. The rate is valid at fixed strict target and on compact ranges with common bounds and positive r_0, not uniformly through the ceiling. Exact exposure ties need not be detected in finite time. This is not the sharp finite-spring-count remainder. No growing Green program or actual remaining reference sign has been evaluated here.
