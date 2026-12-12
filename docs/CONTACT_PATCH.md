@@ -76,3 +76,76 @@ $$
 The minimum is at $o/2$. The base gap is $g_0=\Delta_0+F(y)\cos(qx)$. If $\|g_d-g_0\|_\infty<\Delta_0/2$ and $\|\partial_y(g_d-g_0)\|_\infty<\gamma/2$, then for $|\cos(qx)|\ge1/2$ the transverse gap has strict sign of slope and its minimum is at the appropriate edge. Else the base gap exceeds $\Delta_0/2$. Thus $g_d>0$ in the interior. On a branch with converging low modes, uniformly $O(d)$ row loads and patch masses, the transverse derivative tail is bounded by $O(d)\sum |k_n|^{-2}$. The two-line pressure measure is consequently admissible for surface contact on this branch. Equality of global minima additionally requires that the selected line solution minimize its Rayleigh quotient. The slope margin degenerates as $o\to b$.
 
 **Later scope.** CONTACT_AFFINE and FIVE_STEPS prove the global-minimum selection, confinement, exact interchange symmetry and second mass/regular-curvature expansion under their two strict onset inequalities. CONTACT_DISCRETENESS proves the sharp discrete budget at fixed positive clearance; it does not require a pointwise arcsine density at finite load. For different geometries the hypotheses at the start of this file remain necessary.
+
+## Fixed-load density up to the two ends of a contact interval
+
+The weak arcsine limit above by itself does not justify squaring the pressure at a fixed load. The same strip symbol gives the following stronger result. Work under the strict onset hypotheses above and in [Contact affine](CONTACT_AFFINE.md) and [Five steps](FIVE_STEPS.md), at the optimal two-row continuous design. Fix the phase and a sufficiently small **positive** load increment. Here $M_p$ denotes mass of the selected pressure interval $[a,b]$, $W=b-a$ and $x_c=(a+b)/2$. Pressure is normalized by the polarized form without a factor two, so the first variation divided by two is $\int Cv\,dp$. Keep the same normalization of the critical field throughout.
+
+Put $X=(x-x_c)/W$, $2X=\cos\theta$ with $0\le\theta\le\pi$. Then the pressure has an actual density
+$$
+ \boxed{\frac{dp}{dx}=
+ \frac{M_p\,R(\theta)}{\pi\sqrt{(x-a)(b-x)}},
+ \qquad
+ R(\theta)=1-2\sum_{n\ge1} n F_n\cos(n\theta).}\tag{P18}
+$$
+The coefficients are given below. The series converges absolutely in a positive Hölder norm. Moreover $\|R-1\|_\infty=o(1)$ as the increment decreases to zero. Hence both endpoint factors are strictly positive at every sufficiently small positive increment. This is a statement in the angular coordinate. The physical pressure is integrable but **not** square integrable there.
+
+**Proof.** Write $K(z)=\mathscr G''(z)-\kappa\log(|z|/L)-\beta$ near zero. For each $0<\alpha<1$ it extends through zero in $C^{1,\alpha}$ with a uniform bound. Indeed the leading Fourier term gives $\kappa\log(2|\sin(\pi z/L)|)$, whose difference from the local logarithm is smooth. The remaining twice differentiated coefficients are $O(n^{-3})$, so the first derivative has increments bounded by $C|t|(1+|\log |t||)$ by splitting at $1/|t|$. Removing finitely many modes only adds smooth terms. The regular outer field has bounded derivatives through four on these intervals by the separated transfers and retained low modes in [Contact affine](CONTACT_AFFINE.md).
+
+For the normalized pressure measure $\mu$ in $X$, define
+$$
+ F(\theta)=-\frac{h''(x_c+W\cos\theta/2)}{\kappa M_p}
+ -\log(W/L)-\frac{\beta}{\kappa}
+ -\frac1\kappa\int K(W(\cos\theta/2-S))\,d\mu(S),
+ \qquad F_n=\frac1\pi\int_0^\pi F(\theta)\cos(n\theta)\,d\theta .
+$$
+Differentiating the exactly zero gap twice **inside** the patch gives $U_\mu(\cos\theta/2)=F(\theta)$ almost everywhere. The logarithmic moment identity above gives $\int T_n(2S)d\mu(S)=-n F_n$ for $n\ge1$, and $F_0=-\log 4$. For the even periodic extension the $C^{1,\alpha}$ norm after removing the mean is $O(W/M_p+W)$ in fixed units, by the scaled smooth composition. This tends to zero. For $1/2<s<\alpha<1$,
+$$
+ \sum_{n\ge1}n^{2+2s}|F_n|^2\le C_s\|F-F_0\|_{C^{1,\alpha}}^2 .
+$$
+Indeed integrate the squared translation difference of $F'$ against $t^{-1-2s}$ on $(0,\pi)$ and use Parseval. Each nonzero frequency contributes a factor comparable to $n^{2s}$ by scaling. Cauchy–Schwarz now bounds $\sum n^{1+\gamma}|F_n|$ by $C\|F-F_0\|_{C^{1,\alpha}}$ for $0<\gamma<s-1/2$. The first $N$ terms have sup tail bounded by $2(\sum n^{2+2s}|F_n|^2)^{1/2}N^{1/2-s}/\sqrt{2s-1}$. The density $R\,d\theta/\pi$ has exactly the required cosine moments, so polynomial density in $\cos\theta$ proves equality of measures including the endpoints. The Jacobian yields P18.
+
+At the left and right tips the coefficients of inverse square-root distance are respectively
+$$
+ A_a=\frac{M_p R(\pi)}{\pi\sqrt W},\qquad
+ A_b=\frac{M_p R(0)}{\pi\sqrt W}.
+$$
+Writing $p(x)$ also for the density, there are smooth cutoffs equal to one near each tip and supported in disjoint neighborhoods such that
+$$
+ p(x)=A_a\chi_a(x)(x-a)_+^{-1/2}
+       +A_b\chi_b(x)(b-x)_+^{-1/2}+p_0(x),\qquad p_0\in L^2 .
+$$
+Here a one-sided singular power is taken as zero outside the indicated side. The angular Hölder remainder at distance $z$ is $O(z^{\gamma/2})$ before multiplication by $z^{-1/2}$, which proves square integrability of the remainder. Thus
+$$
+ \boxed{\lim_{\epsilon\downarrow0}
+ \frac{\int_{a+\epsilon}^{b-\epsilon}p(x)^2\,dx}{\log(L/\epsilon)}
+ =B_p:=A_a^2+A_b^2,\qquad B_p\sim\frac{2M_p^2}{\pi^2 W}
+ \quad\text{at onset}.}\tag{P19}
+$$
+### Eliminating the unknown measure from the angular series
+
+With the outer field, patch and mass fixed, put $X(\theta)=\cos\theta/2$ and define
+$$
+ {\cal D}v=-2\sum_{n\ge1}n v_n\cos(n\theta),\quad
+ {\cal T}r=-\kappa^{-1}{\cal D}\left[
+ \int_0^\pi K(W(X(\theta)-X(\varphi)))r(\varphi)\frac{d\varphi}{\pi}\right],
+ \quad R_0=1-{\cal D}[h''(x_c+WX)/(\kappa M_p)] .
+$$
+The constant moment is the separate width condition. P18 gives $R=R_0+{\cal T}R$. For a directly bounded contraction factor choose $1/2<s<\alpha<1$ and set
+$$
+ c_s=\int_0^\pi (2-2\cos t)t^{-1-2s}\,dt,\qquad
+ C_{\alpha,s}=\left(\frac{2\zeta(2s)\pi^{2(\alpha-s)}}{2(\alpha-s)c_s}\right)^{1/2}.
+$$
+The translation integral used above bounds $2c_s\sum n^{2+2s}|v_n|^2$ by $[v']_\alpha^2\pi^{2(\alpha-s)}/(2(\alpha-s))$, with circular distance. Thus $\|{\cal D}v\|_\infty\le C_{\alpha,s}[v']_\alpha$. Differentiating the scaled kernel once gives the sup operator bound
+$$
+ q_W=\frac{C_{\alpha,s}}{\kappa}\left[
+ (W/2)\pi^{1-\alpha}\|K'\|_\infty+
+ (W/2)^{1+\alpha}[K']_\alpha\right],
+$$
+with kernel norms on $[-W,W]$. For sufficiently small $W$ this is below one. Consequently
+$$
+ R=\sum_{j=0}^\infty {\cal T}^j R_0,\qquad
+ \left\|R-\sum_{j=0}^J{\cal T}^jR_0\right\|_\infty
+ \le \frac{q_W^{J+1}}{1-q_W}\|R_0\|_\infty .\tag{P20}
+$$
+The estimate controls the endpoint values directly. It eliminates self-convolution given the regular field and patch data. Determining those data still requires the global contact solution. See [sharp contact sampling](SHARP_CONTACT_SAMPLING.md).

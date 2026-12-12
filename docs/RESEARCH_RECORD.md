@@ -95,3 +95,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## One-sided reaction and contact sampling continuation
 
 [General control](GENERAL_SPECTRAL_CONTROL.md) now separates finite cone reactions from continuous-contact exponents. [The manuscript](../manuscripts/optimal-connector-placement.md) adds §§8.32–8.34 on the exact price, interior support and the distinct counts of contact checks and physical springs. [C20](AREA_CERTIFICATES.md) improves the joint density modulus under A1. The sign of C17 is not claimed.
+
+## Fixed-load edge pressure and joint counts
+
+[Manuscript §8.35](../manuscripts/optimal-connector-placement.md) uses the fixed-load endpoint expansion and convergent inversion [P18–P20](CONTACT_PATCH.md). [U18–U23](SHARP_CONTACT_SAMPLING.md) account for arbitrary off-edge checks below and positive pressure rules above. The proof separates checking from installation and fixes the load before counting. See [rational checks](BENCHMARKS.md).

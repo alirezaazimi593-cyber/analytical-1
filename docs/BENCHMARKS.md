@@ -534,3 +534,39 @@ for h,M,z in product([F(1,2),F(1)],[F(1),F(2)],[F(0),F(1,3),F(1)]):
     assert h-a*M==(1-z)*h
 print("A24/A26/A31, G27/G32-G34 and U15 identities passed.")
 ~~~
+
+## Pressure and check coefficients
+
+Python 3, standard library. The half-line profile is $(1+cr)e^{-r}$. The integral uses the first three moments of $e^{-2r}$. This checks profile energies, compliance addition, allocation and scalar factors only. It does not test the contact branch or convergence.
+
+~~~python
+from fractions import Fraction as F
+# Integrate q(r) exp(-2r) on the positive half-line for q quadratic
+def pair(a,b):
+    return a[0]*b[0]/2+(a[1]*b[0]+a[0]*b[1]+a[1]*b[1])/4
+def bend(c,nu):
+    w=(F(1),c)
+    v=(c-1,-c)
+    z=(1-2*c,c)
+    return pair(z,z)+pair(w,w)-2*nu*pair(z,w)+2*(1-nu)*pair(v,v)
+for j in range(1,50):
+    nu=F(j,100)
+    c=(1-nu)/2
+    assert 1-2*c==nu
+    k=bend(c,nu)
+    assert k==(1-nu)*(3+nu)/2
+    assert 2*bend(F(1),nu)==4
+    a=1/k
+    b=F(1,4)
+    assert (k*a*a+4*b*b)/(a+b)**2==1/(a+b)
+for roots in [(1,1),(1,3),(2,3,5)]:
+    r=[F(x,sum(roots)) for x in roots]
+    assert sum(x**4/y**3 for x,y in zip(roots,r))==sum(roots)**4
+assert F(12,3)==4
+assert 2**4*2==32
+# Chebyshev log moments give cosine coefficient -2nF_n
+for n in range(1,40):
+    moment=F(1,3*n)
+    assert -2*n*(-moment/n)/2==moment
+print("P18 and U18-U23 coefficient checks passed")
+~~~

@@ -185,3 +185,7 @@ $$
  =0.0037107414964353046\ldots .
 $$
 At a fixed target with a positive area component, almost all sites by count in a leading-order optimal sequence have locally triangular patches up to rotation. The individual stiffness scales as $J\rho^{1/3}/N$ and the nearest pitch as $\sqrt{2J/(\sqrt3 N\rho^{2/3})}$. Identical springs incur a strict leading penalty for mixed support or nonconstant positive density. These statements leave occurrence at the two reference geometries and exact finite layouts undecided.
+
+## How many points must check contact?
+
+At fixed positive clearance and fixed load in the strict edge-contact onset regime, [the joint count theorem](docs/SHARP_CONTACT_SAMPLING.md) gives an additive check cost $C_Z\log(m)/m^3$ alongside the physical spring cost $C_N/N^3$. Keeping the spring coefficient unchanged requires and suffices that $m/[N(\log N)^{1/3}]\to\infty$. The [pressure inversion](docs/CONTACT_PATCH.md) gives the tip factors with a convergent series. This concerns constraints sampled on the full displacement space, with no springs on free edges.

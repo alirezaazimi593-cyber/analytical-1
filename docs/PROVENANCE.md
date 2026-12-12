@@ -138,3 +138,7 @@ Baseline a9f9455cdf46a7adf0d46610bff5237f51544833 and the supplied summary of G1
 ## One-sided continuation from 8bb03273a43a26154fba73c033fb02ed84d4a6b4
 
 [General control](GENERAL_SPECTRAL_CONTROL.md) extends the reaction argument G16 by a finite conic splitting, a copositive quadratic error bound and the G18 preparation input already cited there. The contact sampling model G32–G34 is an analytical example introduced here. [Interior estimates](AREA_FORMATION.md) use the relative-gap variation, FZ ceiling and A21. [Price curvature](ALL_LOAD_PLACEMENT.md) uses the A1 screen and U4/U14. [Contact sampling](ALL_TARGET_DISCRETENESS.md) uses the U7 cylinder interpolant and a global modal estimate on the physical sheets. [Benchmarks](BENCHMARKS.md) record rational checks only. No new FE, parameter survey or independent external review.
+
+## Fixed-load pressure and check counts
+
+Base b9df6020c94496b725dd9a6aa8834f175193637c. [P18–P20](CONTACT_PATCH.md) derive the angular inversion from the local strip symbol and logarithmic moments. [U18–U23](SHARP_CONTACT_SAMPLING.md) combine Z3, U6–U9, the free and interior edge traces and a positive centroid correction. [Benchmarks](BENCHMARKS.md) record exact rational checks. No measured pressures, FE data or fitted constants enter these derivations.

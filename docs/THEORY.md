@@ -190,3 +190,7 @@ For the staggered unilateral benchmark see [A21–A23](AREA_FORMATION.md) for ex
 [General control §§13–14](GENERAL_SPECTRAL_CONTROL.md) prove a sharp finite-catalogue theorem with any finite set of homogeneous linear contact inequalities. The coefficient uses the squared negative part of the reaction pairing with admissible variations. A finite conic splitting and a distance estimate for the zero set of a nonnegative quadratic form on a polyhedral cone yield a bounded price remainder. G29 gives its limit. G30–G31 express the exact dual of a squared-observation cap on arbitrary cones. G32–G34 compute how the exponent and coefficient change under contact sampling in a reduced example.
 
 For the staggered plates [A28–A31](ALL_LOAD_PLACEMENT.md) give strong price curvature and a single-field cap law under the stated screen. [A24–A27](AREA_FORMATION.md) and [C20](AREA_CERTIFICATES.md) give an absolute interior mass bound and a joint modulus. [U15–U17](ALL_TARGET_DISCRETENESS.md) separate sampling of the contact constraint from sampling of the stiffness.
+
+## Joint refinement on separated edge intervals
+
+[P18–P20](CONTACT_PATCH.md) upgrade the weak onset limit to a weighted fixed-load density with a convergent self-interaction series. [U18–U23](SHARP_CONTACT_SAMPLING.md) use its tip coefficients to match the arbitrary-site lower bound to a positive grid rule. The two counts enter additively to leading order on the stated stable branch. The limit fixes stress first.

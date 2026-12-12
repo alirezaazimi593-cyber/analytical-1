@@ -130,3 +130,7 @@ The preceding items 2 and 3 now have partial answers. [H21](UNIFORM_GRAPH_PLATES
 ## After the one-sided reaction and sampling results
 
 [G27–G29](GENERAL_SPECTRAL_CONTROL.md) resolve the rigid price for finite homogeneous contact constraints and finite catalogues. Continuous contact can violate that rate even in three coordinates. Determine the sharp point-check cost between U15 and U16, and whether a joint optimum can saturate U17. For the original examples use A24 and A28–A31 as additional restrictions in the C17 sign question. A27 excludes one scale of growth but permits a smaller positive band. A uniform mixed expansion and independent review remain needed.
+
+## After U18–U23
+
+[The sharp edge result](SHARP_CONTACT_SAMPLING.md) resolves the preceding joint question for separated edge intervals on the stable branch. Extend to interior reactions or multiple critical carriers. A simultaneous onset limit requires estimates through the scale where a check cell first resolves a pressure patch. The C17 sign question persists.
