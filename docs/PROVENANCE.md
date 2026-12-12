@@ -90,3 +90,7 @@ Baseline 997a2a9c04fb7f7ae87fb47ea6a4d252caa2d8bc. SINGULAR_CLEARANCE_LAW.md der
 ## First loss below the ceiling and joint count/clearance
 
 Derived from the energies, rigid relative translation and stress certificates at baseline 4b5c5c9e877c7c66f28572f958b5ec63a1548839. Equations (T1)–(T6) use longitudinal averaging, full-area feasibility and the one-dimensional Dirichlet Green kernel. Equations (J1)–(J4) use sampling of positive-clearance differences and a local logarithmic cutoff. Both supplements are analytical. The illustrative input stress brackets come from the earlier (S10) checks; no new computed transition stress or FE case is reported.
+
+## Logarithmic count and critical-regime continuation
+
+Base 8ceaeea42e19bd04e7785b257237f291244194f4. Derived from J1–J4, the fixed-clearance scalar unilateral model, and the researcher-supplied multiscale proposal. LOGARITHMIC_COUNT_CAPACITY.md gives the explicit union-mollifier proof, count theorem, high-frequency elastic slope compliance and admissible logarithmic recovery bounds. SymPy directly evaluated the half-line energy, inverse slope entry, angular integrals and minimizing split; the reproducible equivalent assertions are included. No previous scripts or numerical transition solves rerun. The sharp contact cell coefficient and cubic divergence conjecture remain open.

@@ -221,3 +221,7 @@ Review against 67834cf reproduced all seven archived directed continuum outputs.
 ## First-transition conjecture and joint-limit audit
 
 The proposed equality in (E12) fails for the periodic unilateral plate family with strictly separated ceilings. The admissible variation (T2) lowers elastic energy to first order and costs quadratic edge work. Comparison with a finite strip budget gives the strict bound (T4); the geometry-only sufficient margin (T6) uses the earlier full-area certificate. The discrete result (J2) covers regularly sampled recovery under (J1), with an unrestricted two-row lower bound. Fixed-count rigid obstruction (J4) disproves path-independent convergence. An exact intermediate logarithmic crossover, practical-clearance transition values and a required third row are outside these proofs. [First-transition derivation](FIRST_LOSS_BEFORE_EDGE_CEILING.md) · [Discrete joint limit](JOINT_COUNT_CLEARANCE.md).
+
+## Logarithmic count and critical-regime comparison
+
+[LOGARITHMIC_COUNT_CAPACITY.md](LOGARITHMIC_COUNT_CAPACITY.md) proves uniform arbitrary-layout supercritical collapse and the two-sided order Theta(log(L/epsilon)) for minimum feasible extreme-row count. For equal grids at finite positive log(h/epsilon)/n it derives an unconstrained Fourier-compliance lower stress bound and a cone-preserving two-sheet cutoff upper stress bound. The constants differ. Neither exact critical homogenization nor optimal-layout sharp prefactor is claimed. Symbolic local coefficient checks executed; no new numerical branch, FE, full suite or experiment.

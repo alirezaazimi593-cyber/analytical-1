@@ -379,6 +379,22 @@ $$
 $$
 The lower bound relaxes the count constraint. Equal longitudinal grids attain the upper limit. In discrete test pairings the Fourier aliases of the inward gap difference have total squared-error bound proportional to $(1+\max(0,\log(h/\epsilon)))/n$ on bounded-energy fields. Positivity then recovers the continuum inward-slope penalty. For each fixed finite count, in contrast, smooth logarithmic cutoffs around finitely many limiting edge points impose exact rigid constraints at arbitrarily small energy cost on an edge-zero trial. This gives joint paths with increasing count for which no extreme-row layout attains the target, however stiff the springs. Unrestricted transverse placement still converges to the finite budget $K_P(\sigma,0)$ along every joint path. These results establish path dependence; the transition at a finite positive limit of $\log(h/\epsilon)/n$ remains open.
 
+### 8.13 Logarithmic minimum count and critical-regime bounds
+
+The [count and capacity supplement](../docs/LOGARITHMIC_COUNT_CAPACITY.md) extends the supercritical collapse to arbitrary point distributions on the extreme pair, including clustered layouts. A multiscale cutoff formed by mollifying the union of neighborhoods of the projected boundary sites gives a squared $H^2$ modification bound $C_u(1/n+n/\log(h/\epsilon))$ for smooth edge-zero trials, independent of clustering. Thus for every path with $\log(h/\epsilon)/n\to\infty$ the supremum of rigid-layout first stresses tends to $\sigma_E$. In combination with §8.12, the minimum feasible extreme-row count at fixed $\sigma_E<\sigma<\sigma_C$ obeys $N_{\min}=\Theta(\log(L/\epsilon))$.
+
+For equal grids and $\log(h/\epsilon)/n\to\rho\in(0,\infty)$, let $\epsilon^2\Lambda\to\kappa>0$. Write
+$
+ A_f=\tfrac14+\frac{2}{(1-\nu)(3+\nu)},\qquad
+ r_f=\frac{L\rho A_f}{\pi D_s},\qquad r_c=\frac{3L\rho}{4\pi D_s}.
+$
+A free-edge/interior slope compliance calculation and aliasing lower-energy estimate, together with an independent admissible two-sheet logarithmic cutoff, yield
+$
+ F_s((\kappa^{-1}+r_f)^{-1})\le\liminf F_{\epsilon,n}
+ \le\limsup F_{\epsilon,n}\le F_s((\kappa^{-1}+r_c)^{-1}).
+$
+For rigid arrays replace $\kappa^{-1}$ by zero. The lower bound permits unconstrained microscopic slope response, while the upper bound uses a nonpenetrating recovery. The two constants differ. Thus $\rho<\pi D_s/(L A_f\kappa_\star)$ guarantees grid feasibility for sufficiently large scaled stiffness, and $\rho>4\pi D_s/(3L\kappa_\star)$ rules out even rigid equal grids. These are sufficient and necessary comparisons for grids, not a sharp threshold or a proof of optimality among arbitrary layouts. The exact critical unilateral cell problem remains open.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.

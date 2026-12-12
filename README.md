@@ -79,3 +79,5 @@ The [extended verification](verification/analytical_validation/EXTENDED_CHECKS.m
 For strictly separated edge and compatibility ceilings the first loss stays strictly below the edge-ceiling increment as clearance vanishes. The proof gives both a finite-clearance stress bound and a positive separation in terms of geometry and stress certificates. [First-transition theorem](docs/FIRST_LOSS_BEFORE_EDGE_CEILING.md).
 
 For two extreme rows the sharp continuous inverse-square coefficient survives along the joint count/clearance paths (J1); other paths are infeasible even with rigid springs. The unrestricted-strip budget has a finite path-independent limit at the same target. [Joint count and clearance](docs/JOINT_COUNT_CLEARANCE.md).
+
+[Logarithmic minimum count and critical-regime bounds](docs/LOGARITHMIC_COUNT_CAPACITY.md): arbitrary-layout supercritical collapse, Theta(log(L/epsilon)) least feasible extreme-row count, and explicit two-sided equal-grid series-compliance bounds. Exact critical coefficient and optimal-layout prefactor unresolved.
