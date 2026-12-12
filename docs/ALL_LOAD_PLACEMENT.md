@@ -294,3 +294,7 @@ $$
  \left(\frac{9LD_r S(e)^3}{2}\right)^{1/4} r^{1/4}. }\tag{A31}
 $$
 This is an equivalent small-observation law for **stress loss** at prescribed squared gap, in the normalization $G=1$. The list version follows without A1. It fixes the leading coefficient but cannot distinguish the two support classes at the next order. In particular it cannot by itself decide the all-load transition or C17.
+
+## Effective finite-stage continuation
+
+[F19–F21](FINITE_LOAD_PLACEMENT.md) directly average the stable slope inverse and combine the two independent opening bounds, enlarging the certified reference strict row intervals to d<=0.019720 and 0.014020 MPa. For a fixed strict target on the symmetric screened row branch F20–F21 give an explicit continuum error of finite contact-point Green relaxations and their budget root, including a full-gap constant repair. The growing branch computation has not been executed. A strict excess or strict dominance with inward cut slopes can be decided by refinement; an exact tie need not terminate. The actual first transition is still unresolved.

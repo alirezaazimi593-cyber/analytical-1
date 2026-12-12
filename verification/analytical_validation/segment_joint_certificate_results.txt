@@ -1,2 +1,4 @@
 20 5 strict endpoint MPa 0.019720 accepted boxes 2016 positive margin floor x10^14 6315
+Necessary budget floor N/mm 12855
 40 10 strict endpoint MPa 0.014020 accepted boxes 1407 positive margin floor x10^14 1174
+Necessary budget floor N/mm 1635

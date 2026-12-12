@@ -187,3 +187,7 @@ Hölder gives $J^3\le|\Omega|(\int_\Omega\rho)^2\le|\Omega|K^2$. Thus the area b
 [D9](SEPARATED_CROSSOVER.md) proves matching sharp recovery for D8 when the entire optimum is one constant-density band with a simple critical orbit/coercive complement. The first and last staggered grid rows are moved outward by one twenty-fourth of the transverse pitch to remove the mean second-primitive defect. No variable-density or mixed equal-strength recovery is inferred.
 
 [The free-location arithmetic continuation X11–X13](FINITE_COUNT_CLOSURE.md#8-equal-strengths-at-free-locations-the-finite-row-arithmetic-law-x11x13) removes the fixed-level restriction for finite pure-row optima with a simple critical orbit/coercive complement. In particular odd versus even exact counts in the two reference F18 intervals have different excess powers even when every site can move freely. The general nonconstant or mixed area upper bound of D8 remains open.
+
+## Bias-subtracted sharp count law
+
+X14–X16 in [FINITE_COUNT_CLOSURE](FINITE_COUNT_CLOSURE.md) give the sharp inverse-cube residual for exactly odd counts in the strict extreme-pair regime: subtract the exact continuous biased price at mass imbalance 1/n, then the coefficient is the same as the symmetric two-row law. Nearest integer counts and O(n^-2) inward site distances are necessary at this accuracy even with free positions. The biased price is locally C^{1,1} and its sensitivity is X15; its quadratic coefficient at zero is not evaluated. This does not address general nonconstant area or mixed equal-strength recovery.

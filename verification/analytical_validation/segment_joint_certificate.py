@@ -114,3 +114,6 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019662','0.019720'),(40,10,'0.016
             mid=(t0+t1)/2;verify(s0,s1,t0,mid,depth+1);verify(s0,s1,mid,t1,depth+1)
     verify(F(0),F(1),F(0),F(1),0)
     print(ov,cl,'strict endpoint MPa',dnew,'accepted boxes',leaves,'positive margin floor x10^14',int((min_margin*10**14).a),flush=True)
+    Kmin=2*L/beta*(dh+dh*dh*(1-dU/gam)/(dU-dh))
+    assert Kmin>(12855 if ov==20 else 1635)
+    print('Necessary budget floor N/mm',int(Kmin.a),flush=True)

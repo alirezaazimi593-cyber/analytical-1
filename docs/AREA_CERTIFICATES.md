@@ -238,3 +238,7 @@ Exceptional points may be omitted as in A37. The order of limits is local width,
 ### 9.4. Improved remaining stress and budget strip
 
 By F18 of [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md), replace the necessary conditions C21 by $0.019662<d<0.021055$, $K>12284$ for $(20,5)$ and $0.013938<d<0.016048$, $K>1563$ for $(40,10)$ (MPa and N/mm). The previous ceiling brackets are unchanged. These budget floors use the full A9 prefactor, rather than the conservative half used in C21. For $k_0=1$ the whole-load upper bounds are consequently $12284^2/12285^3$ and $1563^2/1564^3$. No sign of the remaining supremum is decided.
+
+### 9.5. Direct segment-average improvement
+
+F19 of [FINITE_LOAD_PLACEMENT](FINITE_LOAD_PLACEMENT.md) extends the necessary stress strips of C21 to $0.019720<d<d_I<0.021055$ and $0.014020<d<d_I<0.016048$ MPa. With the same full A9 expression as C21/F18 the new [directed certificate](../verification/analytical_validation/segment_joint_certificate.py) gives necessary budget floors $K>12855$ and $K>1635$ N/mm, respectively. For k_0=1 the whole-load statistic C17 is bounded above by $12855^2/12856^3$ and $1635^2/1636^3$. These are upper bounds only. F20–F21 supply a contact-grid relaxation and budget-root error on the strict symmetric branch, which can be combined with the F14 exposure and derivative bounds. No sign outside the certified intervals or complete C17 evaluation is claimed.
