@@ -169,3 +169,15 @@ for f,n,r in product([F(0),F(1,3),F(1),F(2)],range(-4,5),range(6)):
     assert p-n>=f*abs(s-r)
     assert (p-n)*p+(s-r)*s==0
 print("G50 fixed-cone projection checks passed.")
+
+# A38. One-sided third derivatives and the affine lower support.
+assert 2*F(1,4)*F(1,3)==F(1,6)  # squared norm of the triangular primitive
+assert F(2,6)*F(1,2)+F(1,6)==F(1,3)
+for lp,lm in product([F(0),F(1,5),F(7)],repeat=2):
+    for z in [F(-8),F(-3,2),F(-1),F(1),F(11,10),F(9)]:
+        price=(lp if z>0 else lm)*abs(z)**3
+        line=(lp+lm)/2+(lp-lm)*z/2
+        assert price>=line
+        if abs(z)==1:
+            assert price==line
+print("A38 triangular work, jump and one-sided support checks passed.")

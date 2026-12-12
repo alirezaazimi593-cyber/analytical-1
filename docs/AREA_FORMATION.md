@@ -398,3 +398,47 @@ $$
 The unknown $d\beta_h$ terms cancel exactly since the exposure equals $M_h$ on their support. The remaining difference $2\int q_h(M_h R_h-\psi_h f)\,ds$ is $o(h^5)$ by the local convergence just proved. The last quadratic term is $M_h\mathcal E_h+o(h^5)$ by the same curvature calculation as in §12.2. Division by $M_h$ proves the sharp upper bound, with no assumption of a unique critical orbit. The four-moment replacement is used here to test two optimal values. The explicit feasible recovery of §12.3 has been proved under A1.
 
 This also gives a characterization of the area coefficient for arbitrary multiplicity. Take the union $\mathcal O$ of all open subintervals where the fifth-order price exists and is finite, continuous and strictly positive at **every** point. Then A37 holds with the integral restricted to $\mathcal O$. Indeed A36 excludes atoms on $\mathcal O$. For a fixed supporting mixture take $\mathcal B$ to be the union of the open positive bands from A17. It lies in $\mathcal O$ and carries all diffuse mass up to a null set. On $\mathcal O$ the support must be dense, since an open gap has zero price. Thus $\psi=M$ on $\mathcal O$, and $\beta=R\,ds$ there with $R$ continuous and nonnegative. The set where $R>0$ is dense there by the same gap argument. On that set the band formula holds. Continuity of both sides now extends the formula to the whole of $\mathcal O$. This version does not require an assertion about the price at arbitrary accumulating rows.
+
+### 12.6. Exact row prices at a simple critical orbit
+
+For the two reference geometries one can sharpen A36 to an equivalent. Assume A1 and at least two distinct charged transverse levels, with $y$ an interior atom of mass $b_0$. Use the exposure of the unique normalized critical orbit. Then
+$$
+ \boxed{\begin{aligned}
+ \psi''(y)<0\quad &\Longrightarrow\quad
+    P_h(y)\sim-\frac{b_0\psi''(y)}{2M}h^2,\\
+ \psi''(y)=0\quad &\Longrightarrow\quad
+    P_h(y)\sim\frac{b_0^2}{3DL}h^3 .
+ \end{aligned}}\tag{A38}
+$$
+The two cases exhaust interior atoms because $\psi$ has a maximum there. No isolated-row hypothesis is needed. In the flat case the price includes two contributions of equal size. Ignoring the exposure shortfall would miss half the coefficient.
+
+**Upper bounds.** Move all the mass in the hole to the two ends with exact barycentric weights. Write $\nu_h$ for the replacement measure on the full strip. Each end receives $b_0/2+o(1)$ in new mass. The compact second primitive of $\beta-\nu_h$ is
+$$
+ F_h(s)=-\frac{b_0}{2}(h-|s-y|)_++o(h)
+$$
+uniformly, since all other mass in the shrinking hole is $o(1)$. Its squared integral is $b_0^2 h^3/6+o(h^3)$. As in §12.3 the dual error squared is at most $M b_0^2 h^3/(6DL)+o(h^3)$. To see the leading norm without any boundary condition on a second primitive of $F_h$, use $q=b_0 h^3 U_R((s-y)/h)/(DL)$ from §12.2. On $|s-y|\le h$ its second derivative matches $F_h/(DL)$ up to $o(h)$. The additional squared curvature on the cutoff annulus is $O(h^3/R)$, and the projection removed at fixed $R$ is $O_R(h^4)$. Thus the dual norm estimate follows by the same product bounds, the triangle inequality and sending $R$ to infinity **after** the width limit.
+
+The direct loss is $\int(M-\psi)\,d\nu_h$. It equals $-b_0\psi''(y)h^2/2+o(h^2)$ if $\psi''(y)<0$. In the flat case define $L_\pm$ by
+$$
+ M-\psi(y\pm s)=L_\pm s^3+o(s^3),\qquad s\downarrow0 .
+$$
+The one-sided third derivatives exist by A16. Nonnegativity gives $L_\pm\ge0$, and their sum is $(\psi'''(y-)-\psi'''(y+))/6=Mb_0/(3DL)$. The direct loss is therefore $M b_0^2h^3/(6DL)+o(h^3)$. The initial form on the carrier loses this direct amount. Pay for it and the squared dual error by proportional strengthening, dividing their sum by $M$ with an arbitrarily small relative surplus. The updated cross functional changes by $O(h^2)$ or $O(h^3)$, both $o(h^{3/2})$. The argument of §12.3 proves both upper bounds.
+
+**Lower bounds.** Take the averaged punctured optimum $\beta_h$ of §12.5. By U5 the direct loss $\int(M-\psi)\,d\beta_h$ is at most $M P_h$. In the curved case, use a fixed small open neighborhood where $M-\psi(s)\ge(-\psi''(y)/2-\epsilon)|s-y|^2$. Its limiting lower mass is at least $b_0$ by weak convergence, and the distance of every allowed level there is at least $h$. This gives the first equivalent.
+
+In the flat case one must retain that direct loss in the lower test of §12.2. It yields
+$$
+ M P_h\ge\int(M-\psi)\,d\beta_h+
+ \frac{M b_0^2 h^3}{DL}(1/6-O(1/R))+o_R(h^3).
+$$
+It remains to prevent a unilateral move to the end with cheaper cubic shortfall. Take a smooth cutoff $\chi_R$ in $z=(s-y)/h$, equal to one for $|z|\le R$, zero past $2R$, between zero and one and obtained by dilation of a fixed cutoff. By U6 and $P_h=O(h^3)$, at fixed $R$,
+$$
+ \int\chi_R(z)\,d\beta_h=b_0+O(R^{-3/2})+o_R(1),\qquad
+ \int z\chi_R(z)\,d\beta_h=O(R^{-1/2})+o_R(1).
+$$
+Indeed the leading $H^2$ norms of the two tests are bounded by constants times $h^{-3/2}R^{-3/2}$ and $h^{-3/2}R^{-1/2}$ respectively, from the second derivatives. The original measure contributes $b_0$ and zero in the fixed-$R$ limit. For $|z|\ge1$ one has
+$$
+ L_{\operatorname{sign} z}|z|^3
+ \ge (L_++L_-)/2+(L_+-L_-)z/2 .
+$$
+The line interpolates the two costs at $\pm1$ and stays below the corresponding cubic on each exterior ray. Multiply by $\chi_R$, integrate using the uniform one-sided expansions at fixed $R$, then let $R\to\infty$. The direct loss divided by $h^3$ has lower limit at least $b_0(L_++L_-)/2=M b_0^2/(6DL)$. This supplies the other half in A38.

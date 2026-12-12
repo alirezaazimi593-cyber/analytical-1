@@ -331,3 +331,5 @@ The first algebra check of the sparse construction exposed reversed mean shifts.
 | [G47–G51](GENERAL_SPECTRAL_CONTROL.md) | Hard continuum steps use compact continuous trace maps, coercive equilibrium and a strict lift. The vector time limit uses uniformly positive finite compliance and bounded friction. Its subsequential existence does not imply path uniqueness. Neither proof replaces a dynamic buckling or material-stability analysis. |
 
 The calculations verify identities and deterministic enclosures. The analysis has not received independent peer review.
+
+A38 needs A1 and coercivity from two or more distinct charged levels. The flat interior row coefficient retains the U5 direct term as well as the curvature work. No boundary-row equivalent is inferred.

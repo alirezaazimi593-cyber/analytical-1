@@ -162,3 +162,5 @@ The [U53–U55 continuation](FINITE_PITCH_CONTACT.md) uses the zero-moment quadr
 ## Continuation after 4cdd3db034b17b7fe7549c0738394d7112732c31
 
 [A35–A37](AREA_FORMATION.md) use U4–U6, T1–T3 and A16 on the original overlap after removing only a placement interval. The scalar cell and reverse comparison use different roles for the same four sites. [F14–F17](FINITE_LOAD_PLACEMENT.md) use the free mode bracket and A1 from the earlier reference checks. Fixed polynomial witnesses replace the F11 ceiling estimate for C21. The new script verifies them by exact integration. [U56–U58](FINITE_PITCH_CONTACT.md) use U33, U38, U48 and U54. [G47–G51](GENERAL_SPECTRAL_CONTROL.md) use a specified force sign and step law, without assigning friction coefficients to actual members. The [benchmark record](BENCHMARKS.md) separates exact inequalities from regression examples. No FE load history, experimental data or fitted physical constants were used.
+
+The interior row comparison [A38](AREA_FORMATION.md) combines the localized lower test, the U6 negative norm estimate and the two one-sided third derivatives in A16.

@@ -832,7 +832,14 @@ $$
  c_5=\frac{a^5}{60}-\frac{B a^4+A}{12},
  \quad a=4\cos(2\pi/9)-1,\quad B=(a-1)/4,\quad A=a-B .
 $$
-The constant is about $0.07223425316$. In an attaining local replacement, remove the original mass out to distance $ah$ and place it at distances $h$ and $ah$ on both sides. The leading mass per site is $Ah f(y)$ and $Bh f(y)$ respectively. Two moment corrections accommodate variable density. A reverse comparison matching four moments proves the same pointwise band law at arbitrary critical multiplicity. The lower test allows competitors anywhere outside the excluded interval, including longitudinally nonuniform purchases. At a row of mass $b_0>0$ the lower price is instead at least $(b_0^2/(6DL)+o(1))h^3$. In an open gap the cost stays zero.
+The constant is about $0.07223425316$. In an attaining local replacement, remove the original mass out to distance $ah$ and place it at distances $h$ and $ah$ on both sides. The leading mass per site is $Ah f(y)$ and $Bh f(y)$ respectively. Two moment corrections accommodate variable density. A reverse comparison matching four moments proves the same pointwise band law at arbitrary critical multiplicity. The lower test allows competitors anywhere outside the excluded interval, including longitudinally nonuniform purchases. At a row of mass $b_0>0$ the lower price is instead at least $(b_0^2/(6DL)+o(1))h^3$. In an open gap the cost stays zero. For an interior row under A1 with at least two charged levels, [A38](../docs/AREA_FORMATION.md) gives the sharper distinction
+$$
+ K_h(y)-K\sim\begin{cases}
+ -b_0\psi''(y) h^2/(2M),&\psi''(y)<0,\\
+ b_0^2 h^3/(3DL),&\psi''(y)=0.
+ \end{cases}
+$$
+The cubic coefficient includes equal contributions from the loss of exposure and the work of the local correction.
 
 Consequently the density and the fixed-target inverse-square coefficient can be recovered from the local fifth-order price even without separating an atomic component by smoothing. [A35–A37](../docs/AREA_FORMATION.md) give the proof and the precise order of limits.
 

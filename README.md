@@ -14,7 +14,7 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 | $(40,10)$ | $0<d\le0.013909$ | $(0.015688,0.016048)$ |
 
 - [F14–F17](docs/FINITE_LOAD_PLACEMENT.md) and [C21](docs/AREA_CERTIFICATES.md) bound the remaining search for an area band in stress and total stiffness. Its existence in the residual intervals is undecided.
-- [A35–A37](docs/AREA_FORMATION.md) recover the surface density on positive bands from the fifth-order cost of excluding a narrow strip. A concentrated row incurs at least cubic cost.
+- [A35–A38](docs/AREA_FORMATION.md) recover the surface density on positive bands from the fifth-order cost of excluding a narrow strip. For an interior row with the A38 hypotheses the leading cost is quadratic or cubic in the half-width according to the curvature of the exposure.
 - [U56–U58](docs/FINITE_PITCH_CONTACT.md) extend the elementary interval to $8e^{-17/10}$ and show where pitch mixing strictly improves uniform staggering.
 - [G47–G51](docs/GENERAL_SPECTRAL_CONTROL.md) treat hard continuum Coulomb steps with measure reactions and a continuous-time vector limit under a separate compliance condition.
 
