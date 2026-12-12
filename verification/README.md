@@ -51,3 +51,5 @@ The [finite-load continuation](../docs/FINITE_LOAD_PLACEMENT.md) includes four e
 [ALL_LOAD_PLACEMENT.md](../docs/ALL_LOAD_PLACEMENT.md) records the derived exact budget-limit construction and the executed scalar interval screen and ceiling bounds; run analytical_validation/all_range_screen.py without -O. No full Gram-matrix sequence or actual transition solve was executed.
 
 [EDGE_CLEARANCE_TRANSITION.md](../docs/EDGE_CLEARANCE_TRANSITION.md) records the strict singular-clearance counterexample and executed interval checks. Run analytical_validation/edge_clearance_transition.py without -O. It bounds a compatible subspace, constructs a full-domain admissible trial and a feasible trimmed area competitor; it does not solve the full contact branch or actual positive-clearance ceiling.
+
+[SINGULAR_CLEARANCE_LAW.md](../docs/SINGULAR_CLEARANCE_LAW.md) gives the sharp singular limit proof and executed interval coefficient bounds. Run analytical_validation/slope_limit.py without -O; it computes the analytical two-slope bilateral Schur matrix and unilateral trial lower endpoint. It does not solve the limiting pressure or the finite-clearance transition.

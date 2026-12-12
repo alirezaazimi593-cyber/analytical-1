@@ -340,6 +340,22 @@ The two limits of row control fail to commute: taking infinite stiffness first a
 
 Directed compatible roots for the two dimensional overlaps 20 and 40 mm lie in $[1.514999285718673951,1.514999285718673952]$ and $[1.510064687761057988,1.510064687761057989]$ MPa, respectively. Their per-sheet compatible moments with center displacement one are strictly negative. These roots are upper bounds, not exact positive-clearance invisible stresses. For the 20 mm overlap, the explicit directed strict-loss certificate applies at $\sigma_*=1.514995$ MPa for every $0<\epsilon\le10^{-67}$ mm; the huge sufficient area density and tiny sufficient clearance reflect conservative trace estimates and are not physical design values. The universal proposition is disproved, but the first actual transition for the original 5 and 10 mm clearances and the exact optimal support cardinality remain unresolved; an alternative inward pair may suffice, so strict loss does not imply that at least three rows are necessary.
 
+### 8.10 Sharp singular-clearance law and rotational limit
+
+The [singular-clearance supplement](../docs/SINGULAR_CLEARANCE_LAW.md) strengthens the counterexample in §8.9 to a sharp cost law at every fixed target between $\sigma_E$ and $\sigma_C$. Under the stated clamped-gap screen, define $K_E$ by nonpenetration and zero gap at both physical overlap boundaries and use the inward slope work
+$
+ T_s[u]=\int_0^L (g_y(x,0)^2+g_y(x,o)^2)dx,\quad
+ F_s(\kappa)=\min_{u\in K_E,G[u]=1}(B[u]+\kappa T_s[u]).
+$
+Both inward slopes are nonnegative almost everywhere. The exact full-domain limit is $\lim_{\epsilon\downarrow0}F_\epsilon(\kappa/\epsilon^2)=F_s(\kappa)$ for $\kappa>0$, where $F_\epsilon$ is the two-row stress. In the lower bound, nonpenetration prevents a positive boundary gap from cancelling the inward slope in the $L^2$ Taylor identity; fixed-edge derivative traces are compact in $L^2$ for bounded $H^2$ fields. Recovery uses any fixed edge-invisible field. This is a derived rotational line penalty, not a change of the physical point-opening model. The limit is $\sigma_E$ when $\Lambda\to\infty$ but $\epsilon^2\Lambda\to0$, and $\sigma_C$ when $\epsilon^2\Lambda\to\infty$.
+
+For $\sigma_E<\sigma<\sigma_C$ fixed, the unique root $F_s(\kappa_\star)=\sigma$ is positive and finite, and
+$
+ \lim_{\epsilon\downarrow0}\epsilon^2 K_R^\star(\sigma,\epsilon)=2L\kappa_\star,\qquad
+ \kappa_\star=\sup_{u\in K_E,T_s>0}\frac{(\sigma G[u]-B[u])_+}{T_s[u]} .
+$
+The global budget converges to the finite positive full-overlap optimum $K_P(\sigma,0)$ (clip a strict-feasible measure into the permitted strip). Hence the relative inefficiency of the extreme pair grows as $2L\kappa_\star/[K_P(\sigma,0)\epsilon^2]$. This extends the trial lower bound to a sharp exponent with exact limiting coefficient, without requiring the odd screen. Dense repaired polynomial trials and finite contact relaxations give two-sided convergent closed-limit evaluations of the coefficient. A bilateral two-slope Schur matrix calculated from a sixteen-equation analytical transfer system gives an explicit finite upper coefficient, while the admissible moment-release trial gives a lower bound. Directed evaluations enclose $\kappa_\star$ in $[38437.75361444,476146.97891630]$ N for $o=20$ mm at 1.514995 MPa and $[39657.40494251,361937.05733770]$ N for $o=40$ mm at 1.510060 MPa. These are limiting coefficient bounds, not the exact first transition or finite-clearance estimates. The first transition at the two original clearances remains unresolved; no uniform joint load/clearance limit is asserted.
+
 ## 9. Discussion and conclusions
 
 The optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
