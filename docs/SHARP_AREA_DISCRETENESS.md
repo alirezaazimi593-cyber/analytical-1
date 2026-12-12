@@ -181,3 +181,7 @@ Hölder gives $J^3\le|\Omega|(\int_\Omega\rho)^2\le|\Omega|K^2$. Thus the area b
 ## Equal strengths and joint support limit continuation
 
 [FINITE_COUNT_CLOSURE.md §§2–3](FINITE_COUNT_CLOSURE.md) gives uniform mixed order comparisons X1–X2 (not a sharp crossover coefficient). For a fixed finite prescribed set of charged levels with a simple critical orbit/coercive complement, X3–X5 establish the arithmetic order of equal-strength costs and matching sharp recovery for commensurate unequal masses, extending the equal-row recovery in D8. Transverse relocation and sharp equal-strength area recovery are not covered.
+
+## Equal strengths on a constant-density pure band
+
+[D9](SEPARATED_CROSSOVER.md) proves matching sharp recovery for D8 when the entire optimum is one constant-density band with a simple critical orbit/coercive complement. The first and last staggered grid rows are moved outward by one twenty-fourth of the transverse pitch to remove the mean second-primitive defect. No variable-density or mixed equal-strength recovery is inferred.

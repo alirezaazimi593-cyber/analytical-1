@@ -84,3 +84,7 @@ In fact a density in U1 cannot be confined to a closed set of empty interior. Ch
 ## 8. Continuation
 
 [Formation and persistence](AREA_FORMATION.md) computes the normalized residual explicitly, proves its interior continuity and characterizes the active spans of each positive component. [Input certificates](AREA_CERTIFICATES.md) gives two-sided estimates for the structural input. [Sharp area coefficient](SHARP_AREA_DISCRETENESS.md) uses T5–T6 for the work error on arbitrary translated periodic grids in positive bands.
+
+## Integrated alias continuation
+
+[T8](SEPARATED_CROSSOVER.md) retains the transverse exponential localization in T3–T5 to obtain an O(h^6) squared-trace longitudinal alias error after summing equally spaced transverse levels with step h=L/m. Uniform compact-strict-range constants are used in the separated-profile crossover X10; no improved pointwise trace bound is asserted.

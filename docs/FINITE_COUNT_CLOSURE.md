@@ -213,3 +213,7 @@ No project-wide completion or proof of all previous conjectures is claimed. All 
 ## Follow-up: finite-pitch certificate
 
 U59 in [FINITE_PITCH_CONTACT.md](FINITE_PITCH_CONTACT.md) extends the elementary global formula to r<=8 exp(-1.69) using the exact exterior logarithmic deficit. The 1244-box rational check was executed; smaller c endpoint attempts did not certify the full inequality. The actual transition and optimizer beyond this range remain open. This updates the finite-pitch row of the closure ledger.
+
+## Sharp separated crossover continuation
+
+[X10](SEPARATED_CROSSOVER.md) upgrades X1–X2 to a sharp algebraic allocation law at sqrt(N) m_A -> lambda for a finite fixed row list, separated uniformly converging nonconcentrating normalized diffuse profiles, a simple translated critical orbit and a uniformly coercive complement. It does not cover moving attachment, concentrating bands or fixed-mixed subleading terms. The T8 integrated alias and separated high-frequency inverse localization are used to avoid an uncontrolled leading error.

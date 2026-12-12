@@ -871,6 +871,27 @@ $
 $
 The added interval is verified by 1244 closed rational boxes; the existing equality condition for attaining periodic mixtures is unchanged. Attempts at a larger extension did not certify the full inequality. The actual endpoint and unrestricted optimizer above this new range are still unknown; the U55 failure interval and U57 mixture improvement are unchanged.
 
+### 8.47 Improved capacity bound and local topology
+
+M5 in [Capacity and separated crossover](../docs/SEPARATED_CROSSOVER.md) constructs a nonnegative full crossing correction on each gap between longitudinal site projections. Its value is zero at all actual sites, even off the cuts. With $a=6^{1/3}$, $s=w^{-1/3}$, $B(k)=k/210+4/(105k)+12/(5k^3)$ and $A(k)=1/(900B(k))$, it gives
+$
+ C_Y(w)\ge (a/2)s+A(k)[(1-e^{-ka s})/(ka s)]^2,\quad
+ C_Y(\infty)\ge A(\sqrt{4+2\sqrt{382}})=0.0243949037461562\ldots .
+$
+The rigid lower bound improves M2; it is not the exact capacity. Under A1/A29 a finite strictly exposed row set with strict inward cut slopes and negative interior exposure curvatures persists locally with Lipschitz locations and masses (A39). A positive band collapsing to an uncharged interior maximum requires $R=0$ in addition to flatness (A40). The two reference signs are still undecided.
+
+### 8.48 A sharp separated-profile crossover
+
+Under a compact strict load range with simple orbit/coercive complement, finitely many fixed rows of limiting positive masses $b_i$, and diffuse mass $m_N$ supported a fixed distance from those rows with uniformly convergent normalized bounded continuous areal profiles $r_N\to r_0$, X10 evaluates the joint limit $\sqrt N m_N\to\lambda<\infty$. Put $A=(H_I L²/D_r)(\sum\sqrt{b_i})^4$, $B=(\mathcal Q_2/D_r)\lambda²(\int r_0^{2/3}dA)^3$. Then the coefficient of $N^{-3}$ is
+$
+ \min_{0\le\gamma<1}\{A/(1-\gamma)^3+B/\gamma²\}.
+$
+For positive B the optimal diffuse count fraction is the unique root $3A\gamma^3=2B(1-\gamma)^4$, and the row fractions are $(1-\gamma)\sqrt{b_i}/\sum\sqrt{b_j}$. The proof uses simultaneous disjoint lower tests, an integrated alias estimate T8, and localization of the separated row inverse responses for the upper recovery. This is not a uniform result for collapsing or attaching bands, or a fixed-mixed subleading term. No occurrence of these hypotheses in the reference examples is inferred.
+
+### 8.49 Identical springs on a uniform band
+
+Under the simple-orbit/coercive-complement hypotheses, if the whole continuous optimum is a constant areal density on a single band of area V and has no atoms, D9 proves $\lim N²(K_N^{=}-K)=\mathcal Q_2 K² V/D_r$. The triangular staggered lattice recovery uses only equal weights, with the first and last transverse rows displaced outward by one twenty-fourth of their pitch. This cancels the nonzero mean of the midpoint second primitive and removes a possible leading boundary error. General nonconstant density and mixed equal-strength recovery remain unresolved.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.

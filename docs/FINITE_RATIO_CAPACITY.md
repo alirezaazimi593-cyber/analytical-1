@@ -233,3 +233,7 @@ print("Exact checks passed.")
 ## Equality-limit paths and finite counts
 
 [FINITE_COUNT_CLOSURE.md §§4–6](FINITE_COUNT_CLOSURE.md) gives exact finite physical count stress/budget limits and explicit spatial rounding errors. A diagonal argument from M1–M3 yields both feasible and rigid-infeasible paths at limiting lambda=C_Y(infinity). A prescribed exact equality schedule, universal cell optimizer, and comparison of C_P with C_R remain unresolved.
+
+## Separated-gap lower bound
+
+[M5](SEPARATED_CROSSOVER.md) improves the rigid lower bound of M2 to $A(k_*)=0.0243949037461562\ldots$ (with exact rational lower bound $343/14130$), and gives $C_Y(w)\ge c w^{-1/3}+A(k)[(1-e^{-ka w^{-1/3}})/(ka w^{-1/3})]^2$ for every $k>0$, both pattern classes, $a=6^{1/3}$. Take the maximum with the dense-end bounds where appropriate. It does not determine equality of the two capacity functions or their exact rigid constants.

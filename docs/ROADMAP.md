@@ -167,3 +167,11 @@ The simultaneous onset order and the sharp resolved-patch sum are derived in [§
 See [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md) for assumptions and the explicit closure ledger.
 
 U59 now extends the elementary finite-pitch interval to r<=8 exp(-1.69); the exact endpoint beyond this new lower bound and the unrestricted optimizer are still unresolved. See FINITE_PITCH_CONTACT §16.
+
+## After M5, A39–A40, T8, X10 and D9
+
+1. M5 strengthens the dimensionless rigid lower bound from 0.0041213 to 0.0243949 for both classes, and gives an elementary finite-weight lower bound. Actual C_P/C_R values, their comparison and optimizers are still open.
+2. A39–A40 provide topology persistence and an additional uncharged onset screen. The two reference area signs and actual first losses remain open in the F18 intervals.
+3. X10 proves a sharp algebraic crossover for separated nonconcentrating normalized profiles under a uniform simple-orbit gap. Shrinking or concentrating bands, row attachments, small new atoms, and a fixed-mixed subleading coefficient remain open.
+4. D9 proves the sharp equal-strength recovery for a pure constant-density band under a simple critical orbit, but not general densities or mixed supports. X3–X5 still give the separate finite fixed-level arithmetic case.
+5. The U59 finite-pitch interval, finite-count sharp remainders, exact threshold schedules and independent review/validation remain as before. No full reference contact solve or external planar-input audit was performed. See [SEPARATED_CROSSOVER.md](SEPARATED_CROSSOVER.md).

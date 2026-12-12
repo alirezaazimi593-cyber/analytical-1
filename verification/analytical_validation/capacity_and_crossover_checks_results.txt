@@ -1,0 +1,3 @@
+Capacity: rational bound k=7: 343/14130
+Optimized elementary bound (display only): 0.02439490374616
+Exact energy integrals, boundary moments, and allocation identities passed.

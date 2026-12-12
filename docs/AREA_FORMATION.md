@@ -442,3 +442,7 @@ $$
  \ge (L_++L_-)/2+(L_+-L_-)z/2 .
 $$
 The line interpolates the two costs at $\pm1$ and stays below the corresponding cubic on each exterior ray. Multiply by $\chi_R$, integrate using the uniform one-sided expansions at fixed $R$, then let $R\to\infty$. The direct loss divided by $h^3$ has lower limit at least $b_0(L_++L_-)/2=M b_0^2/(6DL)$. This supplies the other half in A38.
+
+## Nondegenerate support persistence
+
+[A39–A40](SEPARATED_CROSSOVER.md) give local Lipschitz persistence of a finite, strictly exposed, nondegenerate charged row set under A1/A29, and a further necessary condition for interior positive-band onset at an uncharged point: the residual must vanish there. They do not decide reference C17 or a sufficient bifurcation law.
