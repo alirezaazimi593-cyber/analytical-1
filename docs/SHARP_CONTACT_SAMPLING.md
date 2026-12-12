@@ -165,3 +165,134 @@ $$
 Within $2h$ of a tip the convolved singular model is $O(h^{-1/2})$. Beyond $2h$ its difference from the model is $O(hz^{-3/2})$ near the tip, of bounded squared integral. The convolved remainder is bounded in $L^2$. This proves the limit by Cauchy–Schwarz. Each mollified value is $Q_*(u,V)$ for a smooth lift of the translated reflected mollifier on that edge, zero on the other. At fixed $h$ these lifts have uniformly bounded norms, so strong energy approximations of the normalized continuous field may be taken first. Such approximations at the exact design follow by minimizing on the fixed carrier slice over smooth dense trials, correcting the uniform gap error by constant opening and restoring the carrier by Fourier projection before the repair. The projection here is the free carrier projection, which kills constant openings. Coercivity and the minimizing variational inequality give strong convergence from convergence of values.
 
 This is a closed coefficient in continuous pressure data with a convergent evaluation, not an elementary solution of the obstacle problem. U15–U17 still apply without these patch and stability assumptions. Interior contact, vanishing slope, moving clearance and the unrestricted all-target sampling exponent require separate analysis.
+
+## 7. Simultaneous onset and refinement
+
+We now let the load move. This section concerns the symmetric two-row onset branch under manuscript (3)–(5) and the hypotheses of §1 above, with fixed geometry and positive fixed clearance. Use the fixed free projection normalization of [Five steps](FIVE_STEPS.md). There is one patch per edge, of common width $W$ and mass $P=M_p$. Put
+$$
+ d=\sigma-\sigma_0,\quad h=L/m,\quad r=W/h,\quad
+ \mathcal F(r)=
+ \begin{cases}
+ 1+\log(1/r),&0<r\le1,\\
+ (1+\log r)/r,&r\ge1 .
+ \end{cases}
+$$
+Here $h$ is a count scale. The actual pitch for equal division between two edges is approximately $2h$. Recall $P\sim m_1d$, $K\sim 2Ld/\mathfrak b$, $M\to\mathfrak b/2$ and $d\log(L/W)\to A=a_0/(\kappa m_1)>0$. In estimates with implicit constants use fixed reference units for length, stress and stiffness.
+
+**Joint order theorem.** Uniformly along $d\downarrow0$, $m\to\infty$ and, when restricted, $N\to\infty$, define
+$$
+ X=C_N(d)N^{-3},\qquad Y=\frac{A_F P^2}{M} h^2\mathcal F(r)
+$$
+with $X=0$ for unrestricted stiffness. Then
+$$
+ \boxed{K_{N,m}^{\rm check}-K\asymp X+Y.}\tag{U24}
+$$
+The constants in this comparison are independent of all three limit variables. More precisely the lower bound is $(1-o(1))X+cY$ and the upper bound is $(1+o(1))X+CY$ for some positive constants. For $r\to\infty$ there is the sharper equivalent
+$$
+ \boxed{K_{N,m}^{\rm check}-K=
+ X+C_Z(d)m^{-3}\log r+o(X+Y).}\tag{U25}
+$$
+All coefficients are those of §2 at the current load. In particular the logarithm counts pitches **within a patch**. The coefficient of $Y$ in the transition region is not asserted to be sharp.
+
+### 7.1. Uniform estimates for the base solution
+
+The pressure density in the scaled variable $s=(x-x_c)/W$ is $P$ times an arcsine probability density multiplied by $R$ from P18. Its angular factor converges to one in a fixed positive Hölder norm. In unit patch coordinates the two tip models with fixed smooth cutoffs therefore leave a uniformly bounded $L^2$ remainder after normalization to unit mass. On the physical line this remainder has norm $O(P/\sqrt W)$.
+
+For distance $z$ just outside either endpoint, with $0<z<z_0$ fixed sufficiently small, the **edge gap** satisfies
+$$
+ 0\le g\le C P z^2(1+\log(1+z/W)),\qquad
+ g\ge cP z^2\log(z/W)\quad(z\ge C_0 W).\tag{U26}
+$$
+To prove this, the logarithmic convolution is continuous through the tips for each load by P18 (use the integrable inverse square root envelope). Subtract the zero curvature at the tip from the curvature outside. The singular part of the difference is
+$$
+ \kappa P\int_0^1 \log(1+z/(Ws))\,d\lambda(s)
+$$
+where $\lambda$ is the normalized pressure in distance from that tip divided by $W$. By P18 the measure differs from the unit arcsine law by a multiplicative $1+o(1)$ uniformly. The integrand is positive, so this relative estimate holds even for arbitrarily small $z/W$. Under the arcsine law the integral is $\operatorname{arcosh}(1+2z/W)$. Indeed its derivative in $t=z/W$ is $1/\sqrt{t(1+t)}$ by substituting $s=\sin^2\theta$ and then $\tan\theta$, and the integral vanishes at zero. The regular curvature difference is $O(z)$ by the uniform outer field and kernel bounds of P18 on a fixed neighborhood. This gives the stronger closed profile
+$$
+ \begin{aligned}
+ g(z)&=\kappa P W^2\,\mathcal J(z/W)(1+o(1))+O(z^3),\\
+ \mathcal J(t)&=\int_0^t(t-s)\operatorname{arcosh}(1+2s)\,ds\\
+ &=\frac{(2x^2+1)\operatorname{arcosh}x-3x\sqrt{x^2-1}}{16},
+ \qquad x=1+2t .
+ \end{aligned}\tag{U26a}
+$$
+Here $g(z)$ denotes the edge gap measured outwards from the tip in the longitudinal direction. The two initial values vanish, and differentiating twice verifies the primitive. The relative $o(1)$ on the first term is uniform for $0<z<z_0$. In particular
+$$
+ \mathcal J(t)\sim (8/15)t^{5/2}\ (t\downarrow0),\qquad
+ \mathcal J(t)\sim \tfrac12 t^2\log t\ (t\to\infty).
+$$
+For $z\le W$ the ratio of the cubic error to the main term is $O(\sqrt{zW}/P)$. For $W\le z\le\sqrt{LW}$ it is $O(\sqrt{LW}/P)$. For larger $z$ it is $O(z)$ since $P\log(\sqrt{L/W})$ stays bounded below. Thus the main term alone is equivalent in every joint limit $z,d\downarrow0$, and choosing $z_0$ small proves U26. Away from the two base zeros there is a uniform positive margin. The inward slope bound is uniform near the zeros by the first derivative convergence in [Contact affine](CONTACT_AFFINE.md). The gap on the permitted strip is bounded below by a positive constant since $\Delta_0>\Delta_\epsilon$.
+
+On $E$ from §1 separate the low longitudinal harmonics $0,\pm1$ from the others. The low-block inverse is $O(1/d)$ in energy coordinates. Indeed the free noncarrier and nonaffine complement has a uniform gap. On the remaining affine and odd carrier space the form divided by $d$ has positive limiting matrix by the two distinct rows, $\Sigma_\epsilon^2>\mathfrak b$ and orthogonality of the harmonics. Coupling to the gapped space is $O(d)$ and costs $O(d^2)$ on elimination. Higher blocks are uniformly coercive. These bounds use full plate norms modulo common gauges.
+
+### 7.2. Spring errors and transverse mass at moving load
+
+Here $X\asymp d^2 N^{-3}$. On the equal row grids with counts $N/2+O(1)$ the spring error $T$ satisfies uniformly in phase
+$$
+ T[u_\theta]=o(X),\quad
+ \|T(u_\theta,\cdot)\|_{(E,Q_*)'}^2=(1+o(1))M X,\quad
+ |T[v]|\le o(1)Q_*[v]\quad(v\in E).\tag{U27}
+$$
+For detail, at the rows the gap coefficients of index $|k|\ge2$ are $O(d(1+|k|)^{-5})$. For large $k$ the source from the edges is $O(d)$ times an exponentially decreasing transfer by fixed separation. The two row sources equal $-\Lambda$ times the corresponding gap coefficients, multiplied in the displacement equation by a matrix of norm $O(|k|^{-3})$. Absorb this term. Finitely many remaining noncarrier harmonics obey the bound by the gap. Thus the squared gap has the same high tail for $|k|\ge3$ by convolution. This gives direct work $O(d^2N^{-5})$ and low-block linear residual $O(d^2 N^{-5})$ before the inverse. For the other blocks use U9 with its uniform rescaled matrix. Explicitly, for row count $n$ the folded coefficients at $k=ln+j$, $|j|\le n/2$ with a half-open convention, $l\ne0$, equal the original coefficient at $j$ up to a phase and $O(d n^{-5})$ from the other aliases. The central band error has only this latter bound. Dominated summation with weights $O(n^{-3}|l|^{-3})$ gives U27 by Parseval. Finally $T=o(d)$ in form norm by compact trace convergence, proving the relative quadratic estimate.
+
+For the lower bound one cannot infer concentration after division by $d$ from unscaled weak convergence. Suppose the excess is $O(X+Y)=o(d)$, where the last estimate follows from $d\log(L/W)=O(1)$ and $h\to0$. Take any weak limit of the transverse marginal of $\mu/d$. Its mass is $2L/\mathfrak b$. The free trial $\Delta_0+F(y)\cos(qx)$ averaged over translates forces support on the two extreme permitted levels since its exposure has strict maxima only there. The masses are equal. To see this, perturb the free gap to
+$$
+ \Delta_0+t(2y/o-1)\Sigma_0+
+ (F(y)+t\Sigma(y))\cos(qx),\qquad
+ \Sigma(y)=\phi(y+a-o)+\phi(y-a).
+$$
+Here $t$ is a small signed amplitude, $a=b/2$. Both endpoint amplitude constraints hold with equality and strict monotonicity of $F$ persists for small $t$ with derivative exceeding the absolute affine slope. Thus the entire cone is respected. The geometric energy is $L(1+t^2)$. The limiting averaged inequality is tight at zero, so its derivative vanishes. The two exposure derivatives are opposites of magnitude $2\rho\Delta_0\Sigma_0-\Delta_\epsilon\Sigma_\epsilon>0$. Indeed the positive cosh representation (4) makes $F$ a positive sum of sinh functions measured from mid-overlap, so $\Delta_\epsilon\le\rho\Delta_0$ and $\Sigma_\epsilon\le\Sigma_0$. This proves the mass assertion.
+
+Apply the spring-band argument of §3 with amplitudes $d N^{-3}s_j$ instead of $N^{-3}s_j$. The linear work divided by $d$ converges on shrinking bands to $M(0)L/\mathfrak b$ per row by the preceding marginal limit, the zero longitudinal mean and uniform convergence of the phase exposure. The Hessian errors in U7 are uniform by bounded base energy. Optimization therefore supplies $(1-o(1))MX$ in the averaged form inequality, independently of the check perturbations below. Equivalently this argument can be taken on every subsequence with $X/(X+Y)$ bounded away from zero. If the share tends to zero, omit the spring perturbation and absorb $X$ into an arbitrarily small fraction of the positive check bound.
+
+### 7.3. Checks when a patch occupies at most a bounded number of pitches
+
+First let $r\to0$. A fixed positive fraction of translations keep both patch centers at longitudinal distance at least $h/8$ from every check projection, since the excluded length is at most $2m(h/4)=L/2$. On those translations U26, the slope margin and compactness away from zeros allow subtraction of a constant relative opening
+$$
+ b=cP h^2\log(h/W)
+$$
+with small fixed $c>0$. This has no free work. Its linear pairing with $u_\theta$ is at least $c' db$ by the positive permitted gap and the mass of $\mu$. The quadratic cost is $O(db^2)$ and $b=O(h^2)$. On other phases make no such change. This gives a gain at least a constant times $MY$ in the averaged inequality. The cross work with the spring perturbation is $O(d^2 N^{-3} b)=o(X)$ since only springs pair with a constant opening.
+
+For $r$ in any compact subinterval of $(0,\infty)$ use the same set of translations. On one edge subtract a smooth nonnegative bump centered on the patch midpoint of longitudinal and transverse radii at most $h/16$, with unit plateau on half those radii, realized on the terminating sheet. No check sees it. The pressure pairing is at least $cP$ by the scaled density and its bending cost at most $C h^{-2}$ by two-dimensional scaling. Amplitude $c' P h^2$ for small $c'$ gives gain at least $c''P^2h^2$. Its support avoids all springs and their band corrections.
+
+For the upper bound divide checks equally between the physical edges. Use ordinary barycentric pressure assignment of §4, allowing nodes outside the interval. This time
+$$
+ \omega(C_i v)\ge-\omega(g_\theta),\qquad
+ \omega(g_\theta)\le C P^2 h^2(1+\log(1+C h/W))
+$$
+by U26. The error functional on $H^{3/2}$ has norm at most $CPh$ by the cell affine estimate applied to total mass. On harmonics $0,\pm1$ it is $O(Ph^2)$ by ordinary interpolation. Its squared dual energy is therefore at most $C(P^2h^2+P^2h^4/d)$. The second term is $o(MY)$ uniformly for bounded $r$. In fact if $h\le\sqrt{LW}$ then $h^2/d\to0$, otherwise $d\log(h/W)$ is bounded below. This proves the required order for the check cost, including twice the nonzero slack in the polarized expansion.
+
+To keep the coefficient of $X$, the two high-frequency residuals have cross work $o(X+Y)$. For any fixed frequency cutoff the check residual below it has squared inverse norm $O_{\rm cutoff}(P^2 h^4/d)=o(MY)$, and U27 has negligible bounded-frequency part. Above the cutoff use the separated inverse matrix in §5, uniformly for small $d$, then send the cutoff to infinity. Its diagonal coefficients are uniformly positive after scaling by $|\xi|^3$, so Cauchy–Schwarz bounds the cross work by a vanishing factor times the product of the two norms. This argument requires no nonresonance of the counts.
+
+### 7.4. Many pitches per shrinking patch
+
+Now $r\to\infty$. We give the changes to §§3–5 needed for uniformity. In the lower bound use the two tip models on each edge with outer cutoffs on the scale $W$, inner cutoffs on scale $h$. Uniformly,
+$$
+ \int T^2\sim\int Tp_i\sim B_i\log r,\qquad
+ B_i\asymp P^2/W,\qquad
+ \|T^{(j)}\|_2\le C\sqrt{B_i}\, h^{-j}\quad(j=1,2).
+$$
+These follow by scaling, with the remainder estimated by Cauchy–Schwarz as in §7.1. In particular $\sum |k|^3|\widehat T_k|^2=O(B_i m^3)$ in fixed units, smaller by a logarithm than the leading bound. Replace the safety constant in §3 by $m^{-6}P/\sqrt{Wh}$ in fixed units. The trace amplitude is $O(P/\sqrt{Wh})$ and its Lipschitz bound is $O(mP/\sqrt{Wh})$. The same Poisson argument works below $Lm^{-10}$. Above that distance the scaled normal change divided by distance is $O(m^{-2}P\log m/\sqrt{Wh})=o(1)$ since $W\ge h$. The scaled amplitude is also $o(1)$ and the safety term paired with pressure costs $o(B_i\log r)$ before scaling. Thus U21 holds with linear normalization $B_i\log r$ and quadratic normalization $m^3B_i\log r$, with right sides $1$ and $a_i^3/(H_e L^3)$ respectively. The same optimization gives the check term of U25, including the factor from two edges.
+
+For the upper bound on each grid write $h_i=L/n_i$, $r_i=W/h_i$. Use the centroid repair of §4, whose centroid ratio tends uniformly to $1/3$ by P18. The modified mass is $O(\sqrt{B_i h_i})$, giving squared error $O(B_i h_i^3)$ in $H^{-3/2}$. Retain the singular models from distance $h_i\log^2 r_i$, with a smooth cutoff over one more such length. The first pitch costs $O(B_i h_i^3)$ in squared error by the same mass estimate. Beyond it the discarded part has squared $L^2$ norm $O(B_i(1+\log\log r_i))$. The retained function has squared norm asymptotic to $B_i\log r_i$ and derivative norm $O(\sqrt{B_i}/(h_i\log^2 r_i))$. Thus projection to $|k|\le n_i/\log r_i$ costs $O(\sqrt{B_i}/\log r_i)$ in $L^2$. Apply the alias calculation U22 on the uniformly coercive high blocks. The true difference on the low blocks, **before** splitting into estimates, has size $O(Ph_i^2)$ because both endpoint groups and each ordinary cell preserve first moments. Its squared inverse cost relative to $B_i h_i^3\log r_i$ is
+$$
+ O\big(W h_i/(d\log r_i)\big)=o(1).
+$$
+The same estimate holds for any fixed set of modes. This avoids multiplying the high-frequency remainder by a diverging low-mode inverse. With $n_i=m/2+O(1)$ we have $\log r_i\sim\log r$. The separated inverse matrix therefore gives U23 with $X+C_Z(d)m^{-3}\log r$ as the stiffness excess. There is no contact slack.
+
+In all upper constructions increase the spring budget proportionally by $\Delta=O(X+Y)=o(d)$ with the coefficient from the preceding squared dual and slack bounds plus an arbitrarily small fixed multiple of $X+Y$. Its direct work is $(M+o(1))\Delta$, its linear functional costs $O(\Delta^2/d)=o(X+Y)$ in squared inverse norm and its quadratic is positive. Complete the square as in §5 with U27. The three alternatives for subsequential limits of $r$ in $[0,\infty]$ establish U24 and U25. In particular if uniform comparison failed, an offending sequence would have a subsequence in one of the three cases.
+
+### 7.5. Count thresholds
+
+Because $C_N(d)/d^2$ and $P^2/(Md^2)$ have positive finite limits, U24 gives a necessary and sufficient condition for retaining the continuous-contact leading spring coefficient along moving loads,
+$$
+ \boxed{\frac{N^3}{m^2}\mathcal F(mW/L)\longrightarrow0.}\tag{U28}
+$$
+For necessity use the additive lower estimate of U24, and for sufficiency use its upper estimate. For instance, when $d\log m\to\tau<A$, the excess for unrestricted springs is of order $d/m^2$ and U28 reduces to $m\sqrt d/N^{3/2}\to\infty$ in fixed stress units. When $d\log m\to\tau>A$ finite, the ratio of the true check excess to the fixed-load expression $C_Z(d)m^{-3}\log m$ tends to $1-A/\tau$. At equality $\tau=A$, subexponential factors matter. In particular along $m\sim L/W$ the check excess is of order $d^2/m^2$, whereas substituting into U18 would overestimate it by an unbounded factor of order $1/d$.
+
+For a test using only the explicit strip coefficients, [Five steps](FIVE_STEPS.md) gives
+$$
+ W_{\rm as}=4L\exp\!\left[-\frac{A}{d}-\frac{\beta}{\kappa}
+ -\frac{a_1}{\kappa m_1}+\frac{a_0m_2}{\kappa m_1^2}\right].
+$$
+One may replace $W$ by $W_{\rm as}$ in U24–U28 wherever it occurs in the **count scales** and in the leading equivalent $C_Z\sim32H_e L^3 m_1^2d^2/(\pi^2 M W)$. Indeed $W/W_{\rm as}\to1$ and the absolute logarithmic derivative of $\mathcal F$ is at most one on either side. The local physical gap estimate U26 still refers to actual endpoints. These results leave the sharp prefactor at bounded $mW/L$, general contact sets away from onset, and the reference area-formation tests open.

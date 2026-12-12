@@ -134,3 +134,7 @@ The preceding items 2 and 3 now have partial answers. [H21](UNIFORM_GRAPH_PLATES
 ## After U18–U23
 
 [The sharp edge result](SHARP_CONTACT_SAMPLING.md) resolves the preceding joint question for separated edge intervals on the stable branch. Extend to interior reactions or multiple critical carriers. A simultaneous onset limit requires estimates through the scale where a check cell first resolves a pressure patch. The C17 sign question persists.
+
+## After U24–U28
+
+The simultaneous onset order and the sharp resolved-patch sum are derived in [§7](SHARP_CONTACT_SAMPLING.md). The next coefficient problem is the finite-pitch transition, where the pressure rules may have to place mass outside the active interval. Determine the optimum over arbitrary projections and relative phases. Contact away from this branch and occurrence of a positive band in the two reference examples remain separate problems.

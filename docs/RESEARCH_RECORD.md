@@ -99,3 +99,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Fixed-load edge pressure and joint counts
 
 [Manuscript §8.35](../manuscripts/optimal-connector-placement.md) uses the fixed-load endpoint expansion and convergent inversion [P18–P20](CONTACT_PATCH.md). [U18–U23](SHARP_CONTACT_SAMPLING.md) account for arbitrary off-edge checks below and positive pressure rules above. The proof separates checking from installation and fixes the load before counting. See [rational checks](BENCHMARKS.md).
+
+## Simultaneous onset and count limits
+
+[Manuscript §8.36](../manuscripts/optimal-connector-placement.md) and [U24–U28](SHARP_CONTACT_SAMPLING.md) introduce the pitch ratio, prove a uniform comparison, identify the leading coefficient at diverging pitch ratio and derive the closed longitudinal opening profile. The finite-ratio sharp multiplier is open. Rational regression identities appear in [Benchmarks](BENCHMARKS.md).

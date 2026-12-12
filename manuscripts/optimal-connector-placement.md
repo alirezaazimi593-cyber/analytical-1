@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -701,6 +701,37 @@ $
 $
 With unrestricted stiffness measures only the check term remains. Optimal check fractions are proportional to $B_i^{1/4}$ when their cost has positive leading share. The logarithm comes from integrating the squared pressure down to the grid scale. Distinct transverse locations decouple at high longitudinal frequencies. The proof uses arbitrary positions in the lower bound and positive nodal pressure rules inside the actual contact intervals in the upper bound.
 
+### 8.36 When the contact patch shrinks as counts increase
+
+The fixed-load law of §8.35 has a nonuniform logarithm. Keep clearance fixed on the same symmetric branch and let $d=\sigma-\sigma_0\downarrow0$ as $m,N\to\infty$. Let $W$ be the width of one pressure interval, $P$ its reaction mass and $A_F$ the sum of the two trace compliances after removing the inverse cube of physical frequency. Put
+$
+ r=mW/L,\qquad
+ \mathcal F(r)=
+ \begin{cases}1+\log(1/r),&r\le1,\\
+ (1+\log r)/r,&r\ge1 .
+ \end{cases}
+$
+With $X=C_N(d)/N^3$ the physical row term in §8.35 and $Y=A_F P^2(L/m)^2\mathcal F(r)/M$, [U24–U28](../docs/SHARP_CONTACT_SAMPLING.md) give
+$
+ (1-o(1))X+cY\le K_{N,m}^{\rm check}-K\le(1+o(1))X+CY
+$
+for fixed positive comparison constants. For $r\to\infty$ the excess equals
+$
+ X+C_Z(d)m^{-3}\log r+o(X+Y).
+$
+The necessary and sufficient condition for preserving the leading physical coefficient is therefore
+$
+ \frac{N^3}{m^2}\mathcal F(mW/L)\to0.
+$
+For example if $d\log m\to0$ this requires $m\sqrt{d/\sigma_0}/N^{3/2}\to\infty$. A count comparable to $L/W$ lies in the transition region. There the check cost alone is of order $d^2/m^2$ in fixed units. The sharp multiplier at bounded $r$ remains undetermined.
+
+The mechanism can also be read directly in the continuous edge displacement. At longitudinal distance $z$ outside a tip, as $z,d\downarrow0$ jointly, put $x=1+2z/W$. Then [U26a](../docs/SHARP_CONTACT_SAMPLING.md) gives
+$
+ g\sim\frac{A_F P W^2}{16\pi}
+ \left[(2x^2+1)\operatorname{arcosh}x-3x\sqrt{x^2-1}\right].
+$
+The bracket produces a $z^{5/2}$ opening law close to the tip and a quadratic times a logarithm on scales large compared with $W$. The proof uses the full two-sheet pressure solution, retaining both relative affine degrees of freedom.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
@@ -709,7 +740,7 @@ Three results have distinct design uses. Equation (7) gives the least leading ex
 
 The original band proof of (7) uses contact-free rows. Sections 8.21–8.28 remove that restriction for the fixed-target count law and identify the dependence on the entire optimal distribution. The distinction between a row and a positive area band changes both the exponent and the limiting site allocation. The triangular arrangement in the area limit follows from equality in the local estimates. Equal spring stiffness can strictly increase the leading cost. The model concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.20 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
-Section 8.35 shows that preserving the leading spring coefficient in the stated fixed-load edge regime requires and suffices that $m/[N(\log N)^{1/3}]\to\infty$. The rapidly shrinking contact width precludes using the fixed-load proof as a uniform estimate at onset. The all-target sampling problem and the occurrence of positive area in the reference geometries remain separate questions.
+Section 8.35 shows that preserving the leading spring coefficient in the stated fixed-load edge regime requires and suffices that $m/[N(\log N)^{1/3}]\to\infty$. Section 8.36 replaces that estimate by a uniform comparison and determines the sharp coefficient when the number of pitches per shrinking interval diverges. The all-target sampling problem and the occurrence of positive area in the reference geometries remain separate questions.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 

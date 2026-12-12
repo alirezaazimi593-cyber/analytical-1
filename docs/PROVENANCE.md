@@ -142,3 +142,7 @@ Baseline a9f9455cdf46a7adf0d46610bff5237f51544833 and the supplied summary of G1
 ## Fixed-load pressure and check counts
 
 Base b9df6020c94496b725dd9a6aa8834f175193637c. [P18–P20](CONTACT_PATCH.md) derive the angular inversion from the local strip symbol and logarithmic moments. [U18–U23](SHARP_CONTACT_SAMPLING.md) combine Z3, U6–U9, the free and interior edge traces and a positive centroid correction. [Benchmarks](BENCHMARKS.md) record exact rational checks. No measured pressures, FE data or fitted constants enter these derivations.
+
+## Moving-load count law
+
+Base 88f76878e34af9d99cae9e1bf5c38d04afb3a45f. [U24–U28](SHARP_CONTACT_SAMPLING.md) use manuscript (3)–(6), Five steps, P18, U7, U9 and U18–U23. U26a integrates the arcsine logarithmic potential difference twice. The independent power series arithmetic in [Benchmarks](BENCHMARKS.md) checks its primitive. No calibration or numerical branch tracking.

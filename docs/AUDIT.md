@@ -295,3 +295,7 @@ Exact algebraic checks are in [Benchmarks](BENCHMARKS.md). They do not validate 
 ## Scope of the sharp sampling result
 
 [U18–U23](SHARP_CONTACT_SAMPLING.md) resolve the preceding exponent question under the three hypotheses in §1. Review points include the uniform regular remainder for [P18–P20](CONTACT_PATCH.md), inward slope at all tips, coercivity off the chosen carrier and separation of edge and spring traces. The inversion takes patch data and the outer field as inputs. It gives no certified onset range for either benchmark. The unrestricted exponent and the reference C17 signs remain open here. Independent proof review is pending.
+
+## Moving-load qualifications
+
+[U24–U28](SHARP_CONTACT_SAMPLING.md) concern one shrinking interval on each edge under the strict symmetric onset assumptions at fixed clearance. Review the marginal concentration argument after division by load increment, the affine and odd inverse bound, preservation of pressure first moments and the distinction between the two logarithms. U24 is a comparison with unspecified constants. U25 gives the sharp sum only for diverging pitches per patch. U26a is a joint equivalent. No finite-load error tolerance or sign of C17 follows. Independent mathematical review is pending.

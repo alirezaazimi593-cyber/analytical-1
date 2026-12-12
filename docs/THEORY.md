@@ -194,3 +194,7 @@ For the staggered plates [A28–A31](ALL_LOAD_PLACEMENT.md) give strong price cu
 ## Joint refinement on separated edge intervals
 
 [P18–P20](CONTACT_PATCH.md) upgrade the weak onset limit to a weighted fixed-load density with a convergent self-interaction series. [U18–U23](SHARP_CONTACT_SAMPLING.md) use its tip coefficients to match the arbitrary-site lower bound to a positive grid rule. The two counts enter additively to leading order on the stated stable branch. The limit fixes stress first.
+
+## Counts at a moving onset target
+
+[U24–U28](SHARP_CONTACT_SAMPLING.md) prove a uniform comparison on the symmetric stable edge branch. The explicit width equivalent of [Five steps](FIVE_STEPS.md) can be inserted into the count condition. The result uses the $O(1/d)$ inverse on low harmonics and the uniform high-frequency inverse on the remaining plate modes. U26a gives the closed external gap profile from the angular pressure estimate.

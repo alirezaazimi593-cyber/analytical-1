@@ -310,3 +310,5 @@ $$
 The constants are uniform for large $N,m$ at fixed inputs. Consequently to keep the total excess $O(N^{-p})$ for $p=3$ on rows or $p=2$ on area, necessarily $m=\Omega(N^{p/3})$. A sufficient condition for the exact **same** leading coefficient as continuous contact is $m/[N^p(1+\log m)]\to\infty$. If the desired coefficient is $C_p>0$, necessarily $\liminf m/N^{p/3}\ge(H_I L^2 J^2/(D M C_p))^{1/3}$. These separate bounds leave a gap. They neither add the two cost coefficients nor give a sharp simultaneous refinement law.
 
 For fixed edge contact intervals with nonzero inverse square-root tip coefficients and a coercive carrier complement, [U18–U23](SHARP_CONTACT_SAMPLING.md) close this gap. The check term is $C_Z m^{-3}\log m$ and adds to the row term. The more general bounds above still cover other contact sets.
+
+[U24–U28](SHARP_CONTACT_SAMPLING.md) also justify the row coefficient as the target decreases to onset under the symmetric branch hypotheses. The proof rescales the transverse mass by the stress increment before proving its concentration. It controls the low harmonics separately as their inverse grows.

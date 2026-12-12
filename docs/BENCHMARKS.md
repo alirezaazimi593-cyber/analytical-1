@@ -570,3 +570,34 @@ for n in range(1,40):
     assert -2*n*(-moment/n)/2==moment
 print("P18 and U18-U23 coefficient checks passed")
 ~~~
+
+## Moving-load edge opening
+
+Python 3 standard library. Expand the closed primitive of U26a in half-integer powers and compare with termwise double integration of twice the inverse hyperbolic sine of the square root. The checks concern algebraic factors only.
+
+~~~python
+from fractions import Fraction as F
+from math import comb
+# Coefficients of 2 asinh(sqrt(t)) at t^(k+1/2)
+a=[2*F((-1)**k*comb(2*k,k),4**k*(2*k+1)) for k in range(18)]
+# sqrt(1+t) by binomial recurrence
+b=[F(1)]
+for k in range(1,18):
+    b.append(b[-1]*(F(3,2)-k)/k)
+def at(v,k):
+    return v[k] if k>=0 else F(0)
+for k in range(18):
+    term=(3*a[k]+8*at(a,k-1)+8*at(a,k-2)
+          -6*b[k]-12*at(b,k-1))/16
+    expected=at(a,k-2)/((k-F(1,2))*(k+F(1,2)))
+    assert term==expected
+    if k==2:
+        assert term==F(8,15)
+# Ratio of resolved check term to A_F*P^2*h^2*log(r)/(M*r)
+# with common factor zeta(3)/pi^5 removed
+assert 32*F(2,2**3)==8
+for j in range(1,50):
+    tau=F(j+1,j)
+    assert (tau-1)/tau==F(1,j+1)
+print("U26a series, U25 normalization and U28 ratio passed")
+~~~

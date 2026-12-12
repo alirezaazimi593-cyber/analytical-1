@@ -189,3 +189,7 @@ At a fixed target with a positive area component, almost all sites by count in a
 ## How many points must check contact?
 
 At fixed positive clearance and fixed load in the strict edge-contact onset regime, [the joint count theorem](docs/SHARP_CONTACT_SAMPLING.md) gives an additive check cost $C_Z\log(m)/m^3$ alongside the physical spring cost $C_N/N^3$. Keeping the spring coefficient unchanged requires and suffices that $m/[N(\log N)^{1/3}]\to\infty$. The [pressure inversion](docs/CONTACT_PATCH.md) gives the tip factors with a convergent series. This concerns constraints sampled on the full displacement space, with no springs on free edges.
+
+## Simultaneous onset and count limits
+
+At fixed clearance on the symmetric stable onset branch the governing count ratio is $r=mW/L$. [U24–U28](docs/SHARP_CONTACT_SAMPLING.md) give a uniform two-sided estimate through $r=1$. When $r\to\infty$, the leading check term uses $\log r$ in place of $\log m$. When $d\log m\to0$, it is of order $d/m^2$ in fixed units. [Manuscript §8.36](manuscripts/optimal-connector-placement.md) states the resulting necessary and sufficient count condition and a closed formula for the edge gap outside a shrinking patch.

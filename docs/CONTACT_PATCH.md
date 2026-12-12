@@ -149,3 +149,7 @@ $$
  \le \frac{q_W^{J+1}}{1-q_W}\|R_0\|_\infty .\tag{P20}
 $$
 The estimate controls the endpoint values directly. It eliminates self-convolution given the regular field and patch data. Determining those data still requires the global contact solution. See [sharp contact sampling](SHARP_CONTACT_SAMPLING.md).
+
+### Gap just outside a shrinking interval
+
+[U26a](SHARP_CONTACT_SAMPLING.md) integrates the curvature difference against P18. For longitudinal distance $z$ outside a tip with $d\downarrow0$ and $z/W\to0$, the edge gap is equivalent to $8\kappa M_p z^{5/2}/(15\sqrt W)$. The same primitive describes every joint limit $z,d\downarrow0$ using the full ratio $z/W$.
