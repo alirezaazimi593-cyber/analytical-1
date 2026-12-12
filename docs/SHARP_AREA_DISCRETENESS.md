@@ -191,3 +191,107 @@ Hölder gives $J^3\le|\Omega|(\int_\Omega\rho)^2\le|\Omega|K^2$. Thus the area b
 ## Bias-subtracted sharp count law
 
 X14–X16 in [FINITE_COUNT_CLOSURE](FINITE_COUNT_CLOSURE.md) give the sharp inverse-cube residual for exactly odd counts in the strict extreme-pair regime: subtract the exact continuous biased price at mass imbalance 1/n, then the coefficient is the same as the symmetric two-row law. Nearest integer counts and O(n^-2) inward site distances are necessary at this accuracy even with free positions. The biased price is locally C^{1,1} and its sensitivity is X15; its quadratic coefficient at zero is not evaluated. This does not address general nonconstant area or mixed equal-strength recovery.
+
+
+## 9. Sharp identical-strength recovery for finite bands and rows (D10)
+
+This resolves a substantially wider equal-strength case than D9, with variable densities and possibly both kinds of support. Fix the original strict target and positive clearance, and assume the simple translated critical orbit and coercive complementary form used in D9/X14: one can prescribe the two-dimensional longitudinal carrier so its nonzero phases give that orbit, and the full installed form controls its complement. Let the unique continuous optimum of mass K consist of finitely many distinct positive row masses b_i and finitely many positive area bands Omega_j=T_L x [a_j,b_j] (the notation b_j for an interval endpoint is local). The bands have disjoint interiors and are separated from the rows; disjoint band components may be adjacent, since a shared endpoint has zero area. On each closed band the areal density rho_j(y) is continuous and bounded above and **away from zero**; it need not be differentiable. The list of bands is nonempty. This is a conditional support theorem, not an assertion of occurrence in either original reference geometry.
+
+Let Q_triangle be the explicit reciprocal-lattice fourth-power sum of P10, independently of the external minorant. Then
+$$
+ \boxed{\frac{\mathcal Q_2 K^2|\Omega|}{D_r}
+ \le\liminf N^2(K_N^{=}-K)
+ \le\limsup N^2(K_N^{=}-K)
+ \le\frac{Q_\triangle K^2|\Omega|}{D_r}.}\tag{D10}
+$$
+Here Omega is the union of the positive bands and at most N sites are allowed. With input G of P8, Q_triangle=Q_2 and both limits agree. All springs in the recovery have identical strengths and the number used is N-o(N). In the special case of just one pure band, the same sharp bound holds with **exactly N** sites, even for variable density. For a fixed finite mixed support it also holds along any exactly-n sequence on which the component count errors below tend to zero. No claim is made for an arbitrary exactly-n sequence on separated multiple components. The proof of the upper bound below does not use G.
+
+### 9.1. Eliminating the rounding of component masses at the inverse-square scale
+
+Let p=(p_1,...,p_r) be the positive vector of proportions of K in the individual rows and bands, summing to one. For at-most counts there exist integers n=n(N)<=N, n/N->1 and nonnegative integer component counts n_i summing to n with
+$$
+ \max_i|n_i-np_i|=o(1). \tag{D11}
+$$
+This needs no Diophantine hypothesis. To see it, on the torus R^r/Z^r take the compact group H=closure{mp:m in Z}. For any epsilon>0 the nonnegative multiples of p are dense in H: the pigeonhole principle on finitely many small torus boxes gives arbitrarily accurate positive returns to zero (or an exact positive period), so negative multiples are limits of nonnegative ones. A finite set of these nonnegative multiples covers H by epsilon-balls. Thus there is a finite M_epsilon such that for every N, some integer m in [0,M_epsilon] has Np-mp within epsilon of zero. For N sufficiently large take n=N-m>0. By a slow diagonal epsilon(N)->0 with M_epsilon(N)/N->0 obtain n/N->1. Round the components of np to nearest integers; their sum equals n once the total absolute rounding error is <1. This proves D11. It is the weaker approximation rate appropriate to N^-2, not the rate o(n^-1/2) in the integer errors required at the inverse-cube scale of X5.
+
+Set k=K/n. Rescale the density of each band and the mass of each row by its own scalar so that its mass is n_i k. This is an intermediate continuous measure for comparison only, not a claimed optimum. Its difference from the true measure has total variation o(n^-1) and exactly zero total mass. The form difference in complementary dual norm is o(n^-1) by bounded traces and compactness. Its diagonal work on every translated critical field is exactly zero: each component lies in the exposure maximum set and longitudinal averaging gives M there. A single pure band already has exact mass for n=N, so no recurrence step is needed. The same argument applies to any specified sequence n satisfying D11.
+
+Inside each band fix a fine finite partition into subbands on which the ratio of upper and lower density is at most 1+epsilon. Give the subbands integer counts by rounding the cumulative fractions of the band's count at the fixed cuts. Move the internal cuts to the exact cumulative quantiles of the rescaled density with these counts. The shifts are O(1/n) since the density is bounded below. The new subbands have the same limiting positive widths and a density ratio at most 1+epsilon+o(1); their assigned mass is exactly an integer multiple of k. Thus no mass defect is left at a macro boundary, even if a count is not a product of two integers.
+
+### 9.2. An exact equal-weight quadrature on one subband
+
+Use a subband of width W, mass m k, integer m proportional to n. Let its mean density be rho_bar=m k/(LW). Choose a positive integer n_x nearest sqrt((sqrt(3)/2)Lm/W), put h_x=L/n_x, h_y=W n_x/m. Then h_y/h_x->sqrt(3)/2, both pitches of order n^-1/2. Use R=floor(m/n_x)-1 regular rows of n_x sites and one final row of m-R n_x sites, between n_x and 2n_x-1. All site strengths are k. Divide the subband by transverse mass quantiles into R regular cells with mass per length p=n_x k/L=rho_bar h_y and one final cell with mass per length p_f in [p,2p). Denote actual widths by h_j and mass centroids by c_j. The regular widths satisfy h_j/h_y=1+O(epsilon)+o(1), the final width is comparable to h_y, and adjacent regular widths differ by o(h_y) uniformly, by continuity and the positive lower density. The centroids differ from the cell midpoints by o(h_y), uniformly.
+
+For a compactly supported second primitive of the transverse error with exact zero first moment, prescribe offsets s_0=s_(R+1)=0 and s_j=p h_j/24 for 1<=j<=R. Move the centroid in cell j by
+$$
+ \boxed{\delta_j=(s_{j-1}-s_j)/p_j,}\tag{D12}
+$$
+where p_j=p for the regular cells and p_j=p_f for the last. The first shift is -h_1/24, the interior shifts are o(h_y), and the last is p h_R/(24p_f), smaller than its cell width divided by, for example, twelve for small epsilon and sufficiently large n. Every shifted node is strictly inside its cell. Use uniform longitudinal sites on each regular row with phase alternating by h_x/2; use any uniform grid on the last row with its assigned count. This allows arbitrary m, not just a product or an even number of transverse rows.
+
+Let eta_y be the longitudinal mean of the signed quadrature measure minus the rescaled continuous measure. Its second primitive F(y)=int(y-z)_+ d eta_y(z) has derivative zero at every cell boundary, by exact mass matching. Across a cell it changes by -p_j delta_j, since the unshifted centroid matches the first moment. Thus F=s_j at the right boundary of that cell and F=0 outside the subband. Both total mass and first moment match exactly. On regular interior cells continuity of rho gives, uniformly with t the fractional coordinate within the cell,
+$$
+ F(y)=p h_j[P(t)+1/24]+o(p h_y),\qquad
+ P(t)=-t^2/2+(t-1/2)_+ .
+$$
+Indeed the unshifted primitive differs from p h_j P by o(p h_y), and the shift changes it by at most p|delta_j|. The left offset s_(j-1) differs from p h_j/24 by o(p h_y). The first and last cells have F=O(p h_y). Direct integration gives int_0^1(P+1/24)=0 and int_0^1(P+1/24)^2=1/720. Consequently nF is bounded in L^2 and weakly null, and the mean-mode tensor energy is
+$$
+ L\int F^2=
+ \frac{L p^2}{720}\sum_{\text{regular interior cells}}h_j^3+o(n^{-2}).
+$$
+At fixed small epsilon its difference from the corresponding uniform-cell expression L W p² h_y²/720 is bounded by O(epsilon)n^-2+o(n^-2). The bound |F|<=C/n also gives negligible energy on fixed-width collars as their widths go to zero. This is an explicit variable-density correction; merely taking quantile midpoints without D12 could introduce an O(n^-1) nonoscillating primitive.
+
+### 9.3. Nonzero aliases and the scalar tensor bound
+
+Work on the whole longitudinally periodic cylinder with transverse line R. For a signed discrepancy eta with the above zero mean moments in its longitudinal mean, construct a tensor T with eta=div div T as follows. Its mean tensor has only yy component F. For each nonzero longitudinal index with wavenumber k_x, solve (partial_y²-k_x²)^2 phi=eta_k by the line kernel
+$$
+ G_k(s)=\frac{(1+|k_x||s|)e^{-|k_x||s|}}{4|k_x|^3},
+$$
+and take the Hessian tensor of phi. Parseval gives the tensor's squared L² norm as L int F² plus L sum_k int conjugate(eta_k) G_k eta_k. This holds distributionally by the explicit Fourier multiplier and extends by density to H² tests. The nonzero modes of the continuous uniform-in-x density vanish.
+
+First omit the final row's nonzero longitudinal aliases, keeping its mean in F. Their squared norm is bounded by C L p_f² (L/(m-Rn_x))³=O(n^-5/2), using the summable reciprocal cubes, so they contribute o(n^-1) in norm. On the regular rows the only nonzero coefficients have wavenumbers k_l=2pi l/h_x, l a nonzero integer, and row weights p(-1)^(l j) in a common phase convention. Their squared tensor norm is exactly
+$$
+ Lp^2\sum_{l\ne0}\sum_{j,j'=1}^R
+ (-1)^{l(j-j')}G_{k_l}(y_j-y_{j'}).
+$$
+The positions y_j are the shifted centroids. Consecutive spacings are comparable to h_y. For every fixed integer difference d and fixed l, away from the first/final cell,
+$$
+ (y_{j+d}-y_j)/h_y=d+O(\epsilon |d|)+o(1),
+$$
+uniformly; this follows by summing the widths and using the centroid and offset estimates. Omitting finitely many endpoint pairs for each fixed difference affects a vanishing fraction of rows. The absolute row sums of the rescaled kernels are bounded uniformly by sums of C(1+|l d|) exp(-c|l d|), since h_y/h_x stays bounded above and below. Multiplication by |l|^-3 gives a summable majorant on all l,d, including d=0. Thus truncation first at fixed l,d, then n->infinity, then epsilon->0 gives the uniform staggered-lattice energy per row up to a scaled error tending to zero. This does not assume a differentiable quantile map.
+
+The uniform expression, combined with the zero-mode primitive, is precisely the Fourier energy per area of the periodically repeated staggered grid with horizontal period h_x, vertical period 2h_y and two equal masses per cell. To check this for l!=0, periodize G_k in y; summing over all integer row differences is the two-row cell energy divided by two. For l=0 the periodic zero-mean second primitive is p h_y(P+1/24), as just derived. Rescale to unit area per site h_x h_y and use absolute convergence of the reciprocal fourth-power sum. As h_y/h_x->sqrt(3)/2 its limit is Q_triangle. Since rho_bar h_x h_y=k exactly, we obtain on this subband
+$$
+ \limsup n^2\|T\|_2^2\le
+ (Q_\triangle+\omega(\epsilon))K^2 LW,\qquad
+ \omega(\epsilon)\to0.
+$$
+The error is uniform over fixed macro partitions with ratios bounded by 1+epsilon: the normalized kernel sums have a common majorant, and the mean expression is bounded by the common relative width error. The lengths and density lower bounds are fixed for each partition; no uniform rate in the number of macro subbands is needed. The regular nonzero modes have x-period h_x and only high frequencies, so nT is weakly null by the mean result and Fourier orthogonality. The negligible final row's nonzero modes are harmless even if its grid frequency coincides with a regular alias.
+
+For completeness the tensor energy near a subband end, including its exterior, has bound O(n^-2 delta)+o_delta(n^-2) in a fixed collar of width delta, with a constant for the fixed partition. For the mean this follows from |F|<=C/n. For the nonzero modes retain the sources within distance 2delta of the collar; their full squared norm is bounded by C L p² h_x³ times their count O(delta/h_y+1), by the row-sum bound. For the distant sources use the Hessian kernel bound C |k|^-1(1+|k s|)exp(-|k s|) and their bounded total mass, which makes the integrated norm exponentially small in delta/h_x. Outside a fixed enlargement of the subband the same exponential estimate applies. Thus the leading tensor norm of the sum over finitely many subbands adds: discard fixed small collars, use the separated interiors and the exponential tails, then send delta to zero after the count limit. This also handles adjacent macro subbands and prevents an uncontrolled cross-work between different pitches.
+
+### 9.4. Pass the scalar tensor to the full plate, with equal strengths
+
+Use the critical orbit u, normalized by G=1, and g=Cu. The regular tensors are longitudinally periodic with pitch h_x; their squared magnitude therefore samples the longitudinal average of g² in the limit, uniformly in transverse height and phase. More explicitly on each period in x replace g² by its value at one point at a cost bounded by its uniform modulus of continuity times the tensor norm; the resulting discrete average over periods tends uniformly to psi(y). The mean-mode tensor is included in the same argument. The energy is localized in the original charged subband up to vanishing collars, where psi=M by U4 and continuity. Thus
+$$
+ \limsup n^2\|g\,T_{\rm all}\|_2^2
+ \le M(Q_\triangle+\omega(\epsilon))K^2|\Omega|.
+$$
+Here extend g with a smooth fixed cutoff outside a neighborhood of the permitted strip, where the tensors have negligible tails; phase uniformity follows from compactness of the orbit in H² and C^0.
+
+To pass to the installed complementary inverse, pair the signed error against g Cv. Integration by parts with the tensor gives its leading term int T_all:g D²(Cv). For a sequence of unit H-norm complementary maximizers of the scaled error, one may take it weakly null whenever the norm of that scaled error is bounded below: the scaled functionals are weakly null by nT_all weakly null on every fixed H² product. Coercivity and compact embedding then give Cv->0 in C^0 and grad Cv->0 strongly in L^4. Hence the product terms with at most one derivative on Cv and the fixed cutoff terms cost o(1) after multiplying the functional by n; the critical g is bounded in H², so grad g belongs to L^4. On such a sequence the localized principal Hessian energy of the relative gap is bounded by H[v]/D_r+o(1): take a fixed smooth cutoff equal to one on the bands, supported inside the physical overlap. The relative bending determinant integrates to zero on its compact support; the cutoff derivative terms vanish by compactness. The full local positive plate bending density dominates the relative part with coefficient D_r, and geometric and spring terms tend to zero by compactness. This proves the asserted sharp complementary inverse upper bound
+$$
+ \limsup n^2\|(\mu_n-\mu_*)(u,\cdot)\|_{H^{-1}}^2
+ \le M(Q_\triangle+\omega(\epsilon))K^2|\Omega|/D_r .
+$$
+In this inequality the finite atomic rows are represented by their assigned uniform grids: U9 and their counts proportional to n give norm O(n^-3/2), negligible at this scale. The component scaling of §9.1 contributes o(n^-1) by total variation and trace bounds. The error forms themselves tend to zero in operator norm by weak measure convergence and compact displacement traces. All steps are uniform in the single critical phase orbit.
+
+Direct diagonal work is o(n^-2): the longitudinal mean matches exactly because every node and every component lies in the original exposure maximum set, total mass is K, and the continuous measure has no longitude dependence. The nonzero longitudinal aliases cost O(K n^-5/2) by T5, since all area row counts are of order sqrt(n) and the finite atomic row counts of order n. This includes the adjusted last row and moving internal subband boundaries.
+
+By U8 a common increase of all spring strengths, of total excess (Q_triangle K²|Omega|/D_r + any positive tolerance)n^-2, pays the leading squared error after taking the macro ratio epsilon sufficiently small. Positivity of M and the stipulated carrier orbit give stability on the whole cone, not just on that orbit; the complement remains coercive. The common scaling preserves identical springs and exact counts. Take the partition refinement limit after the count limit (or a slow diagonal choice); n/N->1 and D8 give D10. No trial plate mode truncation or pressure separation is used. The proof includes actual varying continuous density, arbitrary integer block counts and finite row masses. It still excludes infinitely many components, densities not bounded away from zero on their bands, and prescribed exactly-n arithmetic not satisfying D11. It does not solve a moving shrinking/attached band or a fixed-mixed next term.
+
+As a corollary, under input G and the stated support hypotheses the equal-strength price relative to freely chosen strengths is the exact fixed-target coefficient ratio
+$$
+ \boxed{\frac{C_{\rm equal}}{C_{\rm free}}=
+ \frac{K^2|\Omega|}{(\int_\Omega \rho^{2/3}dA)^3}\ge1 .}\tag{D13}
+$$
+Equality requires no row mass and constant positive areal density almost everywhere, by Holder. In the area regime a finite number of atomic row components are not a source of an additional inverse-square rounding penalty when at-most counts are allowed; D11 is the reason. They still consume their fixed fractions of the sites. D10 is not a claim that the reference geometries actually possess a positive band. The sign of C17 remains open outside F22.
