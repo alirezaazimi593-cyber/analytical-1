@@ -320,3 +320,14 @@ The first algebra check of the sparse construction exposed reversed mean shifts.
 ### Transition across unit pitch ratio
 
 [U53–U55](FINITE_PITCH_CONTACT.md) extend the global elementary expression to $8e^{-19/10}$ and disprove it above $8\sqrt2 e^{-3/2}$. U54 optimizes the weights on two specified grids through $16e^{-3/2}$. The latter is an upper bound for arbitrary patterns. No uniqueness or sharp transition location between the two global thresholds is claimed. The proof of U53 compares the possible local loss with a margin whose weighted sum is valid over each **whole** enclosing gap.
+
+## Narrow excluded strips, load enclosures, pitch mixtures and hard shear
+
+| Derivation | Scope and independent review points |
+|---|---|
+| [A35–A37](AREA_FORMATION.md) | At positive band points the four-moment comparison works without A1. Check cancellation of the unknown punctured optimum in §12.5 and uniform residual convergence at the moving ends. The almost-everywhere assertion on the entire interval uses A1. The coefficient at general multiplicity uses the open set specified at the end of §12.5. |
+| [F14–F17](FINITE_LOAD_PLACEMENT.md), [C21](AREA_CERTIFICATES.md) | The projected inverse subtracts a negative pole and uses the right causal sign. The trials on the two outer overlaps have a relative mean. The rational checks bracket the ceiling and exclude area in a larger interval. They leave the remaining sign of C17 unresolved. |
+| [U56–U58](FINITE_PITCH_CONTACT.md) | The elementary extension includes a finite rational inequality proof on closed boxes. The pitch mixture result solves a restricted convexification. U58 solves arbitrary **specified** periodic lists, with no finite bound claimed on the optimal period. |
+| [G47–G51](GENERAL_SPECTRAL_CONTROL.md) | Hard continuum steps use compact continuous trace maps, coercive equilibrium and a strict lift. The vector time limit uses uniformly positive finite compliance and bounded friction. Its subsequential existence does not imply path uniqueness. Neither proof replaces a dynamic buckling or material-stability analysis. |
+
+The calculations verify identities and deterministic enclosures. The analysis has not received independent peer review.

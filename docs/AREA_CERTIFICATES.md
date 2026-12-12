@@ -207,3 +207,30 @@ More generally split at $h$ and add $(2h)^{1/3}m_h^{2/3}$ to the bound $C_{\rm s
 ### 9.2. A smaller stress range for the whole-load statistic
 
 At fixed $k_0$ in C17 the entire contribution from $0<\sigma-\sigma_0\le d_*$ is exactly zero for $d_*=0.01635$ MPa at $(o,e)=(20,5)$ mm and $d_*=0.01065$ MPa at $(40,10)$ mm by [F13](FINITE_LOAD_PLACEMENT.md). Start the compact stress enclosure at $\sigma_0+d_*$, using the lower free-stress bracket and rounding the start down if needed. No low-budget tail allowance is then needed for these examples. Retain the high-load bound of §9.1. This is an exclusion, not a determination of the sign of the supremum over the remaining loads.
+
+### 9.3. Remaining stress strip and a lower budget threshold
+
+Use [F14–F17](FINITE_LOAD_PLACEMENT.md) in place of the earlier pair of bounds in §9.2. At every possible positive-area load the increment $d=\sigma-\sigma_0$ and total purchase $K$ must satisfy
+$$
+ \boxed{
+ \begin{array}{ll}
+ 0.019639<d<0.021055,\quad K>6035 & (20,5),\\
+ 0.013909<d<0.016048,\quad K>769 & (40,10).
+ \end{array}}\tag{C21}
+$$
+The units are MPa and N/mm. These are necessary conditions, including a strict upper stress bound even though the exact ceiling is unknown. Indeed at $d>d_*$ the A9 bound is strictly larger than
+$$
+ \frac{2L}{\beta}\left(d_*+
+ \frac{d_*^2(1-d_U/\Gamma)}{d_U-d_*}\right)
+$$
+using $d_I<d_U<\Gamma$. The [certificate](../verification/analytical_validation/stable_slope_certificate.py) verifies the rounded-down integer bounds. The constant $\beta$ here is the free-trial scalar of F4.
+
+For $k_0=1$ N/mm the **whole-load** statistic C17 is bounded by $6035^2/6036^3$ and $769^2/770^3$, respectively. Use $J_0^3\le wK^2$ and the decrease of $x^2/(1+x)^3$ for $x>2$. These are bounds for the stated normalization, with no probabilistic interpretation. With any reference $k_0$ the low-budget part below C21 is exactly zero.
+
+Under A1 the same statistic has a second expression by [A35–A37](AREA_FORMATION.md). In the restricted strip of **strictly attainable** loads insert
+$$
+ J_0^3=\frac{DL}{c_5}\left(\int_P
+       \left(\lim_{h\downarrow0}\frac{K_h(y)-K}{h^5}\right)^{1/3}
+       dy\right)^3 .
+$$
+Exceptional points may be omitted as in A37. The order of limits is local width, integration, then supremum over strict loads. C21 eliminates most of the load interval before this test. Neither the upper bound nor the fifth-order identity proves that the remaining supremum is positive or zero.

@@ -4,7 +4,21 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
 
-## Latest analytical results
+## Load localization and the price of an unavailable installation strip
+
+[Manuscript §§8.42–8.44](manuscripts/optimal-connector-placement.md) give the latest reference results. All stresses below are increments in MPa above free buckling.
+
+| Overlap and clearance in mm | Certified unique extreme rows | Strict enclosure of the rigid increment |
+|---|---:|---:|
+| $(20,5)$ | $0<d\le0.019639$ | $(0.020833,0.021055)$ |
+| $(40,10)$ | $0<d\le0.013909$ | $(0.015688,0.016048)$ |
+
+- [F14–F17](docs/FINITE_LOAD_PLACEMENT.md) and [C21](docs/AREA_CERTIFICATES.md) bound the remaining search for an area band in stress and total stiffness. Its existence in the residual intervals is undecided.
+- [A35–A37](docs/AREA_FORMATION.md) recover the surface density on positive bands from the fifth-order cost of excluding a narrow strip. A concentrated row incurs at least cubic cost.
+- [U56–U58](docs/FINITE_PITCH_CONTACT.md) extend the elementary interval to $8e^{-17/10}$ and show where pitch mixing strictly improves uniform staggering.
+- [G47–G51](docs/GENERAL_SPECTRAL_CONTROL.md) treat hard continuum Coulomb steps with measure reactions and a continuous-time vector limit under a separate compliance condition.
+
+## Earlier analytical results
 
 - [Manuscript §§8.39–8.41](manuscripts/optimal-connector-placement.md) and [F13](docs/FINITE_LOAD_PLACEMENT.md) certify a pure pair of extreme rows for $0<\sigma-\sigma_0\le0.01635$ MPa at $(o,e)=(20,5)$ mm and through $0.01065$ MPa at $(40,10)$ mm. Both are sufficient intervals. The sign of the whole-load area statistic outside them remains open.
 - [U43–U48, U51–U55](docs/FINITE_PITCH_CONTACT.md) include the odd-mode correction in the sparse limit, extend the elementary staggered optimum through $8\exp(-19/10)$ and specify an absolutely convergent series with finite terms and error bounds at every positive ratio.
@@ -207,6 +221,6 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 
 [Manuscript §§8.37–8.38](manuscripts/optimal-connector-placement.md) now separate three results.
 
-- [U29–U39 and U53](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-19/10)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers. U54 solves the staggered pressure problem through $16\exp(-3/2)$. U55 rules out continuing that elementary global formula above $8\sqrt{2}\exp(-3/2)$.
+- [U29–U39 and U56](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-17/10)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers. U54 solves the staggered pressure problem through $16\exp(-3/2)$. U55 rules out continuing that elementary global formula above $8\sqrt{2}\exp(-3/2)$.
 - [U40–U42](docs/ALL_TARGET_DISCRETENESS.md) characterize convergence for prescribed checks at every fixed strict A1 target. [G35–G38](docs/GENERAL_SPECTRAL_CONTROL.md) give the spectral coverage criterion and a finite matrix test for general assemblies.
 - [A32–A34](docs/AREA_FORMATION.md) reduce the positive-band residual to second derivatives and a conserved transverse quantity. The actual signs for the two reference geometries remain open.

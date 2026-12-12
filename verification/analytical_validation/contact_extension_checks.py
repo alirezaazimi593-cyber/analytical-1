@@ -113,3 +113,59 @@ for i in range(-4,17):
     if a>F(1,2):
         assert upper+3*a/2==-2*(a-F(1,2))**2<0
 print("U54 and U55 three-site identities passed.")
+
+# A35. Reduce polynomials in a modulo a^3+3a^2-9a-3.
+def plus(*args):
+    return [sum(g[i] for g in args if i<len(g)) for i in range(max(map(len,args)))]
+def times(*args):
+    p=[F(1)]
+    for g in args:
+        if isinstance(g,(int,F)):
+            g=[g]
+        u=[F(0)]*(len(p)+len(g)-1)
+        for i,x in enumerate(p):
+            for j,y in enumerate(g):
+                u[i+j]+=x*y
+        p=u
+    return p
+def zero(p):
+    p=p[:]
+    while len(p)>3:
+        j=len(p)-4
+        v=p.pop()
+        for k,c in enumerate((3,9,-3)):
+            p[j+k]+=v*c
+    assert not any(p)
+def power(x,n): return times(*([x]*n))
+a=[0,1]
+B=[F(-1,4),F(1,4)]
+A=plus(a,times(-1,B))
+d=[-1,1]
+zero(plus(power(a,3),times(-3,B,a,a),times(-3,A)))
+zero(plus(d,times(-4,B)))
+c5=plus(times(F(1,60),power(a,5)),times(F(-1,12),B,power(a,4)),times(F(-1,12),A))
+# Integrate the squared second derivative on the two half-intervals.
+u=plus(times(F(1,2),a,a),times(-1,B,a),times(-1,A))
+inner=plus(times(u,u),times(F(1,3),u),[F(1,20)])
+outer=plus(times(F(1,20),power(d,5)),times(F(-1,4),B,power(d,4)),
+           times(F(1,3),B,B,power(d,3)))
+zero(plus(times(2,inner),times(2,outer),times(-1,c5)))
+def poly(p,x): return sum(v*x**i for i,v in enumerate(p))
+lo,hi=F('2.0641777724759'),F('2.0641777724760')
+assert poly([-3,-9,3,1],lo)<0<poly([-3,-9,3,1],hi)
+assert sum(v*(lo if v>0 else hi)**i for i,v in enumerate(c5))>F('.07223425316')
+assert sum(v*(hi if v>0 else lo)**i for i,v in enumerate(c5))<F('.07223425317')
+print("A35 cell equation, energy and sharp constant passed.")
+
+# G50. Check cone projection by orthogonality and polar membership.
+from itertools import product
+for f,n,r in product([F(0),F(1,3),F(1),F(2)],range(-4,5),range(6)):
+    if n>=0 and r<=f*n:
+        p,s=n,r
+    else:
+        p=max(F(0),(n+f*r)/(1+f*f))
+        s=f*p
+    assert p>=0 and s<=f*p
+    assert p-n>=f*abs(s-r)
+    assert (p-n)*p+(s-r)*s==0
+print("G50 fixed-cone projection checks passed.")

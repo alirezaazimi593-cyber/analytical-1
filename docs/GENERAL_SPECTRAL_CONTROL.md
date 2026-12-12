@@ -867,3 +867,90 @@ $$
 The upper ratio converges to $q_d$ by tiling a large cube with copies of any fixed cube and bounding the rounding factor by $\lceil T/t\rceil^d$. For the lower ratio average the count in a moving subcube of side $t$ enlarged by one in every direction inside a cube of side $T$. Every interior placement needs at least $n_d(t)$ centers in the enlarged window, and each center contributes volume at most $(t+2)^d$ in the integral over placements. Divide by $(T-t)^d$ and pass to infinity. Thus integer $t$ and quantified polynomial covering tests give explicit converging bounds, with $q_1=1/2$ recovering G38.
 
 Here are details for transferring the cube constant. Partition the sphere into the radial projections of the faces of a centered cube, then subdivide each face into small cubes. On each slightly enlarged subchart use linear coordinates orthonormal for its metric at the center. For any $\epsilon>0$ sufficiently small subdivisions make the spherical distances lie between $1\pm\epsilon$ times coordinate distances there. For the upper bound integrate the derivative along the straight segment. For the lower bound compare the chord to the central derivative using its uniform variation. The area Jacobian lies between $(1\pm\epsilon)^d$. The coordinate regions are parallelepipeds. For the upper count cover each by finitely many small coordinate cubes of total volume arbitrarily close to its own, using unit-cube grid refinements scaled down. The boundaries have zero volume. For the lower count take a finite union of slightly shrunken interior cubes covering arbitrarily nearly the same volume, separated from one another and the chart boundaries. At sufficiently small angular radius $r$ no ball meets two of these separated cubes and each relevant center lies in its enlarged chart. Apply the Euclidean cube limit at coordinate radius $r/(1+\epsilon)$ above and $r/(1-\epsilon)$ below. Sum, close the volume gaps, and send $\epsilon$ to zero. The covering number is asymptotic to $S_d q_d r^{-d}$. Monotone inversion and $\tan r\sim r$ give G46. No conjectured optimal lattice covering is used.
+
+## 18. Hard continuum Coulomb steps with measure reactions
+
+The obstruction in §16.5 concerns a strong residual estimate. Existence and compactness admit a different argument. The following version allows pressure atoms, nonunique equilibria and arbitrary bounded friction. It applies to discrete times and to maps with **continuous traces**. It does not use point evaluation of unregularized membrane displacements.
+
+Let $S$ be compact metric, $V$ a real Hilbert space, $N:V\to C(S)$ and $T:V\to C(S;\mathbb R^m)$ compact linear maps. For a finite union of interfaces one can use separate maps and dimensions. At step $j$ let $A_j:V\to V'$ be bounded and strongly coercive with constant $\alpha>0$ and let $b_j\in V'$. Nonidentical tangents may include the prescribed prestress of each step. Write $g=g^0+Nx$, $v=Tx-v_0$ with $v_0=Tx_{\rm old}+d_j$. Assume $g^0,v_0,f$ continuous, $0\le f\le F$. Drop step subscripts. Use the resisting shear convention of G39. Seek positive and vector Radon measures $p,t$ satisfying
+$$
+ Ax=b+N^*p-T^*t,\quad g\ge0,\quad \int g\,dp=0,\quad
+ |t|\le f p,\quad \int v\cdot dt=\int f|v|\,dp .\tag{G47}
+$$
+Here $|t|$ is variation measure. The integrated equalities are pointwise complementarity and maximum dissipation almost everywhere for $p$, by the two inequalities. Zero pressure forces zero shear.
+
+Assume there is $z\in V$ with
+$$
+ \delta=\min_S\{g^0+Nz-f|Tz-v_0|\}>0 .
+$$
+In particular a uniform opening direction $Nh>f|Th|$ supplies such a $z$ by scaling for every bounded earlier state. No smallness of $F$ is needed in this case. Then solutions exist, and **all** satisfy
+$$
+ \boxed{\alpha\|x-z\|^2+\delta p(S)\le
+ \|b-Az\|\,\|x-z\|,\qquad
+ p(S)\le\|b-Az\|^2/(4\alpha\delta).}\tag{G48}
+$$
+Indeed test equilibrium with $x-z$. The pressure work is $-\int(g^0+Nz)\,dp$ and the shear work is at most $\int f(|Tz-v_0|-|v|)\,dp$. Complete the square to obtain the last bound.
+
+**Existence.** On a finite net of $S$ choose a cap $B$ strictly above G48. Let $p$ range over the nonnegative simplex of mass at most $B$ and each shear over a ball of radius $FB$. Recover $x$ by the exact inverse in G47. Project $p-\eta g$ onto the capped simplex and $t_i+\eta v_i$ onto the ball of radius $f_i p_i$, for any $\eta>0$. This continuous self-map has a fixed point by the finite-dimensional Brouwer theorem. Normal projection tested against zero gives $\sum p_i g_i\le0$, sufficient for G48 with the same sign. Thus the cap is inactive. The uncapped normal equations and the shear law hold at every sampled site. This argument also works when the elastic compliance has dependent port rows.
+
+Take nets of vanishing fill distance. By G48 the embedded measures have weak-star convergent subsequences. The adjoints of the compact trace maps then give strong convergence in $V'$ by uniform convergence of bounded weak-star functionals on compact sets. The inverse gives strong convergence of displacements and uniform convergence of gap and travel. Equicontinuity and the net property imply nonpenetration everywhere. The variation inequality passes by testing against continuous vector functions, and both integrals pass in the limit. This proves G47 for the whole surface. It proves sequential compactness in strong displacement and weak-star forces for all solutions at a fixed step. For any finite history apply the argument successively. A uniform opening direction and the preceding step bounds give uniform caps by induction. Step data may depend continuously in operator and data norms on earlier strong displacements, with uniform coercivity and strict lift bounds. Current-state loss of coercivity is outside this existence proof.
+
+### 18.1. Recovering all branches by finite relaxed tests
+
+For fixed step operators, continuous prescribed inputs and a finite number of steps, restrict reactions by any uniform caps from G48, taking a strict surplus. Without capping the pointwise stresses, define
+$$
+ R_j=\|[-g_j]_+\|_\infty+
+ \left|\int g_j\,dp_j\right|+
+ \int f_j|v_j|\,dp_j-\int v_j\cdot dt_j ,
+$$
+where the states are eliminated by equilibrium and $p_j\ge0,\ |t_j|\le f_jp_j$. Replace the first norm by its maximum over a finite net and support both forces on the same net with one point per cell of a partition of diameter at most $h$. Call this $R_{j,h}$. For any continuous real observable $J$ of the strong states and weak-star forces, maximize $J$ over the finite lists with $R_{j,h}\le\epsilon$ for every step, obtaining $V_h(\epsilon)$. Use consistent units or fixed positive weights on the residual terms. Then
+$$
+ \boxed{\max_{\text{histories satisfying G47}}J
+ =\lim_{\epsilon\downarrow0}\limsup_{h\downarrow0}V_h(\epsilon)
+ =\lim_{\epsilon\downarrow0}\liminf_{h\downarrow0}V_h(\epsilon).}\tag{G49}
+$$
+The same holds for minima. For the upper bound use the preceding compactness proof on vanishing tolerances and mesh sizes. Conversely write $dt_j=f_j a_j\,dp_j$ with $|a_j|\le1$, defining $a_j=0$ on $\{f_j=0\}$. Move each cell mass to its node and use the cell average of $a_j$ multiplied by the **nodal** coefficient and mass. This preserves admissibility of the forces, converges weak-star, and gives uniform convergence of the recovered traces. Every exact history is approached at every fixed positive tolerance. This is why the relaxed order of limits recovers branches that an arbitrary single-valued solver could miss.
+
+There is also an explicit tolerance for prescribed fixed operators. Let $\omega_N(h),\omega_T(h)$ bound the variation of the evaluation maps in dual norm at distance $h$. These moduli vanish by compactness. Use a common cap $B$ and upper bound $F$, and the largest moduli over the steps. Moving cell masses as above perturbs each displacement by at most
+$$
+ e_x=\frac B\alpha(\omega_N+F\omega_T+\|T\|\omega_f).
+$$
+Here the norm of a map denotes its largest step norm. With an upper bound $X$ on original displacement norms including the initial one, put
+$$
+ e_g=\omega_{g^0}+X\omega_N+\|N\|e_x,\quad
+ e_v=\omega_d+2X\omega_T+2\|T\|e_x,\qquad
+ V_0=2X\|T\|+\max_j\|d_j\|_\infty .
+$$
+The nodal penetration is at most $e_g$ and the pressure pairing error at most $Be_g$. The two shear terms each change by at most $B(F e_v+V_0\omega_f)$. Thus one may take $\epsilon_h=(1+B)e_g+2B(F e_v+V_0\omega_f)$ in a single limit for the unweighted residual. If $T$ differs across steps the current map acts on **both** displacements in its travel. Green entries at the nodes are sufficient for the trace equations. The inverse itself has a convergent series after Riesz identification, since $\|I-\eta A\|^2\le1-2\eta\alpha+\eta^2\|A\|^2<1$ for small positive $\eta$. Finite continuous extrema in G49 can be evaluated by dense lists of nonnegative masses and unit-ball vectors with an extra vanishing residual allowance. This is an ordered closed limit for specified continuous observables. Discontinuous branch labels and arbitrary changes of the unstated constitutive law are not covered.
+
+## 19. Vector slip in continuous time under a compliance gap
+
+A separate result treats **coupled** normal and tangential motion without assuming a scalar play law. Use finitely many patches with fixed frames, possibly vector slip, zero prescribed relative travel after incorporating imposed motion into the free tangential coordinate $s$. In detail, write $y=(p,r)$ with $r=-t$ the actual shear force and $(g,s)=Hy+l$, where $H$ is the symmetric condensed elastic compliance and $l$ includes any subtracted cumulative tangential input. Then $v=s_j-s_{j-1}$. Allow $H,l$ Lipschitz in time, $\alpha I\le H\le M I$, with constant patch coefficients $0\le f_i\le F$. Assume
+$$
+ \boxed{FM<\alpha.}\tag{G50}
+$$
+Start at a consistent state $p\ge0$, $g\ge0$, $p\cdot g=0$, $|r_i|\le f_i p_i$. Every implicit step has a unique solution. Piecewise linear interpolants have uniformly convergent subsequences as the maximum step tends to zero. Every such limit is Lipschitz and satisfies
+$$
+ 0\le p\perp g\ge0,\quad |r_i|\le f_i p_i,\quad
+ r_i\cdot\dot s_i=-f_i p_i|\dot s_i|\quad\text{a.e.}\tag{G51}
+$$
+
+For the step project onto the **fixed** product cone $\mathcal K=\{(p,r):p_i\ge0,\ |r_i|\le f_i p_i\}$. Write $v_i=s_i-s_{i,\rm old}$ and $W(y)=(g+(f_i|v_i|)_i,v)$. The projection equation
+$$
+ y=\Pi_{\mathcal K}(y-\eta W(y))
+$$
+is equivalent to $y\in\mathcal K$, $W(y)\in\mathcal K^*$ and $y\cdot W(y)=0$. The dual inequalities reduce exactly to $g_i\ge0$ by minimizing over the ball at unit pressure. Orthogonality splits into the nonnegative terms $p_i g_i$ and $f_i p_i|v_i|+r_i\cdot v_i$. Thus the projection has precisely the required physics. For input $(a,b)$ on one patch, if $|b|\le f_i a$ and $a\ge0$ keep it. Otherwise put $p=[(a+f_i|b|)/(1+f_i^2)]_+$ and $r=f_i p\,b/|b|$ with zero vector at $b=0$. This follows by minimizing $(p-a)^2+(|b|-f_i p)_+^2$ over $p\ge0$.
+
+The change of the added normal component is bounded by $FM\|\Delta y\|$. Hence $W$ is strongly monotone with constant $m_*=\alpha-FM$ and Lipschitz with constant $L_*=M(1+F)$. Nonexpansiveness at $\eta=m_*/L_*^2$ gives contraction factor $q=\sqrt{1-m_*^2/L_*^2}<1$. The iterates give an absolutely convergent difference series with error at most $q^n\|y^1-y^0\|/(1-q)$ after $n$ iterations. The same contraction works in a product $L^2$ space with a coercive compliance there. Such coercivity is generally incompatible with compact traces on an infinite interface.
+
+For consecutive steps put $e=\Delta H\,y_{\rm old}+\Delta l$. Complementarity gives $\Delta p\cdot\Delta g\le0$. Dissipation at the new step and the previous shear bound give $\Delta r\cdot\Delta s\le F\|\Delta p\|\|\Delta s\|$. Consequently
+$$
+ (\alpha-FM)\|\Delta y\|\le(1+F)\|e\|.
+$$
+This follows by inserting $(\Delta g,\Delta s)=H_{\rm new}\Delta y+e$ and dividing only for nonzero increments. G50 implies $\alpha>FM$. If $H,l$ have Lipschitz constants $L_H,L_l$, the recurrence gives
+$1+\|y_j\|\le(1+\|y_0\|)\exp((1+F)(L_H+L_l)t_j/(\alpha-FM))$.
+The increment bound now gives a common Lipschitz constant. Finite-dimensional compactness yields uniform subsequential convergence of the interpolants of both $y$ and $(g,s)$, with the same limit relation. Velocities converge weak-star along subsequences. On each time interval the right endpoint satisfies
+$$
+ r_i\cdot\dot s_i+f_i p_i|\dot s_i|=0
+$$
+with the interpolated velocity. Right endpoint forces converge uniformly. Integrating and taking the lower limit gives a nonpositive integral for the limiting expression, by weak lower semicontinuity of the weighted norm (take its supremum over bounded measurable unit-vector tests). The shear bound makes the integrand nonnegative. This proves G51 on each patch, including zero pressure. Step uniqueness alone does not prove uniqueness of the continuous path under feedback. The strong-coupling counterexample in §16.4 and the norm obstruction of §16.5 still apply in their respective settings.

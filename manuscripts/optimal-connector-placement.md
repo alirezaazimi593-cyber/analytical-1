@@ -782,7 +782,7 @@ Here $X$ is the physical spring term of §8.36. For $r\to0$, $d\log m\to t<A$ th
 
 [U43–U48 and U51–U55](../docs/FINITE_PITCH_CONTACT.md) prove this result, extend the elementary interval of §8.37 to $r\le8\exp(-19/10)$, and give an absolutely convergent series for every fixed $r>0$ with an explicit truncation error. For large ratios $\mathcal C(r)\sim 8\zeta(3)\log r/(\pi^4 r)$. The series uses finite lists which can be very large. It does not specify a single optimal pattern in the whole intermediate region.
 
-The elementary answer includes $r=1$. It cannot continue unchanged for all larger ratios. Put $a=\log(r/8)+3/2$, $b=\log 2$. For $b/2<a\le b$ the exact price on the staggered grids is below that continuation by $2(a-b/2)^2/b$. Each pressure rule needs at most the nearest node and its two neighbors. In pitch units, for a center at $0\le t\le1/2$ relative to the nearest node after reflection, put $w=\max(t,a/(2b))$. The three weights in order are $((w-t)/2,1-w,(w+t)/2)$. U54 proves optimality against the entire grid, and U55 gives strict failure of the continued expression for **every** $r>8\sqrt2\exp(-3/2)$, including $a>b$. The exact global endpoint of validity is thus confined between $8\exp(-19/10)$ and $8\sqrt2\exp(-3/2)$.
+The elementary answer includes $r=1$. It cannot continue unchanged for all larger ratios. Put $a=\log(r/8)+3/2$, $b=\log 2$. For $b/2<a\le b$ the exact price on the staggered grids is below that continuation by $2(a-b/2)^2/b$. Each pressure rule needs at most the nearest node and its two neighbors. In pitch units, for a center at $0\le t\le1/2$ relative to the nearest node after reflection, put $w=\max(t,a/(2b))$. The three weights in order are $((w-t)/2,1-w,(w+t)/2)$. U54 proves optimality against the entire grid, and U55 gives strict failure of the continued expression for **every** $r>8\sqrt2\exp(-3/2)$, including $a>b$. Before the further improvement in §8.44, these arguments confine the endpoint of validity between $8\exp(-19/10)$ and $8\sqrt2\exp(-3/2)$.
 
 ### 8.40 Contact reactions beyond separated inverse-square-root tips
 
@@ -802,6 +802,8 @@ Here $H_i=H_e$ on a physical edge and $H_i=H_I/D_r$ on an interior line. The for
 
 ### 8.41 Larger certified intervals of purely atomic design
 
+Section 8.42 sharpens both intervals below and gives an independent upper bound on the admissible load.
+
 For the two reference members the following are sufficient ranges for unique optimality of the extreme row pair on the entire permitted strip.
 
 | Overlap and clearance (mm) | Certified positive stress increment (MPa) |
@@ -810,6 +812,33 @@ For the two reference members the following are sufficient ranges for unique opt
 | $(40,10)$ | $0<d\le0.01065$ |
 
 The proof bounds the slope of the fundamental gap by a Neumann kernel on the stable derivative space. All remaining harmonics are estimated together by the $L^2$ norm of their departure from the chord joining the two rows. They share a single energy budget with the fundamental correction. A lower bound on the required stiffness further limits the row opening. [F13](../docs/FINITE_LOAD_PLACEMENT.md) gives the inequalities and [the exact rational enclosure](../verification/analytical_validation/chord_certificate.py) evaluates the margins. On both intervals the area statistic vanishes pointwise and the unrestricted leading spring cost is $4H_I L^2 K^2/(D_r N^3)$ at each fixed target. The result does not imply strictly open gaps at the springs or specify where the first change of support occurs above these intervals.
+
+### 8.42 Two-sided localization of possible area formation
+
+At the extreme-row critical field, testing the installed form in the direction of the feasible free mode bounds the root-mean-square gap by $\sqrt{\beta/2}(1-(X^2+Y^2)/d)$ in the normalization of §8.41. This uses the fact that the field is critical and retains the relative constant opening. Combining this inequality with the **exact** projected first-harmonic free-sheet inverse gives the following strict bounds on the rigid increment $d_I=I(e)-\sigma_0$.
+
+| $(o,e)$ in mm | Two extreme rows uniquely optimal, MPa | Rigid increment, MPa | Necessary budget for area, N/mm |
+|---|---:|---:|---:|
+| $(20,5)$ | $0<d\le0.019639$ | $0.020833<d_I<0.021055$ | $K>6035$ |
+| $(40,10)$ | $0<d\le0.013909$ | $0.015688<d_I<0.016048$ | $K>769$ |
+
+The upper trial permits nonzero unilateral opening on the outer parts of the overlap. It has a compatible central strip and a nonzero longitudinal mean. The lower bound uses an averaged derivative at the two cuts of the projected one-dimensional harmonic. See [F14–F17](../docs/FINITE_LOAD_PLACEMENT.md) and [C21](../docs/AREA_CERTIFICATES.md). In particular any positive area regime must lie within a load interval shorter than 0.001416 or 0.002139 MPa, respectively, immediately below the corresponding ceiling. Whether a band occurs there is still undecided.
+
+### 8.43 Measuring the area coefficient by changing the permitted region
+
+Keep the contact obstacle unchanged and prohibit installation over a narrow open transverse interval of half-width $h$ centered at $y$. Write $K_h(y)$ for the resulting optimal cost. Under A1, with $D=D_r$ and $f$ the density of the transverse stiffness measure, at every interior point of an area band and almost everywhere else,
+$$
+ K_h(y)-K=\frac{c_5}{DL} f(y)^2 h^5+o(h^5),\qquad
+ c_5=\frac{a^5}{60}-\frac{B a^4+A}{12},
+ \quad a=4\cos(2\pi/9)-1,\quad B=(a-1)/4,\quad A=a-B .
+$$
+The constant is about $0.07223425316$. In an attaining local replacement, remove the original mass out to distance $ah$ and place it at distances $h$ and $ah$ on both sides. The leading mass per site is $Ah f(y)$ and $Bh f(y)$ respectively. Two moment corrections accommodate variable density. A reverse comparison matching four moments proves the same pointwise band law at arbitrary critical multiplicity. The lower test allows competitors anywhere outside the excluded interval, including longitudinally nonuniform purchases. At a row of mass $b_0>0$ the lower price is instead at least $(b_0^2/(6DL)+o(1))h^3$. In an open gap the cost stays zero.
+
+Consequently the density and the fixed-target inverse-square coefficient can be recovered from the local fifth-order price even without separating an atomic component by smoothing. [A35–A37](../docs/AREA_FORMATION.md) give the proof and the precise order of limits.
+
+### 8.44 The pitch interval and the cost of prescribing one grid
+
+[U56–U58](../docs/FINITE_PITCH_CONTACT.md) give the elementary formula of §8.37 throughout $0<r\le8e^{-17/10}$, using an affine bound on the exterior loss and exact rational enclosures of the remaining inequalities. The upper obstruction of §8.39 still applies. Moreover, in the explicit interval of U57, mixing two locally staggered patterns of different pitch strictly improves on a single uniformly staggered pattern even after its pressure weights have been optimized. For each specified pair of periodic lists the full pressure and phase problem reduces to finitely many bordered matrices and quadratic extrema. The remaining choice of the lists is covered by the convergent series of U48.
 
 ## 9. Discussion and conclusions
 

@@ -372,3 +372,122 @@ $$
  K_N^\star-K\sim\frac{4H_I L^2 K^2}{D_r N^3}
 $$
 at each fixed positive increment through its stated endpoint. These bounds supersede the shorter exposure-only intervals in the earlier records. They do not extend a contact-free-row assertion. No positive-area solution can occur before or at either endpoint. This leaves only $d<d_{\rm inv}$ **above** the corresponding endpoint to test in C17. Failure of F13 is not a witness of area support.
+
+## 10. Two-sided load localization by the exact stable inverse
+
+Keep the even normalization and A1 hypotheses of §9. Let $d_I=I(e)-\sigma_0$ denote the rigid increment, $q=2\pi/L$, $t$ the thickness, $w=o-2e$, $h=w/2$, $c=b-o/2$ and $H=h/b$. The following enclosures use the physical free edges of each sheet. All increments in the table are in MPa.
+
+| $(o,e)$ mm | Extreme pair uniquely optimal for $0<d\le d_*$ | Strict lower bound for $d_I$ | Strict upper bound $d_U$ for $d_I$ | Upper bound on $d_I-d_*$ |
+|---|---:|---:|---:|---:|
+| $(20,5)$ | 0.019639 | 0.020833 | 0.021055 | 0.001416 |
+| $(40,10)$ | 0.013909 | 0.015688 | 0.016048 | 0.002139 |
+
+Thus the **entire possible load range** for a positive area band is now confined to $(d_*,d_I)$ in either example. The ceiling itself is unattainable at finite cost. The strict lower bound on $d_I$ does not certify the support type up to that lower bound.
+
+### 10.1. Use the critical field to bound its own row opening
+
+At any strict target take the critical field $u$ of the extreme pair, the free feasible trial $u_0$ of §2, $X=X_1$, $Y$ and $r$ as in §9. Neither the relative constant of $u$ nor the contact reaction is prescribed. The full installed form $Q_R$ is nonnegative on the cone. Apply this to $u+s u_0$ for $s>0$ using $Q_R[u]=0$. The free part of $Q_R(u,u_0)/L$ is $-d$ by carrier orthogonality. Hence
+$$
+ d\le \Lambda_R T(u,u_0)/L\le\Lambda_R\sqrt{2\beta}\,r,
+ \qquad 2\Lambda_R r^2=d-X^2-Y^2 .
+$$
+In particular
+$$
+ \boxed{0<r\le\sqrt{\beta/2}\left(1-\frac{X^2+Y^2}{d}\right).}\tag{F14}
+$$
+The **linear** dependence on the unused fraction of energy matters as the fundamental correction grows. This estimate and A9 can be used simultaneously.
+
+Write $f$ for the real fundamental gap amplitude, an odd function about $o/2$. Suppose the average of $f'/2$ on **every** nondegenerate segment of $P$ issuing from either cut is at least $(B-A X)/w$, where $B>A\sqrt d$, $A>0$. This is weaker than the pointwise lower bound used in F13. Indeed for $y=e+u'$ integrate from each end and multiply. The fundamental contribution to $\psi(e)-\psi(y)$ is at least $2(B-A X)^2u'(w-u')/w^2$. The chord estimate on the remaining harmonics in §9.2 then implies that any interior tie or excess requires
+$$
+ (B-A X)^2\le \sqrt{2w^3/(3D_s a_h)}\,rY
+ \le C_f Y(1-X^2/d-Y^2/d)
+ \le\frac{2 C_f\sqrt d}{3\sqrt3}(1-X^2/d)^{3/2},
+$$
+where $a_h,C_f$ may be bounded at $d_U$. The last maximum occurs at $Y^2=(d-X^2)/3$. For fixed bounds $A,B,C_f$ the test becomes harder as $d$ increases, by writing $X=\sqrt d\,z$. For $k=A\sqrt{d_*}/B<1$ put
+$$
+ z_*=\frac{4k}{3+\sqrt{9-8k^2}} .
+$$
+Then a sufficient test on the **entire interval** $0<d\le d_*<d_I$ is
+$$
+ \boxed{27(B-A\sqrt{d_*}\,z_*)^4>
+ 4 C_f^2 d_*(1-z_*^2)^3 .}\tag{F15}
+$$
+Indeed the logarithmic derivative of $(1-kz)^2/(1-z^2)^{3/2}$ has the sign of $3z-2k-kz^2$ on $0\le z<1$. The indicated root is the unique minimum. Strict dominance of the endpoint exposures proves the result by F3 and U1. The actual contact set can include interior points and even touch a row.
+
+### 10.2. Stable slope compliance in closed form
+
+On a single free sheet use the transverse coordinate $s\in[0,b]$. Normalize the free shape $\phi$ in centered coordinates by $t q^2\int\phi^2=1$. Let $P(v)$ be the squared dual norm at $\sigma_U=\sigma_0+d_U$ of
+$$
+ W\longmapsto \tfrac12\{W'(c-bv)+W'(c+bv)\},\qquad 0\le v\le H,
+$$
+on the stable first-harmonic complement, with the single-sheet form
+$$
+ D_s\int_0^b\{(W'')^2-2\nu q^2 W W''+2(1-\nu)q^2(W')^2+q^4 W^2\}\,ds
+ -\sigma_U t q^2\int_0^b W^2\,ds.
+$$
+In the reflected pair, the real stable cosine on one sheet is $2\operatorname{Re}W_1$ and its norm is at most $X$. The two axial cosine factors of $1/2$ in the energy add to one. These one-dimensional slope functionals are bounded on $H^2(0,b)$ after Fourier projection. They introduce no point slope on the two-dimensional plate.
+
+For the dimensionless coordinate $s/b$, set $\xi=q^2b^2$, $T(a)=\exp(aJ)$ and $C(v)=(T(v)+T(-v))/2$. Define
+$$
+ J=\begin{pmatrix}0&1&0&0\\0&0&1&0\\0&0&0&1\\
+ \sigma_U t \xi b^2/D_s-\xi^2&0&2\xi&0\end{pmatrix},\quad
+ U=\begin{pmatrix}1&0\\0&1\\\nu\xi&0\\0&(2-\nu)\xi\end{pmatrix},
+ \quad B_0=\begin{pmatrix}-\nu\xi&0&1&0\\0&-(2-\nu)\xi&0&1\end{pmatrix}.
+$$
+Let $e_j$ denote the unit vector of state derivative order $j$, numbering from zero. With $Z=U(B_0 T(1)U)^{-1} B_0$, $\tau=c/b$ and
+$m(v)=(\phi'(c-b/2-bv)+\phi'(c-b/2+bv))/2$, the exact stable inverse gives
+$$
+ \boxed{P(v)=\frac b{D_s}
+ \left(e_1^T T(\tau) C(v)Z C(v)T(1-\tau)e_2
+ -\tfrac14 e_1^T T(2v)e_2\right)+\frac{m(v)^2}{d_U}.}\tag{F16}
+$$
+
+To verify the sign, the Green response to dimensionless derivative evaluation at $z$ has jump $-e_2$ in the state $(W,W',W'',W''')$. Indeed integration by parts at the source gives minus the jumping moment multiplying the test slope, and continuous generalized shear. The left initial state lies in the columns of $U$. Satisfying $B_0$ at the right gives response state $T(x) Z T(1-z)e_2-1_{x>z}T(x-z)e_2$. The inverse exists because $\sigma_0<\sigma_U<s_1$. Average the slope over the two observations and two sources. Only one causal term survives, with zero value at coincidence. Converting the derivative and work units gives $b/D_s$. The full inverse includes the **negative** free contribution $-m(v)^2/d_U$. Removing it gives the plus sign in F16.
+
+The stable squared norm at any lower increment is at most $P(v)$ by form ordering. Both examples satisfy $P''\ge0$ on the positive half with $P(H)<P(0)$, as verified below. Convexity is needed only on $[0,H]$, with right derivatives at zero. Also $m(v)\ge m(0)+m''(0)v^2/2$ by the positive hyperbolic series. For a segment issuing from a cut let $s'$ range uniformly from $-1$ to any $z\le1$, $z>-1$, reflecting when necessary. Then
+$$
+ \mathbb E |s'|\ge\sqrt2-1,\qquad
+ \mathbb E(s')^2=(z^2-z+1)/3\ge1/4 .
+$$
+For $z\ge0$ minimize $(1+z^2)/(2+2z)$, while for $z<0$ the first average is at least $1/2$. Apply the secant bound on $P(H|s'|)$ and Jensen to the norm of the averaged functional. Valid constants in F15 are therefore
+$$
+ A^2=w^2\{(2-\sqrt2)P(0)+(\sqrt2-1)P(H)\},
+ \qquad B=w\{m(0)+m''(0)H^2/8\}.
+$$
+Alternatively use any certified upper majorant of the stable norm on the relevant segments. No convexity hypothesis on another geometry is inferred from the two examples.
+
+At the rigid minimizer take the even projection and scale the free carrier as in A7. It has nonzero carrier by A1 and complementary isolation. Its stable energy obeys $X^2\le d_I$. The fundamental gap and its derivative vanish on the rigid strip, including the cuts. The endpoint observation alone thus yields
+$$
+ \boxed{\frac{(m(0)+m''(0)H^2/2)^2}{P(H)}
+ \le d_I\le \sigma_{\rm trial,new}-\sigma_0 < d_U.}\tag{F17}
+$$
+The upper trial is independent of both the slope argument and the soft-row optimum. The lower inequality uses only $P(H)$ and does not require the convexity check.
+
+### 10.3. A unilateral trial with a compatible central interval
+
+A sharper upper enclosure is possible by allowing nonzero opening on the two exterior pieces of the overlap. Write $s_0=o/2$ and $v=s-c$ in that overlap. For constants $A_2,A_4,C_2\ge0$ in the examples put $R(v)=1+A_2 v^2+A_4 v^4$ and use
+$$
+ W(s)=R(v)+C_2\operatorname{sign}(v)(|v|-h)_+^2,\qquad
+ V(s)=C_2(|v|-h)_+^2 .
+$$
+On the wing use $z=b-o-s\ge0$ and continue by
+$$
+ W=R(s_0+z)-C_2(e^2+2ez)+\sum_{i=2}^6 E_i z^i,\qquad
+ V=C_2(e^2+2ez).
+$$
+Use $V+W\cos(qx)$ on the first sheet and $-V+W\cos(qx)$ at the reflected coordinate on the second. Both displacement and first derivative match at the wing join and the cuts. The gap on the overlap is exactly $2C_2(|v|-h)_+^2(1+\operatorname{sign}(v)\cos(qx))$, so this pair is admissible in the rigid cone. The mean opening is retained, including the necessary affine continuation. The resulting quotient is
+$$
+ \sigma_{\rm trial,new}=
+ \frac{D_s}{t q^2\int W^2}
+ \left(\int\{(W'')^2+2(1-\nu)q^2(W')^2-2\nu q^2 WW''+q^4W^2\}
+ +16 C_2^2 e\right).
+$$
+All integrals here are over one sheet. The last term is $2\int(V'')^2$, since the mean has twice the longitudinal weight of the cosine. No natural edge condition is imposed on these admissible trials.
+
+The [standalone certificate](../verification/analytical_validation/stable_slope_certificate.py) supplies both eight-integer vectors in the order $(A_2,A_4,C_2,E_2,\ldots,E_6)$ divided by $10^{22}$ in mm coordinates. They are fixed witnesses. They can be selected by stationary quadratic minimization of the trial form at a provisional stress and rounding, but the certificate uses only exact polynomial integration at the printed coefficients. No optimality of that polynomial subspace is required.
+
+### 10.4. Reproducible enclosures and interpretation
+
+The script reuses the free-root bracket of §5 and the already certified A1 screen. For $T$ and $C$ it encloses through degree 38 and adds the entrywise bound $2\cdot3^{39}/39!$ from $\|J\|_\infty\le3$ and $|v|\le1$. All interval operations use outward rounding. For the convexity test differentiate the two $C$ factors using $C'=J(T-C)$ and $C''=J^2 C$. The second derivative of the causal term inside the parentheses is $-e_1^T J^2 T(2v)e_2$. Bound $(m^2)''$ below by $2m(0)m''(0)$. Four **closed intervals** cover the entire half strip for this enclosure. Checking values at four points would not suffice. The script encloses the stationary root of F15 and verifies the squared inequality with the adverse endpoint in each factor.
+
+The F15 certificates give the exact fixed-target law $K_N^\star-K\sim4H_I L^2 K^2/(D_r N^3)$ through the stated $d_*$. The row-only intervals cover more than 93% and 86% respectively of the entire attainable positive increments. A strict comparison outside them still needs additional information about the critical field. In particular, the trial above bounds the stress ceiling only. It does not predict the topology of soft contact.

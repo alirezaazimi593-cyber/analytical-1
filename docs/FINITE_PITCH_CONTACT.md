@@ -514,3 +514,81 @@ $$
  -a-a^2/b+4(2a-b)t^2.
 $$
 When both bracket, the sum decreases to the midpoint of the two distances. When both use the three-site expression, it increases to that midpoint. Thus the worst phase occurs at $0$ for $0<a<b/2$, at $1/4$ for $b/2<a<b$, and all phases tie at $b/2$ and $b$. This proves U54. For $a\ge b$ simply choose $w=1/2$ on both lists, maximizing the resulting sum at zero. Subtracting the U53 continuation for $b/2<a\le b$ leaves $-2(a-b/2)^2/b$, and for $a\ge b$ the upper difference is $b-3a/2<0$. This proves U55. The unrestricted optimizer above the certified interval of U53 still requires a comparison with other patterns.
+
+## 13. A larger global interval using the first moment twice
+
+This extension uses exact rational inequalities on closed boxes in addition to the analytical argument. In particular it requires no calculation of optimal patterns at selected values of $r$. The conclusion is
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2)
+ \quad(0<r\le 8\exp(-17/10)).}\tag{U56}
+$$
+The equality condition of U37 on attaining periodic mixtures still holds. We give the details of the finite inequality certificate to specify exactly the computer-assisted portion of this proof.
+
+Take $1/5\le c=\log(8/r)-3/2\le2/5$. Use $2x,y$ from U38 and the nearer-end distance $u$ in units of the enclosing gap at a union midpoint. Thus $0<u\le1/2$ and $y\le4xu$. Put $a=c+\log x$. For $x<3/4$ the tangent is negative, by the convex endpoint comparison of §11 with cutoff $3/4$. Otherwise $a>-.09$. As in §11 let $P(w)=-w\log w/(1+w)$, now defined on the entire positive axis.
+
+**A one-sided affine bound.** Reflect the enclosing gap to $[0,1]$ with mean $u$. In the normalized potential of §8 let the deficit be the chord minus the potential, with no positive part taken. At $-w$ the deficit is at most
+$$
+ w(1+w)((1-u)P(w)-a-u).
+$$
+At $1+w$ interchange $u$ and $1-u$. A positive deficit anywhere requires $a+1.28u<.28$, since $P<.28$. Thus $x<1.11$, $u<.31$ and $y<.92$. For the last inequality use
+$4x(.28-c-\log x)/1.28$, decreasing for $x\ge.75$, and $\log(.75)>-.29$. For $w\ge1.25$ one has $P(w)\le-(w-1)/(1+w)\le-1/9$. Put
+$$
+ L(t)=\max_{0\le w\le1.25} w[P(w)-t]_+,\qquad
+ \alpha=(1-u)L((a+u)/(1-u))
+$$
+using the continuous value at zero. The deficit at **every** allowed site $j$ is at most $\alpha(1-j)$. On the left this is the definition. At the endpoints it follows by nonnegativity of $\alpha$. On the right the deficit is at most $-w(1+w)(a+1-1.28u)$, with the last factor greater than $.51$. Meanwhile $\alpha\le1/(2\mathrm e)+1.25\cdot.09<.30$, since $wP(w)\le1/(2\mathrm e)$ for $0\le w\le1$ and is nonpositive beyond. This proves the affine bound on the right as well.
+
+Integrating the affine bound now contributes $\alpha(1-u)$ by the prescribed mean. U33 drops the nonnegative quadratic remainder. Independently, the energy loss cannot exceed the original nonnegative bracketing price. Consequently twelve times the loss is bounded by the smaller of
+$$
+ E=48x^2(1-u)^2 L((a+u)/(1-u)),\qquad
+ B=48e^{-3-2c}+48x^2 a u(1-u).
+$$
+The second bound uses the **actual midpoint** cost before redistributing the bracketing sum. This distinction matters when the midpoint is close to an endpoint.
+
+**The remaining scalar inequality.** After the weighted sum replacement of U38 the margin times twelve equals
+$$
+ S=8\{c(1+2/x)+1+1/x\}(x-1)^2
+ +c D(y)+(y^2-1)(1-1/x)
+ +(8x^2+y^2)(\log x-1+1/x).
+$$
+Without any loss it suffices that $S>0$ away from $(1,1)$. The only adverse cross terms occur with $x<1<y$ or $y<1<x$. In the first case $(y+1)/x\le 10/3$ and $D(y)\ge2(y-1)^2$. In the second the corresponding bounds are $2$ and $3(y-1)^2$. Each quadratic is strictly positive definite since $8(1+c)\,2c>25/9$ for $c\ge1/5$.
+
+For positive loss one has $S>\min(E,B)$ by the [rational enclosure](../verification/analytical_validation/pitch_margin_certificate.py). For reproducibility, these are its finite inequalities and termination rule.
+
+1. Start with $[.2,.4]\times[.75,1.11]\times[0,.31]$ for $(c,x,u)$. Denote a box by $[c,C]\times[x,X]\times[u,U]$. Discard it when $a_-+1.28u\ge.28$, where $a_-=c+\log_{\rm low} x$.
+2. Set $Y=\min(.92,4XU)$, $\delta=\operatorname{dist}(1,[x,X])$, and $v$ the projection of one onto that interval. Bound $S$ below by the first term with lower $c$, denominators $X$ and square $\delta^2$, plus $cD(Y)$, plus $(1-Y^2)(1/X-1)$ if $X\le1$ or $1/X-1$ otherwise, plus $8x^2(\log_{\rm low}v-1+1/v)_+$. This uses the minimum at one of $\log v-1+1/v$ and the decrease of $D$ up to one.
+3. Bound $B$ above by $48/\exp_{\rm low}(3+2c)+48X^2(C+\log_{\rm high}X)_+U(1-U)$. For $E$ use $48X^2(1-u)^2$ times an upper bound on $L$ at $(a_-+u)/(1-u)$ rounded down to $1/1000$. This argument increases in each true variable on the box. For $L$ take the maximum of $w_{\rm right}(P_{\rm upper}-t)_+$ on $[0,.285]$ and the successive intervals of length $.005$ through $1.25$. Use $.28$ on the first and the left endpoint upper bound thereafter, by monotonicity.
+4. Accept when the lower margin exceeds either upper bound. Otherwise bisect the longest side, breaking ties in coordinate order. The script completes with **2150 accepted or discarded boxes**, none reaching the unresolved-depth guard. It uses 18 positive exponential terms and six terms of $2\operatorname{atanh}((x-1)/(x+1))$ with a geometric tail for logarithms, rounding outwards.
+
+This proves strict absorption on every interval that can lose energy. The weighted sum over complete enclosing gaps and the tangent density argument of U38 prove the lower bound. For the upper bound the pitch-two rule is optimal on that grid by U54 since $c>0$. The elementary answer therefore holds beyond the range where the universal local bracketing lemma applies even at pitch two.
+
+## 14. When a mixture strictly improves staggering
+
+The weight optimizer on a fixed staggered grid can be beaten by varying the local pitch, even without changing the shape of the pattern. This gives a separate obstruction to a uniform-grid theory. Put $r_*=8e^{-3/2}$, $b=\log2$, $t=r/r_*$ and define on $\sqrt2\le v\le2$
+$$
+ f(z)=-2z^2/b-(b-z)/2,\qquad F(v)=v^{-2}f(\log v).
+$$
+At combined density $\lambda$ the staggered price equals $\lambda^{-2}\mathcal C_{\rm st}(r\lambda)$ by scaling all lengths in U30. For $v=t\lambda$ in this interval it is $r^2/8+t^2F(v)$. There is a unique $v_*\in(\sqrt2,2)$ satisfying
+$$
+ (v_*-\sqrt2)F'(v_*)=F(v_*)-F(\sqrt2).
+$$
+Let $L_*$ be the line through these two graph points. For $\sqrt2<t<v_*$ one has
+$$
+ \boxed{\mathcal C(r)\le r^2/8+t^2 L_*(t)<\mathcal C_{\rm st}(r).}\tag{U57}
+$$
+This improves U55 by excluding even the **optimized** single staggered grid on that interval. The best mixture restricted to $\sqrt2\le t\lambda\le2$ has the indicated line price up to $v_*$ and the single-grid price thereafter through $2$.
+
+Indeed $v^4 F''(v)=6f-5f'+f''$ is strictly increasing in $\log v$ on the interval. Its derivative there is $3+(20-24\log v)/b$. The endpoint values $7.5-4.5b-4/b$ and $17.5-12b-4/b$ have opposite signs. Thus the tangent equation's left minus right first decreases from zero and then increases, reaching $(2-\sqrt2)(4b-3.5)/8+b/8>0$ at two. These signs follow already from $.693<b<.694$ and $1.414<\sqrt2<1.415$. The secant slope from $\sqrt2$ is uniquely minimized at $v_*$. The line followed by the convex remainder is the greatest convex minorant, since every convex minorant lies below its endpoint chord. It is decreasing because $v^3 F'=f'-2f$ is a convex quadratic in $\log v$ negative at both ends. Thus the best allowed mean uses density one. The two densities $\sqrt2/t,v_*/t$ have length fractions $(v_*-t)/(v_*-\sqrt2)$ and its complement. U31 permits precisely this mixing. No conclusion about global optimality among all shapes follows from this restricted convexification.
+
+## 15. Finite closed evaluation of any specified pair of periodic lists
+
+At arbitrary $r>0$ the support radius in §9.1 also removes the continuous optimization over phase and pressure for **each** prescribed periodic pattern. Take $B=1+r^2/8+2\max_l|k_r(l)|$ over the finitely many successive single-line gap lengths in the two lists. Two-site rules give a price below $B$. Use the resulting $R$ from §9.1 and keep every site in $[-R,T+R]$ on each line for phases $t\in[0,T]$. Merge coincident sites on each line. This fixed, finite list contains an optimizer at every phase.
+
+For every subset of distinct sites $x_i$ of size at least two form $K_{ij}=k_r(x_i-x_j)$ and $A$ with rows $1,x_i$. Solve
+$$
+ \begin{pmatrix} K&-A^T\\ A&0\end{pmatrix}
+ \binom{\omega(t)}{\ell(t)}=\binom{0}{(1,t)^T}.\tag{U58}
+$$
+This inverse exists by strict positivity of U33 on $\ker A$ and full row rank. Its entries are finite real expressions in the site coordinates and logarithms. Keep the closed phase interval determined by $\omega\ge0$ and $K_{j,\cdot}\omega\ge (1,x_j)\ell$ for every omitted site in the finite list, using the corresponding rectangular interaction row. These conditions are necessary by first variation and sufficient by U33. The value there is $r^2/16+\ell_1(t)+t\ell_2(t)$, a quadratic since the solution is affine. Include singleton rules at their own phase only if a supporting affine minorant exists through the charged site, by intersecting the finitely many scalar slope inequalities. A minimizing rule always has such a minorant by linear programming on its first variation.
+
+Intersect the two lines' intervals. On each nonempty intersection evaluate the sum at its endpoints and any interior stationary point, keeping the largest value. The finite maximum gives the exact worst phase and cost for any specified periodic pattern, including ratios beyond U54. It can replace the weight and phase meshes in U48 by using exact pattern prices with the same enumeration of rounded site sets and fallback. Each new finite minimum still lies between U31 and the old upper bound. This removes two discretizations from the coefficient series. The outer search over patterns is still a limit.

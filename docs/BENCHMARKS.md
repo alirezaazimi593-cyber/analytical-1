@@ -650,3 +650,17 @@ The standalone [chord certificate](../verification/analytical_validation/chord_c
 The [identity checks](../verification/analytical_validation/contact_extension_checks.py) cover clipped staggered probabilities and second moments, the two-compliance split, Jensen factors, U47 tangent algebra, the chord square identity, count allocation, Coulomb projection histories and a geometric reaction tail. Both standalone checks passed. The earlier U37–U39, A32–A34 and G37 block was rerun and passed. No full finite-element calculation, optimization over trial contact patterns or empirical fit was used.
 
 The additional U53–U55 blocks in the identity checks passed. The U53 tables use the first thirteen positive exponential terms to bound the cutoffs and fractions for both deficit estimates. The U54 checks set $\log 2$ to one after homogeneous scaling of $a,b$, and check the contact weights, potential inequalities on the three sites, phase extrema and U55 subtraction on rational test cases. The proof for all sites and all phases is in [§§11–12](FINITE_PITCH_CONTACT.md).
+
+## Excluded-strip constant, stable inverse and transition inequalities
+
+The new checks use standard Python with assertions enabled.
+
+~~~sh
+python verification/analytical_validation/stable_slope_certificate.py
+python verification/analytical_validation/pitch_margin_certificate.py
+python verification/analytical_validation/contact_extension_checks.py
+~~~
+
+- [Stable inverse](../verification/analytical_validation/stable_slope_certificate.py) passed F14–F17 and C21. The two squared margins in units of $10^{-25}$ had integer lower bounds 378024047109250 and 25105964275862003. The integer budget floors were 6035 and 769 N/mm. Direct off-diagonal responses in both orders were enclosed separately and the direct four-entry mean agreed with F16 within interval widths. The code does not average the responses to create reciprocity. The inputs include the earlier free-stress bracket and A1 as explained in F17.
+- [Pitch certificate](../verification/analytical_validation/pitch_margin_certificate.py) passed U56 with 2150 closed boxes and proved the endpoint signs in U57 by rational bounds on logarithms and square roots. No evaluation of a trial grid of physical loads enters these proofs.
+- [Identity checks](../verification/analytical_validation/contact_extension_checks.py) passed the A35 polynomial identity for the squared curvature integral modulo $a^3+3a^2-9a-3$ and enclosed $0.07223425316<c_5<0.07223425317$. G50 checks polar membership and orthogonality for rational examples of the cone projection. The preceding contact and history checks in the same file passed again.
