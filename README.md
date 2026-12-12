@@ -65,3 +65,5 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 ## Extended overlap verification
 
 The [extended verification](verification/analytical_validation/EXTENDED_CHECKS.md) adds a second full-continuum overlap geometry, symmetry-compatible staggered contact grids, an offset-dependent bilateral formula and independent full-field plate FE checks. Manuscript sections 8.5–8.6 report the results.
+
+[Finite-load global placement continuation](docs/FINITE_LOAD_PLACEMENT.md): exact critical-exposure mixture criterion, closed budget and stable-energy bounds, directed sufficient intervals through 2.7e-4/5.4e-4 MPa for continuous placement, smaller contact-free intervals for the sharp discrete law, and identical invisible ceilings with closed Rayleigh upper bounds. No sharp first interior placement transition claimed.

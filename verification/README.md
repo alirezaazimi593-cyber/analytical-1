@@ -45,3 +45,5 @@ See [analytical_validation/CERTIFIED.md](analytical_validation/CERTIFIED.md) for
 ## Extended overlap verification
 
 The [extended checks](analytical_validation/EXTENDED_CHECKS.md) include the phase-interpolation bound, independent arbitrary-offset bilateral residue test, second geometry, finite-space upper and lower budget tests, and independent real-space plate FE comparison.
+
+The [finite-load continuation](../docs/FINITE_LOAD_PLACEMENT.md) includes four executed interval sufficient-range checks and two closed Rayleigh ceiling upper bounds. Run analytical_validation/finite_load_bounds.py without -O; it uses the previously certified J bounds and the analytic free-mode formula. This does not compute the actual first transition.

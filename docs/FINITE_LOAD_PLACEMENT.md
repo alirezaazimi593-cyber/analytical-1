@@ -1,0 +1,273 @@
+# Finite-load continuation and exact loss-of-optimality criterion for two-row placement
+
+Source model: [scalar overlapping-plate manuscript at 95613f0](https://github.com/alirezaazimi593-cyber/analytical-1/blob/95613f0c97a99028d6182d2e20e58ed825c7685e/manuscripts/optimal-connector-placement.md). Retain its full unilateral cone, identical periodic Kirchhoff–Love plates, positive fixed clearance, fixed uniform prestress and scalar point-opening springs. No new kinematic or contact constraint is imposed. This continuation answers three different questions: when are the two extreme continuous rows globally optimal, when is their contact-free neighborhood guaranteed for the sharp discrete law, and when is any design incapable of attaining the target? The three thresholds need not coincide.
+
+## 1. Finite-load exact optimality: a dual exposure criterion
+
+Write Q=B-sigma G, sigma=sigma0+d, P=[epsilon,o-epsilon], and let K_R(d)=2L Lambda_R(d) be the minimum budget of the two uniform extreme rows at the target. Below their invisible ceiling (Section 6), the minimum is finite, positive, and attained, and the critical stress equals the target. With the common affine gauge removed, B+Lambda T is coercive because the two distinct row traces control the relative affine coordinates. At G=1 the set U of critical fields of this design is nonempty and compact in the energy norm: a minimizing sequence has bounded B+Lambda T, weakly convergent subsequences, strongly convergent G and row traces, and convergence of B then implies strong convergence modulo the gauges. The cone is closed.
+
+Averaging a feasible stiffness measure over translations and transverse reflection/sheet exchange cannot spoil stability, because every transformed design obeys all the same linear inequalities. Thus for continuous optimality one may restrict to uniform longitudinal density described by a symmetric transverse probability measure pi on P times its total budget K. For each u in U define its reflected, phase-averaged exposure
+$$
+ \psi_u(y)=\frac{1}{2L}\int_0^L[g_u(x,y)^2+g_u(x,o-y)^2]dx,\qquad
+ f_u(y)=\psi_u(y)-\psi_u(\epsilon).
+$$
+Every f_u vanishes at both extreme rows. Define the exact nonnegative obstruction
+$$
+ {\cal D}(d)=\max_{\pi\in{\cal P}(P)}\min_{u\in U}\int_P f_u\,d\pi
+ =\min_{\lambda\in{\cal P}(U)}\max_{y\in P}\int_U f_u(y)\,d\lambda(u).
+ \tag{F1}
+$$
+The probability measures here need not have densities; symmetrization of pi does not change its integral. Equality follows from compact convex minimax applied to pi and the probability mixtures of critical fields; the payoff is continuous and affine in both. All extrema are attained. This is an exact characterization, not a finite-dimensional closed-form evaluation of the critical fields.
+
+**Theorem.** For targets strictly below the invisible ceiling, K_R(d)=K_infty^*(d) if and only if D(d)=0.
+
+Proof of sufficiency: if D=0, there is a probability mixture of critical exposures with averaged psi no greater anywhere than its common row value psi_*. Every critical field has positive row work below the invisible ceiling, hence psi_*>0. Test all phase-translated and reflected critical fields against any feasible measure, then average with this mixture. Their continuous row work is K_R psi_*. Thus K psi_* >= K_R psi_*, proving K>=K_R. This lower bound is for arbitrary positive measures, not merely two or three rows.
+
+Proof of necessity: for a fixed-mass alternative design, form the convex combination mu_s=(1-s)mu_R+s mu_pi. The first buckling stress F(mu)=inf_{G=1,u in cone}(B+S_mu) is concave. Its right derivative at s=0 is
+$$
+ F'(0+)=K_R\min_{u\in U}\int f_u\,d\pi .
+ \tag{F2}
+$$
+The upper derivative follows by critical trials at s=0. For the lower derivative use minimizers at s>0; for s<=1/2 the retained row budget provides uniform coercivity. Compactness and continuity of the traces imply that their limits are critical at s=0, proving the lower derivative. If D>0, a maximizing pi gives strict improvement at the same total budget. A sufficiently small common scaling down then preserves the target by continuity of F at a positive row component. Thus a strictly cheaper feasible design exists. This does not assume differentiability with respect to a moving active contact set.
+
+For the even, single-carrier regime of Section 2, the critical field is unique up to translations and positive normalization. Fix its carrier phase and G[u0]=L as below. For fixed carrier the full quadratic is strictly convex on the stable plus relative-affine complement, so the constrained minimizer is unique; reflection in x implies that its Fourier coefficients are real. All even critical fields normalize to this orbit, as the carrier has only cosine and sine amplitudes. The single psi=mean_x g^2 is symmetric in y and the criterion simplifies to
+$$
+ {\cal D}(d)=0\ \Longleftrightarrow\ \psi(y)\le\psi(\epsilon)\quad\forall y\in P.
+ \tag{F3}
+$$
+In (F1) the scaling is G=1; replacing it by the common carrier normalization in (F3) does not change the sign or zero test. If an interior y has greater exposure, moving a small fraction of the row budget to a uniform row at y and its reflected partner strictly increases the first stress and allows a smaller budget. This is the actual placement-loss mechanism. No conclusion of failure follows merely from the vanishing of a sufficient odd-sector or row-gap estimate.
+
+## 2. A closed finite-load budget bound and improved complementary energy estimate
+
+Let s_1 be a lower bound on the second transverse level at m=1, and s_2 a lower bound on all |m|>=2 levels:
+$$
+ s_1=\frac{D_s}{t}[(1-\nu^2)q^2+2(1-\nu)(\pi/b)^2],\qquad
+ s_2=\frac{D_s}{t}(1-\nu^2)(2q)^2,\quad
+ \Gamma=\min(s_1,s_2)-\sigma_0>0.
+$$
+Require d<Gamma and the original isolation and onset inequalities (5). Use the original G[u0]=L and even gap g0=Delta0+F(y)cos(qx), F(y)=phi(y+b/2-o)-phi(b/2-y). Let H_d=H_0-dG on the stable even complement, and z(f)=T(u0,f-r Cf(P_-)) exactly as in manuscript §8.2. Then
+$$
+ H_d\succeq(1-d/\Gamma)H_0,\quad
+ J_d=z(H_d^{-1}z)/L\le \overline J_d:=J_{\rm up}/(1-d/\Gamma)
+$$
+for any certified upper bound J_up>=J. Here r is the unit relative opening and P_-=(0,0). This is a finite-load operator inequality, not use of a truncated onset expansion.
+
+In the even sector with nonzero carrier, normalize and translate the carrier to that of u0; every feasible field is u=u0+f+a r with f stable and a the change in relative affine constant. Contact at P_- gives a>=-Cf(P_-). Since T(u0,r)=2L Delta0>0,
+$$
+ T(u0,u-u0)/L\ge z(f)/L\ge-\sqrt{\overline J_d}\,X,\qquad
+ X^2=H_d[f]/L.
+$$
+With beta=mathfrak b=T[u0]/L, row Cauchy–Schwarz now gives
+$$
+ T[u]/L\ge(\beta-\sqrt{\overline J_d}X)_+^2/\beta .
+$$
+Minimizing the one-variable lower energy bound over X>=0 gives
+$$
+ (Q[u]+\Lambda T[u])/L\ge-d+
+ \frac{\Lambda\beta}{1+\Lambda\overline J_d/\beta}.
+ \tag{F4}
+$$
+The zero-carrier case is nonnegative directly by complementary coercivity. The free feasible u0 gives the opposite budget bound Lambda_R>=d/beta.
+
+For the odd sector no contact restriction is needed. Put alpha=1-sigma/s_1>0, c_1=2(1-nu) and A_1^2=b/[alpha D_s c_1 q^2]. On the fundamental stable complement each sheet coefficient W is orthogonal to the positive phi in G, hence has zero phi-weighted mean. Integrating W(y)-W(s) against that positive normalized weight yields |W(y)|<=sqrt(b)||W'||_2, so |W(y)|<=A_1 sqrt(Q_1[W]); Q_1>=alpha B_1 on this complement. For a normalized odd carrier the two rows have fundamental squared work Sigma_epsilon^2. The complementary fundamental row norm in the T/L metric is at most 2 A_1 X, where X^2 is the full complementary energy divided by L (two sheets, two frequency signs). Dropping other nonnegative spring work gives the odd-sector lower bound -d+Lambda Sigma_epsilon^2/(1+4Lambda A_1^2). The relative affine tilt contributes only to the zero harmonic and is controlled by the distinct rows; zero-carrier fields have positive energy unless they are removed gauges. The lower bound is increasing in Lambda. Thus the odd sector is strictly positive at every Lambda>=d/beta if
+$$
+ \Sigma_\epsilon^2>\beta+4d A_1^2.
+ \tag{F5}
+$$
+The involution splits both quadratic forms orthogonally and preserves the cone; the even projection of a feasible full field is feasible. Combining (F4)–(F5) proves finite feasibility and the closed bounds
+$$
+ \boxed{\ \frac{d}{\beta}\le \Lambda_R(d)\le
+ \overline\Lambda(d):=\frac{d\beta}{\beta^2-d\overline J_d}\ },
+ \tag{F6}
+$$
+whenever the denominator is positive and (F5) holds. A full critical field at Lambda_R must have zero odd part. It cannot have zero even carrier by complement coercivity. This proves the assumptions used in the single-exposure version (F3).
+
+There is a stronger estimate than the naive comparison of energies with u0. At the even normalized minimizer, the segment toward u0 is feasible (cone convexity) and preserves the carrier. Its variational inequality yields
+$$
+ H_d[f]+\Lambda_R\{T(u0,u-u0)+T[u-u0]\}\le0.
+$$
+Using the contact bound on the cross work and dropping the nonnegative last term proves
+$$
+ \boxed{\ X\le\Lambda_R\sqrt{\overline J_d}
+       \le \overline X(d):=\overline\Lambda(d)\sqrt{\overline J_d}\ }.
+ \tag{F7}
+$$
+The factor is one, not two. No assumed shape of the true pressure patch, point-contact approximation, or numerical critical field enters this estimate.
+
+## 3. Uniform exposure bound on the full permitted strip
+
+For simplicity use 2qb>=1, as in the two executed geometries, and require c_0(2)>0 below. Let w=o-2epsilon. For a single sheet coefficient W at m>=2 and k=mq, the quadratic form obeys
+$$
+ Q_m[W]\ge D_s\int [(1-\nu)|W''|^2+c_1 k^2|W'|^2+c_0(m) k^4|W|^2]dy,
+ \quad c_0(m)=1-\nu-\sigma t/(D_s k^2).
+$$
+For a point in an interval of length ell, the elementary mean-plus-derivative identity bounds its evaluation by the weighted Cauchy–Schwarz constant 1/ell for the value term and ell/3 for the squared derivative kernel; explicitly the kernel norm squared is ((y-a)^3+(a+ell-y)^3)/(3ell^2)<=ell/3. Use ell=1/k for m>=2 and the entire interval b for the fundamental stable derivative. Define
+$$
+ A_m^2=\frac{1/c_0(m)+1/(3c_1)}{D_s k^3},\quad
+ B_m^2=\frac{1/c_1+1/[3(1-\nu)]}{D_s k}\quad(m\ge2),\qquad
+ B_1^2=\frac{1}{b\alpha D_s c_1 q^2}+\frac{b}{3\alpha D_s(1-\nu)}.
+$$
+Then |W|<=A_m sqrt(Q_m), |W'|<=B_m sqrt(Q_m); the latter also holds at m=1 on the complement. A_m and B_m are nonincreasing for m>=2. The m=1 derivative uses Q_1>=alpha B_1[W] where B_1[W] denotes the elastic form, distinguished from the trace constant B_1 above.
+
+Write the even stable correction using first-sheet centered Fourier coefficients W_m and the reflected other sheet. Its gap coefficients are W_m(y+b/2-o)+(-1)^m W_m(b/2-y). The exact energy factors are
+$$
+ X^2=X_0^2+X_1^2+X_h^2,\quad
+ X_0^2=2Q_0[W_0],\quad X_1^2=4Q_1[W_1],\quad X_h^2=4\sum_{m\ge2}Q_m[W_m].
+$$
+All per-harmonic forms integrate transversely; X^2 is the full work divided by L. The relative affine constant belongs to neither X nor the derivatives. At m=0 the derivative of the gap is a difference of slopes, so
+$$
+ |\bar g'|\le C_0 X_0,\qquad C_0=\sqrt{o/(2D_s)}.
+$$
+At m=1 the correction v_1 is a difference of the two reflected values; on P the separation is at most w. Hence |v_1|<=w B_1 X_1/2 and |v_1'|<=B_1 X_1. At higher m the coefficient v_m and its derivative are bounded by 2A_m sqrt(Q_m), 2B_m sqrt(Q_m), respectively. These are full-width energy bounds, not edge-only kinematics. The mean row openings are equal by symmetry; Lambda_R T/L<=d at criticality, so on P
+$$
+ 0\le \bar g(y)\le \sqrt{\beta/2}+o C_0 X_0.
+$$
+The free F is odd about the overlap center, with F' positive, even about that center, and increasing with distance from it by the cosh formula. Thus F_min=2phi'((b-o)/2) and F_max=phi'(b/2-epsilon)+phi'(b/2-o+epsilon) bound F' on P.
+
+Parseval gives psi'=2 bar g bar g'+4 sum_{m>=1} Re(conj(g_m)g_m'). The base psi0=Delta0^2+F^2/2. All terms converge uniformly in y by the trace estimates and energy summation; the derivative follows by uniform convergence or the H^1_y(L^2_x) trace. For the error, separating zero, fundamental and high modes gives
+$$
+ |\psi'-\psi_0'|\le
+ 2\sqrt{\beta/2}C_0 X_0+ (2\Delta_\epsilon+w F_{\max})B_1 X_1
+ +2o C_0^2 X_0^2+2w B_1^2 X_1^2+4A_2 B_2 X_h^2.
+$$
+Define
+$$
+ C_\ell=\sqrt{2\beta C_0^2+(2\Delta_\epsilon+w F_{\max})^2 B_1^2},\qquad
+ C_q=\max\{2o C_0^2,2w B_1^2,4A_2 B_2\}.
+$$
+Cauchy–Schwarz between the disjoint harmonic energies gives the explicit finite-load exposure margin
+$$
+ \boxed{\ c_{\rm exp}(d)=\frac{\Delta_\epsilon F_{\min}}2-
+ C_\ell\overline X(d)-C_q\overline X(d)^2\ }.
+ \tag{F8}
+$$
+Indeed the free deficit from the nearer row is (Delta_epsilon^2-F(y)^2)/2 >= (Delta_epsilon F_min/2) dist(y,{epsilon,o-epsilon}). Integrate the error derivative bound from that row. If c_exp>0 then psi_* - psi(y)>=c_exp dist(y,rows), proving global continuous optimality, and confining the support of every continuous optimum to the extreme rows. This is a sufficient closed-form test. It does not require the row gap to be positive everywhere and does not prove uniqueness of the stiffness measure on the rows.
+
+## 4. Separate uniform contact-free row certificate and discrete law
+
+Phase-fix the carrier as above. By strict convexity and x-reflection the correction coefficients v_m are real. Nonpenetration at the adverse edge gives g(0,0)>=0. On row y=epsilon the coefficient of cos(qx) is -Delta_epsilon+2 v_1(epsilon); this is strictly negative if
+$$
+ c_{\rm phase}:=\Delta_\epsilon-w B_1\overline X>0.
+$$
+The fundamental term is therefore smallest at phase zero. Compare the gap at any row phase with the edge at phase zero. The zero-mode change costs at most epsilon C_0 X_0 and the fundamental change at most 2epsilon B_1 X_1. For m>=2 use
+$$
+ G_m=\begin{cases}\min(2A_m,wB_m)&m\text{ odd}\\2A_m&m\text{ even}\end{cases},\qquad
+ E_m=\begin{cases}\min(2A_m,oB_m)&m\text{ odd}\\2A_m&m\text{ even}.\end{cases}
+$$
+The high-mode gap difference is bounded by 2 sum (G_m+E_m)sqrt(Q_m)<=sqrt(sum(G_m+E_m)^2)X_h. With any cutoff M>=2 a certified upper sum is
+$$
+ H_M=\sum_{m=2}^M(G_m+E_m)^2+
+ \frac{16[1/c_0(2)+1/(3c_1)]}{2D_s q^3 M^2}.
+$$
+The tail uses (G_m+E_m)^2<=16 A_m^2 and sum_{m>M}m^-3<=1/(2M^2). Cauchy–Schwarz over X_0,X_1,X_h gives
+$$
+ \boxed{\ g_{\rm row,min}\ge c_{\rm gap}(d):=\Delta_0-\Delta_\epsilon-
+ \sqrt{(\epsilon C_0)^2+(2\epsilon B_1)^2+H_M}\,\overline X(d)\ } .
+ \tag{F9}
+$$
+The other row follows by symmetry. If (F8), c_phase and (F9) are positive, all critical fields have strictly positive gap on both rows; continuity and compactness give contact-free neighborhoods. The positivity of H_d, row coercivity and the strict exposure now supply the hypotheses actually used by the manuscript §§5–7: local admissible balls, interior compliance, compact stable complementary minimizers and separated-source row tails. Its sharp N^-3 result therefore applies at each fixed target in this certified interval, at fixed positive clearance. No uniform joint N,d limit or finite-N remainder is asserted.
+
+Every denominator in (F5)–(F9) is bounded away from zero in the reported ranges. The adverse terms are nondecreasing functions of d: Jbar_d, Lambdabar, Xbar, A_1,B_1,A_m,B_m increase with d (or are constant), as do the maxima, minima of pairs of increasing trace bounds, and the positive tail bound. The base geometry constants are fixed. Testing a positive margin at d_max thus proves the assertions for every 0<d<=d_max, not just a sequence of sample loads. No actual loss follows from a negative *lower bound* in (F9) or (F8).
+
+## 5. Executed directed verification
+
+The new [finite_load_bounds.py](../verification/analytical_validation/finite_load_bounds.py) evaluates (F5)–(F9) with mpmath.iv at 65 digits, exact rational material and geometric parameters, a rational bisection of the free-mode shear root, analytic cosh normalization, and an explicit inverse-cube tail with M=64. It takes the previously independently certified J upper endpoints as inputs, rounded upwards to 3.426 and 9.707 for (o,epsilon)=(20,5) and (40,10) mm respectively (source manuscript §§8.4–8.5 and its certification supplements). It does not redo that Green series, solve for the actual contact pressure or fit any load threshold. All other quantities are recomputed. Run from verification/analytical_validation:
+~~~sh
+python -B finite_load_bounds.py
+~~~
+Do not run with -O. [Raw completed output](../verification/analytical_validation/finite_load_bounds_results.txt). Exact reference inputs E=200000 MPa, nu=0.3, t=1.5 mm, b=150 mm, L=1000 mm. sigma0 bracket agrees with §8.4.
+
+| (o,epsilon) mm | Certified uniform d_max (MPa) | Exposure lower margin | Row-gap lower margin | Conclusion |
+|---|---:|---:|---:|---|
+|20,5|0.00027|0.0000321984373703|not positive|global continuous placement|
+|20,5|0.000085|0.0004603023121294|0.0024465802454480|placement and contact-free rows|
+|40,10|0.00054|0.0000202333703836|not positive|global continuous placement|
+|40,10|0.00024|0.0005306640986393|0.0013695587386095|placement and contact-free rows|
+
+All four cases pass denominator positivity, the odd-sector test and strict exposure; the two designated row-gap cases also pass c_phase and c_gap. Negative lower bounds for the two larger targets are retained in the raw log; they are inconclusive about actual contact. The new guaranteed placement intervals extend the previous 10^-6 MPa certificate by factors 270 and 540; the guaranteed intervals for the sharp cubic law extend it by factors 85 and 240. The reference placement increase is still only about 0.0181% of sigma0, so the certificate is not evidence of large practical load gains.
+
+## 6. A common invisible ceiling and a closed upper bound
+
+Let sigma_inv,R be the infimum of B/G over G>0, nonpenetrating fields with T=0; let sigma_inv,P be the corresponding infimum with g=0 everywhere in the permitted strip. The latter fields are invisible to *every* admissible connector measure, including arbitrary discrete designs. Clearly sigma_inv,R<=sigma_inv,P. In both cases minima exist by the affine control and weak compactness argument with the row constraint at G=1.
+
+On a field with T=0, g=0 at the two rows and nonpenetration gives g_y=0 there: use one-dimensional H^2 slices in y and the interior minimum, hence the zero normal derivative in the trace sense. The tangential derivative of the zero trace is also zero. On the central strip replace the gap by identically zero, keeping the average (w1+w2)/2 unchanged; outside leave both fields unchanged. Matching value and normal derivative preserves H^2 and the whole unilateral cone. In this strip the energy separates exactly into the common part and a gap part with rigidity D_s/2 and geometric coefficient t/2. The latter has clamped transverse cuts. At stress at most D_s q^2/t it is strictly positive on nonzero gap fields if
+$$
+ (1-\nu^2)q^2+2(1-\nu)(\pi/w)^2>q^2.
+$$
+This follows by Fourier decomposition and transverse Poincare on the nonzero longitudinal modes; at m=0 it follows from clamped bending. The condition holds under the manuscript's sufficient isolation screen with b replaced by the smaller w. Replacing the gap by zero therefore cannot increase target energy. A common transverse-constant longitudinal cosine gives an invisible trial of stress D_s q^2/t. If sigma_inv,R<sigma_inv,P, take a strictly intermediate stress below this upper bound and a row-invisible negative-energy trial. Its projected field is fully strip-invisible with strictly negative energy and necessarily G>0, a contradiction. Therefore
+$$
+ \boxed{\ \sigma_{\rm inv,R}=\sigma_{\rm inv,P}=:\sigma_{\rm inv}\ } .
+ \tag{F10}
+$$
+For every sigma<sigma_inv, sufficiently large equal two-row stiffness is feasible: otherwise normalized low-energy fields at Lambda->infinity have bounded B and T->0; B+T coercivity and compactness yield an invisible field with B<=sigma, contradicting the ceiling. For every sigma>sigma_inv no layout can be feasible, by the strip-invisible trial. Whether finite stiffness attains equality at the ceiling is not claimed. Thus loss of row *attainability* cannot precede loss of attainability for every layout. This is a separate mechanism from loss of optimal stiffness expenditure.
+
+A closed explicit upper bound on the common ceiling can be obtained without solving any obstacle problem. In each sheet take the identical transverse constant p in the entire overlap, and on its nonoverlapping wing of length ell=b-o set W=p+a(s/ell)^2, s measured outward from the overlap. Use the same longitudinal cos(qx) in both sheets, with no relative opening at all on the overlap. The fields are H^2, free-edge admissible trials; no natural boundary equation is imposed on a Rayleigh trial. For the two-dimensional coefficient vector (p,a), mass and elastic matrices after division by the common sheet/phase factor are
+$$
+ M=\begin{pmatrix}b&\ell/3\\\ell/3&\ell/5\end{pmatrix},\qquad
+ B=D_s(q^4 M+P),\qquad G=tq^2 M,
+$$
+$$
+ P_{00}=0,\quad P_{01}=-2\nu q^2/\ell,\quad
+ P_{11}=4/\ell^3+[8(1-\nu)-4\nu]q^2/(3\ell).
+$$
+With S=b P_11-2 M_01 P_01, the lower generalized eigenvalue of P v=lambda M v is
+$$
+ \lambda_-=-\frac{2P_{01}^2}{S+\sqrt{S^2+4\det(M)P_{01}^2}},
+ \qquad
+ \sigma_{\rm inv}\le \sigma_{\rm trial}:=\frac{D_s}{tq^2}(q^4+\lambda_-).
+ \tag{F11}
+$$
+The optimized Rayleigh value is an upper bound, not the full invisible spectral/contact solution. The executed script gives:
+| (o,epsilon) mm | Upper-bound trial stress (MPa) | Upper-bound increment over sigma0 (MPa) |
+|---|---:|---:|
+|20,5|[1.5294822009813329,1.5294822009813330]|[0.0356491789100707,0.0356491789100708]|
+|40,10|[1.5381606089627094,1.5381606089627095]|[0.0443275868914472,0.0443275868914473]|
+
+Thus no layout can guarantee an increment above 0.0356491789100708 MPa for the reference ideal model, even with unlimited purchased stiffness. This is about 2.39% of the free stress. This ceiling trial is independent of the clearance as it has zero opening over the *entire* overlap. It is not the first exposure transition.
+
+## 7. What exactly ends the two-row optimal interval?
+
+Let d_inv=sigma_inv-sigma0 and define the first end of the finite globally optimal two-row regime as
+$$
+ d_{\rm end}=\inf\big(\{0<d<d_{\rm inv}:{\cal D}(d)>0\}\cup\{d_{\rm inv}\}\big).
+ \tag{F12}
+$$
+This definition includes the possibility that placement remains optimal throughout the open attainable range. It does not assume that optimality cannot re-enter at a later target. For the two geometries, the preceding new rigorous bounds imply
+$$
+ 0.00027\le d_{\rm end}\le0.0356491789100708\quad(o,\epsilon)=(20,5),
+$$
+$$
+ 0.00054\le d_{\rm end}\le0.0443275868914473\quad(o,\epsilon)=(40,10)
+$$
+in MPa. The right sides are ceiling upper bounds, *not* observed loss of optimality inside the attainable range. A first interior transition has not been located.
+
+In a single critical orbit, the exact loss test is psi(y)>psi_* at some interior point. The strict exposure margin inf_{interior}(psi_*-psi(y))/dist(y,rows) is a useful diagnostic. Under continuous single-orbit continuation, a first loss of strict exposure can occur by the inward row derivative going to zero, or by an interior equal-height exposure maximum developing. Neither equality alone proves strict improvement; (F3) tests it. If new independent critical modes appear, the correct test is the mixture (F1); a single field that favors an interior row is insufficient. Contact reaching a connector row can invalidate the separated-source proof of the sharp law, even while (F1) still certifies placement. The invisible ceiling is a fourth, distinct obstruction. Failure of any conservative inequality (F5), (F8) or (F9) is not proof of any of these actual events.
+
+For locating a true transition with certified approximate critical fields, the following a posteriori reduction avoids presupposing an active set. Fix d,Lambda and the even carrier; write e(u)=(Q[u]+Lambda T[u])/L and let u_* be the constrained minimizer. If a feasible computed trial v has e(v)<=U and a dual/relaxation lower bound is ell<=e(u_*), strong convexity and the variational inequality give
+$$
+ [H_d[f_v-f_*]+\Lambda T[v-u_*]]/L\le E_{\rm err}:=U-\ell .
+ \tag{F13}
+$$
+Here the affine opening of v-u_* is included in T, and its carrier vanishes. Let ||.||_x denote normalized phase L^2. From the same disjoint-harmonic bounds in §§3–4 one obtains on P
+$$
+ \|g_v-g_*\|_x\le V\sqrt{E_{\rm err}},\quad
+ \|\partial_y(g_v-g_*)\|_x\le W\sqrt{E_{\rm err}},
+$$
+$$
+ V^2=(1/\sqrt{2\Lambda}+o C_0)^2+\max\{w^2 B_1^2/2,2A_2^2\},\quad
+ W=\max\{C_0,\sqrt2 B_1,\sqrt2 B_2\}.
+$$
+The mean error on each row is bounded by sqrt(E_err/(2 Lambda)) and its derivative by C_0 sqrt(E_err); the other terms use Parseval. Thus
+$$
+ |\psi_v-\psi_*^{\rm field}|\le 2\|g_v\|_x V\sqrt{E_{\rm err}}+V^2 E_{\rm err},
+$$
+$$
+ |(\psi_v-\psi_*^{\rm field})'|\le
+ 2(\|g_v'\|_x V+\|g_v\|_x W)\sqrt{E_{\rm err}}+2VW E_{\rm err}.
+ \tag{F14}
+$$
+The notation psi_*^{field} means the critical/minimizing field's exposure function, not its row value. A strictly positive interior exposure excess beyond the two pointwise error radii proves (F3) fails. A uniform derivative error smaller than the trial's strict exposure margin proves placement. At an exact critical Lambda the minimum e(u_*)=0, so a feasible trial energy upper bound suffices; interval endpoints for Lambda can be used conservatively (evaluate the trial at the upper endpoint, and use the lower endpoint in V). This provides explicit error requirements for a future full-branch computation. It is not a numerical transition search performed in this continuation, and outside the single-orbit regime the mixture must be handled instead.
+
+## 8. Scope and verification record
+
+New results: exact global exposure-mixture criterion, single-orbit loss test, closed finite-load budget and complementary energy bounds, uniform all-load sufficient placement and row-gap estimates, identical invisible ceilings, optimized analytic ceiling upper bound, and a posteriori exposure-error criterion. Only the four directed sufficient-bound cases and two explicit Rayleigh upper values were evaluated. Exploratory endpoint choices were replaced by the four recorded positive certificates; negative row-gap lower estimates are retained. The previous J enclosures are inputs, not independently recalculated here. The existing FE/continuum jobs and full repository test suite were not rerun. No exact pressure distribution, first interior transition, sharp numerical d_end, finite-count optimum, physical screw model or experiment is claimed. The theorem is for the scalar periodic reference model and the original fixed-positive-clearance count limit.

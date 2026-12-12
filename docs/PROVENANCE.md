@@ -70,3 +70,7 @@ Base 6d2540ec540b95ab1a3d0ca476266bba33deb1e8; source manuscript 44bc2fb. New lo
 ## Extended overlap verification
 
 The baseline is 67834cf. Earlier directed logs and finite-strip witnesses remain in verification/analytical_validation. The new geometry/registry evidence derives from the parameterized continuum certificate and the independent residue and exponent checks. The Fourier/Hermite, longitudinal spline and real-space plate FE implementations, fixed-site design cuts, full raw field results and figure sources are included under verification. The exact analytical free mode supplies comparison data and a phase reference in the direct method. No measured fastener or specimen data were used.
+
+## Finite-load scalar placement continuation
+
+Baseline 95613f0c97a99028d6182d2e20e58ed825c7685e. New closed finite-load estimates and exact exposure-mixture optimality criterion are derived in FINITE_LOAD_PLACEMENT.md; use only the original scalar unilateral model. Executed finite_load_bounds.py and raw finite_load_bounds_results.txt are in commit a84536f226048810cfc5a611cc091921969f4068, with Git blobs d1545f0505e209aaa876e59d632e999edf83f459 and 2685a09d9e9adf1e1ecbc677fa31242e87298d61 matching the local executed source/output. Four directed interval checks completed; previous J upper enclosures are inputs rounded upward, not recalculated. Two closed optimized Rayleigh upper values evaluated. No pressure solve, exact transition, older tests, full FE or experimental run.
