@@ -304,3 +304,8 @@ One may replace $W$ by $W_{\rm as}$ in U24–U28 wherever it occurs in the **cou
 ### 7.7. Subsequent sharp continuations
 
 [U43–U48, U51–U52](FINITE_PITCH_CONTACT.md) give the remaining sparse constant and combine all ratios under this section's hypotheses. [U49–U50](ALL_TARGET_DISCRETENESS.md) supply a general A1 reaction formula and the separated square-integrable line theorem, including irregular zero sets. These conclusions have different orders of limits.
+
+
+### 7.8. Odd-count second-order contact continuation
+
+X17–X21 in [FINITE_COUNT_CLOSURE](FINITE_COUNT_CLOSURE.md) give an exact quadratic continuous bias coefficient for regular edge intervals and an iterated closed onset limit for the reference small-load branch, using the exponential width and whole-zero-set characterization. For nondegenerate interior quadratic curves a different augmented normal-trace form is needed. This is a spring-count parity law with the full contact cone, not a new finite-pitch check-count optimizer. The reference area test remains open above F22.

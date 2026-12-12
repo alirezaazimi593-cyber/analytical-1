@@ -242,3 +242,17 @@ By F18 of [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md), replace the necess
 ### 9.5. Direct segment-average improvement
 
 F19 of [FINITE_LOAD_PLACEMENT](FINITE_LOAD_PLACEMENT.md) extends the necessary stress strips of C21 to $0.019720<d<d_I<0.021055$ and $0.014020<d<d_I<0.016048$ MPa. With the same full A9 expression as C21/F18 the new [directed certificate](../verification/analytical_validation/segment_joint_certificate.py) gives necessary budget floors $K>12855$ and $K>1635$ N/mm, respectively. For k_0=1 the whole-load statistic C17 is bounded above by $12855^2/12856^3$ and $1635^2/1636^3$. These are upper bounds only. F20–F21 supply a contact-grid relaxation and budget-root error on the strict symmetric branch, which can be combined with the F14 exposure and derivative bounds. No sign outside the certified intervals or complete C17 evaluation is claimed.
+
+
+### 9.6. Positivity and exact joint maximization screen
+
+By F22 of [FINITE_LOAD_PLACEMENT](FINITE_LOAD_PLACEMENT.md), the necessary strips for a positive reference C17 are now
+$$
+ 0.019770<d<d_I<0.021055,\qquad K>13389,
+ \quad (o,e)=(20,5),
+$$
+$$
+ 0.014090<d<d_I<0.016048,\qquad K>1702,
+ \quad (o,e)=(40,10).
+$$
+Here stress is MPa and stiffness N/mm. For $k_0=1$ the full-load C17 bounds become $13389^2/13390^3$ and $1702^2/1703^3$. The ceilings themselves are inherited enclosures, not exact values; these restrictions and upper bounds do not decide the signs in the remaining attainable strips.

@@ -298,3 +298,6 @@ This is an equivalent small-observation law for **stress loss** at prescribed sq
 ## Effective finite-stage continuation
 
 [F19–F21](FINITE_LOAD_PLACEMENT.md) directly average the stable slope inverse and combine the two independent opening bounds, enlarging the certified reference strict row intervals to d<=0.019720 and 0.014020 MPa. For a fixed strict target on the symmetric screened row branch F20–F21 give an explicit continuum error of finite contact-point Green relaxations and their budget root, including a full-gap constant repair. The growing branch computation has not been executed. A strict excess or strict dominance with inward cut slopes can be decided by refinement; an exact tie need not terminate. The actual first transition is still unresolved.
+
+
+F22 in [FINITE_LOAD_PLACEMENT](FINITE_LOAD_PLACEMENT.md) improves the above strict reference intervals to 0.019770 and 0.014090 MPa by the nonnegative-gap amplitude bound, restricted exact joint maximization and directed interval certificate. The actual first transition and C17 above these intervals still remain open.

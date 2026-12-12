@@ -911,6 +911,55 @@ $
 $
 For every feasible design within $O(n^{-3})$ of that biased price, the counts are eventually nearest balanced integers and each inward transverse displacement is $O(n^{-2})$. This holds for arbitrary free locations, not just fixed-row competitors. The bias price is even and locally $C^{1,1}$, with $K_b'(\theta)=K_b(\theta)[\psi_\theta(o-e)-\psi_\theta(e)]/(2M_\theta)$, $M_\theta$ the actual weighted exposure. A quadratic bias difference bound excludes count differences of three or more on the odd subsequence. The lower residual uses disjoint projected interpolants on the biased orbit; the upper uses the exact biased continuous masses and U9 uniformly. The price has a closed-limit Green representation, but its quadratic coefficient at zero remains unevaluated. This is a sharp residual after subtraction of the exact bias, not a proved two-term power expansion with an evaluated odd leading coefficient. The reference signs outside F19, shrinking/attached crossover and general mixed equal-strength recovery remain open.
 
+### 8.53 Exact opening maximization and positivity screen
+
+F22 in [Finite-load placement](../docs/FINITE_LOAD_PLACEMENT.md) uses the nonnegative-gap estimate $|f_1(y)|\le\sqrt{\langle g^2\rangle_x}$ for the real first cosine amplitude (Cauchy–Schwarz on the positive or negative half-wave). With $s=1-v^2$ and $j=(1-d/d_U)/(1-d/\Gamma)$ the exact unconstrained joint maximum over $0\le h\le s$ of $\sqrt{s-h}\min(h,\sqrt{jh})$ is
+$
+ \begin{cases}
+ s\sqrt j/2,&j\le s/2,\\
+ j\sqrt{s-j},&s/2<j<2s/3,\\
+ 2s^{3/2}/(3\sqrt3),&j\ge2s/3 .
+ \end{cases}
+$
+The positivity estimate also supplies a lower bound on h; restricting the maximizer and rationalizing the chord difference improve the F19 test. Executed 65-digit interval checks give strict extreme-pair optimality through d=0.019770 and 0.014090 MPa for the two references, with strict inward exposure slopes. Any remaining reference area regime requires respectively K>13389 or K>1702 N/mm and d above these intervals but below the actual ceiling. The ceiling brackets are unchanged; the actual remaining signs are not decided.
+
+### 8.54 Equal strengths on finite variable-density bands
+
+D10–D13 in [Sharp area discreteness](../docs/SHARP_AREA_DISCRETENESS.md) extend D9 to finitely many positive bands separated from finitely many possible row atoms, with continuous density bounded away from zero on each closed band and the fixed-target simple-orbit/coercive-complement hypotheses. For at-most N equal-strength sites,
+$
+ \frac{\mathcal Q_2K^2|\Omega|}{D_r}\le
+ \liminf N^2(K_N^=-K)\le\limsup N^2(K_N^=-K)
+ \le\frac{Q_\triangle K^2|\Omega|}{D_r}.
+$
+Here $Q_\triangle=3L(2,\chi_{-3})/(64\pi^2)$ and G makes $\mathcal Q_2=Q_\triangle$. A compact torus recurrence selects n/N tending to one with all finite component count rounding errors tending to zero. Internal quantile cuts preserve integer component mass, and cell centroid shifts $(s_{j-1}-s_j)/p_j$, with $s_j=p h_j/24$ for regular rows and zero at endpoints, cancel the mean primitive and match the first moment. The squared zero-mean primitive integral is 1/720 in unit cell coordinates. Fourier kernel sums yield the triangular upper coefficient even for continuous nonconstant density. Exactly N is covered for one pure band, not arbitrary exact-count mixed components. With G the equal-strength/free-strength coefficient ratio is $K^2|\Omega|/(\int_\Omega\rho^{2/3}dA)^3$, at least one. Infinite components, vanishing densities at band ends, and moving/attached bands are not covered by this proof.
+
+### 8.55 Sharp odd-count bias and contact curvature
+
+Use X17–X21 in [Finite-count closure](../docs/FINITE_COUNT_CLOSURE.md). At the fixed strict symmetric extreme-pair target, write H for the installed coercive complement, $M$ for the row exposure, and $\ell(v)=\langle g Cv\rangle_e-\langle g Cv\rangle_{o-e}$. Let Z be the whole zero set, p the pressure, and $\mathcal C$ the tangent directions with zero pressure work. The general liminf and limsup of $(K_b(\theta)-K)/\theta^2$ are bracketed by the squared H-projections of $-K H^{-1}\ell/2$, divided by M, onto the closure of radial zero-work directions and onto $\mathcal C$, respectively. The two spaces must not be identified without proof.
+
+For regular edge contact intervals with full pressure support and positive inward slope, X18 proves radial density by boundary-trace compression and bounded lifts. The exact coefficient is
+$
+ C_{\rm odd}=\frac{K^2}{4M}\|P_{E_Z}^{H}H^{-1}\ell\|_H^2>0,\qquad
+ E_Z=\{v:Cv|_Z=0\}\ \text{in the complement}.
+$
+Dense contact-point trace equalities give a decreasing Green Gram projection formula. X19 similarly proves exactness for finitely many isolated contacts by logarithmic capacity cutoffs, with inequalities for unloaded points. For separated nondegenerate smooth interior contact curves with $g(s,r)=a(s)r^2+o(r^2)$, $a>0$, and bounded positive pressure density p, X20 instead gives
+$
+ H_c[v]=H[v]+\int_Z\frac{p}{2a}|\partial_n Cv|^2\,ds,\qquad
+ C_{\rm odd}=\frac{K^2}{4M}\|\ell|_{E_Z}\|_{H_c^{-1}}^2
+$
+where the extra integral is only over interior curves. The term follows from second-order nonpenetration at normal distances of order theta; it cannot be omitted by using the unconstrained inverse or simply flattening the normal derivative.
+
+For the inherited near-onset edge branch of the two references, X18 verifies that the entire zero set is the positive-pressure intervals. X21 then eliminates the contact solve from the iterated small-load coefficient limit. Set $\rho_e=1-2\epsilon/o$, $\Sigma_0=\phi(b/2)+\phi(b/2-o)$, $\Sigma_\epsilon=\phi(b/2-\epsilon)+\phi(b/2-o+\epsilon)$, and $J_0=2\rho_e\Delta_0\Sigma_0+\Delta_\epsilon\Sigma_\epsilon$, $B_0=2\rho_e^2\Sigma_0^2+\Sigma_\epsilon^2-\mathfrak b>0$. Then
+$
+ \lim_{d\downarrow0}\frac{C_{\rm odd}(d)}{d}
+ =\frac{2LJ_0^2}{\mathfrak b^2B_0}.
+$
+This follows by reducing the rescaled coercive response to the free opposite-amplitude cosine plus relative tilt, with trace-zero recovery on exponentially short contact intervals. The directed numerical enclosures are [27679.658707,27679.658710] and [9860.211715,9860.211718] in N, mm, MPa units for the two references. At fixed sufficiently small positive load, exactly odd counts satisfy $\lim_{n\ {\rm odd}}n^2(K^{=,\rm free}_{n,=}-K)=C_{\rm odd}(d)$. The X14 sharp cubic residual still subtracts the entire biased price. These are ordered limits, not a uniform joint count-load expansion. No finite-load bias coefficient beyond the stated contact regimes, or actual interior-curve occurrence in the references, is asserted.
+
+### 8.56 External scalar input and current proof boundary
+
+The exact Gaussian-minorant statement G and actual solution entry point in the pinned external Lean source are identified in [Planar cubature constant §11](../docs/PLANAR_CUBATURE_CONSTANT.md). This verifies the statement required by P8, not an independent build or proof-chain audit. The conditional triangular equality and independent scalar brackets are retained. The remaining tasks are listed in the current [roadmap](../docs/ROADMAP.md): actual reference C17/first transition outside F22, general degenerate/irregular contact bias, arbitrary area/mixed equal strengths outside D10, shrinking/attached crossover and fixed-mixed subleading term, remaining exact cell optimizers and equality schedules, and independent proof/physical validation. No full all-load closure is claimed.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
