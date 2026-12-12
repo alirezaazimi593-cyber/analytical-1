@@ -217,3 +217,62 @@ U59 in [FINITE_PITCH_CONTACT.md](FINITE_PITCH_CONTACT.md) extends the elementary
 ## Sharp separated crossover continuation
 
 [X10](SEPARATED_CROSSOVER.md) upgrades X1–X2 to a sharp algebraic allocation law at sqrt(N) m_A -> lambda for a finite fixed row list, separated uniformly converging nonconcentrating normalized diffuse profiles, a simple translated critical orbit and a uniformly coercive complement. It does not cover moving attachment, concentrating bands or fixed-mixed subleading terms. The T8 integrated alias and separated high-frequency inverse localization are used to avoid an uncontrolled leading error.
+
+
+## 8. Equal strengths at free locations: the finite-row arithmetic law (X11–X13)
+
+This continuation removes the fixed-location restriction in X3–X5 when the continuous optimum has finitely many distinct positive row masses and no diffuse part. Keep the full original allowed interval, fixed strict target and clearance, and the simple translated critical orbit/coercive complementary form of §3. Assume only that the unique global continuous optimum is $\beta=\sum_{i=1}^r b_i\delta_{y_i}$, $0<b_i$, $r\ge2$, on a finite set of distinct levels. No strict curvature, exposure gap away from those levels, or separation of contact from the springs is required for the order result. Let $K=\sum b_i$, $p_i=b_i/K$, and use exactly the lattice distance $d_n$ of §3. The variables of the competing discrete problem are completely free within the permitted strip (including every longitudinal position). For exactly $n$ identical-strength installations and for at most $N$, respectively, one has
+$$
+ \boxed{
+ K^{=,\mathrm{free}}_{n,=}-K\asymp n^{-3}+d_n^2,\qquad
+ K^{=,\mathrm{free}}_N-K\asymp
+ \min_{1\le n\le N}(n^{-3}+d_n^2).
+ }\tag{X11}
+$$
+Constants depend on the fixed target, distinct levels and model. Count every installation; the upper constructions need no repeated sites. Consequently X5's sharp coefficient, whenever its count-approximation hypothesis holds, also holds in the unrestricted free-position problem.
+
+**Why motion cannot eliminate mass arithmetic.** Partition the transverse interval into $r$ measurable basins $I_i$, each containing a disjoint relative neighborhood of $y_i$. Choose smooth transverse cutoffs $\varphi_i$, equal to the indicator of $I_i$ on smaller neighborhoods of **all** charged levels. Choose another nonnegative smooth cutoff $\chi$, zero at every charged level and equal to one outside those smaller neighborhoods, such that $|1_{I_i}-\varphi_i|\le\chi$ on the permitted interval (the cutoffs can transition outside the smaller neighborhoods). Use a smooth extension supported in the physical overlap if needed. U6 applied to $\varphi_i,\chi$, for any feasible competitor of bounded small excess $\delta$, gives
+$$
+ |\int\varphi_i d\mu-b_i|\le C\sqrt\delta,\qquad
+ \int\chi d\mu\le C\sqrt\delta .
+$$
+Here the functions are independent of x and we identify the transverse marginal of the discrete measure in the integrals. It follows that $|\mu(\mathbb T_L\times I_i)-b_i|\le C\sqrt\delta$, regardless of how sites move inside or between the basins, including any accumulation near a row or uncharged exposure maximum. With identical weights $\mu(\mathbb T_L\times I_i)=(K+\delta)n_i/n$ for integer counts summing to $n$. Subtract the total excess, divide by $K$ and use the definition of $d_n$. Thus $d_n^2\le C\delta$. U2 supplies the independent $c n^{-3}$ lower bound for *all* layouts. For bounded n the strict positive excess follows as in X3 by compactness/uniqueness. The upper bound uses the fixed-level construction of X3 at the actual globally optimal row levels, now an admissible competitor for the free-location problem. This proves both assertions of X11. The sharper upper bound in X5 applies with those same grids, and D8 already gives the sharp lower coefficient with arbitrary free locations. Hence the former caveat about possible elimination of the arithmetic obstruction by transverse relocation in X3 does not apply to a fixed finite pure-row optimum. This does not cover a moving count-dependent row list or a diffuse component, which can absorb rounding mass.
+
+**Actual reference consequence.** In either certified F18 two-row interval, $p=(1/2,1/2)$ by reflection and uniqueness. Under A1 the odd sector and the relative tilt are strictly controlled by the two distinct rows, so the simple-orbit/coercive-complement assumptions are valid. Exactly $n$ identical springs obey
+$$
+ \boxed{\begin{aligned}
+ n\ {\rm even}:&\quad n^3(K^{=,\mathrm{free}}_{n,=}-K)\longrightarrow
+       4H_I L^2K^2/D,\\
+ n\ {\rm odd}:&\quad K^{=,\mathrm{free}}_{n,=}-K\asymp n^{-2},\\
+ &\lim_{N\to\infty}N^3(K_N^{=,\mathrm{free}}-K)=4H_I L^2K^2/D .
+ \end{aligned}}\tag{X12}
+$$
+Indeed for odd n the squared Euclidean distance to the two-count lattice is $1/(2n^2)$; for even n it is zero. With at most N omit one installation when N is odd. All limits fix the strict target first. This is a genuine change of the cost exponent without a change of the optimal continuous support or of the allowed physical locations. It does not claim the sharp odd-count prefactor. More generally for rational p let q be the smallest common positive denominator of its components. If q does not divide n, the distance is at least $1/(qn)$, so the exactly-n order is inverse square; if q divides n, X5 gives the sharp inverse-cube coefficient (on this subsequence). With at most N a suitable multiple of q is available within q of N.
+
+**Noncommensurate counts.** The following statements distinguish two different possibilities even with fixed finite pure-row support:
+1. If $q_0 p_i=A_i+B_i\theta$ for integers $A_i,B_i$, $q_0>0$, irrational $\theta$, $\sum A_i=q_0,\sum B_i=0$, then along a subsequence the inverse-cube coefficient is attained for the at-most-N free problem. For each convergent a/q of theta choose $N=n=q_0q$, $n_i=q A_i+B_i a$. These are eventually positive integers of sum n, and $d_n=O(q^{-2})=o(n^{-3/2})$ by the elementary convergent error $|\theta-a/q|<q^{-2}$. This gives the sharp liminf by the upper proof of X5 and D8.
+2. If theta has bounded partial quotients, the full limit in X5 holds for this rank-one family. In fact it suffices to have convergent denominators $q(N)$ with $\sqrt N\ll q(N)\ll N$. For bounded partial quotients choose the first denominator at least $N^{3/4}$; it is $O(N^{3/4})$. In the block of q consecutive integers m ending at $\lfloor N/q_0\rfloor$, the residues of m theta are within $q|\theta-a/q|$ of an equally spaced translated q-grid: use the common starting phase and the rational increments for the remaining q-1 terms. One therefore finds $\|m\theta\|_{\mathbb R/\mathbb Z}\le3/(2q)$. Let $n=q_0m$ and $n_i=m A_i+B_i\,\operatorname{round}(m\theta)$. This gives $n/N\to1$ and $d_n=O(1/(Nq))=o(N^{-3/2})$, as required.
+3. In contrast, suppose any component $p_i$ is irrational and has convergent denominators $q_j$ with $q_{j+1}/q_j^2$ unbounded (take a subsequence tending to infinity). Then
+$$
+ \boxed{\limsup_{N\to\infty}N^3(K_N^{=,\mathrm{free}}-K)=+\infty.}\tag{X13}
+$$
+For proof put $\varepsilon_j=|p_i-a_j/q_j|$ and $N_j=\lfloor1/(2q_j\varepsilon_j)\rfloor$. For every integer $1\le n\le N_j$, the rational residue $n a_j/q_j$ has distance either zero or at least $1/q_j$ from any integer; its displacement $n\varepsilon_j\le1/(2q_j)$. Thus $\|n p_i\|_{\mathbb R/\mathbb Z}\ge n\varepsilon_j$ for either error sign, so $d_n\ge\varepsilon_j$ for *all* these counts. X11 implies $N_j^3(K_{N_j}^{=,\mathrm{free}}-K)\ge c N_j^3\varepsilon_j^2\sim c N_j/(4q_j^2)$. Since $|\varepsilon_j|<1/(q_j q_{j+1})$, $N_j\ge q_{j+1}/2-1$ and this tends to infinity on the chosen subsequence. This proof does not require the other components to have the same approximants. In a rank-one family satisfying item 1 and this condition on a component, the sharp finite liminf and infinite limsup coexist. These are implications for such mass ratios, not a claim that the particular irrational ratios occur for the original symmetric two-row benchmarks.
+
+For completeness the elementary continued-fraction facts used above follow from the recurrence $q_{j+1}=a_{j+1}q_j+q_{j-1}$ (with positive integer partial quotient $a_{j+1}$) and the determinant identity of successive convergents, giving coprime numerator/denominator and $|\theta-a_j/q_j|<1/(q_j q_{j+1})$. With bounded partial quotients consecutive denominators have bounded ratio. No external number-theoretic asymptotic is required. Arbitrary higher-rank irrational vectors still have the exact order characterization X11, not an unconditional universal inverse-cube coefficient.
+
+**Optional explicit bracket at odd count for the two reference rows.** At a fixed F18 strict-exposure target take the normalized even critical orbit $u$ with $G=1$, $g=Cu$, $\psi=M$ on both rows. Let $H$ be the installed form on the coercive complement as in X3, and define
+$$
+ \ell_u(v)=\langle g Cv\rangle_{e}-\langle g Cv\rangle_{o-e}.
+$$
+Its squared $H^{-1}$ norm is independent of phase by longitudinal invariance. Choose a smooth real transverse function q equal to +1 in a neighborhood of the left cut, -1 near the right cut, odd about the midpoint and compactly supported in the physical overlap. Use the multiplicative variation $V_u(q)$ of U6, which is in the odd complementary sector. Set $E_q=Q_{\mu_*}[V_u(q)]>0$. Then
+$$
+ \frac{M K^2}{E_q}\le
+ \liminf_{\substack{n\to\infty\\ n\ {\rm odd}}}
+ n^2(K^{=,\mathrm{free}}_{n,=}-K)
+ \le \limsup_{\substack{n\to\infty\\ n\ {\rm odd}}}
+ n^2(K^{=,\mathrm{free}}_{n,=}-K)
+ \le\frac{K^2}{4M}\|\ell_u\|_{H^{-1}}^2 .
+$$
+For the lower bound X11 permits restriction to bounded n² excess. By strict exposure U5 bounds the mass outside the two chosen cut neighborhoods by $C\delta=O(n^{-2})$. Each site has weight $(K+\delta)/n$, so eventually none is outside. Since q is constant in the neighborhoods and $\int(M-\psi)d\mu\le M\delta$, the orbit-averaged pairing of the competitor with $V_u(q)$ differs from $M(K+\delta)(n_1-n_2)/n$ by $O(\delta)$. The corresponding continuous first variation vanishes by both feasible signs. The integer difference is odd and nonzero. Weak measure convergence gives convergence of the averaged quadratic term to $E_q$ (translation invariance makes the limiting energy independent of phase). Apply the two-sign multiplicative variation with scalar amplitude of order $1/n$, or optimize the scalar using that the pairing is O(1/n) by U6. Divide the resulting inequality by M to obtain the lower bound. Positivity of $E_q$ follows from the odd gap and the nonzero variation on the charged rows. For the upper bound place $(n-1)/2,(n+1)/2$ grid sites on the two cuts with identical strengths $K/n$. The direct continuous mass error at the critical orbit is zero and the leading dual error is $(K/(2n))\ell_u$ up to sign. The row grid error has norm $O(n^{-3/2})$ and direct work $O(n^{-5})$ by U9. U8 and proportional strengthening give the upper bound. Both coefficients are consistent since $\ell_u(V_u(q))=2M$ and the inverse-norm Cauchy inequality gives $\|\ell_u\|^2\ge4M^2/E_q$. These are analytical bracket expressions, not a claim of a matching coefficient; contact may restrict the sharp response.
+
+The [small arithmetic check](../verification/analytical_validation/equal_count_arithmetic_checks.py) verifies parity, the rational-approximant separation inequality on small exact rational examples and the rank-one count identity. [Output](../verification/analytical_validation/equal_count_arithmetic_checks_results.txt). It does not solve a new contact field or evaluate the odd prefactor. X11–X13 do not determine the pure-row support outside the previously certified reference range.

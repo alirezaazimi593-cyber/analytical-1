@@ -185,3 +185,5 @@ Hölder gives $J^3\le|\Omega|(\int_\Omega\rho)^2\le|\Omega|K^2$. Thus the area b
 ## Equal strengths on a constant-density pure band
 
 [D9](SEPARATED_CROSSOVER.md) proves matching sharp recovery for D8 when the entire optimum is one constant-density band with a simple critical orbit/coercive complement. The first and last staggered grid rows are moved outward by one twenty-fourth of the transverse pitch to remove the mean second-primitive defect. No variable-density or mixed equal-strength recovery is inferred.
+
+[The free-location arithmetic continuation X11–X13](FINITE_COUNT_CLOSURE.md#8-equal-strengths-at-free-locations-the-finite-row-arithmetic-law-x11x13) removes the fixed-level restriction for finite pure-row optima with a simple critical orbit/coercive complement. In particular odd versus even exact counts in the two reference F18 intervals have different excess powers even when every site can move freely. The general nonconstant or mixed area upper bound of D8 remains open.

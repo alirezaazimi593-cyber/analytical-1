@@ -1,0 +1,1 @@
+Exact parity, rational-approximant separation, and count-vector checks passed.
