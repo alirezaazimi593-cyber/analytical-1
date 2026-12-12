@@ -2,6 +2,8 @@
 
 This is a constructive bilateral family for [G1–G9](GENERAL_SPECTRAL_CONTROL.md). It realizes a positive area optimum at strictly interior ports and permits arbitrarily many components. The tailored prestress and zero Poisson ratio below distinguish it from the two overlapping sheets with uniform prestress and Signorini contact. In particular it supplies no area-onset value for that benchmark.
 
+For arbitrary H1 graphs see §10 below. [Uniform graph plates H12–H17](UNIFORM_GRAPH_PLATES.md) give a uniform-compression family and a second family with independently prescribed Poisson ratios.
+
 ## 1. Full-domain family and exact inverse design
 
 There are $m\ge2$ periodic Kirchhoff–Love sheets on $\mathbb T_L\times(0,b)$, both longitudinal edges free. Let $q=2\pi/L$, $P=\mathbb T_L\times[e,b-e]$, $0<e<b/2$, $A=|P|$. Displacements $w_i$ are periodic $H^2$ fields modulo the common transverse affine field. Keep every relative affine field. Each edge $h=ij$ of a connected simple graph permits a bilateral spring at any $z\in P$ with observation $w_i(z)-w_j(z)$. Count one installation per edge and position. Let $b_h$ be its oriented incidence column. All costs are scalar normal stiffness and there is no half factor.
@@ -203,6 +205,56 @@ $$
 $$
 Indeed each high vertex sees the sum of its incident lists of total mass $w/p$, each low vertex the negative of a positive list of mass $w/r$. Within either group the incident counts sum to $j$. Applying P1 at each vertex and Jensen within each group gives the lower bound, including when coincident sites occur. For equality split the two vertex classes into $g$ paired groups of sizes $p_0,r_0$. In each group take one fine triangular lattice. Color its points once by cosets of a similar index-$p_0$ sublattice and independently by cosets of a similar index-$r_0$ sublattice. A pair of colors names an allowed edge. The incident lists at every vertex are triangular, have equal counts within each class and carry equal site weights. To obtain square periods simultaneously in the §7 construction, replace $H$ in the rounding step by $p_0r_0 I$, whose integer image is contained in both coloring sublattices by the adjugate identity. Use identical counts and total mass $w/g$ per paired group. The limit is the stated lower bound. The dilution step of H8 covers unused cross edges. In particular equal group sizes work for **every** size by taking $p_0=r_0=1$. For the four-cycle with $p=r=2$ and equal rigidities $D_s$ the coefficient of $N^{-2}$ is $4\mathcal Q_2 A K^2/D_s$. The signed vertex discrepancy in H8 is essential even though H9 contains only positive terms.
 
-## 9. Scope
+## 9. Scope of H1–H9
 
 H1 and H2 concern any connected graph with the stated tailored loads. H3–H5 require the positive tree construction so that the incidence columns are independent and the active kernel is precisely the carrier pair. H6–H7 are special values under the cited scalar evaluation. H8 separately treats connected saturated graphs admitting a strictly positive flow. The higher-frequency inequality, gap and clearance are fixed throughout. The derivation does not transfer these count constants to a folded cross-section, nonzero Poisson coupling at free edges, unilateral opening, or a connector carrying multiple edge types for one price.
+
+## 10. Removing the support and connectivity assumptions
+
+Return to **every** input of §1, including zero entries of a maximizing vector, ties, neutral sheets and graphs on which no flow is positive on all saturated edges. Fix any maximizer $a$. Form the saturated incidence matrix $B_0$ as in §2 and put $f=-\operatorname{diag}(d)a$. Use the following finite procedure.
+
+1. In $\mathcal F=\{k\ge0:B_0k=f\}$ keep an edge iff its maximum over this polytope is positive. Denote the surviving set by $E_*$.
+2. Take the connected components $C$ of $E_*$ with at least one edge. On each use the H8 cell with the restricted columns, force $f_C$ and rigidities. Denote its value by $Q_C$.
+3. Put $S=\sum_C Q_C^{1/3}$. Then
+$$
+ \boxed{\lim_{N\to\infty}N^2(K_N-K)=A^3 S^3,\qquad
+ \frac{N_C}{N}\longrightarrow\frac{Q_C^{1/3}}{S}.}\tag{H10}
+$$
+The second statement holds for sequences achieving the first, with uniform spatial counts within each component. All discarded edges together receive $o(N)$ sites. The graph coefficient for **any** H1 input thus has the convergent series specification of §§4,8 with finitely many algebraic operations and face tests. A special-function simplification of each summand is a separate issue.
+
+**Which components are physical?** H1 and H2 give a nonempty compact polytope. At a zero vertex of $a$ every incident saturated edge points in and $f_i=0$, so all its incident flows vanish. For such a vertex $d_i\ge0$ by the diagonal of any optimal H1 matrix. Other isolated vertices have $d_i=0$ if $a_i>0$. All surviving vertices are positive. Averaging one flow witness per surviving edge gives a simultaneous positive flow $k^0$ there. The ground-state identity in §2 now proves that **every** flow in the polytope is optimal. Thus $E_*$ is the union of supports of optimal constant designs, independent of the chosen maximizer. On each nontrivial component $\sum_{i\in C} d_i>0$ by §2. With only its surviving edges available it satisfies H8. Isolated plates are stable at target without purchases, possibly with neutral modes. This uses nonnegativity as the target criterion.
+
+**Why discarded saturated edges cannot improve the coefficient.** For a feasible competitor of excess $\epsilon$ let $x$ be its saturated total masses divided by $A$. Unsaturated mass is $O(\epsilon)$ by §8. Applying form Cauchy–Schwarz to each carrier and each single-sheet test with the same phase and adding the phases gives
+$$
+ \|B_0x-f\|\le C(\sqrt\epsilon+\epsilon).
+$$
+The carrier energies sum to at most $\epsilon$ and the finitely many test energies are bounded at bounded cost. For each discarded saturated column $b_h$, the dual of the linear program maximizing $k_h$ gives $z$ with $B_0^T z\ge e_h$ and $z^T f=0$. Hence $x_h\le z^T(B_0x-f)=O(\sqrt\epsilon)$. This weaker estimate needs the spatial scale in the next step.
+
+In §5 take the direct sum Riesz field for the surviving residuals on all components, on squares of side at most $l$. Write its norm as $E$. The omitted linear work is at most $C l E\sqrt\epsilon$ by the clamped sup estimate. Optimizing the multiplier of the Riesz test gives
+$$
+ E\le(\sqrt{1+Cl}+Cl)\sqrt\epsilon .
+$$
+Indeed $\epsilon+(1+Cl)t^2 E^2\ge 2t(E^2-ClE\sqrt\epsilon)$ for $t\ge0$. Now $E^2$ bounds the **sum** of the component clamped errors from below. Apply H8's clamped limit separately on every square and component and use
+$$
+ \sum_{B,C}l_B^6 Q_C/n_{BC}^2
+ \ \ge\ (\sum_{B,C}l_B^2 Q_C^{1/3})^3/N^2 .
+$$
+Fixed counts in any fixed interior square and component are excluded by positive fixed-count error on bounded scaled-cost sequences. Exhaust the band and take $l\downarrow0$. The same inequality on continuity subrectangles and strict convexity give the count assertions. Install independent H8 recoveries with counts rounded down at the stated fractions. No purchased edge then couples different components, so their forms add on the entire original field space. Relative affine zeros between components are retained. This proves H10, including the case where a common complementary gap for the full graph would be false.
+
+For example take two identically oriented disjoint pairs with amplitudes $(2,1,2,1)$ and demands $d=(-u/2,u,-v/2,v)$, $u,v>0$ small. Add only the bridge $1\to4$ to the pair dictionary. It is saturated but must carry zero flow since vertex 2 consumes all of vertex 1's supply. With common rigidity $D_s$, H10 gives $2 A^3\mathcal Q_2(u^{2/3}+v^{2/3})^3/D_s$ despite the additional allowed bridge.
+
+### 10.1. Completing the equality test for H9
+
+Write $g=\gcd(p,r)$. The separate vertex lower bound in H9 is achieved as an infimum **if and only if** $p/g$ and $r/g$ are both Eisenstein norms. In all other cases the inequality is strict. This uses the Gaussian input of P11.
+
+For necessity, repeat a minimizing sequence periodically to make $j\to\infty$. Equality forces incident count fractions $1/p,1/r$ by Jensen, and equality in the scalar limit at each vertex. By P11, at scale $\sqrt j$ every typical high incident root sees a triangular patch of spacing $d_0\sqrt p$, $d_0=\sqrt{2/\sqrt3}$. The analogous low spacing is $d_0\sqrt r$. Choose a fixed high patch large enough to contain at least $r+1$ indices. It can be chosen with every one of these indices good also for its own low patch of more than twice the radius. Indeed there are only $o(j)$ bad low indices in total. Each lies near only boundedly many good high roots of that fixed high vertex, by separation in a slightly enlarged good high patch. Use continuity radii and a diagonal sequence of tolerances tending to zero.
+
+Two of those indices have the same low endpoint. Their distance has, along a subsequence, squared limit $d_0^2 p n=d_0^2 r m>0$ for two Eisenstein norms $n,m$. Every prime $2\bmod 3$ has even valuation in a norm by P10, so its valuations in $p,r$ have equal parity. After cancellation both reduced integers have even valuations at these primes. Conversely these valuations suffice by the prime factorizations in P10. Apply H9 with this $g$. This proves the assertion. For example the lower formula holds for $(6,8)$ and fails strictly for $(2,3)$. The latter constant is still determined by the H8 series.
+
+### 10.2. Unequal transfer on a two-level graph
+
+Let all surviving edges point from a high class to a low class. Write $w_i=|f_i|>0$ on one component and $s_i=(w_i^2/D_i)^{1/3}$. Summing the vertex errors and minimizing separately within each class gives
+$$
+ Q_C\ge\mathcal Q_2\left[(\sum_+s_i)^3+(\sum_-s_i)^3\right].\tag{H11}
+$$
+Equality requires fractions $\alpha_i=s_i/\sum_{\pm}s_j$ on the corresponding side. It also requires a feasible flow supported only on pairs with $w_i/\alpha_i=w_j/\alpha_j$. Indeed the P9 weight variance applied to both incident lists makes $j$ times the weight of a typical installation approach both values on any pair of positive limiting count fraction. P9 and Cauchy–Schwarz make the mass of all negligible count fractions negligible. Taking subsequential limits of the masses proves the test. Its failure proves a strict gap. For a star this rules out equality unless $w_i D_i$ is constant over the leaves. A sufficient case for H11 is a perfect matching pairing equal $w_i$ and equal $\alpha_i$ across it. Use independent nearly optimal scalar grids on the matching at those fractions and the dilution of §8. These tests do not assume equal leaf stiffness or equal sheet rigidity.

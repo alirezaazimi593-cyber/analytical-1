@@ -83,3 +83,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## From spectral reachability to graph-coupled area design
 
 [General inverse problem](GENERAL_SPECTRAL_CONTROL.md) gives the cone dual, strict reachability, finite-budget reaction criterion, rigid-cluster correction and pole counts. [Plate application](GRAPH_PLATE_DESIGN.md) supplies a positive area optimum, a sharp coupled cell limit, closed star, path and bipartite coefficients and a sign-sensitive comparison of layouts. These are analytical results for the stated families. See [claim ledger](AUDIT.md) and [identity checks](BENCHMARKS.md).
+
+## From the graph example to uniform stress, state feedback and unilateral exclusion
+
+[H10–H11](GRAPH_PLATE_DESIGN.md) reduce arbitrary H1 graphs to their transmitting components and sharpen H9 to an arithmetic equivalence. [H12–H17](UNIFORM_GRAPH_PLATES.md) supply the uniform-load mixed-support construction, local coefficient and prescribed-Poisson alternative. [G11–G16](GENERAL_SPECTRAL_CONTROL.md) give a state-dependent dual, signed multimode correction, folded slip reduction and lineality test. [Manuscript §§8.29–8.30](../manuscripts/optimal-connector-placement.md) record exact cut occupation and a whole-load area statistic for the original problem. See the [audit](AUDIT.md) for which results remain conditional and the [benchmark record](BENCHMARKS.md) for the scope of the executed checks.

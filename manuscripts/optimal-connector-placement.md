@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. Distinct limits describe approach to the rigid ceiling and vanishing edge clearance.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -18,7 +18,7 @@ A different design question arises if the allowed rows approach the physical edg
 
 Sections 8.16–8.20 return to fixed positive clearance and raise the target toward the rigid ceiling. The governing quantity is the loss in rigid stress per unit increase in clearance. It determines both the leading continuous budget and the length scale that a discrete layout must resolve.
 
-The general fixed-target result in §§8.21–8.28 treats contact at a connector without moving the connector to a nominal row. Averaging longitudinal interpolants over oblique projections gives a sharp perturbation through all actual sites. A fourth-order identity for the averaged squared gap limits the possible forms of the continuous distribution. Together these tools separate changes in the optimal support from changes in the local plate compliance. The area case uses a second local result: optimal positive quadrature against a squared Hessian norm has the same scaled constant on periodic squares and clamped test squares. This identity allows a sharp comparison even when a competing layout transfers mass between neighborhoods.
+The general fixed-target result in §§8.21–8.30 treats contact at a connector without moving the connector to a nominal row. Averaging longitudinal interpolants over oblique projections gives a sharp perturbation through all actual sites. A fourth-order identity for the averaged squared gap limits the possible forms of the continuous distribution. Together these tools separate changes in the optimal support from changes in the local plate compliance. The area case uses a second local result: optimal positive quadrature against a squared Hessian norm has the same scaled constant on periodic squares and clamped test squares. This identity allows a sharp comparison even when a competing layout transfers mass between neighborhoods.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -608,6 +608,35 @@ In units of $1/\sqrt{Np(z_i)}$ the local configuration tends to a triangular lat
 ### 8.28 Equal spring stiffness as a design constraint
 
 When all installed springs have the same stiffness, their count distribution must reproduce the stiffness distribution if the budget converges to the continuous minimum $K$. The local lower bound then gives an inverse-square coefficient at least $\mathcal Q_2 K^2|\Omega|/D_r$ for positive area, strictly greater than the unrestricted value for a mixed design or a nonconstant positive density. For rows alone the inverse-cube lower coefficient becomes at least $\zeta(3)L^2K^3\sum_i b_i^{-1}/(16\pi^3D_r)$. This diverges for infinitely many rows. [D8](../docs/SHARP_AREA_DISCRETENESS.md) gives the hypotheses and proof. These constrained lower bounds do not imply matching constructions in general.
+
+### 8.29 What remains at the extreme rows near the ceiling
+
+Fix positive clearance and let $\Delta=I(e)-\sigma_\star\downarrow0$, $K=K_\infty^\star$, $\ell=(2LD_r/K)^{1/3}$, $a=6^{1/3}$ and $S=-I'_+(e)$. Concentration of a measure near the cuts leaves open whether it actually charges either cut. For the unrestricted optimizer the stronger conclusion is
+$$
+ \beta(\{e\})=\beta(\{o-e\})\sim K/2,\qquad
+ \operatorname{supp}\beta\cap\{0<\operatorname{dist}(y,\partial P)\le R\ell\}
+ =\varnothing
+$$
+eventually for each fixed $R>0$, with $P=[e,o-e]$. In particular any residual area component has mass $o(K)$ and retreats beyond every fixed multiple of this length.
+
+For a reflection-averaged critical mixture with $G=1$, compare the mean work of the optimal measure and the extreme uniform rows of the same mass. The row Rayleigh excess over their own first stress is nonnegative and has expectation $o(\ell)$ by §8.16. Equality in the layer bound fixes the curvature and the cut value. Where the limiting curvature vanishes, nonpenetration on the outer side also eliminates a possible affine rise on the inner side. The resulting exposure satisfies
+$$
+ \frac{\psi(e+\ell r)}{\ell^4}\ \longrightarrow\
+ \frac{S}{2LD_r}\left(\frac{(a-r)_+^3}{6a}\right)^2
+ \quad\text{in }C^1([0,R]).
+$$
+Its strictly negative initial derivative and strict drop thereafter exclude every off-cut support point in the stated collar. With §8.23, the same estimate gives $\Delta K'(\alpha,\tau)/(3K)\to\tau+\alpha S$ for fixed increments of clearance and stress. The strong convergence and control of exceptional fields in the mixture are proved in [A21–A23](../docs/AREA_FORMATION.md).
+
+### 8.30 A whole-interval question for the two geometries
+
+For $(o,e)=(20,5)$ and $(40,10)$ mm the strict exposures in §§8.4–8.5 and uniqueness exclude an area component for $0<\sigma_\star-\sigma_0\le10^{-6}$ MPa. For a test over **all** strict loads set $w=o-2e$, choose any reference stiffness $k_0>0$ and use
+$$
+ \mathcal I_e=\sup_{\sigma_0<\sigma_\star<I(e)}
+ \frac{k_0(\int_P f^{2/3}\,dy)^3}{w(k_0+K)^3}.
+$$
+This is dimensionless and between zero and $4/27$. A positive value is equivalent to an area band at some attainable stress. The bound $k_0 K^2/(k_0+K)^3$ controls both tails. On each compact intermediate interval the density is locally Hölder in $L^1$ with exponent $1/10$ in budget, and [C16–C17](../docs/AREA_CERTIFICATES.md) give converging two-sided bounds including changes of support. The sign of this statistic beyond the certified exclusions is unresolved for both geometries.
+
+For comparison, [H12–H17](../docs/UNIFORM_GRAPH_PLATES.md) give full-width bilateral families with free edges for which positive area is **forced**, including a uniform-compression family with positive Poisson ratios and compulsory rows. Those constructions rely on signed variations and a different geometry. They cannot establish the sign of $\mathcal I_e$ in the unilateral problem.
 
 ## 9. Discussion and conclusions
 

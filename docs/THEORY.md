@@ -166,3 +166,15 @@ G7–G9 distinguish zero, finite positive and infinite values, give the measure 
 ## 12. A full-field graph realization
 
 [Graph plate design H1–H9](GRAPH_PLATE_DESIGN.md) derives the graph from a family of complete periodic sheet fields with internal observations, a prescribed stepped membrane stress and zero Poisson ratio. For a fixed target and sign-normalized unit jumps, the active vertex forces determine a positive area distribution. The leading discrete cost uses the signed incidence matrix and the inverse bending rigidities. A coupled periodic cell series covers positive trees and connected saturated graphs with a positive flow. Special values include complete bipartite transfers, a directed three-sheet path and an arithmetic restriction on star designs. The graph is an installation dictionary, not a truncation of the admissible displacements.
+
+## 13. Extensions and limits of the reduction
+
+The fixed-stress dual uses one set of inequalities for every design. Under load redistribution [G11–G13](GENERAL_SPECTRAL_CONTROL.md) first fix the equilibrium state, add its equilibrium inequalities to the separation and then take the outer infimum. The incremental rigid-cluster loss for positive fixed proportions becomes
+$$
+ \lambda_{\max}\{RP_C^{-1}R^*+d\,G(x_1)(U,U)\}/K+O(K^{-2}).
+$$
+The second term inside the braces can have either sign. For folded walls G15 eliminates precisely the unrestricted coercive subspace. G16 permits a constrained reaction price if the rigid cluster lies in the lineality of a convex cone. The shape of a changing contact set requires separate state information.
+
+[H10–H11](GRAPH_PLATE_DESIGN.md) remove the connected-positive-flow hypothesis for the **resulting count law** in the H1 family by passing to the union of feasible edge supports. Different transmitting components receive counts proportional to the cube roots of their individual coefficients. [H12–H17](UNIFORM_GRAPH_PLATES.md) replace the special prestress and zero Poisson ratio by two independent constructions. For varying vertex force on a strictly active graph the coefficient is $(\int Q(F^A)^{1/3} dz)^3$. A finite number of compulsory rows can be recovered at sublinear count in that construction.
+
+For the staggered unilateral benchmark see [A21–A23](AREA_FORMATION.md) for exact endpoint occupation near the ceiling and [C16–C17](AREA_CERTIFICATES.md) for quantitative diffuse stability and global load enclosures. The limits in A21 concern a moving stress, whereas H16 first fixes the material parameter and target.

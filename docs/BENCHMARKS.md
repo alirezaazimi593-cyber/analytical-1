@@ -334,3 +334,97 @@ for g in [F(3,2),F(2),F(3),F(8)]:
 assert (F(1)-F(1,3))*2**3==F(16,3)
 print("power inversion passed")
 ~~~
+
+## Additional exact checks for the coupled extensions
+
+The standalone block below passed with Python 3.14.8 and standard-library rational arithmetic. The preceding G/H block and the P10 enclosure in [Planar constant](PLANAR_CUBATURE_CONSTANT.md) were also rerun successfully. The checks cover these identities and examples only. The continuous estimates and the two signs in C17 have not been verified by a finite computation.
+
+~~~python
+from fractions import Fraction as F
+from itertools import product
+
+# G11, G12, G14. Direct response, sensitivity, and signed feedback.
+for k in map(F,[0,F(1,5),F(1,3),F(1,2),1,4,16]):
+    x=1/(1+k)
+    assert x == 1-k/(1+k)
+    assert ((1+k)/(3-2*x) >= F(9,10)) == (k<=F(1,5) or k>=F(1,2))
+    for l in map(F,[0,1,5]):
+        assert abs(x-1/(1+l)) <= abs(k-l)
+    if k:
+        assert 1/(2-x)-F(1,2)-1/(4*k) == -1/(4*k*(1+2*k))
+# G15, exact minimizer in the free coordinate
+for x,y in product(range(-4,5),repeat=2):
+    assert 5*x*x-4*x*y+3*y*y == F(11,3)*x*x+3*(y-F(2,3)*x)**2
+
+# H10, H11. Bridge and separate optimal count split for u:v=1:8.
+a=[2,1,2,1]
+d=[F(-1,2),1,-4,8]
+f=[-r*s for r,s in zip(a,d)]
+assert f==[1,-1,8,-8] and f[0]+f[1]==0
+assert 2/F(1,5)**2+2*8**2/F(4,5)**2==2*(1+4)**3
+# H13. Arbitrary connected unit-jump graph, including a cycle.
+a=[3,2,1,2]
+D=[2,3,5,7]
+edges=[(0,1,2),(1,2,3),(0,3,5),(3,2,7)]
+f=[0]*4
+for i,j,k in edges:
+    assert a[i]-a[j]==1
+    f[i]+=k
+    f[j]-=k
+lam=[-F(z,w*r) for z,w,r in zip(f,D,a)]
+B,T=F(2,3),F(5,7)
+jump=[T*r*l for r,l in zip(a,lam)]
+assert sum(w*j for w,j in zip(D,jump))==0
+assert [-w*j for w,j in zip(D,jump)]==[T*z for z in f]
+assert sum(r*z for r,z in zip(a,f))==sum(k for i,j,k in edges)
+for rhs in product((-1,0,2),repeat=4):
+    R=-F(sum(w*y for w,y in zip(D,rhs)),sum(D))/(B+T)
+    inc=[0,0,0,F(sum(D),D[-1]*a[-1])*R]
+    j=[y+B*R+T*r*v for y,r,v in zip(rhs,a,inc)]
+    assert sum(w*t for w,t in zip(D,j))==0
+    assert [t-B*R-T*r*v for t,r,v in zip(j,a,inc)]==list(rhs)
+
+# H15. Check the pointwise integrand before integrating the derivative.
+for U,P,Q,z,r,s in product((-2,0,1,3),repeat=6):
+    nu=F(3,10)
+    u=U*z
+    up=P*z+U*r
+    upp=Q*z+2*P*r+U*s
+    v=U*z*z
+    vp=P*z*z+2*U*z*r
+    vpp=Q*z*z+4*P*z*r+2*U*(r*r+z*s)
+    lhs=upp**2-Q*vpp+2*(up**2-P*vp)-nu*(2*u*upp-U*vpp-Q*v)-2*nu*(up**2-P*vp)
+    derivative=2*(P*P+U*Q)*r*r+4*U*P*r*s
+    assert lhs==U*U*s*s+2*(U*U+P*P-2*U*Q)*r*r+derivative
+    assert (U*z-P*r)**2-(U-P)*(U*z*z-P*r*r)==U*P*(z-r)**2
+    assert (1-nu)*(U**4+2*U*U*P*P+P**4)+nu*(U*U+P*P)**2==(U*U+P*P)**2
+
+# A22-A23. Laurent monomials c*a^n reduced by a^3=6.
+def red(coef,n):
+    d,r=divmod(n,3)
+    return (F(coef)*F(6)**d,r)
+# H(0)=a^2/6, H'(0)=-a/2 and (H^2)'/H^2 at zero
+assert red(F(1,6),2)==red(1,-1)
+assert red(-F(1,2),1)==red(-F(3,6),1)
+assert red(-1,2)==red(-6,-1)
+# set L=D=S=1 and use K=2/ell^3, M=ell^4/(2*a^2)
+for ell in map(F,[F(1,7),F(1,10),F(1,36)]):
+    K=2/ell**3
+    Mc=ell**4/2
+    Dc=ell/2
+    assert red(Dc/(3*K*Mc),1+2)==red(1,0)
+    assert red(6*K*Mc/ell,-1-2)==red(1,0)
+# H17, tip derivatives after multiplying shear by t^3
+for nu in (F(0),F(1,5),F(3,10),F(49,100)):
+    t2=6/(2-nu)
+    c=nu/(4-3*nu)
+    assert 12*c/t2==nu*(1+c)
+    assert 24*c==(2-nu)*4*c*t2
+    assert 1+24*c/t2**2<4*(1-nu**2)
+# C16 and C17
+assert F(1,2)-2*F(1,5)==F(1,10)
+assert F(2,3)*F(1,10)==F(1,15)
+for x in map(F,[0,1,2,3,5,9]):
+    assert 4*(1+x)**3-27*x*x==(x-2)**2*(4*x+1)
+print("Feedback, bridge, transfer, Hessian, and area identities passed.")
+~~~

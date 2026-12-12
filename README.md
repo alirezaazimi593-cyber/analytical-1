@@ -1,8 +1,20 @@
 # Spectral control of buckling in connected thin-walled members
 
-Which buckling mechanisms can screws restrain, what critical load remains attainable with rigid screws, and how much stiffness is needed to approach it? This project treats all admissible plate fields through their elastic energy, geometric stiffness and relative displacement at the connections. Its results concern conservative elastic buckling under prescribed prestress.
+Which buckling mechanisms can screws restrain, what critical load remains attainable with rigid screws, and how much stiffness is needed to approach it? This project treats all admissible plate fields through their elastic energy, geometric stiffness and relative displacement at the connections. The baseline uses prescribed prestress. A separate formulation couples pre-buckling equilibrium to the installed stiffness.
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
+
+## Further analytical results
+
+| Question | Result and scope |
+|---|---|
+| Can an optimal row drift slightly away from a cut near the ceiling? | [A21–A23](docs/AREA_FORMATION.md) force actual endpoint atoms and exclude other support through every fixed multiple of the layer width. [C16–C17](docs/AREA_CERTIFICATES.md) bound the diffuse part over a whole load interval. |
+| What if the transmitting graph splits? | [H10–H11](docs/GRAPH_PLATE_DESIGN.md) give the sharp coefficient and count split for every H1 input. The complete bipartite lower formula is sharp exactly when both group sizes reduced by their gcd are Eisenstein norms. |
+| Can uniform axial compression yield area support? | [H12–H16](docs/UNIFORM_GRAPH_PLATES.md) construct free-edge sheets with positive Poisson ratios and compulsory area **and** rows. [H17](docs/UNIFORM_GRAPH_PLATES.md) allows prescribed Poisson ratios with a shaped axial resultant. |
+| Can stiffness change the stress field? | [G11–G14](docs/GENERAL_SPECTRAL_CONTROL.md) give the coupled state dual, finite limits and signed rigid correction. Larger stiffness can lower the first load. |
+| What changes for folded walls? | [G15–G16 and §10](docs/GENERAL_SPECTRAL_CONTROL.md) treat compatible line traces, normal nonpenetration, elastic slip over finite footprints, and conditional reaction and pressure tests. |
+
+The two unilateral reference examples have no area part over their certified near-onset increments. The existence of a band elsewhere in their attainable intervals remains open. The analytic results have not undergone independent peer review.
 
 ## General target theorem and multicomponent plate application
 

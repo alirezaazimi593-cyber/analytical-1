@@ -107,3 +107,34 @@ For a strictly feasible candidate (its first stress exceeds $s$), the finite rel
 Dovetail these exclusion tests over positive mass candidates with rational transverse fractions of $P$ and rational row weights. To find $M_-$ also search $s=\sigma+\delta$ for rational $\delta>0$ below the available margin. Uniform extreme rows can be made strictly feasible above $\sigma$ since $\sigma<I(e)$. At stress $\sigma$ the running minimum of certified candidate masses converges down to $K$: mix the true optimizer with a strictly feasible design in arbitrarily small proportion and approximate its transverse measure by rational finite rows. Strictness survives sufficiently close approximation by the compactness argument of U14. Thus an initial $K_+$ and the sequence $U_n$ used in §2 exist. The searches are an analytical termination argument, not a recommendation to run high-dimensional real elimination as a practical solver.
 
 Combining C13–C15 with P7 gives a test in the model inputs alone: the diffuse regime is equivalent to existence of a finite stage with positive certified lower bound in C15. Failure at one stage proves nothing. The converse zero-area classification is given by the convergent upper bounds tending to zero. No general finite-time decision of exact equality is presumed.
+
+## 5. Quantitative stability of the diffuse part
+
+In the original unilateral model keep clearance fixed and let load vary in a compact strict subinterval. Constants below use fixed units. For two stresses $\sigma_1\le\sigma_2$ let $\delta=K_2-K_1$. The second design is feasible at the first stress. Then
+$$
+ \boxed{\|f_2-f_1\|_1\le C\delta^{1/10},\qquad
+ |J_{0,2}-J_{0,1}|\le C'\delta^{1/15}.}\tag{C16}
+$$
+The exponents are sufficient bounds. No optimality of those exponents is asserted. Local Lipschitz continuity of $K$ in stress follows from convexity and finiteness, giving the same exponents in stress. A19 allowed changes in clearance but gave no modulus.
+
+Here are details including the effect of infinitely many rows. Apply U6 to transverse tests on the real line multiplied by a fixed smooth interior cutoff equal to one on $P$. This gives $\|\beta_2-\beta_1\|_{H^{-2}(\mathbb R)}\le C\sqrt\delta$ for $0\le\delta\le1$. Constants can be uniform by compactness, the U §2 affine bound, the higher strict target bound on $M$ and the common cutoff. Use a nonnegative smooth unit-mass mollifier supported on $[-h,h]$, $0<h\le1$. The $L^2$ norm of the convolved difference is at most $C h^{-2}\sqrt\delta$ by testing against $L^2$ functions and putting up to two derivatives on the kernel. The $L^1$ norm has the same bound by bounded support.
+
+Use common C13 bounds on the interval. Discard the $h$-neighborhoods of the atoms of either measure having mass greater than $h$ in the chosen units. Their total length is at most $4 A_*\sqrt h$, so the true densities there cost at most $8U A_*\sqrt h$ in $L^1$. Outside, the discarded atoms have no convolution and the smaller atoms have total mass at most $2 A_*\sqrt h$. The two density smoothing errors together are at most $2hV_f$. Choosing $h=\delta^{1/5}$ proves the first estimate. Apply the power inequality of A19 for the second. Larger differences follow by boundedness. In particular at a zero-area load the emerging inverse-square coefficient is $O(|\sigma-\sigma_1|^{1/5})$ on that compact interval.
+
+## 6. One scalar for existence anywhere in the load interval
+
+One can enclose a **global** area statistic without an assumed trial set of stresses, a guessed transition or an interchange of smoothing and maximization. For any reference stiffness $k_0>0$ define
+$$
+ \boxed{\mathcal I_e=\sup_{\sigma_0<\sigma<I(e)}
+ \frac{k_0\,J_0(\sigma)^3}{w(k_0+K(e,\sigma))^3},\qquad w=o-2e .}\tag{C17}
+$$
+Use $k_0=1$ N/mm, for example, with $w=10$ and $20$ mm in the two manuscript cases. The statistic is dimensionless. There is an actual positive band at **some** strict load iff $\mathcal I_e>0$. The supremum is attained in the open interval if positive. Indeed Hölder gives $J_0^3\le w K^2$. The envelope $x^2/(1+x)^3$ for $x=K/k_0$ tends to zero at both ends, with maximum $4/27$. Near the free load $K\to0$ by convex interpolation with a fixed strict design and near the rigid load $K\to\infty$ by FZ2. Use A19 inside.
+
+The following finite enclosures converge from **both** sides.
+
+1. For $0<\eta<1/2$ choose strict rational stresses $s_-<s_+$ with certified $K(s_-)<\eta k_0$ and $K(s_+)>k_0/\eta$, including a strictly feasible design above $s_+$. Search by §4 and finite U §9 lower dual bounds. Strict inequalities and continuity ensure success. The omitted tails contribute at most $\eta$ by the envelope and monotonicity.
+2. Use a common positive lower mass bound at $s_-$, an upper one at $s_+$ and the higher strict design for the entire compact interval. In §3 use $s_+$ for upper stress bounds and a positive lower bound on the higher-target gap. This supplies common C13–C14 constants. At fixed smoothing width $h$, subdivide stress into intervals $[l,r]$. In the LP outer set of §2 use stress $l$ in the trial demands and a certified upper mass at $r$. Add a certified lower mass at $l$. Grid transport preserves mass. Every transported optimum for the interval is included. Use the resulting C15 bounds and monotone denominator bounds to enclose C17 on each interval.
+3. Refine stress, the trial list, transverse grid and tent sampling mesh, with endpoint mass enclosures refined to vanishing tolerance by §4 and U §9. At fixed $h$ the tent bounds converge **uniformly** over these intervals. Otherwise choose bad intervals shrinking to a limiting stress. Any associated LP measures have a weakly convergent subsequence. Fixed trial inequalities pass to the limit and the limiting cost equals the continuous optimal budget by continuity. U1 uniqueness fixes the limit. The true measures for those intervals have the same weak limit, so all tent convolutions converge uniformly, contradicting a persistent gap. This compactness argument also covers changing maximizing stress and moving atoms.
+4. Choose $h$ small enough that the common C14 bias in the normalized statistic is below the desired tolerance, then refine at fixed $h$ until the remaining interval widths meet the tolerance. This is possible by step 3 and boundedness of the cube on the relevant range. Take the maximum of lower bounds, and for the upper bound also include the tail bound. Decrease $\eta$ and the requested tolerance to zero and intersect successive enclosures.
+
+Thus for each specified geometry C17 has a convergent real-number specification by finite inequalities and explicit scalar operations. A positive result has a finite witness. Zero may require the whole limit. The construction neither evaluates a positive witness nor proves the exact zero of C17 for the two examples. A21 gives an independent local exclusion near their rigid ceilings.

@@ -139,7 +139,7 @@ Indeed $H_m''(0)=m$, $H_m'''=-m/a$, $H_m(0)=m/a$ because $a^3=6$, $H_m'(0)=-cm$ 
 $$
  \int_0^a |H''-H_m''|^2+|H(0)-H_m(0)|^2+2m H(a)/a\ge0.
 $$
-The minimizer extends by zero in $H^2$ beyond $a$ and its maximum is at the cut. In particular the lower bound needs only a finite interval with a nonnegative far end. It imposes no artificial far-end clamp.
+The displayed minimizer extends by zero in $H^2$ beyond $a$ and its maximum is at the cut. At $m=0$ the finite-cell equality also admits $H(r)=p r$ for $p\ge0$. [A22](AREA_FORMATION.md) uses the outer nonpenetration condition to rule out this degeneracy in the limiting two-sided field. In particular the lower bound needs only a finite interval with a nonnegative far end. It imposes no artificial far-end clamp.
 
 ## 7. Lower stress bound for the uniform rows
 
@@ -193,7 +193,7 @@ for fixed small $d>0$. Match value and first derivative, use opposite half-displ
 
 Translate this trial uniformly in $x$ and average with transverse reflection and signed sheet exchange. For every $y\in P$ the averaged gap square is at most $\ell^4\sum_i\|b_i/a\|_2^2/(2L)$ because the central profiles are disjoint, monotone and largest at the cuts. Thus **any** measure of mass $K$ contributes at most $D\ell\sum_i\|b_i/a\|_2^2$ to the averaged numerator. Use the ratio of averaged work to averaged geometric norm as an upper bound on the first stress. Let $\ell\downarrow0$, then $d\downarrow0$, then $b_i\to m_i$. FZ9 gives the matching $-cS(e)$, proving FZ1. Bracketing with fixed factors above and below the proposed budget proves FZ2 by monotonicity, without a differentiability assumption on the soft eigenvalue.
 
-There is a support consequence. For every fixed $\eta>0$, asymptotically optimal designs must spend a fraction $1-o(1)$ of their budget within distance $\eta\ell$ of the two cuts. Otherwise a positive fraction of the averaged spring work in this same trial is reduced by the factor $(1-\eta/a)_+^6<1$, giving strict leading loss since FZ8 is positive. This is a concentration statement at the ceiling, not an assertion of exact two-row optimality at finite load.
+There is a support consequence. For every fixed $\eta>0$, asymptotically optimal designs must spend a fraction $1-o(1)$ of their budget within distance $\eta\ell$ of the two cuts. Otherwise a positive fraction of the averaged spring work in this same trial is reduced by the factor $(1-\eta/a)_+^6<1$, giving strict leading loss since FZ8 is positive. For the exact unrestricted optimum, [A21–A23](AREA_FORMATION.md) strengthen concentration to actual endpoint atoms and an empty adjacent collar. Possible support farther inside still prevents inferring exact two-row optimality at finite load.
 
 ## 9. When the exponent changes: prescribed distributed stiffness
 

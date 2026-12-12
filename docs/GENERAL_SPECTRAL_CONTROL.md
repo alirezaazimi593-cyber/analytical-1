@@ -2,6 +2,8 @@
 
 This extends [Theory §§1–4, 9](THEORY.md). The same observation family is used in the direct problem, the inverse problem and the limit. A change of footprint, permitted set or prestress can change the ceiling. [A plate application](GRAPH_PLATE_DESIGN.md) gives a finite graph formula and a sharp count limit.
 
+Sections 9–10 treat design-dependent prestress, folded walls, normal contact and elastic slip. The prescribed-stress results below apply only where their original assumptions hold.
+
 ## 1. Model and strict reachability
 
 Let $V$ be a real separable Hilbert space of full component fields modulo common gauges. Let $B\ge0$ be bounded, coercive off its finite dimensional kernel, and let $G\ge0$ be compact symmetric in this metric. Use a weakly closed cone $H$ (possibly $V$), a nonempty compact metric dictionary $P$, and operator-norm continuous maps $C_p:V\to\mathbb R^k$. Varying block sizes can be zero padded. A unit of cost purchases $|C_pu|^2$, including any fixed channel matrix square root and inverse square root of the price. For nonnegative finite measures write
@@ -178,3 +180,130 @@ Eliminating $Y_0$ by an invertible triangular change of variables contributes it
 If $B+S$ is coercive, compact spectral decomposition of $(B+S)^{-1/2}G(B+S)^{-1/2}$ identifies the two counts at $s>0$ with loads strictly below and exactly at $s$. Thus the $j$th load is at least $s$ iff the first count is below $j$. At most $\dim Z_0$ loads can be lifted across a given target by a finite port family, by restricting to the kernel of its observation on any negative subspace. The test remains valid when the unconstrained or rigid spectrum has a multiple pole. If the installed elastic form is singular, the inertia identities still hold, but physical interpretations must account for zero-work gauges and mechanisms.
 
 For example the single block $\left(\begin{smallmatrix}0&r\\r&m+k\end{smallmatrix}\right)$ with $r\ne0$ has negative determinant for every finite $k$. Its rigid null coordinate costs one unavoidable negative direction. When $r=0$ the same coordinate is an exact surviving zero and the other sign is decided by $m+k$. Replacing the zero by a small artificial stiffness would lose this distinction.
+
+## 9. When the connectors change the prestress
+
+We now replace a hypothesis of G1. Use a separable pre-buckling space $W$, a closed convex set $D_0\subset W$ containing zero, a symmetric form $A\ge aI$, $a>0$, unit external load $b\in W^*$ and norm-continuous finite-block ports $L_p$ on $W$. Let $A_\mu=A+\int L_p^*L_p\,d\mu$. Purchase the pre-buckling and incremental channels together with the same price measure. The unit state $x_\mu$ solves
+$$
+ x_\mu\in D_0,\qquad A_\mu(x_\mu,y-x_\mu)\ge b(y-x_\mu)\quad(y\in D_0).
+$$
+This is the unique minimizer of a strictly convex quadratic energy. In the proportional-load interpretation use a cone $D_0$ and linear stress recovery, so the state at positive multiplier $s$ is $s x_\mu$. Take a norm-continuous map $x\mapsto G(x)$ into bounded symmetric forms on $V$. For the fixed target test use $B+S_\mu-sG(x_\mu)$ on a fixed closed homogeneous cone $H$. The results below through G13 need no sign or compactness of $G(x)$, but to interpret a maximum as a positive first load use $B+S_\mu\ge0$ and the positive geometric-work tests. The target identities also allow a continuous target-dependent form in place of $sG(x)$. Such a replacement need not be proportional along a load path.
+
+### 9.1. Exact elimination of the layout at a given state
+
+For fixed $x\in D_0$, take finite lists $u_j\in H$, $y_l\in D_0$, $\gamma_l\ge0$. Define
+$$
+ \begin{aligned}
+ H_x(p)&=\sum_j|C_pu_j|^2+
+ \sum_l\gamma_l\, L_p x\cdot L_p(y_l-x),\\
+ D_x&=\sum_j(sG(x)[u_j]-B[u_j])+
+ \sum_l\gamma_l\,(b-Ax)(y_l-x).
+ \end{aligned}
+$$
+The exact optimum with state feedback is
+$$
+ \boxed{K_{\rm fb}(s)=\inf_{x\in D_0,\ \|x\|\le\|b\|/a}
+ \ \sup_{\max_P H_x\le1} D_x.}\tag{G11}
+$$
+Include empty lists. One may impose any specified state-dependent incremental test set at fixed $x$ in this identity, using that set for the list. Global continuity or attainment then needs a separate check. If the state is free ($D_0=W$), replace the entire second list by one unrestricted adjoint vector $z=\sum\gamma_l(y_l-x)$. The two state terms become $L_p x\cdot L_p z$ and $(b-Ax)z$ respectively.
+
+Testing the state inequality with zero gives the radius bound. At fixed $x$ the two families are linear inequalities in the **same** measure. Apply compact finite-intersection separation as in G2. Since $H_x$ may change sign, the support function of the budget ball at cost $t$ is $t\max(0,\max H_x)$. A positive separated demand with nonpositive maximum scales to infinity. This proves G11 including unattainable states. One must keep the state outside the supremum. Replacing stress by that of the unconnected member can even reverse the sign of a design sensitivity.
+
+### 9.2. A convergent formula with only finite choices at each stage
+
+Write $M_L=\max\|L_p\|$, $M_C=\max\|C_p\|$. On mass at most $T$, weak convergence of designs gives norm convergence of both integrated operators by uniform finite-rank-in-parameter approximation (use partitions of unity on $P$). Subtracting the two state inequalities gives
+$$
+ \|x_\mu-x_\eta\|\le\|b\|a^{-2}\|A_\mu-A_\eta\|.\tag{G12}
+$$
+Thus the stability forms converge in norm. A bounded feasible minimizing sequence has a feasible limit for fixed $H$. The same holds with at most $N$ sites by compactness of ordered lists including zero weights. This gives actual attainment when finite. For a Lipschitz stress map with constant $C_G$, a move changing the installed incremental form by at most $h_C$ and the state operator by at most $h_L$ costs at most $h_C+s C_G\|b\|h_L/a^2$ in stability margin. In particular every strictly stable continuous design can be approximated by finite designs of the same cost. Strictness of one unrelated design need not permit convex mixing here.
+
+For a direct evaluation let $\mu_j$ run over dense rational finite layouts of mass $\le T$, or such layouts of count $\le N$. Take dense unit tests $u_i$ on $H$ (omit the empty test set). Let $R_i(\mu)=(sG(x_\mu)-B-S_\mu)[u_i]$. Then
+$$
+ K_{\rm fb}=\inf_{T\in\mathbb N_{>0}}\lim_{m\to\infty}\lim_{j\to\infty}
+ \min_{l\le j}\{\mu_l(P)+m\max_{i\le m}(R_i(\mu_l))_+\}. \tag{G13}
+$$
+For the count restriction use the same expression with the restricted list. The inner dense limit minimizes a continuous function on the compact capped set. The next increasing limit enforces every test by compactness, including when the cost diverges. A strict feasible optimum or rational equality layout is unnecessary. For a finite dictionary with free state, stack $L_p$ as $L$ and the weights as block diagonal $D_k$. Then
+$$
+ x_\mu=A^{-1}b-A^{-1}L^*D_k^{1/2}
+ (I+D_k^{1/2}LA^{-1}L^*D_k^{1/2})^{-1}D_k^{1/2}LA^{-1}b .
+$$
+Multiplication by $A_\mu$ verifies this formula even at zero weights. For general states approximate $x_\mu$ by the best objective among the first $n$ members of a dense list in $D_0$. Strong convexity bounds squared distance by twice the objective excess divided by $a$, hence the selected states converge. Take that finite limit first in G13. Alternatively project $x-\rho(A_\mu x-b)$ onto $D_0$ and iterate with $\rho=(\|A\|+TM_L^2)^{-1}$. The Lipschitz factor is at most $1-\rho a$ by the spectral bounds and the nonexpansive projection. The fixed point condition is precisely the state inequality. These are closed limits given input evaluations and dense generators. No general finite stopping test for a zero margin follows.
+
+### 9.3. Feedback in the rigid correction
+
+For a finite catalogue take $D_0=W$, $H=V$, a linear continuous compact-form-valued stress recovery $G(x)$, and proportions $p_i\ge p_*>0$ summing to one, with installed strengths $K p_i$. Assume $G(x_K)\ge0$ along the path and at its limit. Write $x_\infty$ for the constrained state on $\ker L$. On $Z_L=\operatorname{ran}L$ choose the $A$-orthogonal lift $J_L$ from the complementary space, and put
+$$
+ P_L(p)=\sum p_i (L_i J_L)^*(L_i J_L),\qquad
+ x_1(p)=J_L P_L(p)^{-1}J_L^* b .
+$$
+Then $x_K=x_\infty+K^{-1}x_1+O(K^{-2})$, since the lifted coordinates solve $(KP_L+J_L^*AJ_L)z=J_L^*b$. For incremental ports use $X=\ker C$, $Z_C=\operatorname{ran}C$ with any bounded lift $J_C$ and $P_C$ defined analogously. Take $B$ coercive on $X$, a finite positive first rigid load $d$ for $G_\infty=G(x_\infty)$ on $X$, its $G_\infty$-orthonormal cluster $U$, and the complementary gap as in G7. Write $R=(B-dG_\infty)(U,J_C)$. Then
+$$
+ \boxed{s_1(K,p)=d-\frac{\lambda_{\max}\left[
+ R P_C(p)^{-1}R^*+d\,G(x_1(p))(U,U)\right]}{K}
+ +O(K^{-2}).}\tag{G14}
+$$
+Zero-dimensional lifted spaces contribute zero. Both inverses are on actual ranges. The stress term can have either sign.
+
+Indeed eliminate the incremental port block at $s=d+\xi/K$, $|\xi|$ bounded. Its inverse is $P_C^{-1}/K+O(K^{-2})$. The rigid complementary block stays positive with bounded inverse. Its coupling to the cluster is $O(K^{-1})$, giving only a second-order correction. The remaining block equals $-K^{-1}(\xi I+R P_C^{-1}R^*+dG(x_1)(U,U))+O(K^{-2})$. Positivity below and a negative test above the predicted load, with sufficiently large fixed slack times $K^{-2}$, bracket the first load. All errors are uniform on the stated compact proportion set because both purchase matrices dominate $p_* I$. Thus the best load with **exact** budget and these floors minimizes the displayed largest eigenvalue. It is a finite matrix formula with convergent grid evaluation on a nonempty floored simplex. It need not describe the optimum at budget **at most** $K$.
+
+For a simple rigid mode and independent full coordinates in both catalogues the correction is $\sum c_i/p_i$ with
+$$
+ c_i=\|R_i\|^2+d\,G(J_{L,i}J_{L,i}^*b)(U,U).
+$$
+For positive $c_i$ the unconstrained interior answer is $p_i=\sqrt{c_i}/\sum\sqrt{c_j}$, coefficient $(\sum\sqrt{c_j})^2$. With floors or signed $c_i$, enumerate faces with the remaining fractions at their floors. On two or more free coordinates an interior minimum requires positive $c_i$ proportional to $p_i^2$, or all zero. All negative free coefficients give strict concavity and mixed signs cannot have equal derivatives. Check the vertices separately. This solves the floored scalar allocation in finite operations.
+
+**A sharp obstruction to monotonicity.** Take one state $x=1/(1+k)$, one incremental coordinate with $B=1$, $S=k$, $G(x)=3-2x$ and $k\ge0$. Its first load is $(1+k)^2/(1+3k)$. At target $9/10$ the feasible set is $[0,1/5]\cup[1/2,\infty)$ by the quadratic $10k^2-7k+1\ge0$. The constant term in the stress map can be realized by a second unobserved unit state. To see an actual sign change in G14, take $B=\operatorname{diag}(1,2)$, $C(u)=u_2$, $G(x)=\operatorname{diag}(2-x,1)$ with the same state. For large $k$ the first load is $(1+k)/(1+2k)=1/2+1/(4k)+O(k^{-2})$, above its rigid limit. Here $R=0$ and the stress term in the bracket is $-1/4$. These two examples rule out an unconditional extension of fixed-stress monotonicity and the rigid upper bound.
+
+## 10. Folded walls, unilateral gaps and elastic slip
+
+The following specifies which full-field problems the preceding results actually solve. Use finitely many bounded rectangular wall charts, with periodic or specified end conditions. Write $(v_i,w_i)\in H^1(\Omega_i;\mathbb R^2)\times H^2(\Omega_i)$ for membrane and normal fields. In a fixed reference frame write the midsurface displacement as $d_i=E_i v_i+n_i w_i$ with tangent isometry $E_i$ and unit normal $n_i$. The displacement at signed normal offset $r_i$ is $d_i-r_i E_i\nabla w_i$. At each fold impose equality of the two specified line displacements and the specified linear rotation relation, for example equality of the signed infinitesimal rotations about the common tangent for a rigid dihedral angle. In a panel frame the latter scalar is $\pm\partial_{m_i}w_i$ for in-plane conormal $m_i$ with sign fixed by the tangent orientation. These linear constraints are closed by line traces. Use a common frame for translations and work-conjugate forces for any nonorthogonal change of coordinates. Retain relative rigid motions. Quotient only common zero-work gauges.
+
+Use positive membrane elasticity on $\operatorname{sym}\nabla v_i$ and positive bending elasticity on $D^2w_i$. Korn's inequality modulo planar rigid motions and second-order Poincaré give the G1 elastic gap modulo a finite kernel on the product. It persists on a closed fold subspace. Otherwise a normalized sequence orthogonal to the restricted kernel with energy tending to zero would converge along a subsequence to a member of that kernel by finite dimensionality of the ambient nullspace. Check the common-kernel assumption separately for strict reachability.
+
+On matched planar interfaces use a common parametrization with bounded pullbacks in $L^2$, and relative offset displacement $d_{ij}^r$. Enforce $g_{ij}=n_{ij}\cdot d_{ij}^r\ge0$ a.e. on every initially touching, pressure-free interface. This is a weakly closed convex cone, by testing against all positive $L^2$ functions. For parallel charts the normal gap is a difference of $H^2$ fields up to signs and is continuous. A finite port may purchase several channels simultaneously, for instance
+$$
+ C_p u=W_p^{1/2}
+ \begin{pmatrix}
+ \int \rho_p\,g_{ij}\\
+ \int \rho_p\, E_{ij}^T d_{ij}^r
+ \end{pmatrix},
+ \qquad W_p\succeq0 .
+$$
+The kernel has unit integral, with footprint inside the overlap and positive clearance, and varies continuously in $L^2$ on the compact parameter set. The fixed matrix per cost unit varies continuously as well. Only the continuous normal difference may alternatively be sampled at a point. Elastic shear slip of a fastener is compatible with frictionless sheet contact. There is no Coulomb dissipation law in this energy.
+
+For example take the prestate as a membrane equilibrium on a closed compatible space with coercive elasticity after supports and $L_p$ the corresponding footprint slips. For a fixed homogeneous gap cone assume that the prestate creates no normal gap or pressure and the linearized gap map is fixed. Use recovered symmetric compressive stress resultants $N_i(x)$, continuous linear maps to $L^2$, in
+$$
+ G(x)[u]=\sum_i\int_{\Omega_i}\nabla w_i^T N_i(x)\nabla w_i .
+$$
+Hölder and compact embedding $H^2\hookrightarrow W^{1,4}$ in two dimensions give boundedness, compactness at each state and norm Lipschitz continuity. This is a transverse geometric-work model. Inclusion of membrane-gradient prestress needs additional bounds such as $L^\infty$ stress for boundedness and a separate high-mode stability check for rigid asymptotics. G11–G13 themselves only need boundedness and norm continuity. They give the coupled target test, for any number of walls, folds, ports and simultaneous nonpenetration constraints in the stated model. Finite input generators for G13 are additional data. A dense set in the ambient space intersected with the cone need not be dense in the cone. For a Hilbert projection implementation one can instead project a dense ambient list onto the closed convex cone. To evaluate each projection take nested finite linear inequalities from a dense positive test family on the interfaces, keeping the fold subspace as ambient. Each projection uses the finite Gram matrix of the restricted Riesz representatives and active-face enumeration. Projection distances increase to the exact distance by weak compactness and density, and equality of limiting norms gives strong convergence. Remove zero projections before unit normalization. This gives an ordered limit assuming the fold-space Riesz maps are evaluable.
+
+### 10.1. Exact elimination of unrestricted slip fields
+
+At fixed state and installed layout let $A_s=B+S_\mu-sG(x_\mu)$ and let $Z$ be a closed subspace in the lineality of the convex cone, for instance those compatible in-plane variations leaving every gap unchanged. Suppose $T=A_s|_Z$ is coercive. For $v\in H\cap Z^\perp$ put $Fv=A_s(v,\cdot)|_Z$. Then
+$$
+ \boxed{A_s\ge0\text{ on }H
+ \iff A_s[v]-\langle Fv,T^{-1}Fv\rangle\ge0
+ \quad(v\in H\cap Z^\perp).}\tag{G15}
+$$
+Every field decomposes with its projection onto $Z$ removable without changing feasibility. Completing the square gives the minimizing slip $-T^{-1}Fv$. For a nonnegative $T$ with a gapped complement, first require $Fv$ to annihilate $\ker T$ for each such $v$ (unbounded linear work otherwise), then use the inverse on the complement. A negative direction in $Z$ precludes feasibility. In a chosen Hilbert metric a positive gapped inverse has the G6 geometric series. If a slip variation changes another active gap it cannot be freely eliminated in G15. G11 still tests the unsplit cone.
+
+### 10.2. A rigid reaction theorem with active contact
+
+With prescribed prestress return to G1 and a **convex** cone $H$. Let $0<d<\infty$ and suppose all rigid minimizing fields are spanned by a finite $G$-orthonormal family $U$ of rigid minimizers in the lineality $H\cap(-H)$. Put $Y=U^{\perp_G}$ and $R=Q_d(U,\cdot)$. Then
+$$
+ \boxed{\lim_{\delta\downarrow0}\delta K(d-\delta)=
+ \Gamma_H=\min_{\eta\ge0}\{\eta(P):S_\eta[v]\ge |Rv|^2\ (v\in H\cap Y)\}.}\tag{G16}
+$$
+Finite endpoint cost is equivalent to $R=0$ on $H\cap Y$. Indeed $H=\operatorname{span} U+(H\cap Y)$ and $Q_d$ vanishes on the span by polarization. On $X\cap H\cap Y$ the strict inequality at $d$ follows by the compactness argument in G1 and the assumption on all rigid minimizers. Apply G1 there with ambient $Y$ and cone $H\cap Y$ to buy a fixed strict margin at $d$. The exact square in G7 now holds for arbitrary signed rigid coefficients and every remaining **admissible** field. The compactness and upper design argument of G7 then proves G16. The dual is G2 with demand $|Rv|^2$ and lists in $H\cap Y$. For a finite catalogue finiteness of $\Gamma_H$ requires a bound by the summed squared port norm on this cone. Without such a bound even a lineality cluster can have a nonclassical rate. The one-sided rigid minimizers of the fixed-clearance two-sheet problem need not satisfy the lineality hypothesis.
+
+### 10.3. When pre-contact changes the tangent cone
+
+For a finite normal-contact catalogue in the prestate, take $D_0=\{x:\ell_j x\ge0\}$ with linear gaps. For the conservative critical-cone test assume normals in the incremental space $m_j$ consistent with the base constraints and use multipliers $r_j\ge0$. The following exact branch evaluation avoids assigning a bilateral constraint to every touching site. Enumerate the positive-gap, zero-gap positive-pressure and zero-gap zero-pressure sets $O,P,Z$. Impose
+$$
+ A_\mu x-b=\sum_j r_j\ell_j,\qquad
+ \ell_O x>0,\quad \ell_{P\cup Z}x=0,\qquad
+ r_P>0,\quad r_{O\cup Z}=0 .
+$$
+The incremental cone has $m_Pu=0$, $m_Zu\ge0$ and no condition on $O$. In the same state and incremental space with $m_j=\ell_j$ this is the tangent cone intersected with the annihilator of $A_\mu x-b$. Thus redundant multipliers give the same cone. For other maps use specified consistent pressure data or require representation independence. The multiplier representation follows by separation in the finite gap image. This gives the stipulated second-variation test for linear constraints, with no extra curvature work.
+
+At fixed $(x,r)$ use G11's free adjoint with $b$ replaced by $b+\sum r_j\ell_j$ and this branch cone. Take the infimum over the branches and admissible $(x,r)$. For an ordered limit alternatively impose every strict positive quantity $\ge1/n$, bound the multiplier norm and cost by integers, then exhaust. On each capped branch use G13 adding the state equilibrium residual in dual norm and the scalar constraint violations to the penalty. Use dense bounded lists of $r$ and compute $x=A_\mu^{-1}(b+\sum r_j\ell_j)$ directly, leaving no infinite-dimensional state search. Compactness and continuity on each **fixed** branch justify the limit. A branch infimum need not be attained in the unclosed union. This construction treats finite changing contact conditions. A moving continuum contact zone with prepressure, curved constraints, friction or a nonlinear equilibrium path requires its own consistent tangent law.

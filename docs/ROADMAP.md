@@ -113,3 +113,12 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 ## General inverse classification and the graph application
 
 [G1–G10](GENERAL_SPECTRAL_CONTROL.md) resolve the conditional duality and pole questions of the introductory framework under explicit hypotheses. [H1–H9](GRAPH_PLATE_DESIGN.md) give a full-field positive band family and a coupled count limit. Open extensions include loss of connectedness of the saturated flow, classification of general matrix cells beyond the stated arithmetic cases, and the effect of nonzero Poisson coupling or a prestress depending on the design. The two original contact geometries still require separate tests. Independent review of the proofs precedes engineering validation.
+
+## After H10–H17, G11–G16 and A21–A23
+
+The H1 connectivity issue is resolved by flow support reduction. H9 has a necessity test as well as a construction. Nonzero Poisson coupling and uniform stress occur together in the new inverse family. Feedback and folded elastic slip have explicit hypotheses in [General spectral control](GENERAL_SPECTRAL_CONTROL.md). The following questions still require distinct arguments.
+
+1. Decide the sign of [C17](AREA_CERTIFICATES.md) in the two staggered Signorini geometries. A21 confines any near-ceiling residual beyond every fixed multiple of the layer width. The small-load reference intervals are already row-only.
+2. Evaluate strict-gap coupled cells beyond the arithmetic equality cases. The H10 series already specifies the general H1 coefficient. Determine which prescribed material data admit a mixed band without the inverse parameter selection of H12.
+3. Extend the signed G14 asymptotics to proportions approaching a face with changing rigid rank. Establish the physical incremental law for continuum prepressure and sliding when the prestate changes contact. Recover the actual member and fold data before numerical engineering claims.
+4. Independently check the analytic arguments, including weak-limit equality in A22 and the varying-force localization in H16.
