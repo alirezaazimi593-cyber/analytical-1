@@ -125,4 +125,16 @@ $$
  \lim_{N\to\infty}N^3(K_N^\star-K_\infty^\star)
  =\frac{\zeta(3)L^2}{16\pi^3D_r}\left(\sum_i\sqrt{b_i}\right)^4.
 $$
-The square-root fractions give the limiting count allocation. A nonzero area density gives order $N^{-2}$ instead. The proof permits contact at a row and imposes no separation on competing points. The continuous support must still be determined for the target in question. U12 gives a convergent finite-LP evaluation rule and U14 treats load and clearance sensitivity at ties.
+The square-root fractions give the limiting count allocation. A nonzero area density has the sharp inverse-square law below. The proof permits contact at a row and imposes no separation on competing points. The continuous support must still be determined for the target in question. U12 gives a convergent finite-LP evaluation rule and U14 treats load and clearance sensitivity at ties.
+
+### Formation of area bands and their sharp cost
+
+[Formation test and persistence](docs/AREA_FORMATION.md) · [Cost and count proof](docs/SHARP_AREA_DISCRETENESS.md) · [Planar factor](docs/PLANAR_CUBATURE_CONSTANT.md) · [Input certificates](docs/AREA_CERTIFICATES.md) · [Manuscript §§8.24–8.26](manuscripts/optimal-connector-placement.md)
+
+At a fixed attainable target, two distinct exposure maxima in the same positive component of the normalized residual (A15) are necessary and sufficient for nonzero area mass. With optimal area density $\rho=f/L$ and $J=\int_{\mathcal P}\rho^{2/3}$,
+$$
+ \lim_{N\to\infty} N^2(K_N^\star-K_\infty^\star)=
+ \frac{\mathcal Q_2}{D_r}J^3,\qquad
+ 0.003517<\mathcal Q_2<0.003712 .
+$$
+For $J>0$ the normalized count distribution converges to $\rho^{2/3}/J$ per unit area, even if some of the stiffness remains on rows. P7 gives a series with certified tails for the planar factor. C15 separately encloses the structural input. No elementary evaluation of the planar factor, proof of triangular optimality or occurrence of area bands at the reference geometries is claimed.

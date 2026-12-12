@@ -80,3 +80,7 @@ This proves U1. The density assertion does not assume that a level set contains 
 ## 7. A positive diffuse part contains an actual interval
 
 In fact a density in U1 cannot be confined to a closed set of empty interior. Choose the regulated representative of $F$. At almost every point of $E$ with positive density in T7, $F$ is continuous and positive, and the point is a two-sided accumulation point of $E$. In a neighborhood of such a point $F$ is bounded below by a positive constant. Choose two points of $E$ in that neighborhood strictly on opposite sides. Any open gap between them would contradict the sign test $\int h F=\int(h'')^2>0$. The entire intervening interval therefore lies in $E$. On its interior T7 gives exactly $d\beta=(DL/(2M))F\,dy$, with no atoms and density bounded below. Up to a set of zero diffuse measure the positive-density part is covered by such intervals. Conversely, an exposure plateau alone need not carry stiffness if the residual density vanishes.
+
+## 8. Continuation
+
+[Formation and persistence](AREA_FORMATION.md) computes the normalized residual explicitly, proves its interior continuity and characterizes the active spans of each positive component. [Input certificates](AREA_CERTIFICATES.md) gives two-sided estimates for the structural input. [Sharp area coefficient](SHARP_AREA_DISCRETENESS.md) uses T5–T6 for the work error on arbitrary translated periodic grids in positive bands.

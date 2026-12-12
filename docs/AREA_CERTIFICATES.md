@@ -1,0 +1,109 @@
+# Two-sided certificates for the area input and a positive-area test
+
+Use [A15–A20](AREA_FORMATION.md), [T1–T7](CONTACT_TRACE_REGULARITY.md) and [U1–U6](ALL_TARGET_DISCRETENESS.md). This supplement converts the structural factor in D6 into converging two-sided bounds. It is an analytical construction; no large finite programs have been run. It also gives a finite sufficient certificate for positive area which eventually succeeds whenever the true area mass is nonzero. Equality to zero is a limit decision in general.
+
+Work at a fixed strict target $\sigma=\sigma_\star$ with positive interior clearance $e$. Normalize by $G=1$, and use fixed consistent units throughout. Constants are deliberately conservative. We first specify the bounds in terms of known majorants, then derive a way to obtain all of them without knowing the optimum.
+
+## 1. Smoothing bias with an atomic contribution
+
+Let $p=2/3$, $J_0=\int f^p$, $\eta_h(s)=(1-|s|/h)_+/h$, $J_h=\int(\eta_h*\beta)^p$ on the line. Suppose $K_-\le K\le K_+$ with $K_->0$ and for a supporting mixture use
+$$
+ \|R\|_{\infty,P}\le U,\qquad |D R|(\mathrm{int}\,P)\le V .
+$$
+The norms use the interior representative. With $w=o-2e$ and $f$ extended by zero,
+$$
+ |Df|(\mathbb R)\le V_f:=3V+6U,\qquad
+ \sum_i\sqrt{b_i}\le A_*:=2\sqrt{w V}+2\sqrt{K_+}. \tag{C13}
+$$
+Indeed in each gap bounded by two interior maxima the clamped identity in A18 forces a negative value of $R$ somewhere. An endpoint's positive part is bounded by the variation on that gap. For the variation estimate replace $R$ by its positive part and delete the complementary gaps, since $f=R1_E$ almost everywhere. The two new jumps per inner gap cost at most twice its variation. The two end gaps and the extension to the line cost at most $6U$. Use finite deletions then lower semicontinuity. The jump formula in A17 and the cubic Hermite bounds of T §6 give at most $2\sum_{\rm gaps}\sqrt{l\,\operatorname{Var} R}$ for the regular endpoint contributions. There are at most four exceptional atoms (two cuts and the other ends of the two possible end gaps). Cauchy–Schwarz gives C13.
+
+By concavity, translation of BV functions and subadditivity,
+$$
+ \boxed{0\le J_h-J_0\le
+ (w+2h)^{1-p}(hV_f/3)^p+
+ \frac{2 h^{1-p}}{1+p} K_+^{p-1/2} A_*=:E(h).} \tag{C14}
+$$
+The first absolute moment of the tent is $h/3$. The density part uses $\int |f-\eta_h*f|\le hV_f/3$ and $|a^p-b^p|\le|a-b|^p$. Atoms contribute at most the sum of their separate integrals. In particular a positive smoothed value alone cannot identify area support.
+
+## 2. Outer bounds at each fixed smoothing width
+
+Use the polynomial trial list of U §9 and a transverse grid of covering radius $r_n\downarrow0$. For the first $n$ trials choose $r_n$ so that $\max_{j\le n}r_n\|p_j'\|_\infty\to0$, where $p_j$ is their transverse exposure. Let $U_n\downarrow K$ be certified upper mass bounds as in §4. On this grid take the polytope of nonnegative measures of mass at most $U_n$ satisfying
+$$
+ \int p_j\,d\gamma\ge -Q[u_j]-K_+ r_n\|p_j'\|_\infty,\qquad j\le n .
+$$
+It contains nearest-grid transport of the true $\beta$. Every sequence in these polytopes converges weakly to $\beta$ by compactness, feasibility of limits on the dense tests, and uniqueness. Use linear programming to bound $\eta_h*\gamma$ at a finite mesh of $[e-h,o-e+h]$. On each length-$s$ subinterval extend a sampled lower and upper bound to the full subinterval by subtracting and adding $K_+(r_n+s)/h^2$, respectively, clipping negative lower bounds to zero. This accounts for moving the true measure to the grid and for the slope of the tent. Use $U_n\le K_+$ throughout. Summing the interval bounds to power $p$ times their lengths yields $J_h^-\le J_h\le J_h^+$. At each fixed $h$ these enclosures converge by the uniform Lipschitz bound and weak convergence as the LP and sampling meshes refine. Consequently
+$$
+ \boxed{(J_h^--E(h))_+\le J_0\le J_h^+.} \tag{C15}
+$$
+A strict positive lower bound certifies an actual open area band by A18. Send $h\downarrow0$ after refining or refine at each successive width until the LP gap is below a prescribed decreasing tolerance. Running intersections and P7 then give two-sided convergent bounds on D6. These do not certify a finite-$N$ asymptotic remainder.
+
+## 3. Explicit majorants for C13
+
+For the unrestricted optimal measure take any feasible design at a strictly higher stress $\sigma+\delta$ of mass $\bar K$. Then $M\ge M_-=\delta/\bar K$ by testing that design against the critical mixture. Such a design exists at every fixed strict target; §4 also constructs one. The pressure mass for a critical field equals the spring pairing against unit opening and is at most $\sqrt{K_+\sigma}$ by Cauchy–Schwarz. The total variation of the spring source is bounded by the same number.
+
+The following recipe bounds U and V by convergent power sums. It uses only critical fields (the extra projection term of T1 is absent). Put
+$$
+ q=2\pi/L,\qquad H=\sqrt{2\sigma/(D_s(1-\nu)L)},\qquad
+ \tau=\sigma t/(2D),\qquad P_0=2\sqrt{K_+\sigma}/(DL).
+$$
+For $k=|j|q>0$ the $L^2(0,o)$ norms of $g_j'', k g_j', k^2g_j$ are each bounded by $H$ by the bending form. In fact the squared norms of each sequence sum to at most $H^2$. Take a transverse cutoff $\chi$ supported in $[e/4,o-e/4]$, one on $[e/2,o-e/2]$, $0\le\chi\le1$, with derivative bounds $C_i$ through order four. A polynomial rise on a unit interval obtained by integrating $s^4(1-s)^4$ and dividing by its integral, rescaled to length $e/4$, gives explicit such constants (sum absolute derivative coefficients after scaling).
+
+For the elastic equation $(\partial_y^2-k^2)^2(\chi g_j)$ put the prestress on the source side. The right hand side is a measure plus the first derivative of an integrable function, with respective norm bounds
+$$
+ B_0=P_0+\tau\sqrt o H+
+ \sqrt o H(4 C_2+4C_3/q+C_4/q^2),\qquad
+ B_1=8 C_1\sqrt o H .
+$$
+Indeed the differentiated part of the commutator is $(4\chi'g_j''-4k^2\chi'g_j)'$, and the rest is $2\chi''g_j''+4\chi'''g_j'+\chi''''g_j+2k^2\chi''g_j$. The differentiated source is separated from $P$ by at least $e/2$. The kernel $(1+k|y|)e^{-k|y|}/(4k^3)$ and its first four ordinary derivatives off zero have bounds $4 k^{a-3}e^{-k|y|/2}$ for order $a$; order four is used only across the separation. Thus with $C=4(B_0+8 B_1/e)$ we may use
+$$
+ S_a(j)=C k^{a-3},\qquad T_a(j)=8 C k^{a-4}\quad(0\le a\le3),\qquad
+ T_4(j)=P_0+2k^2 T_2(j)+(k^4+\tau k^2)T_0(j).
+$$
+These are sup and integrated bounds on $P$, with $T_4$ a measure bound. For the separated part retain $e^{-k|y|/4}$ and use $k e^{-ke/8}\le8/e$. This proves both estimates without any unresolved resolvent constants.
+
+For $j=0$ the mean gap has $\|g_0''\|_2\le H$ and $|D^4g_0|((0,o))\le P_0$. Put $\varphi=6y(o-y)/o^3$. The weighted mean of $g_0'''$ against $\varphi$ is bounded by $H\|\varphi'\|_2$ by integration by parts, so take $S_3(0)=H\|\varphi'\|_2+P_0$, $S_2(0)=H/\sqrt o+oS_3(0)$. At some allowed point $0\le g_0\le\sqrt{\sigma/K_-}$ by averaged spring work. Taylor expansion to either edge with remainder bounded by $H o^{3/2}/\sqrt3$ and nonnegativity give
+$$
+ S_1(0)=\frac{\sqrt{\sigma/K_-}+H o^{3/2}/\sqrt3}{e}+\sqrt o H,\qquad
+ S_0(0)=\sqrt{\sigma/K_-}+o S_1(0).
+$$
+Take $T_a(0)=oS_a(0)$ for $a\le3$ and $T_4(0)=P_0$.
+
+For each signed index $j$ sum the five tuples $(c,a,b,m)$
+$$
+ (6,2,2,0),\ (8,1,3,0),\ (4,0,2,2),\
+ (2,0,0,4),\ (2\tau,0,0,2).
+$$
+For $U$ sum $c k^m S_a(j)S_b(j)$; for $V$ sum $c k^m(T_{a+1}(j) S_b(j)+S_a(j)T_{b+1}(j))$. Use $0^0=1$ and multiply both totals by $DL/(2M_-)$. These are exactly absolute bounds for A15 and its BV derivative before cancellation. All nonzero-mode sums have powers at most $-2$ and can be evaluated by zeta values or integral tails. No unknown contact set enters these majorants.
+
+## 4. Building upper and lower budget certificates without a branch assumption
+
+A trial with $Q<0$ gives a lower bound $-Q/\max_P p_j>0$ on $K$, for instance search the U §9 trial list. Such trials exist since $\sigma>\sigma_0$ and the list is dense. We give a complementary strict-feasibility test for upper bounds. It is included so that C15 does not require knowing $K$ first.
+
+Test a candidate of finitely many uniform rows of total mass $K_c$ at stress $s>0$. If infeasible there is a field with $G=1$, $B+S_c\le s$ and nonnegative gap. Keep harmonics $|j|\le m$, then interpolate each transverse coefficient by conforming cubic Hermite polynomials on a mesh of maximum length $h$ containing all cuts, sheet ends and row levels. Denote the resulting full field by $v$. On each sheet the discarded transverse remainder $r$ in the retained modes is clamped at the mesh nodes and $r_{yy}$ is orthogonal to all linear functions on each element. Use $d_0=D_s(1-\nu)$, $k_m=mq$, $k_+=(m+1)q$, $r_0=\sqrt{s/d_0}$, and
+$$
+ E_1=r_0(k_+^{-1}+k_m h^2),\quad
+ E_2=r_0 k_m^2 h^2,\quad E_3=r_0 k_m h,\qquad
+ b_0=\frac{D_s}{\sqrt{d_0}}(E_2+2E_3).
+$$
+The difference of the two geometric square roots is at most $\sqrt t E_1$. This uses $\|r\|_2\le h^2\|r_{yy}\|_2$, $\|r_y\|_2\le h\|r_{yy}\|_2$ and the Fourier tail. The two-sheet $xx,xy$ norms of $r$ are bounded by $E_2,E_3$. In the bending cross term with $v$, the $yy$ term vanishes, and both mixed Poisson integrals equal $\int v_{xy}r_{xy}$ by the clamped remainder and periodicity. Thus $|B(v,r)|\le b_0\sqrt{B[v]}$. Orthogonality in $x$ and positivity give $\sqrt{B[v]}\le\sqrt{s}+2b_0$. At each row the interpolant has the exact retained trace, so longitudinally uniform row work cannot increase. In particular
+$$
+ B[v]+S_c[v]\le s+2b_0(\sqrt s+2b_0).
+$$
+
+A uniform gap tolerance is
+$$
+ E_g=H_s\left[
+ \left(\frac{2}{3o q^4 m^3}\right)^{1/2}
+ +\left(\frac{2o}{q^2m}\right)^{1/2}
+ +\sqrt{2m+1}\,h^{3/2}\right],
+ \qquad H_s=\sqrt{2s/(d_0 L)} .
+$$
+Indeed the high-mode sup follows from $\|g_j\|_\infty\le o^{-1/2}\|g_j\|_2+\sqrt o\|g'_j\|_2$, Cauchy–Schwarz, the squared mode bounds in §3 and integral tails. The retained error follows by integration twice from the clamped nodes and summation. On the common overlap use the same transverse mesh for the two sheets.
+
+Search the finite polynomial space for **any** $v$ satisfying the preceding work bound, $|\sqrt{G[v]}-1|\le\sqrt t E_1$ and $Cv\ge-E_g$ on the closed overlap, with common gauges fixed. If this set is empty, the candidate is certified feasible. These are finite real polynomial inequalities after representing harmonics on the unit circle and splitting transverse elements. Integrals use polynomial moments and harmonic orthogonality. One may enclose nonrational constants outwards and enumerate refinements; for bounded rational physical inputs with $\pi$ in the harmonic factors, strict exclusions can be detected by outward approximations on bounded boxes. For a direct coefficient box, the energy controls both fields modulo affine parts, the row observation controls the relative value at one interior level, and the relaxed cone controls the remaining tilt as in U §2. Bounds follow from the same one-dimensional estimates in §3, or add the corresponding necessary bounds on the affine coefficients of the projected field. No unproved pointwise slope evaluation on a two-dimensional energy field is used.
+
+For a strictly feasible candidate (its first stress exceeds $s$), the finite relaxed set is eventually empty as $m\to\infty$ and $k_m h\to0$. Otherwise bounded bending, positive mass at an interior row, the relaxed cone and the gauge give a weakly convergent subsequence with strong geometric norm and uniform traces. Its limit contradicts strict feasibility. This argument also allows tightening coefficient enclosures with the mesh: at any fixed empty level the closed conditions have a strict separation on a compact coefficient box. A box can be chosen explicitly for this search by using the $L^2$-orthogonal common gauge on the overlap mean. Bound the two sheet zero modes minus their affine Taylor data at $y=0$ by double integration of the curvature bound, and their derivative errors by single integration. The two mean-gauge equations give the sum of the affine data by a nonsingular two-by-two moment matrix. The relative data are bounded by the row's zero-mode bound $\sqrt{(s+2b_0(\sqrt s+2b_0))/k_i}$ for total row mass $k_i>0$, the relaxed endpoint inequalities and the Taylor errors. The nonzero coefficients have bounded $L^2$ norms by the $xx$ bound divided by $q^2$. The inverse finite polynomial mass matrix bounds every retained coefficient. Enlarge all resulting bounds outwards.
+
+Dovetail these exclusion tests over positive mass candidates with rational transverse fractions of $P$ and rational row weights. To find $M_-$ also search $s=\sigma+\delta$ for rational $\delta>0$ below the available margin. Uniform extreme rows can be made strictly feasible above $\sigma$ since $\sigma<I(e)$. At stress $\sigma$ the running minimum of certified candidate masses converges down to $K$: mix the true optimizer with a strictly feasible design in arbitrarily small proportion and approximate its transverse measure by rational finite rows. Strictness survives sufficiently close approximation by the compactness argument of U14. Thus an initial $K_+$ and the sequence $U_n$ used in §2 exist. The searches are an analytical termination argument, not a recommendation to run high-dimensional real elimination as a practical solver.
+
+Combining C13–C15 with P7 gives a test in the model inputs alone: the diffuse regime is equivalent to existence of a finite stage with positive certified lower bound in C15. Failure at one stage proves nothing. The converse zero-area classification is given by the convergent upper bounds tending to zero. No general finite-time decision of exact equality is presumed.

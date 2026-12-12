@@ -1,0 +1,136 @@
+# Sharp cost and count allocation when the continuous design has area density
+
+This completes the second line of [U2](ALL_TARGET_DISCRETENESS.md) at fixed target. Two companions give the [formation tests](AREA_FORMATION.md) and the [universal scalar and its finite certificates](PLANAR_CUBATURE_CONSTANT.md). The lower bound allows all competing locations and positive weights. The upper bound checks every admissible full field, including fields varying between sample points.
+
+## 1. Statement
+
+Use the [manuscript §2](../manuscripts/optimal-connector-placement.md) identical periodic plates with fixed $0<e<o/2$, $0<o<b$, $0<\nu<1/2$, prescribed stress $\sigma_0<\sigma<I(e)$, $D=D_r=D_s/2$ and no initial pressure. The relative gap $g=Cu$ is nonnegative throughout the overlap. Only common affine motions are removed. Use $B,G$ without a common half factor, $\mathcal P=\mathbb T_L\times[e,o-e]$, and $K=K_\infty^\star$. The unique continuous optimum of U1 is
+$$
+ \mu_*=\frac{dx}{L}\sum_i b_i\delta_{y_i}+\rho(y)\,dx\,dy,\qquad
+ \rho=f/L,\qquad J=\int_{\mathcal P}\rho^{2/3}\,dx\,dy
+     =L^{1/3}\int_P f^{2/3}\,dy .
+$$
+For every fixed target, including a mixed distribution, one has
+$$
+ \boxed{\lim_{N\to\infty} N^2(K_N^\star-K)
+ =\frac{\mathcal Q_2}{D}J^3
+ =\frac{\mathcal Q_2 L}{D}\left(\int_P f(y)^{2/3}dy\right)^3.} \tag{D1}
+$$
+$\mathcal Q_2$ is the dimensionless number in P1–P7. If $J>0$ every sequence attaining D1 obeys
+$$
+ \boxed{\frac1N\sum_{\rm sites}\delta_{(x_i,y_i)}
+ \ \rightharpoonup\ \frac{\rho(y)^{2/3}}{J}\,dx\,dy .} \tag{D2}
+$$
+Use distinct positive sites after merging. The total number divided by $N$ tends to one. Positive row masses in a mixed design still receive their stiffness in the weak measure limit U6, but need no positive fraction of the **count**. If $J=0$, U2–U3 supply the next order and count fractions instead. In mm and N, $\rho$ has units N/mm³ and $J^3/D$ is N/mm. No factor of two from the number of sheets or from the two possible cut neighborhoods is to be inserted in D1.
+
+## 2. Local lower bound on the whole cone
+
+It is enough to take feasible layouts $\mu_N$ with excess $\delta_N=O(N^{-2})$ by U2. They converge weakly to $\mu_*$ by U6. Fix a supporting critical mixture U4 with $\psi=M>0$ on the positive open bands furnished by A17. Write $\Omega$ for the union of their interiors times the periodic line. There $\rho$ is continuous, positive and locally Hölder; no atom lies there and $\int_\Omega\rho^{2/3}=J$.
+
+Take disjoint open squares $B_j$ with closures in $\Omega$, maximum side $l$ small, and let $e_j$ be the clamped dual norm of $\mu_N-\mu_*$ in $B_j$, as in P2. Write $E^2=\sum e_j^2$. On the direct sum of the clamped spaces take the Riesz test $q$ with $\int q\,d(\mu_N-\mu_*)=E^2$ and $\sum\|D^2q\|_2^2=E^2$. Zero extension is conforming, including squares straddling a periodic seam. The global norm U6 and clamped scaling give $E=O(N^{-1})$. In each square of side $l_j$ the bounds are
+$$
+ \|q\|_\infty\le C l_j e_j,\qquad
+ \|\nabla q\|_2\le C l_j e_j,\qquad
+ \|q\|_2\le C l_j^2 e_j .
+$$
+Perturb each critical field by a relative change $-t g q$ using opposite half-displacements. This preserves the full cone for every fixed $t$ eventually. The continuous first variation vanishes by the two feasible signs. Averaged linear work in the competing form is $-2t M E^2$. The quadratic term without $t^2$ is at most $(DM+C l)E^2$: integrate the determinant of the compact relative change to zero, use T2 for the product derivatives, and bound the spring term by total mass times the squared sup norm. The leading square uses precisely the constant $\psi=M$. By U5,
+$$
+ 0\le M\delta_N-2t M E^2+t^2(DM+C l)E^2,\qquad
+ \delta_N\ge\frac{E^2}{D+C l/M}. \tag{D3}
+$$
+The constants are independent of the number of squares at fixed target. This step is why a scalar quadrature constant, rather than a signed reaction or assumed contact pressure, controls the loss.
+
+Fix $0<\eta<1$ and let $r_j=\max_{\bar B_j}\rho$. Choose squares with $\operatorname{osc}_{B_j}\rho\le\eta^2 r_j$. Denote by $n_j$ the number of competing sites in their interiors. For each fixed such square $n_j\to\infty$: a bounded count subsequence could not converge on interior tests to a positive density. Add to the local discrete measure a positive centroid rule for $r_j-\rho$ with at most $\eta n_j$ sites (use $\lfloor\sqrt{\eta n_j}\rfloor$ subdivisions per side). By P4 and scaling, its dual error norm is at most $C\eta r_j l_j^3/n_j$. The resulting rule for the constant $r_j$ obeys P2 without a mass constraint. Thus
+$$
+ e_j\ge\frac{r_j l_j^3}{n_j}
+ \left(\frac{\sqrt{\mathcal Q_2}}{1+\eta}-C\eta-o(1)\right).
+$$
+Take small enough $\eta$ for the bracket to be positive. By Hölder,
+$$
+ \sum_j \frac{r_j^2 l_j^6}{n_j^2}
+ \ge\frac{(\sum_j r_j^{2/3}l_j^2)^3}{(\sum_j n_j)^2}.
+$$
+Use finite families first, take $N\to\infty$, then exhaust the open bands by small squares and let $\eta,l\downarrow0$. This is possible by continuity and positivity on compact subbands, or by a fine square mesh after restricting to finitely many compact rectangles. Boundary sites need not be counted in any clamped test. This proves the lower bound of D1.
+
+For D2, pass to a weak limit $\alpha$ of the normalized counting measures, of mass at most one. Apply the same bound separately on either side of a rectangle with $\alpha$-null boundary, exhausting its intersection with $\Omega$ and the complementary open part. If $J_1,J_2$ are the corresponding integrals and $\alpha_1,\alpha_2$ the count proportions, the cost is bounded below by $(\mathcal Q_2/D)(J_1^3/\alpha_1^2+J_2^3/\alpha_2^2)$, with the usual zero conventions. Equality at D1 forces full mass and $\alpha_i=J_i/J$. Such rectangles determine the measure. This proves the allocation claim without prescribing cell shapes.
+
+## 3. Interior periodic construction on smooth subbands
+
+For the upper bound fix a finite positive periodic rule $\nu=\sum_{k=1}^j a_k\delta_{z_k}$ of total weight one on the unit square with $j^2 E(\nu)$ close to $\mathcal Q_2$. It need have no symmetry. Write $\nu_h=h^2\sum_{m\in\mathbb Z^2,k}a_k\delta_{h(m+z_k)}$ in the physical plane, periodized along $x$ with $L/h$ integral, keeping one copy per physical period. Its mean is area measure. Choose finitely many disjoint open horizontal bands $U_i=\mathbb T_L\times(a_i,b_i)$ with closures in $\Omega$. Use smooth functions $0\le r_i(y)\le\rho(y)$ compactly supported there. Denote area $|U_i|$ by $V_i$. Use steps $h_i=L/m_i$ with $m_i\asymp\sqrt N$ integers for each fixed family. Approximate the corresponding part of the continuous measure by $r_i\nu_{h_i}$.
+
+Let $u_a$ be the minimizing family from U §6 and $g_a=Cu_a$. We need two uniform estimates for the total work error $T$ of these bands:
+$$
+ \begin{aligned}
+ T[u_a]&=o(N^{-2}),\\
+ \|T(u_a,\cdot)\|_{H^{-1}}^2
+ &\le\frac{E(\nu)}{D}\sum_i h_i^4\int_{U_i} r_i^2 g_a^2+o(N^{-2}).
+ \end{aligned} \tag{D4}
+$$
+The inverse norm is on the stable complement of U8 with the **whole** continuous spring measure. When $J>0$ there is no invisible tilt. We prove both estimates since the first is not implied by a bound on the squared residual.
+
+**Direct quadrature on the field.** For each of the $j$ translated square grids, average first along $x$. T5 makes the error $O(h_i^5)$ uniformly. The remaining transverse integrand is $r_i\psi_{u_a}$ in the notation T6. Its fourth distributional derivative has a uniformly bounded BV density on the line, after extension by zero. Indeed T6 gives a BV regular part and a product of $\psi_{u_a}$ with the fixed actual density $f$ on that compact band; the latter density is BV there by A15–A17. Lower product derivatives are BV as well. Thus Fourier transformation and one further integration against a finite measure give decay $O((1+|\xi|)^{-5})$. Periodize with a sufficiently long period that is an integer multiple of $h_i$ or sum the absolutely convergent sampling aliases directly. The shifted transverse rule has error $O(h_i^5)$. This proves the first estimate and also mass accuracy, using just $r_i$ for the latter.
+
+**Oscillating residual.** On the unit torus choose a zero-mean tensor $P=D^2\phi$ with $\Delta^2\phi=\nu-1$, defined by the Fourier series of P1. Thus $\int|P|^2=E(\nu)$. In distributions $\nu_h-1=h^2\operatorname{div}\operatorname{div} P(\cdot/h)$, with the constant one denoting area measure. Consequently
+$$
+ T(u_a,v)=\sum_i h_i^2\int_{U_i} P(\cdot/h_i):D^2(r_i g_a\, Cv).
+$$
+To verify the sharp constant take any sequence of unit complementary tests $v$ and fields $u_a$ approaching the supremum. Select a strongly convergent $H^2$ subsequence of the latter and a weakly convergent subsequence of the former. The fixed weak limit of $v$ contributes $o(N^{-1})$ by compactness of the products in $H^2$ and weak convergence of the zero-mean oscillating tensors. For the remaining tests, weakly null in $H^2$, all product terms with fewer than two derivatives on $Cv$ are $o(N^{-1})$ by strong convergence in continuous displacement and $W^{1,4}$, and the bounded $L^2$ tensor norms. Periodic averaging here follows by approximating $P$ in $L^2$ and $|P|^2$ in $L^1$ by trigonometric polynomials.
+
+The weakly null remainders have $B[v]\le1+o(1)$ by the Hilbert splitting and compactness of geometric and spring work. On the supports of the $r_i$,
+$$
+ D\sum_i\int_{\operatorname{supp} r_i}|D^2 Cv|^2\le1+o(1).
+$$
+Indeed multiply the relative field by a single smooth transverse cutoff between zero and one equal to one there, supported inside the overlap. Integrate its determinant to zero, discard the positive mean energy in the original form and use strong $H^1$ convergence for the cutoff terms. Now Cauchy–Schwarz and averaging of $|P|^2$ against $r_i^2g_a^2$ give the second estimate of D4. No assumption that the high-frequency response respects contact is needed in this sufficient bound.
+
+**Stiffness correction.** At the same sites add the positive measures
+$$
+ \frac{E(\nu)}{D}\, h_i^4 r_i^2\,\nu_{h_i}.
+$$
+Their work on $u_a$ equals the leading right side of D4 plus $o(N^{-2})$. Their dual residual is $O(N^{-2})$. They cost
+$$
+ \frac{E(\nu)}{D}\sum_i h_i^4\int_{U_i}r_i^2+o(N^{-2}) . \tag{D5}
+$$
+These increments compensate the loss for the full family in U8, not just a single active displacement.
+
+## 4. Treating all remaining stiffness with a small count reserve
+
+Fix a count fraction $0<\theta<1/2$ for everything outside the smooth rules. Denote by $\gamma$ the remaining transverse mass, that is
+$$
+ d\gamma=d\beta-L\sum_i r_i(y)\,dy,\qquad
+ q=\int_P(f-L\sum_i r_i)\,dy .
+$$
+The atomic part can be large even when $q$ is small. The following construction gives squared dual error and absolute diagonal error bounded in limsup after multiplication by $N^2$ by $C_\theta q$ (constants may depend on the fixed model). The error can thus be made arbitrarily small **at fixed reserve**. Use [U10–U11](ALL_TARGET_DISCRETENESS.md) with the following details.
+
+Choose $m=\lfloor c_\theta\sqrt N\rfloor$ with $c_\theta$ small. Take all original atoms larger than $K/m$ as separate levels. Their number is at most $m$ and their square-root sum is bounded independently of $N$ by U1. Give them at most half the reserve, with counts rounded down proportional to their square roots, skipping the step for an empty set. Their least count is bounded below by a positive constant times $N/\sqrt m$ and their U11 squared residual is $O_\theta(N^{-3})$. Their diagonal sum is $O_\theta((N/\sqrt m)^{-5})$. The remaining atomic mass $q_m$ tends to zero. Subdivide the residual into at most $C m$ intervals as in U10, keeping the large atoms as boundaries, with lengths at most $C/m$ and residual masses $p_j\le2K/m$. Use at most five positive moment nodes through degree four in each interval, with $m$ longitudinal sites per node. All counts fit for sufficiently small $c_\theta$.
+
+For the transverse dual norm U10 gives $C m^{-3}\sum p_j^2\le C m^{-4}(q+q_m)$. The diagonal bound must use the **original** $\beta$ in T6. The contribution of the regular part is $O(m^{-5})$. The spring-density term is bounded by
+$$
+ C m^{-3}\sum_j p_j\beta(\mathrm{int}\,j)
+ \le C m^{-4}(q+q_m)
+$$
+because the original $f$ is bounded, every unkept atom remains in $\gamma$, and large atoms are boundaries. The longitudinal rule U11 costs at most $C m^{-4}(q+q_m)$ in squared norm and $C m^{-5}(q+q_m)$ on the diagonal. The independent-phase argument in U11 gives a deterministic choice controlling the full family. Combining the errors proves the assertion. The reserve measures represent the exact residual mass. All resulting work forms converge in operator norm, by the trace compactness and weak measure convergence of the rules.
+
+## 5. Allocation and closing the estimates
+
+For the fixed smooth bands put $B_i=\int_{U_i}r_i^2$ and $Z=\sum_i (V_i^2 B_i)^{1/3}$, omitting zero-mass terms. Give each band the fraction
+$$
+ p_i=(V_i^2B_i)^{1/3}/Z
+$$
+of the main count. Choose $L/h_i$ integral so that the count is at most $(1-\theta)Np_i$ and $j V_i/h_i^2\sim(1-\theta)Np_i$. This is possible since the unweighted number of sites in the band is at most $j V_i/h_i^2+O_j(1/h_i)$ for fixed bands. One may choose the largest integer satisfying this upper estimate. The limiting correction mass in D5, after multiplication by $N^2$, is
+$$
+ \frac{j^2 E(\nu)}{D(1-\theta)^2}\sum_i\frac{V_i^2 B_i}{p_i^2}
+ =\frac{j^2 E(\nu)}{D(1-\theta)^2} Z^3 .
+$$
+Apply U8. The cross term of the reserve and main dual errors costs at most $C_\theta\sqrt q$ on the scaled limsup, using D4 and bounded $Z$, $\|g_a\|_\infty$ and $j^2 E(\nu)$. The reserve itself costs $C_\theta q$. All other scaled errors vanish for the fixed choices. A relative increase of order $(C_\theta(\sqrt q+q)+o(1))/N^2$ pays this remainder by U8. This reasoning first takes $N\to\infty$ for each smooth approximation; derivatives of its cutoffs do not have to be uniformly bounded across refinements.
+
+There are approximations with $q\downarrow0$ and $Z\to J$. Exhaust the open bands of A18 by finite compact subbands, then partition finely where $\rho$ varies little, and use smooth inner cutoffs of the local lower values of $\rho$. On a band with constant value $r$ before tapering, $(V_i^2 B_i)^{1/3}$ tends to $V_i r^{2/3}$ as the taper shrinks. Upper and lower Riemann sums on compact subbands converge and the omitted contributions vanish by boundedness and exhaustion. Thus take the smooth approximation limit first at fixed $\theta$, then $j^2 E(\nu)\downarrow\mathcal Q_2$ by P1, then $\theta\downarrow0$. This gives the sharp upper bound in D1. The case $J=0$ follows separately from U2.
+
+## 6. Closed evaluation, interpretation and limitations
+
+Define $\mathcal B$ by [A20](AREA_FORMATION.md) from the model input LP sequence. Then D1 has coefficient
+$$
+ \boxed{C_{\rm area}=\frac{L}{D_r}\,\mathcal Q_2\,\mathcal B^3 .} \tag{D6}
+$$
+[P3](PLANAR_CUBATURE_CONSTANT.md) gives explicit two-sided prefactors and P7 gives a convergent positive series with a certified error **for the universal scalar**. A20 is an ordered limit for the specific continuous structure. An enclosure for P7 alone is not a finite-stage error bound for A20 or for the original plate budget. In terms of allocation, an area element with twice the optimal areal stiffness density gets $2^{2/3}$ times the site density, all else equal. On a region with constant $\rho_0$ and area $V$ carrying all the diffuse mass, the coefficient reduces algebraically to $\mathcal Q_2\rho_0^2 V^3/D_r$. This is a normalization check, not an assertion that such a plateau is attained in a reference geometry.
+
+The limit fixes clearance and target. It does not prescribe the count at which a very small area term dominates row effects. A sharp subleading mixed term, an elementary special-value evaluation of the planar constant, and classification of all optimal microscopic point patterns are not implied. Neither U2 nor D1 interchanges a load transition with the count limit.

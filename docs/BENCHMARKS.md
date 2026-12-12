@@ -215,3 +215,38 @@ for atom in [False,True]:
     assert p-2<=target and p+mass-F(3,2)<=target and mass-F(5,2)<=target
 print("Exact normalization, Hermite, allocation and counting checks passed.")
 ~~~
+
+## Area coefficient and universal planar factor
+
+The rational checks in [Planar constant](PLANAR_CUBATURE_CONSTANT.md) §6 were executed successfully. They verify $0.003517<\mathcal Q_2<0.003712$; the upper-to-lower ratio is below 1.056. The triangular sum is bounded by integer upward rounding on a square of radius 256 plus the analytic shell tail, with rational bounds on $\pi$. The lower value uses a rational exponential partial sum with the proved monotonicity. These bounds enclose the universal scalar for arbitrary positive weights, not the stress error of any particular finite layout. [Sharp area coefficient](SHARP_AREA_DISCRETENESS.md) D6 supplies the separate normalization by $L/D_r$ and the cube of the transverse integral. No full P7 search or geometry-specific area decision was run.
+
+Additional exact checks of the single-mode residual, allocation and heat minorant passed. Here the test densities in the allocation identity are the cubes of the listed integers.
+
+~~~python
+from fractions import Fraction as F
+from math import comb
+# For one real mode z(y), g_yyyy= (2 k^2)g_yy+(tau k^2-k^4)g - b*g.
+# Test the averaged fourth derivative including the negative spring term.
+for k in range(5):
+    for i in range(1,12):
+        z,s,h,t=[F(i**j+2*k,j+3) for j in range(4)]
+        tau,b=F(4,9),F(i,5)
+        a=[z,s,h,t,2*k*k*h+(tau*k*k-k**4-b)*z]
+        lhs=sum(comb(4,j)*a[j]*a[4-j] for j in range(5))
+        rhs=6*h*h+8*s*t+4*k*k*z*h-2*k**4*z*z+2*tau*k*k*z*z-2*b*z*z
+        assert lhs==rhs
+# For positive areas and cubed densities, Z_i=(V_i^2 B_i)^(1/3)
+# B_i=V_i*r_i^2. The mass allocation gives exactly Z^3.
+V=[F(1,5),F(2,7),F(9,11)]
+r=[2,3,5]
+Z=sum(v*x*x for v,x in zip(V,r))
+p=[v*x*x/Z for v,x in zip(V,r)]
+assert sum(v**3*x**6/u**2 for v,x,u in zip(V,r,p))==Z**3
+# Heat minorant minimum z=1 and the optimized time cutoff
+for z in [F(1,4),F(1),F(2),F(9)]:
+    assert 2*z*(1+z)*(1/(1+z)+F(3,2)-2/z)==(z-1)*(3*z+4)
+for B in (F(8), F(9), F(10)):
+    u=(1+2*B/5)/(1+2*B)
+    assert u-u*u/2+B*u*u*(2/(5*u)-1)==(1+2*B/5)**2/(2*(1+2*B))
+print("Residual, density allocation and heat-minorant identities passed.")
+~~~
