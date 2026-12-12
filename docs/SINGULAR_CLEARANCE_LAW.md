@@ -167,3 +167,7 @@ The general result resolves the inverse-square exponent, the exact limit functio
 ## Subsequent first-transition and joint-limit results
 
 [First loss below the edge ceiling](FIRST_LOSS_BEFORE_EDGE_CEILING.md) proves a strictly positive separation in (E12) for every strict two-ceiling geometry, using an admissible release of the mean gap. [Joint count and clearance](JOINT_COUNT_CLEARANCE.md) proves (S7) for sufficiently dense discrete rows along (J1) and gives joint paths of rigid-row infeasibility.
+
+## Subsequent sharp count and compatible-ceiling results
+
+[Sharp critical capacity](SHARP_CRITICAL_CAPACITY.md) evaluates the logarithmic transition on the extreme rows. [Rotational ceiling](ROTATIONAL_CEILING.md) gives the inverse-stiffness expansion of S2 and the singular part of the inverse root S6 for nonzero compatible moment. The latter is a subsequent high-target limit.

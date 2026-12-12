@@ -68,7 +68,7 @@ The [extended verification](verification/analytical_validation/EXTENDED_CHECKS.m
 
 [Finite-load global placement continuation](docs/FINITE_LOAD_PLACEMENT.md): exact critical-exposure mixture criterion, closed budget and stable-energy bounds, directed sufficient intervals through 2.7e-4/5.4e-4 MPa for continuous placement, smaller contact-free intervals for the sharp discrete law, and identical invisible ceilings with closed Rayleigh upper bounds. No sharp first interior placement transition claimed.
 
-[All-load placement and inverse design](docs/ALL_LOAD_PLACEMENT.md): uniform symmetry screen for arbitrary symmetric stiffness measures, exact design-variable elimination and Green-matrix budget limits, common ceiling root and divergence lower bound, and constructive exact first-transition criterion. The two reference geometries pass the all-range odd screen; an actual interior transition or universal all-load optimality remains unresolved.
+[All-load placement and inverse design](docs/ALL_LOAD_PLACEMENT.md): uniform symmetry screen for arbitrary symmetric stiffness measures, exact design-variable elimination and Green-matrix budget limits, common ceiling root and divergence lower bound, and constructive exact first-transition criterion. The two reference geometries pass the all-range odd screen; the actual first transition for the two reference clearances is unresolved. The universal claim fails in the singular-clearance class below.
 
 [Singular-clearance placement counterexample](docs/EDGE_CLEARANCE_TRANSITION.md): the universal all-load extreme-pair claim is false. Nonzero compatible interface moment produces a full-domain admissible trial and strictly better feasible interior area design for sufficiently small positive clearance. General long-wave proof and explicit directed example; practical clearances and exact transition remain unresolved.
 
@@ -80,4 +80,15 @@ For strictly separated edge and compatibility ceilings the first loss stays stri
 
 For two extreme rows the sharp continuous inverse-square coefficient survives along the joint count/clearance paths (J1); other paths are infeasible even with rigid springs. The unrestricted-strip budget has a finite path-independent limit at the same target. [Joint count and clearance](docs/JOINT_COUNT_CLEARANCE.md).
 
-[Logarithmic minimum count and critical-regime bounds](docs/LOGARITHMIC_COUNT_CAPACITY.md): arbitrary-layout supercritical collapse, Theta(log(L/epsilon)) least feasible extreme-row count, and explicit two-sided equal-grid series-compliance bounds. Exact critical coefficient and optimal-layout prefactor unresolved.
+[Logarithmic minimum count and critical-regime bounds](docs/LOGARITHMIC_COUNT_CAPACITY.md): arbitrary-layout supercritical collapse, Theta(log(L/epsilon)) least feasible extreme-row count, and explicit two-sided equal-grid series-compliance bounds. The following continuation sharpens both bounds.
+
+### Sharp extreme-row design law
+
+[Critical capacity and optimal count](docs/SHARP_CRITICAL_CAPACITY.md) · [Compatible moment expansion](docs/ROTATIONAL_CEILING.md) · [Manuscript §§8.14–8.15](manuscripts/optimal-connector-placement.md)
+
+For a fixed target strictly between the edge and compatibility ceilings, the least feasible number of point connectors on the two approaching rows satisfies
+$$
+ N_{\min}\sim\frac{2L A\kappa_\star}{\pi D_s}\log(L/\epsilon),
+ \qquad A=\frac14+\frac6{12-(1+\nu)^2}.
+$$
+Equal grids attain the limiting optimum against arbitrary two-row layouts. The proof also gives the additional compliance at finite critical ratio, and the compatible moment determines the leading coefficient as the target subsequently approaches the upper ceiling. The macroscopic input at a general target is the root of S2. Finite feasibility exactly at threshold, the fixed-clearance ceiling exponent and the first placement transition at the reference clearances remain open.

@@ -62,4 +62,4 @@ For comparison the *unrestricted-strip* optimum with at most $N$ springs satisfi
 
 ## Subsequent count and critical-regime bounds
 
-[LOGARITHMIC_COUNT_CAPACITY.md](LOGARITHMIC_COUNT_CAPACITY.md) upgrades the supercritical obstruction to arbitrary layouts by a cluster-uniform multiscale cutoff, proves the logarithmic order of the minimum feasible count, and brackets the equal-grid critical regime by two explicit series compliances. The constants do not coincide; the sharp unilateral cell and optimal-layout prefactor remain open.
+[LOGARITHMIC_COUNT_CAPACITY.md](LOGARITHMIC_COUNT_CAPACITY.md) upgrades the supercritical obstruction to arbitrary layouts by a cluster-uniform multiscale cutoff, proves the logarithmic order of the minimum feasible count, and brackets the equal-grid critical regime by two explicit series compliances. The constants in that comparison differ. [Sharp critical capacity](SHARP_CRITICAL_CAPACITY.md) closes the gap and gives the sharp optimal-layout prefactor in H9.

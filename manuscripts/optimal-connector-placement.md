@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Consider two overlapping, axially compressed Kirchhoff–Love plates. A manufacturer can choose the positions and opening stiffnesses of at most $N$ connectors inside the overlap. We ask how much additional total stiffness is required, relative to a continuously distributed design, to attain the same first buckling stress. For identical longitudinally periodic plates, fixed positive edge clearance and a target sufficiently close to free buckling, we derive a sharp inverse-design law. The continuous optimum can be realized by two uniform rows at the extreme permitted transverse positions. If $\Lambda_\star$ denotes the stiffness per unit length of either row, the additional stiffness is $16L^4\Lambda_\star^2H_I/(D_rN^3)+o(N^{-3})$, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative flexural rigidity. The lower bound permits arbitrary transverse and longitudinal locations, clustering and unequal positive stiffnesses. Uniform longitudinal grids with asymptotically half the connectors on each row attain the coefficient. Surface contact enters the result through the continuous target stiffness. Near onset its reduction relative to the unconstrained design is obtained explicitly from the free transverse mode. The proof uses admissible perturbations supported away from the active contact set and the high-frequency compliance of the full plate fields.
+Consider two overlapping, axially compressed Kirchhoff–Love plates. A manufacturer can choose the positions and opening stiffnesses of at most $N$ connectors inside the overlap. We ask how much additional total stiffness is required, relative to a continuously distributed design, to attain the same first buckling stress. For identical longitudinally periodic plates, fixed positive edge clearance and a target sufficiently close to free buckling, we derive a sharp inverse-design law. The continuous optimum can be realized by two uniform rows at the extreme permitted transverse positions. If $\Lambda_\star$ denotes the stiffness per unit length of either row, the additional stiffness is $16L^4\Lambda_\star^2H_I/(D_rN^3)+o(N^{-3})$, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative flexural rigidity. The lower bound permits arbitrary transverse and longitudinal locations, clustering and unequal positive stiffnesses. Uniform longitudinal grids with asymptotically half the connectors on each row attain the coefficient. Surface contact enters the result through the continuous target stiffness. Near onset its reduction relative to the unconstrained design is obtained explicitly from the free transverse mode. The proof uses admissible perturbations supported away from the active contact set and the high-frequency compliance of the full plate fields. A second limit concerns the two extreme rows as their clearance vanishes. We derive the sharp logarithmic minimum count for a fixed stress between the edge and compatibility ceilings. A positive boundary average and a matching common displacement of both sheets determine the exact compliance added by discrete sampling.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -13,6 +13,8 @@ An increase in connector stiffness can compensate for some of the relative motio
 Analytical models of built-up members already resolve discrete fastener locations and their influence on flexural buckling [1]. Generalized beam theory also accommodates fasteners of adjustable stiffness and resolves competing cross-sectional deformation modes [2]. In a separate line of work, complementarity eigenvalue formulations describe plate buckling against unilateral obstacles [3]. Here the unknown is a stiffness distribution, and stability must hold against every displacement satisfying nonpenetration throughout the overlap. The continuous and discrete design problems therefore share both a target stress and a contact constraint. This makes their difference an intrinsic cost of restricting the connector count within the specified model.
 
 The argument has three parts. First, a translated family of critical gaps identifies where continuous stiffness can be most effective. Second, independent plate perturbations in contact-free bands give a lower bound for every discrete competitor. Third, a stiffness correction on equally spaced grids recovers feasibility against the full cone of displacements. The equality of the two bounds determines the coefficient. No assumed finite collection of plate modes enters the structural stability constraint.
+
+A different design question arises if the allowed rows approach the physical edges. How many sites are necessary even if individual stiffness is unlimited? Sections 8.12–8.15 identify a logarithmic count threshold, the budget penalty below the critical log ratio and the compatible moment controlling its high-target limit. These are leading extreme-row laws. The unrestricted transverse design in this same clearance limit can use interior sites and has a different cost.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -377,23 +379,53 @@ $$
  \quad\Longrightarrow\quad
  \epsilon^2K_{R,N}^\star\to 2L\kappa_\star(\sigma).
 $$
-The lower bound relaxes the count constraint. Equal longitudinal grids attain the upper limit. In discrete test pairings the Fourier aliases of the inward gap difference have total squared-error bound proportional to $(1+\max(0,\log(h/\epsilon)))/n$ on bounded-energy fields. Positivity then recovers the continuum inward-slope penalty. For each fixed finite count, in contrast, smooth logarithmic cutoffs around finitely many limiting edge points impose exact rigid constraints at arbitrarily small energy cost on an edge-zero trial. This gives joint paths with increasing count for which no extreme-row layout attains the target, however stiff the springs. Unrestricted transverse placement still converges to the finite budget $K_P(\sigma,0)$ along every joint path. These results establish path dependence; the transition at a finite positive limit of $\log(h/\epsilon)/n$ remains open.
+The lower bound relaxes the count constraint. Equal longitudinal grids attain the upper limit. In discrete test pairings the Fourier aliases of the inward gap difference have total squared-error bound proportional to $(1+\max(0,\log(h/\epsilon)))/n$ on bounded-energy fields. Positivity then recovers the continuum inward-slope penalty. For each fixed finite count, in contrast, smooth logarithmic cutoffs around finitely many limiting edge points impose exact rigid constraints at arbitrarily small energy cost on an edge-zero trial. This gives joint paths with increasing count for which no extreme-row layout attains the target, however stiff the springs. Unrestricted transverse placement still converges to the finite budget $K_P(\sigma,0)$ along every joint path. These results establish path dependence; the finite positive limit of $\log(h/\epsilon)/n$ is treated next.
 
 ### 8.13 Logarithmic minimum count and critical-regime bounds
 
 The [count and capacity supplement](../docs/LOGARITHMIC_COUNT_CAPACITY.md) extends the supercritical collapse to arbitrary point distributions on the extreme pair, including clustered layouts. A multiscale cutoff formed by mollifying the union of neighborhoods of the projected boundary sites gives a squared $H^2$ modification bound $C_u(1/n+n/\log(h/\epsilon))$ for smooth edge-zero trials, independent of clustering. Thus for every path with $\log(h/\epsilon)/n\to\infty$ the supremum of rigid-layout first stresses tends to $\sigma_E$. In combination with §8.12, the minimum feasible extreme-row count at fixed $\sigma_E<\sigma<\sigma_C$ obeys $N_{\min}=\Theta(\log(L/\epsilon))$.
 
-For equal grids and $\log(h/\epsilon)/n\to\rho\in(0,\infty)$, let $\epsilon^2\Lambda\to\kappa>0$. Write
-$
- A_f=\tfrac14+\frac{2}{(1-\nu)(3+\nu)},\qquad
- r_f=\frac{L\rho A_f}{\pi D_s},\qquad r_c=\frac{3L\rho}{4\pi D_s}.
-$
-A free-edge/interior slope compliance calculation and aliasing lower-energy estimate, together with an independent admissible two-sheet logarithmic cutoff, yield
-$
- F_s((\kappa^{-1}+r_f)^{-1})\le\liminf F_{\epsilon,n}
- \le\limsup F_{\epsilon,n}\le F_s((\kappa^{-1}+r_c)^{-1}).
-$
-For rigid arrays replace $\kappa^{-1}$ by zero. The lower bound permits unconstrained microscopic slope response, while the upper bound uses a nonpenetrating recovery. The two constants differ. Thus $\rho<\pi D_s/(L A_f\kappa_\star)$ guarantees grid feasibility for sufficiently large scaled stiffness, and $\rho>4\pi D_s/(3L\kappa_\star)$ rules out even rigid equal grids. These are sufficient and necessary comparisons for grids, not a sharp threshold or a proof of optimality among arbitrary layouts. The exact critical unilateral cell problem remains open.
+The preliminary grid bounds in (C10) used respectively the unconstrained slope compliance and a radial gap cutoff. Their dimensionless constants $A_f=1/4+2/[(1-\nu)(3+\nu)]$ and $3/4$ differ. Both can be improved, and the improved values agree.
+
+### 8.14 Exact critical compliance and optimal count
+
+Assume the clamped-gap screen of §8.10. Let $n=\lfloor N/2\rfloor$, $h=L/n$, $\log(h/\epsilon)/n\to\rho\in(0,\infty)$ and $\epsilon^2 K/(2L)\to\kappa\in(0,\infty]$ for the total available stiffness $K$ on the extreme pair. Define
+$$
+ z=1+\nu,\qquad A=\frac14+\frac6{12-z^2},\qquad
+ r=\frac{L A\rho}{\pi D_s}.
+$$
+The [critical-capacity theorem and proof](../docs/SHARP_CRITICAL_CAPACITY.md) give the same limiting first stress for equal grids and for the supremum over arbitrary positions, clustering, row allocations and spring stiffnesses on this pair:
+$$
+ \boxed{\lim F^{\rm opt}_{N,\epsilon}(K)=F_s((\kappa^{-1}+r)^{-1}).}
+$$
+The rigid limit uses $\kappa^{-1}=0$. The additional compliance $r$ has units of inverse force. At each physical edge one sheet ends and the other continues. To bound the sampled gap from below, subtract a convex average of the boundary trace and its positive Poisson smoothing from the sampled opening before dividing by $\epsilon$. The weight $4z/(12-z^2)$ on the smoothed part minimizes the high-frequency compliance while preserving the inequality by nonpenetration. For the matching upper bound, a common angular displacement on both sheets lowers the bending energy without changing the gap. Grouping sites in logarithmic blocks confines the cost of unresolved clusters to a vanishing error. Translation and reflection of the trial fields then bound every competing layout.
+
+For $\sigma_E<\sigma<\sigma_C$ put $\rho_c=\pi D_s/(L A\kappa_\star(\sigma))$. Then
+$$
+ \boxed{\lim\frac{\epsilon^2 K^\star_{R,N}}{2L}=
+ \begin{cases}
+ \kappa_\star/(1-\rho/\rho_c),&0<\rho<\rho_c,\\
+ +\infty,&\rho\ge\rho_c,
+ \end{cases}
+ \qquad
+ \lim_{\epsilon\downarrow0}\frac{N_{\min}}{\log(L/\epsilon)}=\frac{2}{\rho_c}.}
+$$
+Strictly above $\rho_c$ even rigid layouts fail eventually. At equality the limiting rigid stress is exactly the target; the leading law leaves eventual finite feasibility there undecided. Uniform grids attain the limiting optimum with arbitrary row phases. A positive fraction of exponentially small nearest-neighbor gaps causes strict loss below the compatibility plateau. These results give no finite integer rounding guarantee.
+
+### 8.15 Compatible moment and the high-target limit
+
+The [rotational ceiling proof](../docs/ROTATIONAL_CEILING.md) gives a finite spectral coefficient. In any real basis of the first compatible eigenspace let $U$ be the geometric Gram matrix and $V$ the $L^2(dx)$ Gram matrix of the two per-sheet interface moment traces taken on the overlap side. Then
+$$
+ \mathcal C=\tfrac12\lambda_{\max}(V,U),\qquad
+ F_s(k)=\sigma_C-\mathcal C/k+O(k^{-2}).
+$$
+The factor one half follows from the nonnegative inward slopes and the reversal of each moment under a half-period translation. For the simple even solution of §8.9 this reduces to $L M_C^2/(2G[u_C])$. If $\mathcal C>0$ then $\kappa_\star=\mathcal C/(\sigma_C-\sigma)+O(1)$ as $\sigma\uparrow\sigma_C$. In particular
+$$
+ \lim_{\sigma\uparrow\sigma_C}(\sigma_C-\sigma)
+ \lim_{\epsilon\downarrow0}\frac{N_{\min}(\epsilon,\sigma)}{\log(L/\epsilon)}
+ =\frac{2L A\mathcal C}{\pi D_s}.
+$$
+The count and clearance limit comes first. No fixed-positive-clearance divergence exponent follows from this expansion.
 
 ## 9. Discussion and conclusions
 
@@ -401,7 +433,7 @@ In the fixed-clearance near-onset regime, an optimal continuous design concentra
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 
-Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof. The law concerns scalar opening transfer and a periodic elastic instability. Section 8.12 treats simultaneous zero clearance for the extreme-row leading budget. Extending the fixed-clearance excess-cost coefficient to that limit, finite-footprint shear transfer, initial interface pressure and post-buckling strength requires additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
+Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof of (7). That law concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Extending the fixed-clearance excess-cost coefficient to that limit, finite-footprint shear transfer, initial interface pressure and post-buckling strength requires additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 

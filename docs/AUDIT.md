@@ -225,3 +225,9 @@ The proposed equality in (E12) fails for the periodic unilateral plate family wi
 ## Logarithmic count and critical-regime comparison
 
 [LOGARITHMIC_COUNT_CAPACITY.md](LOGARITHMIC_COUNT_CAPACITY.md) proves uniform arbitrary-layout supercritical collapse and the two-sided order Theta(log(L/epsilon)) for minimum feasible extreme-row count. For equal grids at finite positive log(h/epsilon)/n it derives an unconstrained Fourier-compliance lower stress bound and a cone-preserving two-sheet cutoff upper stress bound. The constants differ. Neither exact critical homogenization nor optimal-layout sharp prefactor is claimed. Symbolic local coefficient checks executed; no new numerical branch, FE, full suite or experiment.
+
+## Sharp critical law and rotational high-target expansion
+
+[Sharp critical capacity](SHARP_CRITICAL_CAPACITY.md) supersedes the gap between C8 and C9. H3 uses a positive boundary average, H5 uses a common angular lift and H7 controls arbitrary clusters by groups on separate logarithmic blocks. H8–H9 are for the two extreme rows only. Rigid failure strictly above the threshold and divergence of scaled finite budgets at equality are distinct conclusions. No exact finite count or subleading log-log term is claimed.
+
+[Rotational ceiling](ROTATIONAL_CEILING.md) proves R4 on the edge-zero cone by a moment trace identity, stabilization on the spectral complement and a positive Poisson lift. The coefficient includes half of the squared signed response for this fundamental harmonic. R5–R6 require a nonzero coefficient and iterated limits. The conjectural cubic law for fixed positive clearance and general optimal support at finite loads are outside these results.

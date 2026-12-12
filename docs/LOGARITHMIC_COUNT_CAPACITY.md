@@ -4,6 +4,8 @@ Continuation of [JOINT_COUNT_CLEARANCE](JOINT_COUNT_CLEARANCE.md) at 8ceaeea. Mo
 
 **Results:** (i) a layout-uniform supercritical obstruction; (ii) the sharp order of minimum feasible count, Theta(log(L/epsilon)); (iii) explicit two-sided effective-stiffness bounds in the critical logarithmic regime for equal grids. The critical-regime constants do not match. Neither an exact unilateral effective coefficient nor the sharp arbitrary-layout count prefactor is claimed.
 
+**Continuation.** [Sharp critical capacity](SHARP_CRITICAL_CAPACITY.md) resolves the critical coefficient and the matching count prefactor. C5–C12 below retain their role as preliminary comparisons. [Rotational ceiling](ROTATIONAL_CEILING.md) treats the subsequent high-target limit.
+
 ## 1. Uniform multiscale modification for arbitrary layouts
 
 Let n=floor(N/2), h=L/n for N>=2, and let P be any at most N sites on the two extreme rows. Project the left-row sites to the physical edge y=0, obtaining a finite set E of points on the periodic line, and treat the other edge by reflection. Use a fixed smooth edge-zero feasible trial u with G[u]=1, B[u]<=sigma_E+eta. Such trials are dense by the Fejer/polynomial repair argument of JOINT_COUNT_CLEARANCE §2. On a neighborhood of the edge, its gap satisfies |g|<=C_u y and |Dg|+|D²g|<=C_u.
