@@ -75,3 +75,8 @@ The fixed-target results in the floating diagnostics above are superseded by [CE
 ## Independent element-energy follow-up
 
 [FINITE_STRIP.md](FINITE_STRIP.md) gives conforming transverse cubic Hermite/Fourier numerical checks and twelve independently verified rational full-cone trials. The earlier no-FE statement refers to the original spectral certificate; no shell/solid FE or physical test has been performed. The one-sided trial certificates must not be used to subtract two lower bounds and infer a certified discrete excess.
+
+
+## Extended overlap verification
+
+See [EXTENDED_CHECKS](EXTENDED_CHECKS.md) for the completed analytical extensions and plate-field checks. Commands and recorded outputs distinguish directed continuum enclosures from finite-space floating-point results.

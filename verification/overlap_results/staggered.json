@@ -1,0 +1,190 @@
+{
+  "model": "Fourier / Hermite FE",
+  "modes": 512,
+  "h": 1.25,
+  "overlap": 20.0,
+  "epsilon": 5.0,
+  "closed": {
+    "sigma0": 1.493833022071262,
+    "delta0": 0.14633040437861666,
+    "delta_e": 0.07310400127125938,
+    "bfrak": 0.04816936949308724,
+    "J_partial": 3.4259156201737553,
+    "J_tail_bound": 0.00015346513964735865,
+    "slope": 41520.161485340155,
+    "quadratic": 61304700.16556569,
+    "margins": [
+      10.599316964983721,
+      461.4314635791728
+    ],
+    "edge_moment": 1.3552527156068805e-19,
+    "edge_shear": 0.0
+  },
+  "targets": [
+    {
+      "d": 3e-05,
+      "stress": 1.4938630220712619,
+      "continuum": {
+        "Klo": 1.3019040920644238,
+        "Khi": 1.3019040920955858,
+        "phase_lower_mm": 0.0,
+        "sector_count": 512,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 2.8886872819981757e-16,
+        "lower_density": 0.0006509520460322119,
+        "gap_lower": -1.0021887833500109e-13,
+        "repair": 1.100218878335001e-12,
+        "trace_contact_error": 1.002862493900969e-13,
+        "pressure_min": 9.063799001058666e-05,
+        "mass_error": 0.0,
+        "imbalance": 2.8499216229802037e-13,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8792726582965577,
+        "complementarity": 3.744619439201619e-18,
+        "target_stationarity_energy": 2.8886872819981757e-16
+      },
+      "bilateral": 11.243401153861576,
+      "grids": [
+        {
+          "Klo": 1.301920892347767,
+          "Khi": 1.3019211196755511,
+          "phase_lower_mm": 15.625,
+          "sector_count": 512,
+          "sector_span_mm": 62.5,
+          "upper_energy": 2.5989326632146485e-16,
+          "lower_density": 0.0006509604461738834,
+          "gap_lower": -3.0911840663652094e-09,
+          "repair": 3.0921840663652093e-09,
+          "trace_contact_error": 9.875544561804253e-13,
+          "pressure_min": 9.063817225465652e-05,
+          "mass_error": 2.9904678832176975e-16,
+          "imbalance": 2.0097439409164536e-12,
+          "psi_peak_y": 15.0,
+          "psi_mid_ratio": 0.8792723254355874,
+          "complementarity": 8.203319972150579e-17,
+          "target_stationarity_energy": 3.895979032102227e-12,
+          "N": 32,
+          "layout": "staggered",
+          "n1": 16,
+          "n2": 16,
+          "Rlo": 1.035722647943479,
+          "Rhi": 1.0497391524080169
+        },
+        {
+          "Klo": 1.3019060379504857,
+          "Khi": 1.3019060825512874,
+          "phase_lower_mm": 23.406982421875,
+          "sector_count": 512,
+          "sector_span_mm": 31.25,
+          "upper_energy": 3.487834978447321e-16,
+          "lower_density": 0.0006509530189752428,
+          "gap_lower": -2.3557777989457057e-11,
+          "repair": 2.4557777989457057e-11,
+          "trace_contact_error": 1.5459234034026619e-12,
+          "pressure_min": 9.063800012287728e-05,
+          "mass_error": 1.4952367713621506e-16,
+          "imbalance": 1.3196577112952548e-08,
+          "psi_peak_y": 15.0,
+          "psi_mid_ratio": 0.8792726418160718,
+          "complementarity": 1.0754508721840762e-16,
+          "target_stationarity_energy": 9.754461851921557e-13,
+          "N": 64,
+          "layout": "staggered",
+          "n1": 32,
+          "n2": 32,
+          "Rlo": 0.9596836845906298,
+          "Rhi": 0.9816958949348201
+        },
+        {
+          "Klo": 1.3019043412701432,
+          "Khi": 1.301904352428382,
+          "phase_lower_mm": 3.90625,
+          "sector_count": 512,
+          "sector_span_mm": 15.625,
+          "upper_energy": 1.8519993234272277e-16,
+          "lower_density": 0.0006509521706350716,
+          "gap_lower": -4.71015316812319e-12,
+          "repair": 5.71015316812319e-12,
+          "trace_contact_error": 1.3009164101907719e-13,
+          "pressure_min": 9.063799092303032e-05,
+          "mass_error": 2.990473865991658e-16,
+          "imbalance": 4.780272474787666e-13,
+          "psi_peak_y": 5.0,
+          "psi_mid_ratio": 0.8792726578989816,
+          "complementarity": 1.6774123480182068e-17,
+          "target_stationarity_energy": 2.4419524244025925e-13,
+          "N": 128,
+          "layout": "staggered",
+          "n1": 64,
+          "n2": 64,
+          "Rlo": 0.9831308897598746,
+          "Rhi": 1.0272792394874226
+        },
+        {
+          "Klo": 1.3019041228293093,
+          "Khi": 1.3019041256621042,
+          "phase_lower_mm": 0.0,
+          "sector_count": 512,
+          "sector_span_mm": 7.8125,
+          "upper_energy": 2.3321880914899785e-16,
+          "lower_density": 0.0006509520614146547,
+          "gap_lower": 5.450915500388833e-13,
+          "repair": 1e-12,
+          "trace_contact_error": 1.3167679434387827e-12,
+          "pressure_min": 9.063799003102027e-05,
+          "mass_error": 0.0,
+          "imbalance": 3.6614780661354427e-09,
+          "psi_peak_y": 5.0,
+          "psi_mid_ratio": 0.879272655890163,
+          "complementarity": 1.6876012388043488e-16,
+          "target_stationarity_energy": 6.215804577319219e-14,
+          "N": 256,
+          "layout": "staggered",
+          "n1": 128,
+          "n2": 128,
+          "Rlo": 0.9700917559673904,
+          "Rhi": 1.060490855286575
+        }
+      ]
+    }
+  ],
+  "free": {
+    "stress": 1.493833022073115,
+    "next_transverse": 32.341621267734766,
+    "delta0": 0.14633040437662714,
+    "delta_e": 0.0731040012702664,
+    "m2": 6.080565335636186
+  },
+  "symbol": [
+    {
+      "m": 8,
+      "diagonal": 2.1425548898308957,
+      "cross": 1.9397636170991466
+    },
+    {
+      "m": 16,
+      "diagonal": 1.6133722262769705,
+      "cross": 1.1678065060834049
+    },
+    {
+      "m": 32,
+      "diagonal": 1.2321192140767496,
+      "cross": 0.48621192698944116
+    },
+    {
+      "m": 64,
+      "diagonal": 1.045188236653148,
+      "cross": 0.09307390736457924
+    },
+    {
+      "m": 128,
+      "diagonal": 0.9998745056584225,
+      "cross": 0.0029164859458231432
+    },
+    {
+      "m": 256,
+      "diagonal": 0.9798678427023799,
+      "cross": 1.746872226541303e-06
+    }
+  ]
+}

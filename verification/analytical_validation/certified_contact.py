@@ -2,6 +2,8 @@
 from fractions import Fraction as F
 from mpmath import iv
 import argparse
+if not __debug__:
+    raise RuntimeError('Interval certificates require enabled assertions')
 iv.dps=75
 I=iv.mpf
 
@@ -49,9 +51,28 @@ def mode():
         return (r**j*f(r*y)+A*s**j*f(s*y))/norm
     return sig,phi
 
-sigma,phi=mode();D0=phi(75)-phi(55);De=phi(70)-phi(60);Se=phi(70)+phi(60);Bfr=2*D0**2+De**2
-assert (1-2*eps/o)*(phi(75)+phi(55))>D0 and Se**2>Bfr
-Y=(130,135,145,150);ph=[phi(y-75) for y in Y]
+sigma,phi=mode()
+
+def configure(overlap=20,clearance=5):
+    """Integer-mm overlap geometry; sheet, material and period stay fixed."""
+    global o,eps,D0,De,Se,Bfr,Y,ph,edge_slope,Fmin_trace,Fmax_trace,tail_sep
+    if not (0<2*clearance<overlap<75):
+        raise ValueError("The derivative certificate here assumes overlap below half the sheet width")
+    o,eps=rat(overlap),rat(clearance)
+    a=75
+    D0=phi(a)-phi(a-overlap)
+    De=phi(a-clearance)-phi(a-overlap+clearance)
+    Se=phi(a-clearance)+phi(a-overlap+clearance)
+    Bfr=2*D0**2+De**2
+    assert (1-2*eps/o)*(phi(a)+phi(a-overlap))>D0 and Se**2>Bfr
+    Y=(150-overlap,150-overlap+clearance,150-clearance,150)
+    ph=[phi(y-a) for y in Y]
+    tail_sep=rat(min(clearance,overlap-2*clearance,150-overlap))
+    edge_slope=phi(a-overlap,1)
+    Fmin_trace=2*phi(rat(F(150-overlap,2)),1)
+    Fmax_trace=phi(a-overlap+clearance,1)+phi(a-clearance,1)
+
+configure()
 
 def solve(A,rhs):
     n=len(rhs);a=[list(row)+[v] for row,v in zip(A,rhs)]
@@ -103,7 +124,7 @@ class Data:
             self.cc.append(work(R,c,c));self.hh.append(work(R,h,h));self.hc.append(work(R,h,c));self.co.append(work(R,co,co))
             assert self.cc[-1]>0 and self.hh[-1]>0 and self.co[-1]>0
         self.R0=(o*eps**2-4*eps**3/3)/D;self.cb=-De/2
-        delta=q*eps*(M+1);W=q*b*(M+1)
+        delta=q*tail_sep*(M+1);W=q*b*(M+1)
         assert delta>30 and 10*(W+4)*iv.exp(-W)/(1-nu)<rat('.5')
         geo=16000*(delta+4)*iv.exp(-delta);pre=self.sig*t/(D*(1-nu**2)*((M+1)*q)**2)
         self.minus=1-geo;self.plus=(1+geo)/(1-pre);assert self.minus>0 and self.plus>1
@@ -137,7 +158,7 @@ class Data:
         gb=4*(val0+2*(sv+vt));sb=2*(der0+2*(sd+dt))
         ch=self.plus*(p*self.Ch+tmax*iv.sqrt(self.Ch*self.Cc));H=10**8
         margin=D0/2-curv-ch*iv.ln(I(H)/M);repair=2*ch/H**2
-        assert margin>0 and gb<D0/2 and sb<phi(55,1)
+        assert margin>0 and gb<D0/2 and sb<edge_slope
         return 4*p*repair+2*Lam*repair**2
     def cont_energy(self,Lam,factor):
         den=[1+Lam*x for x in self.cc]
@@ -147,7 +168,7 @@ class Data:
 
 class Grid:
     def __init__(self,d,n):
-        self.d=d;self.n=n;assert n>=4 and n%2==0
+        self.d=d;self.n=n;assert n>=4
         self.Z=[I(0) for _ in range(n)];self.base=self.Z.copy();self.rad=self.Z.copy();self.D=[self.Z.copy(),self.Z.copy()];self.Zodd=I(0);self.coeff=[{} for _ in range(n)];self.omit=[I(0) for _ in range(n)];cut=min(d.M,800)
         for m in range(-d.M,d.M+1):
             if m==0:continue
@@ -160,7 +181,7 @@ class Grid:
             for z in (0,1):self.D[z][i]+=(-1 if l*z%2 else 1)*d.hc[j]
             if r==1:self.Zodd+=d.co[j]
         self.z=n//2;a=d.M+1
-        self.tail=[d.Cc*(tail3(a+(r-a)%n,n)+tail3(a+(-r-a)%n,n)) for r in range(-n//2,n//2)]
+        self.tail=[d.Cc*(tail3(a+(r-a)%n,n)+tail3(a+(-r-a)%n,n)) for r in range(-(n//2),n-n//2)]
         self.Zodd+=d.plus*self.tail[self.z+1];self.Dmax=mx([abs(x)+y for x,y in zip(self.base,self.rad)])
         # Coefficients of the real trigonometric polynomial for Erel*S.
         # No phase sampling, FFT, or phase-optimum assumption is used.
@@ -206,7 +227,24 @@ class Grid:
             return sum(coeff)-err
         # A phase-independent lower bound on the polynomial; may be loose.
         # If it does not certify, use the separate triangle bound on Erel.
-        return coeff[0]-sum(abs(x) for x in coeff[1:])-err
+        coarse=coeff[0]-sum(abs(x) for x in coeff[1:])-err
+        if coarse>0: return coarse
+        # Curvature-controlled interpolation for interior extrema. All phases
+        # are covered; the tabulated values alone would not certify a sign.
+        steps=256
+        if not hasattr(self,'cos_table'):
+            self.cos_table=[iv.cos(iv.pi*j/steps) for j in range(steps+1)]
+        kept=min(len(coeff)-1,24)
+        residual=err+sum(abs(v) for v in coeff[kept+1:])
+        curvature=sum(j*j*abs(coeff[j]) for j in range(1,kept+1))
+        lo=None
+        for i in range(steps+1):
+            v=coeff[0]
+            for j in range(1,kept+1):
+                k=(i*j)%(2*steps)
+                v+=coeff[j]*self.cos_table[min(k,2*steps-k)]
+            lo=v.a if lo is None else min(lo,v.a)
+        return max(coarse.a,(lo-residual-curvature*(iv.pi/steps)**2/8).a)
     def stable_test(self,Lam):
         p=self.phase_test(Lam,self.d.plus)
         # Only the sign is used, not its magnitude. If the polynomial
@@ -252,7 +290,14 @@ def budget(d,n=None):
             if g.stable_test(rat(cand))>0:
                 h=cand;break
         else:
-            _,h=bisect_sign(lambda x:e(x,d.plus))
+            # A failed sufficient test is inconclusive. Retain the last
+            # proven upper endpoint, independent of the lower witness.
+            left,h=a,F(1,1000)
+            assert g.stable_test(rat(h))>0
+            for _ in range(58):
+                mid=(left+h)/2
+                if g.stable_test(rat(mid))>0: h=mid
+                else: left=mid
     for k in range(16,5,-1):
         l=a*(1-F(1,10**k));v=rat(l)
         if e(v,d.minus)+d.repair(v,Dmax)<0:break
@@ -284,7 +329,7 @@ def exposure(d,K):
     c0=1-nu**2-d.sig*t/(D*(2*q)**2);c1=2*(1-nu)
     A=iv.sqrt(2/c0+2/c1);B=iv.sqrt(2/c1+4+4*nu**2/c0)
     em=2*Tvar*A*A/Q;emp=2*Tvar*A*B*q/Q
-    Fmin=2*phi(65,1);Fmax=phi(60,1)+phi(70,1)
+    Fmin=Fmin_trace;Fmax=Fmax_trace
     # sum_{m>=2}m^-3<=1/4, sum_{m>=2}m^-5<=3/64.
     err=2*(iv.sqrt(Bfr/2)+o*e0p)*e0p+4*(De/2*e1p+Fmax/2*e1+e1*e1p)+4*em*emp*rat(F(3,64))
     margin=De*Fmin/2-err
@@ -293,7 +338,9 @@ def exposure(d,K):
     print('exposure for all 0<dprime<=d: slope error',dec(err,15),'exposure margin',dec(margin,15),'row gap lower bound',dec(rowgap,15),flush=True)
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--M',type=int,default=2000);parser.add_argument('--d',default='1e-6');parser.add_argument('--counts',nargs='*',type=int,default=[64,128,256,512,1024]);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--M',type=int,default=2000);parser.add_argument('--d',default='1e-6');parser.add_argument('--counts',nargs='*',type=int,default=[64,128,256,512,1024]);parser.add_argument('--overlap',type=int,default=20);parser.add_argument('--clearance',type=int,default=5);args=parser.parse_args()
+    configure(args.overlap,args.clearance)
+    if (args.overlap,args.clearance)!=(20,5): print('overlap clearance',args.overlap,args.clearance,flush=True)
     print('sigma0',dec(sigma,30),'bfrak',dec(Bfr,30),flush=True)
     print('Delta0',dec(D0,30),'Deltaeps',dec(De,30),flush=True)
     d=Data(d=args.d,M=args.M);print('J',dec(d.J(),15),flush=True)
@@ -302,6 +349,7 @@ if __name__=='__main__':
     exposure(d,K)
     print('second onset coefficient bracket',dec((K/(2*L)-d.d/Bfr)/d.d**2,9),flush=True)
     for N in args.counts:
-        assert N%4==0
+        assert N%2==0 and N//2>=4
+        if N//2%2: print("half-pitch offset; odd per-row count",N//2,flush=True)
         Kg=budget(d,N//2);R=N**3*(Kg-K)/A
         print('N',N,'Kgrid',dec(Kg,25),'R',dec(R,9),flush=True)

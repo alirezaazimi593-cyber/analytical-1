@@ -22,6 +22,9 @@ def polynomial_integrals(v):
 
 def certify(d,n,phase,lam,fields,ne):
     h=F(150,ne);st=sigma+rat(d);lam=rat(str(lam));edge=F(0);val=F(0);der=F(0);curv=F(0);total=I(0);row=[]
+    if any((F(y)/h).denominator!=1 for y in (130,135,145,150)):
+        raise ValueError('Exact nodal trial requires all observation stations on the mesh')
+    if n is not None and (n<4 or n%2): raise ValueError('This archived trial uses aligned even per-row counts')
     M=len(fields)-1;nodes=[2*int(F(y)/h) for y in (130,135,145,150)]
     for m,f in enumerate(fields):
         # Any integer array is permitted: no claim of exact solution of FE.
@@ -69,6 +72,7 @@ def certify(d,n,phase,lam,fields,ne):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--ne',type=int,default=120);p.add_argument('--M',type=int,default=128);p.add_argument('--d',default='1e-6');p.add_argument('--counts',nargs='*',type=int,default=[8,16,32,64]);a=p.parse_args()
+    if any(N<8 or N%4 for N in a.counts): p.error('aligned trial count must be a multiple of four, at least eight')
     data=Data(a.ne,a.M,float(a.d));print('ne M d',a.ne,a.M,a.d,flush=True)
     for N in [0]+a.counts:
         n=N//2 if N else None

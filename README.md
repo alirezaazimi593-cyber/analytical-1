@@ -60,3 +60,8 @@ For the history, see the [research record](docs/RESEARCH_RECORD.md), [source inv
 [Directed-interval scalar contact verification](verification/analytical_validation/CERTIFIED.md): fixed-target continuous and aligned-grid budgets, analytic Fourier tail bounds, global continuous placement certificate for the reference geometry and independent bilateral comparison. This is not FE or experimental validation.
 
 [Independent finite-strip validation](verification/analytical_validation/FINITE_STRIP.md) adds conforming transverse cubic Hermite/Fourier energy assembly, curvature conditioning, separate mesh and harmonic refinements, and twelve exact one-sided full-contact trial certificates. The manuscript §8.4 reports both the full-continuum directed bounds and the independent finite-strip diagnostics, including truncation errors. No shell/solid FE or physical test is claimed.
+
+
+## Extended overlap verification
+
+The [extended verification](verification/analytical_validation/EXTENDED_CHECKS.md) adds a second full-continuum overlap geometry, symmetry-compatible staggered contact grids, an offset-dependent bilateral formula and independent full-field plate FE checks. Manuscript sections 8.5–8.6 report the results.

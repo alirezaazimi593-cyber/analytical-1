@@ -230,13 +230,13 @@ Taking $\epsilon\downarrow0$ subsequently gives $1/9$. The corresponding continu
 ### 8.4 Numerical verification and independent finite-strip check
 
 As a reproducible example, take $E=200000$ MPa, $\nu=0.3$, $t=1.5$ mm, $b=150$ mm, $o=20$ mm, $L=1000$ mm and $\epsilon=5$ mm. The free stress is enclosed in $[1.493833022071262207528240241235,1.493833022071262207528240241236]$ MPa. The independently evaluated mode satisfies both inequalities (5); $\mathfrak b$ is enclosed in $[0.048169369493087710475991673073,0.048169369493087710475991673074]$ and Appendix C gives $J\in[3.425935044965975,3.425935065170714]$. For the fixed target increment $d=10^{-6}$ MPa the full-continuum continuous optimum and leading coefficient are enclosed in
-$
- K_\infty^\star\in[0.0415815093539472460031587,0.0415815093539472640377098]\ {\rm N/mm},
-$
-$
- A_{\rm th}\in[0.0005422065726882747051,0.0005422065726884238205]\ {\rm N/mm}.
-$
-The directed-interval energy computation uses a point-contact relaxation for the stable bound and an explicitly repaired nonpenetrating full-domain trial for the unstable bound. It controls all longitudinal phases and the omitted harmonic tail. The phase-averaged continuous witness exposure and contact-free row-gap margins are positive uniformly for this geometry and $0<d\le10^{-6}$ MPa. For equal aligned grids of even $N/2$ points per row, calculate the discrete common-density budget independently at this same target. Define $R_N=N^3(K_N^{\rm grid}-K_\infty^\star)/A_{\rm th}$.
+$$
+ K_\infty^\star\in[0.0415815093539472460031587,0.0415815093539472640377098]\ {\mathrm{N/mm}},
+$$
+$$
+ A_{\mathrm{th}}\in[0.0005422065726882747051,0.0005422065726884238205]\ {\mathrm{N/mm}}.
+$$
+The directed-interval energy computation uses a point-contact relaxation for the stable bound and an explicitly repaired nonpenetrating full-domain trial for the unstable bound. It controls all longitudinal phases and the omitted harmonic tail. The phase-averaged continuous witness exposure and contact-free row-gap margins are positive uniformly for this geometry and $0<d\le10^{-6}$ MPa. For equal aligned grids of even $N/2$ points per row, calculate the discrete common-density budget independently at this same target. Define $R_N=N^3(K_N^{\mathrm{grid}}-K_\infty^\star)/A_{\mathrm{th}}$.
 
 | Total $N$ | Full-continuum directed interval for $R_N$ |
 |---:|---:|
@@ -252,6 +252,36 @@ The directed-interval energy computation uses a point-contact relaxation for the
 A separate conforming Hermite–Fourier finite-strip calculation assembles the full-width element energies and uses no analytic Green response, previous stiffness budget or fitted asymptotic coefficient. Its fundamental is enriched by the exact free shape to resolve the small target increment. With 480 transverse cubic elements, the finite-strip ratios at $N=512,1024$ are approximately $(0.93251,0.78439)$ for maximum longitudinal index 512, $(0.98084,0.92656)$ for index 1024, and $(0.99514,0.97201)$ for index 2048. The gradual convergence, and the large pre-asymptotic ratios at small counts in the full-continuum calculation, are retained rather than fitted away. Twelve reconstructed finite-strip fields have been checked by rational polynomial integration and outward-rounded mode/stress arithmetic: nonpenetration holds throughout the overlap and their full target energies are strictly negative at the reported trial stiffnesses. These are independent one-sided instability certificates; they are not two-sided FE bounds on the difference of the two optima. At the finest reported finite-strip setting the absolute continuous-budget error still exceeds the high-count excess, so apparent agreement of the ratio alone is insufficient to certify FE accuracy.
 
 The complete derivations, numerical error checks, executable source, raw outputs, and reproduction commands are in [directed continuum verification](../verification/analytical_validation/CERTIFIED.md) and [independent finite-strip verification](../verification/analytical_validation/FINITE_STRIP.md). The numerical example checks the model and its sharp law, not physical screw transfer or an experiment. It does not certify finite-count optimality for arbitrary irregular layouts. Full shell/solid FE and physical measurements remain separate: the stiffness difference at $N=512$ is of order $4.05\times10^{-12}$ N/mm, extremely small relative to the continuous budget, and the ideal point model does not impose a practical minimum fastener pitch.
+
+### 8.5 Independent checks of the exponent, geometry and row offset
+
+The coefficient and the exponent can be tested separately. Let $D_N=K_N^{\mathrm{grid}}-K_\infty^\star$ for an aligned grid and use the same fixed target $d=10^{-6}$ MPa at both counts. From independently enclosed budgets, form $p_N=\log_2(D_N/D_{2N})$. Theoretical coefficient (7) is absent from this operation. For $N=64,256,512$ the respective enclosures are $[3.9362781,3.9362785]$, $[3.1230605,3.1230750]$ and $[3.0037873,3.0042008]$. A slope fitted at intermediate counts would give a materially different exponent.
+
+A second continuum check doubles the overlap and edge clearance to $o=40$ mm and $\epsilon=10$ mm, keeping all sheet properties, period and stress increment fixed. Both conditions (5) are reevaluated. The certified transverse exposure margin exceeds 0.000641907842370 and the normalized critical gap on either spring row exceeds 0.102964412402479 for $0<d'\le10^{-6}$ MPa. The extreme permitted rows thus realize the global continuous budget in this range. At $d=10^{-6}$ MPa the budget lies in $[0.0148007474454827268751846,0.0148007474454827422316595]$ N/mm. The projected-compliance coefficient $J$ lies in $[9.706641344203805,9.706643073792561]$.
+
+A half-pitch shift of the upper grid provides a contact test with different connector coordinates. For $n=N/2$ equally spaced sites per row, a half-period translation shifts a grid by $n/2$ pitches. The sheet-exchange symmetry therefore applies to aligned grids for even $n$ and half-pitch grids for odd $n$. In the latter case the factor $(-1)^m$ in the reflected row trace must be retained at the original harmonic $m=r+\ell n$ before summing aliases. Contact pressure is free to develop anywhere in the overlap. A stable upper endpoint tests every mode phase; a lower endpoint uses a repaired full-surface trial as in Section 8.4.
+
+| Geometry $(o,\epsilon)$ in mm | Grid | $N$ | Directed interval for $R_N$ |
+|---|---|---:|---:|
+| $(20,5)$ | half-pitch | 30 | $[1.739867241,1.742523062]$ |
+| $(20,5)$ | half-pitch | 62 | $[1.049889321,1.049907676]$ |
+| $(20,5)$ | half-pitch | 126 | $[1.364982263,1.364984342]$ |
+| $(20,5)$ | half-pitch | 510 | $[1.002726800,1.002756004]$ |
+| $(40,10)$ | aligned | 64 | $[1.576234608,1.576235124]$ |
+| $(40,10)$ | aligned | 256 | $[1.002713625,1.002726214]$ |
+| $(40,10)$ | aligned | 512 | $[0.999981295,1.000041332]$ |
+
+![Normalized excess stiffness at fixed target increment of one millionth of a megapascal. Symbols give interval midpoints and error bars give directed enclosures. The right panel enlarges the high-count range. Connecting lines identify each count sequence.](connector-validation.png)
+
+For the bilateral control, the two critically loaded residues can also be tested without imposing sheet-exchange symmetry. If the upper row is offset by $\delta$ pitches, its alias at $m=1+\ell n$ has relative phase $e^{2\pi i\ell\delta}$ after removal of the fundamental phase. With critical observation matrix $C$, let $Z$ sum the complementary two-row Green matrices conjugated by $\mathrm{diag}(1,e^{2\pi i\ell\delta})$. The necessary and sufficient common-density stiffness is $2L/\lambda_{\min}(CC^*/d-Z)$ for a positive denominator. At $N=14$ in the reference geometry the budgets at offsets $0,1/4,1/2$ are respectively $0.3742596015$, $0.3742971013$ and $0.3743253556$ N/mm (rounded). The analytical supplement gives the derivation, all fifteen interval comparisons, tail control, and the scalar cross-check available at symmetry-compatible offsets.
+
+### 8.6 Independent field and real-space finite-element checks
+
+For the reference geometry, the Fourier/Hermite model with maximum transverse element length 1.25 mm gives $\sigma_0=1.493833022073115$ MPa, the second transverse stress in the fundamental block 32.34162 MPa, and the first stress in the second longitudinal block 6.08057 MPa. Its normalized $\Delta_0=0.1463304043766$ agrees with the determinant check in Section 8.4. In the periodic tensor-spline calculation with 4096 longitudinal cells and transverse spacing 0.625 mm, a physical sinusoidal row load at $m=256$ gives diagonal and cross responses of 0.99805 and 0.00000186 in units $\gamma/|m|^3$ from (9).
+
+An additional series at $d=3\times10^{-5}$ MPa compares the prescribed continuous-row design with aligned discrete grids at the same physical target. This increment is above the quantitative global-exposure interval established in Section 8.4. Here the normalization uses the computed continuous *two-row* budget. At $N=512$ the Fourier/Hermite calculation gives $R_N\in[0.977,1.015]$ and the tensor-spline calculation gives $[0.974,1.011]$ (outward display rounding). Each interval covers the phase and contact tests in the respective finite space in floating-point arithmetic. The two formulations share transverse element work and complementary elimination. Their absolute continuous budgets differ by more than the small discrete excess; these finite-space intervals do not certify the continuum subtraction.
+
+A separately assembled real-space tensor plate model searches the entire overlap for penetration, adds contact sites and releases negative reactions. For 128 longitudinal cells and 30 transverse elements per sheet at the same target, its continuous budget is 1.30128216 N/mm for the prescribed common cosine orientation. For 16 aligned connectors the two orientations tested give 1.30084102 and 1.30247101 N/mm. Across ten matched mesh, count and phase comparisons, the maximum relative difference between direct and condensed budgets was $5.37\times10^{-9}$. Selecting the smaller result would miss the governing orientation even on the same mesh. With variable individual stiffness at twelve fixed sites, full-surface witness cuts and feasible finite-space designs give budget bounds of $[1.30384,1.30422]$ N/mm for a 4:8 row allocation, $[1.30854,1.31141]$ for the specified clustered sites and $[1.40166,1.40488]$ with four sites moved to mid-overlap. These are optimization brackets for the specified layouts, with no asserted universal finite-count ranking. The code, raw endpoints, optimality gaps, field checks and reproduction commands are given in the [analytical and field verification supplement](../verification/analytical_validation/EXTENDED_CHECKS.md).
 
 ## 9. Discussion and conclusions
 

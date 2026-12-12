@@ -1,0 +1,292 @@
+[
+  {
+    "nx": 64,
+    "ne": 30,
+    "N": 0,
+    "phase": 0.0,
+    "K": 1.2923321022666097,
+    "target_energy": -5.0465325142487125e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        500.00000576145953,
+        20.0
+      ],
+      [
+        -2.970186527818442e-06,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.000487917257028e-05,
+      9.00047810612431e-05
+    ],
+    "minimum_searched_gap": 8.882100341437249e-16,
+    "reaction_minus_work": -6.304132365531566e-10,
+    "residual_inf": 4.966763434587111e-12,
+    "complementarity": 4.996351975632098e-19,
+    "condensed_fixed_phase": 1.2923321061424695,
+    "relative_difference": -2.9991206106097615e-09
+  },
+  {
+    "nx": 64,
+    "ne": 30,
+    "N": 16,
+    "phase": 0.0,
+    "K": 1.2918960036214766,
+    "target_energy": -4.8737743848321566e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        500.0000017055771,
+        20.0
+      ],
+      [
+        4.21905517578125e-06,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.001116775446278e-05,
+      9.001106850380952e-05
+    ],
+    "minimum_searched_gap": -1.9984014443252818e-15,
+    "reaction_minus_work": -5.53851089780445e-10,
+    "residual_inf": 6.068730222449686e-12,
+    "complementarity": 1.5989209468016453e-19,
+    "condensed_fixed_phase": 1.2918960073879684,
+    "relative_difference": -2.9154759853651793e-09
+  },
+  {
+    "nx": 64,
+    "ne": 30,
+    "N": 16,
+    "phase": 0.39269908169872414,
+    "K": 1.2935037999958534,
+    "target_energy": -5.763503213638936e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        562.5000140190878,
+        20.0
+      ],
+      [
+        62.49998232815415,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      8.99933181880556e-05,
+      8.999319591590354e-05
+    ],
+    "minimum_searched_gap": -6.723916928748805e-15,
+    "reaction_minus_work": -7.180624803327023e-10,
+    "residual_inf": 6.788116314868809e-12,
+    "complementarity": 2.798706513687828e-19,
+    "condensed_fixed_phase": 1.2935038041601135,
+    "relative_difference": -3.2193643609766777e-09
+  },
+  {
+    "nx": 64,
+    "ne": 30,
+    "N": 32,
+    "phase": 0.0,
+    "K": 1.29230539808905,
+    "target_energy": -5.1909966939083646e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        500.0000144878936,
+        20.0
+      ],
+      [
+        1.416015625e-05,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.000560912000021e-05,
+      9.000550448568796e-05
+    ],
+    "minimum_searched_gap": 3.3448908189852807e-19,
+    "reaction_minus_work": -7.701484604502671e-10,
+    "residual_inf": 4.812587026551787e-12,
+    "complementarity": 3.198911574367544e-19,
+    "condensed_fixed_phase": 1.2923054019944937,
+    "relative_difference": -3.0220749214153826e-09
+  },
+  {
+    "nx": 64,
+    "ne": 30,
+    "N": 32,
+    "phase": 0.19634954084936207,
+    "K": 1.292425219736726,
+    "target_energy": -5.206974445799012e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        531.249998730172,
+        20.0
+      ],
+      [
+        31.249995529651642,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.000380292881217e-05,
+      9.000368975214127e-05
+    ],
+    "minimum_searched_gap": -3.1086244689504383e-15,
+    "reaction_minus_work": -5.538236129584757e-10,
+    "residual_inf": 6.623641132913698e-12,
+    "complementarity": 7.993968675500567e-20,
+    "condensed_fixed_phase": 1.2924252236471625,
+    "relative_difference": -3.025657769262548e-09
+  },
+  {
+    "nx": 128,
+    "ne": 30,
+    "N": 0,
+    "phase": 0.0,
+    "K": 1.3012821616291654,
+    "target_energy": -7.450510613191477e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        499.9999799909376,
+        20.0
+      ],
+      [
+        6.0272216796875e-06,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.059724212365793e-05,
+      9.059713225817059e-05
+    ],
+    "minimum_searched_gap": -4.218847493575595e-15,
+    "reaction_minus_work": 2.8936596921364357e-09,
+    "residual_inf": 6.946263129804911e-12,
+    "complementarity": 3.419825438187331e-19,
+    "condensed_fixed_phase": 1.3012821682167055,
+    "relative_difference": -5.062345607962586e-09
+  },
+  {
+    "nx": 128,
+    "ne": 30,
+    "N": 16,
+    "phase": 0.0,
+    "K": 1.3008410162777666,
+    "target_energy": -7.105019765346783e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        500.0000012234981,
+        20.0
+      ],
+      [
+        -3.881990909576417e-06,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.060364992840841e-05,
+      9.060353873469048e-05
+    ],
+    "minimum_searched_gap": -2.220446049250313e-15,
+    "reaction_minus_work": 2.889254203799292e-09,
+    "residual_inf": 7.1591448134533585e-12,
+    "complementarity": 4.42597612735307e-19,
+    "condensed_fixed_phase": 1.3008410227268676,
+    "relative_difference": -4.957639648742023e-09
+  },
+  {
+    "nx": 128,
+    "ne": 30,
+    "N": 16,
+    "phase": 0.39269908169872414,
+    "K": 1.3024710107412172,
+    "target_energy": -8.304883270340326e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        562.5000116361982,
+        20.0
+      ],
+      [
+        62.50000075669959,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.058549373702387e-05,
+      9.058541787197887e-05
+    ],
+    "minimum_searched_gap": -4.6629367034256575e-15,
+    "reaction_minus_work": 2.736516953055362e-09,
+    "residual_inf": 7.746478565632357e-12,
+    "complementarity": 3.8270327206172814e-19,
+    "condensed_fixed_phase": 1.3024710177295085,
+    "relative_difference": -5.365410196357842e-09
+  },
+  {
+    "nx": 128,
+    "ne": 30,
+    "N": 32,
+    "phase": 0.0,
+    "K": 1.30125569477768,
+    "target_energy": -7.144279403638841e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        500.00001375155716,
+        20.0
+      ],
+      [
+        -6.209462881088257e-06,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.059798984591299e-05,
+      9.059788054358524e-05
+    ],
+    "minimum_searched_gap": -3.1086244689504383e-15,
+    "reaction_minus_work": 2.9839589538432215e-09,
+    "residual_inf": 8.07479054410019e-12,
+    "complementarity": 2.2217134876206054e-19,
+    "condensed_fixed_phase": 1.3012557012943657,
+    "relative_difference": -5.007997758686561e-09
+  },
+  {
+    "nx": 128,
+    "ne": 30,
+    "N": 32,
+    "phase": 0.19634954084936207,
+    "K": 1.3013766170512195,
+    "target_energy": -7.076115274241498e-14,
+    "iterations": 2,
+    "contact_points": [
+      [
+        531.2499835343303,
+        20.0
+      ],
+      [
+        31.250012014061213,
+        0.0
+      ]
+    ],
+    "pressure_per_length": [
+      9.059613127727864e-05,
+      9.059603916649589e-05
+    ],
+    "minimum_searched_gap": -5.773159728050814e-15,
+    "reaction_minus_work": 3.031255208299657e-09,
+    "residual_inf": 7.303271933186202e-12,
+    "complementarity": 5.97656834303411e-20,
+    "condensed_fixed_phase": 1.3013766235320634,
+    "relative_difference": -4.979990991368406e-09
+  }
+]

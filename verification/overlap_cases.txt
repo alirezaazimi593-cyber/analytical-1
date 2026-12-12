@@ -1,0 +1,22 @@
+fourier_coarse --m 96 --h 5 --sectors 96 --n 8 16 32 64 --d 0.00001 0.00003 --bilgrid
+fe_coarse --spline --m 96 --h 5 --sectors 96 --n 8 16 32 64 --d 0.00001 0.00003
+onset --m 256 --h 2.5 --sectors 4 --n --d 0.000001 0.000002 0.000004 0.000008 0.000016
+second_geometry --spline --o 40 --e 10 --m 96 --h 2.5 --sectors 64 --n 8 16 32 64 --d 0.00003
+fourier_medium --m 384 --h 2.5 --sectors 256 --n 32 64 128 256 --d 0.00003 --bilgrid
+fe_medium --spline --m 384 --h 2.5 --sectors 256 --n 32 64 128 256 --d 0.00003 --bilgrid
+rivals --m 160 --h 2.5 --sectors 160 --n 15 24 --layout uniform staggered unequal cluster weighted --d 0.00003
+interior --m 192 --e 7 --h 2.5 --sectors 128 --n 32 --d 0.00003
+second_refine --m 384 --o 40 --e 10 --h 2.5 --sectors 256 --n 32 64 128 --d 0.00003
+fine_fourier --m 1024 --h 1.25 --sectors 1024 --n 64 128 256 --d 0.00003 --bilgrid
+fine_fe --spline --m 1024 --h 1.25 --sectors 1024 --n 64 128 256 --d 0.00003 --bilgrid
+refined_onset --m 600 --h 1.25 --sectors 16 --n --d 0.000001 0.000002 0.000004 0.000008 0.000016
+fine_small_target --m 640 --h 1.25 --sectors 512 --n 64 128 256 --d 0.00001
+second_fine --spline --o 40 --e 10 --m 768 --h 1.25 --sectors 768 --n 64 128 256 --d 0.00003
+staggered --m 512 --h 1.25 --sectors 512 --n 32 64 128 256 --layout staggered --d 0.00003
+large_count --m 1536 --h 1.25 --sectors 1536 --n 256 512 --d 0.00003 --bilgrid
+large_refine --spline --m 2048 --h 0.625 --sectors 2048 --n 256 512 --d 0.00003 --bilgrid
+highest_fourier --m 2048 --h 0.625 --sectors 2048 --n 512 --d 0.00003
+fine_offset --spline --m 1024 --h 1.25 --sectors 1024 --n 128 256 --d 0.00003 --layout staggered
+registry_check --spline --m 420 --h 1.25 --sectors 512 --n 14 30 62 --layout staggered --d 0.000001
+alternate_check --m 512 --o 40 --e 10 --h 1.25 --sectors 256 --n 64 256 --d 0.000001
+registry62_refine --spline --m 496 --h 1.25 --sectors 2048 --n 62 --layout staggered --d 0.000001

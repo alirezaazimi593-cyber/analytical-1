@@ -192,6 +192,7 @@ class Data:
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--ne',type=int,default=240);ap.add_argument('--M',type=int,default=256);ap.add_argument('--d',type=float,default=1e-6);ap.add_argument('--counts',nargs='*',type=int,default=[8,16,32,64,128]);a=ap.parse_args()
+    if any(N<8 or N%4 for N in a.counts): ap.error('aligned trial count must be a multiple of four, at least eight')
     d=Data(a.ne,a.M,a.d); print('ne M d sigma0 FE_free reciprocity',a.ne,a.M,a.d,sigma0,d.strip.free_eigenvalue(),d.rec,flush=True)
     k=d.solve();trial=d.solve(field=True); assert trial[1]<0 and min(trial[3])>0
     print('continuous relaxed',format(k,'.17g'),'trial',trial,flush=True)

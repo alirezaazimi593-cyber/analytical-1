@@ -204,3 +204,8 @@ A physical experiment needs real specimens, measured E,t,nu, actual prestress an
 ## 9. Independent finite-strip follow-up
 
 [FINITE_STRIP.md](FINITE_STRIP.md) now supplies an independent conforming Hermite/Fourier element-energy trial solver and twelve rational full-overlap instability certificates. This is not a second two-sided continuum certification: the stability enclosure in the present document remains necessary. The earlier section 8 statement that no FE was executed refers to the original certificate continuation; transverse finite-strip FE is now executed, but no general shell/solid FE or experiments. The manuscript §8.4 reports both methods and the observed truncation sensitivity.
+
+
+## Extended overlap verification
+
+The archived runs above describe the original aligned reference case. [EXTENDED_CHECKS](EXTENDED_CHECKS.md) gives the derivation for odd per-row half-pitch grids, integer-mm overlap inputs within the transverse-slope assumptions, their separate directed results, and the all-phase interpolation and one-sided upper-endpoint search.

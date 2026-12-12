@@ -1,0 +1,7 @@
+N 8 to 16 effective exponent [3.4292370, 3.4292371]
+N 16 to 32 effective exponent [3.6330732, 3.6330733]
+N 32 to 64 effective exponent [3.9175455, 3.9175456]
+N 64 to 128 effective exponent [3.9362781, 3.9362785]
+N 128 to 256 effective exponent [3.5304325, 3.5304343]
+N 256 to 512 effective exponent [3.1230605, 3.1230750]
+N 512 to 1024 effective exponent [3.0037873, 3.0042008]

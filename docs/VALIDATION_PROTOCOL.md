@@ -46,3 +46,8 @@ The [executed interval benchmark](../verification/analytical_validation/CERTIFIE
 ## Independent finite-strip check and full-cone witness
 
 The executed Hermite-Fourier finite-strip implementation and exact rational trial checks are in verification/analytical_validation/FINITE_STRIP.md. These are independent element-energy computations and one-sided negative-energy certificates, not a two-sided full FE continuum eigenvalue enclosure. The all-phase continuum upper stability bound is provided separately by CERTIFIED.md. At a high count the continuous-budget approximation error can exceed the excess, even if the ratio converges numerically. Retain separate transverse mesh and axial cutoff convergence. A shell/solid model must also independently verify both stable and unstable sides, contact compatibility throughout the overlap and consistent relative affine freedoms. A physical test needs actual samples/calibration and independent measurements; no such evidence is available. Geometric similarity alone leaves the excess-to-budget ratio unchanged.
+
+
+## Extended overlap verification
+
+The [analytical and field supplement](../verification/analytical_validation/EXTENDED_CHECKS.md) records completed two-dimensional plate FE runs, a larger-target prescribed-row study and finite-site stiffness optimization. The two-sided continuum certificates cover the stated small target, geometry and symmetry-compatible layouts. Physical validation still requires independent measurements.

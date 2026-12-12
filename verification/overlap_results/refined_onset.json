@@ -1,0 +1,189 @@
+{
+  "model": "Fourier / Hermite FE",
+  "modes": 600,
+  "h": 1.25,
+  "overlap": 20.0,
+  "epsilon": 5.0,
+  "closed": {
+    "sigma0": 1.493833022071262,
+    "delta0": 0.14633040437861666,
+    "delta_e": 0.07310400127125938,
+    "bfrak": 0.04816936949308724,
+    "J_partial": 3.4259156201737553,
+    "J_tail_bound": 0.00015346513964735865,
+    "slope": 41520.161485340155,
+    "quadratic": 61304700.16556569,
+    "margins": [
+      10.599316964983721,
+      461.4314635791728
+    ],
+    "edge_moment": 1.3552527156068805e-19,
+    "edge_shear": 0.0
+  },
+  "targets": [
+    {
+      "d": 1e-06,
+      "stress": 1.4938340220712618,
+      "continuum": {
+        "Klo": 0.041581432009493546,
+        "Khi": 0.04158143201046724,
+        "phase_lower_mm": 250.0,
+        "sector_count": 16,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 1.0248992782658627e-17,
+        "lower_density": 2.0790716004746774e-05,
+        "gap_lower": -8.09726120176823e-14,
+        "repair": 1.0809726120176823e-12,
+        "trace_contact_error": 8.641124893031102e-14,
+        "pressure_min": 3.0372834585995617e-06,
+        "mass_error": 2.7887846452264073e-16,
+        "imbalance": 9.216933252473276e-14,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8887367067085467,
+        "complementarity": 1.605229808068806e-20,
+        "target_stationarity_energy": 1.0248992782658627e-17
+      },
+      "bilateral": 0.37425519622291203,
+      "grids": []
+    },
+    {
+      "d": 2e-06,
+      "stress": 1.493835022071262,
+      "continuum": {
+        "Klo": 0.08328580736429322,
+        "Khi": 0.08328580736634662,
+        "phase_lower_mm": 750.0,
+        "sector_count": 16,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 2.044081084137759e-17,
+        "lower_density": 4.164290368214661e-05,
+        "gap_lower": -1.8233679984252017e-13,
+        "repair": 1.1823367998425202e-12,
+        "trace_contact_error": 1.8237788712981837e-13,
+        "pressure_min": 6.073487246790705e-06,
+        "mass_error": 2.7892804013109353e-16,
+        "imbalance": 9.21857172633264e-14,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8884187082266329,
+        "complementarity": 4.708346457010487e-19,
+        "target_stationarity_energy": 2.044081084137759e-17
+      },
+      "bilateral": 0.7485471869899863,
+      "grids": []
+    },
+    {
+      "d": 4e-06,
+      "stress": 1.4938370220712618,
+      "continuum": {
+        "Klo": 0.16706417951309321,
+        "Khi": 0.16706417951802038,
+        "phase_lower_mm": 500.0,
+        "sector_count": 16,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 3.677097078973006e-17,
+        "lower_density": 8.353208975654661e-05,
+        "gap_lower": -6.575382599516288e-13,
+        "repair": 1.6575382599516288e-12,
+        "trace_contact_error": 6.576978824874942e-13,
+        "pressure_min": 1.2142630233466048e-05,
+        "mass_error": 5.5805566403215e-16,
+        "imbalance": 1.9085503709899531e-13,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8877808486986196,
+        "complementarity": 1.186353511216019e-17,
+        "target_stationarity_energy": 3.677097078973006e-17
+      },
+      "bilateral": 1.497239492094396,
+      "grids": []
+    },
+    {
+      "d": 8e-06,
+      "stress": 1.493841022071262,
+      "continuum": {
+        "Klo": 0.33610651543738684,
+        "Khi": 0.3361065154448737,
+        "phase_lower_mm": 750.0,
+        "sector_count": 16,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 7.905104386840209e-17,
+        "lower_density": 0.00016805325771869343,
+        "gap_lower": 6.06791669891945e-14,
+        "repair": 1e-12,
+        "trace_contact_error": 1.9572230388579646e-13,
+        "pressure_min": 2.4267797535380974e-05,
+        "mass_error": 0.0,
+        "imbalance": 3.6858177632166517e-14,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8864977529268848,
+        "complementarity": 6.22222168073479e-18,
+        "target_stationarity_energy": 7.905104386840209e-17
+      },
+      "bilateral": 2.9950575437081577,
+      "grids": []
+    },
+    {
+      "d": 1.6e-05,
+      "stress": 1.493849022071262,
+      "continuum": {
+        "Klo": 0.6801895936939876,
+        "Khi": 0.6801895937098064,
+        "phase_lower_mm": 0.0,
+        "sector_count": 16,
+        "sector_span_mm": 1000.0,
+        "upper_energy": 1.4991805540043313e-16,
+        "lower_density": 0.0003400947968469938,
+        "gap_lower": -1.0188204446759386e-13,
+        "repair": 1.1018820444675938e-12,
+        "trace_contact_error": 1.7985487790252575e-13,
+        "pressure_min": 4.846518262102863e-05,
+        "mass_error": 1.3981714731213846e-16,
+        "imbalance": 1.0360450615829459e-13,
+        "psi_peak_y": 5.0,
+        "psi_mid_ratio": 0.8839026774942755,
+        "complementarity": 3.777323513504349e-18,
+        "target_stationarity_energy": 1.4991805540043313e-16
+      },
+      "bilateral": 5.992428583917159,
+      "grids": []
+    }
+  ],
+  "free": {
+    "stress": 1.493833022073115,
+    "next_transverse": 32.341621267734766,
+    "delta0": 0.14633040437662714,
+    "delta_e": 0.0731040012702664,
+    "m2": 6.080565335636186
+  },
+  "symbol": [
+    {
+      "m": 8,
+      "diagonal": 2.14255467743479,
+      "cross": 1.9397634093373521
+    },
+    {
+      "m": 16,
+      "diagonal": 1.6133721848745475,
+      "cross": 1.167806468528246
+    },
+    {
+      "m": 32,
+      "diagonal": 1.2321192063709827,
+      "cross": 0.48621192184315787
+    },
+    {
+      "m": 64,
+      "diagonal": 1.0451882351559212,
+      "cross": 0.09307390696400232
+    },
+    {
+      "m": 128,
+      "diagonal": 0.9998745053265308,
+      "cross": 0.002916485938456695
+    },
+    {
+      "m": 256,
+      "diagonal": 0.9798678426201405,
+      "cross": 1.7468722231074748e-06
+    }
+  ]
+}

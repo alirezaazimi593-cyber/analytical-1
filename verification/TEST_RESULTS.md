@@ -61,3 +61,8 @@ Executed six certified_contact.py commands (four target increments, eight fixed-
 ## Independent scalar-contact finite-strip continuation
 
 Three joint refinement commands, seven separate mesh/cutoff configurations, and twelve directed rational admissible trial checks completed, with raw refinement/certificate logs and commands in verification/analytical_validation/FINITE_STRIP.md. Source blobs ec51c0a6700441cee6262dec809ce37f9465bbc9 (finite_strip.py) and 4e4f78d46c057edd6111edecb1d6f595a7fb4388 (certify_strip_trial.py) match local executed files. All twelve accepted trial certificates passed strict negative energy and three positive cone margins. This is not a new pytest suite: older 51 tests were not rerun. A preliminary unconditioned nodal calculation was inaccurate; corrected curvature coordinates were executed. Fine trial run timed out after five cases; final N=1024 case completed separately. The finite-strip computations do not prove the stable side or high-count excess to the continuum interval precision. No FE shell/solid or physical experiment.
+
+
+## Extended overlap verification
+
+The original 51 tests passed. Both additional overlap-field regressions passed. Seven directed continuum jobs reproduced the archived text outputs. The six coarse and six fine polynomial trial certificates were independently regenerated with strictly negative energy and positive cone margins. Last-place differences in trial budgets are possible because the field finder uses floating point. Full commands and extensions are in [EXTENDED_CHECKS](analytical_validation/EXTENDED_CHECKS.md).

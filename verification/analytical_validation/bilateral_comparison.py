@@ -6,8 +6,8 @@ def row_bilateral(d):
     lam=d.d/den;assert lam*Se**2/(1+lam*d.co[0])>d.d
     return lam
 
-def grid_bilateral(d,n):
-    assert n>=4 and n%2==0
+def grid_bilateral(d,n,offset_in_pitches=0):
+    assert n>=4 and offset_in_pitches==F(n%2,2)
     z=I(0);zo=I(0)
     for m in range(-d.M,d.M+1):
         if m and m%n==1:

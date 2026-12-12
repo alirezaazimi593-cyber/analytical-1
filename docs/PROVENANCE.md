@@ -65,3 +65,8 @@ Reference manuscript commit 44bc2fb784a0d9391e3072d03393bf09530a83f3. Historical
 ## Independent finite-strip continuation
 
 Base 6d2540ec540b95ab1a3d0ca476266bba33deb1e8; source manuscript 44bc2fb. New local/Git matched blobs finite_strip.py ec51c0a6700441cee6262dec809ce37f9465bbc9 and certify_strip_trial.py 4e4f78d46c057edd6111edecb1d6f595a7fb4388, committed at c6aad4c03ba8fe1835bf4fd5654ea33fe284fdef. Raw mesh/cutoff outputs and twelve trial certificate outputs at 2e73fda4bfddcbd7b6d44ebfa9a25e8a4a5f78f1. The independent solver uses element energy matrices, not Green data; the interval checker imports only exact model/free-mode data and certifies the actual rationalized field, including its nonzero fundamental cross term. One ill-conditioned preliminary nodal run was superseded; a fine multi-case checker run timed out and its last case was completed separately. No older 51-test suite or full-continuum certificate jobs rerun. No shell/solid FE or physical experiment. Manuscript adds a numerical verification subsection, not a change to the analytical theorem.
+
+
+## Extended overlap verification
+
+The baseline is 67834cf. Earlier directed logs and finite-strip witnesses remain in verification/analytical_validation. The new geometry/registry evidence derives from the parameterized continuum certificate and the independent residue and exponent checks. The Fourier/Hermite, longitudinal spline and real-space plate FE implementations, fixed-site design cuts, full raw field results and figure sources are included under verification. The exact analytical free mode supplies comparison data and a phase reference in the direct method. No measured fastener or specimen data were used.
