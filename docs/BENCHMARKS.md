@@ -139,3 +139,35 @@ SELF_EQUILIBRATED_CEILING: two aligned layers with equal E,t,nu, z=(-.75,.75) mm
 ## Analytical reference limits for the two-row scalar model
 
 [Sharp critical capacity](SHARP_CRITICAL_CAPACITY.md) gives the dimensionless compliance A = 1/4 + 6/[12 − (1 + nu)²] and least-count coefficient 2 L A kappa_star/(pi D_s). Check against H4–H5 with D_s the rigidity of one sheet and n the count per equal row. [Rotational ceiling](ROTATIONAL_CEILING.md) gives the iterated high-target coefficient in R6. These are symbolic benchmarks. No fitted constants, solved example stresses or changes to historical numerical records.
+
+## Fixed-clearance analytical checks
+
+[Fixed-clearance ceiling](FIXED_CLEARANCE_CEILING.md) · [Discrete ceiling limit](FIXED_CLEARANCE_COUNT.md). In FZ9 use x = r/a, a³ = 6. For any monomial V = x^j the scaled pairing is the integral of (1−x)V″ plus V(0) + V′(0), equal to V(1). For FZ12 the derivative-basis check is in z before multiplying by −1/√2 to differentiate in r. The final assertion checks the FZ7 rise integral. These exact arithmetic assertions were executed successfully.
+
+~~~python
+from fractions import Fraction as Q
+# x = r/a ; H_m = (m/a)(1-x)^3 ; a^3=6.
+# For V=x^j the bilinear stationarity identity times a/m is
+# int (1-x)V'' dx + V(0) + V'(0) = V(1).
+for j in range(21):
+    integral = Q(j*(j-1))*(Q(1,j-1)-Q(1,j)) if j>=2 else 0
+    assert integral + (j==0) + (j==1) == 1
+assert Q(1,3)+Q(1,6)-1 == -Q(1,2)
+assert Q(2*6,8)==Q(3,2)
+# With z=(A-r)/sqrt(2), basis ch*sin, sh*cos, ch*cos, sh*sin.
+# Normalize U by sqrt(2). Differentiate in z.
+def dz(v):
+    a,b,c,d = v
+    return (-c+d,c+d,a+b,a-b)
+w=(1,-1,0,0)
+assert dz(w)==(0,0,0,2)
+assert dz(dz(w))==(2,2,0,0)
+assert dz(dz(dz(w)))==(0,0,4,0)
+assert dz(dz(dz(dz(w))))==tuple(-4*x for x in w)
+# Across the cut the local stationarity identity uses 3 chi'+2r chi''.
+# Check the integral for a polynomial rise 3x^2-2x^3.
+assert 3*(Q(6,2)-Q(6,3))+2*(Q(6,2)-Q(12,3))==1
+print("Exact cell, density, inverse and flux identities passed.")
+~~~
+
+They test algebra and normalization only. No stress, limiting error tolerance or practical count was computed.

@@ -91,4 +91,16 @@ $$
  N_{\min}\sim\frac{2L A\kappa_\star}{\pi D_s}\log(L/\epsilon),
  \qquad A=\frac14+\frac6{12-(1+\nu)^2}.
 $$
-Equal grids attain the limiting optimum against arbitrary two-row layouts. The proof also gives the additional compliance at finite critical ratio, and the compatible moment determines the leading coefficient as the target subsequently approaches the upper ceiling. The macroscopic input at a general target is the root of S2. Finite feasibility exactly at threshold, the fixed-clearance ceiling exponent and the first placement transition at the reference clearances remain open.
+Equal grids attain the limiting optimum against arbitrary two-row layouts. The proof also gives the additional compliance at finite critical ratio, and the compatible moment determines the leading coefficient as the target subsequently approaches the upper ceiling. The macroscopic input at a general target is the root of S2. Finite feasibility exactly at the logarithmic threshold and the first placement transition at the reference clearances remain open.
+
+### Fixed clearance, target approaching the rigid ceiling
+
+[Full proof and density variants](docs/FIXED_CLEARANCE_CEILING.md) · [Point-count proof](docs/FIXED_CLEARANCE_COUNT.md) · [Manuscript §§8.16–8.18](manuscripts/optimal-connector-placement.md)
+
+Keep $0<e<o/2$ fixed. With $I(e)$ the rigid ceiling, $S=-I'_+(e)>0$, $\Delta=I(e)-\sigma_\star$ and $D_r=D_s/2$,
+$$
+ K_R^\star\sim K_\infty^\star\sim\frac{3LD_r S^3}{2\Delta^3},
+ \qquad K_N^\star/K_\infty^\star\to1
+ \ \Longleftrightarrow\ N\Delta/(LS)\to\infty .
+$$
+The inverse cube holds with free transverse placement and also with two continuous extreme rows. Uniform area distribution instead costs an inverse fourth power. The rigid input admits a volume formula and a convergent matrix construction. The exact discrete cost at a finite positive count-to-layer ratio and any simultaneous limit with vanishing clearance remain separate questions.

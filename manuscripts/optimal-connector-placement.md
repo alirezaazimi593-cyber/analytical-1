@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Consider two overlapping, axially compressed Kirchhoff–Love plates. A manufacturer can choose the positions and opening stiffnesses of at most $N$ connectors inside the overlap. We ask how much additional total stiffness is required, relative to a continuously distributed design, to attain the same first buckling stress. For identical longitudinally periodic plates, fixed positive edge clearance and a target sufficiently close to free buckling, we derive a sharp inverse-design law. The continuous optimum can be realized by two uniform rows at the extreme permitted transverse positions. If $\Lambda_\star$ denotes the stiffness per unit length of either row, the additional stiffness is $16L^4\Lambda_\star^2H_I/(D_rN^3)+o(N^{-3})$, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative flexural rigidity. The lower bound permits arbitrary transverse and longitudinal locations, clustering and unequal positive stiffnesses. Uniform longitudinal grids with asymptotically half the connectors on each row attain the coefficient. Surface contact enters the result through the continuous target stiffness. Near onset its reduction relative to the unconstrained design is obtained explicitly from the free transverse mode. The proof uses admissible perturbations supported away from the active contact set and the high-frequency compliance of the full plate fields. A second limit concerns the two extreme rows as their clearance vanishes. We derive the sharp logarithmic minimum count for a fixed stress between the edge and compatibility ceilings. A positive boundary average and a matching common displacement of both sheets determine the exact compliance added by discrete sampling.
+How much stiffness and how many point connectors are needed to reach a prescribed first buckling stress? For two identical, axially compressed periodic Kirchhoff–Love plates with unilateral contact we distinguish three limits. Near free buckling at fixed positive clearance, two extreme permitted rows of density $\Lambda_\star$ each are continuously optimal. Restriction to $N$ points costs $16L^4\Lambda_\star^2 H_I/(D_r N^3)+o(N^{-3})$ in additional stiffness, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative rigidity. Near the rigid ceiling $I$ at the same fixed clearance, the optimal continuous budget is asymptotic to $3LD_r(-I'_+)^3/[2(I-\sigma_\star)^3]$, where the derivative is with respect to clearance. A cubic opening profile yields this coefficient even against arbitrary transverse stiffness distributions. Uniform areal stiffness instead requires a fourth power. The least feasible count grows inversely with the stress deficit, and recovery of the continuous coefficient requires faster growth. Finally, for two rows approaching the physical edges at fixed stress between the edge and compatibility ceilings, the minimum count is logarithmic in inverse clearance. The proofs keep the full plate fields, relative affine openings and nonpenetration throughout the overlap.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -15,6 +15,8 @@ Analytical models of built-up members already resolve discrete fastener location
 The argument has three parts. First, a translated family of critical gaps identifies where continuous stiffness can be most effective. Second, independent plate perturbations in contact-free bands give a lower bound for every discrete competitor. Third, a stiffness correction on equally spaced grids recovers feasibility against the full cone of displacements. The equality of the two bounds determines the coefficient. No assumed finite collection of plate modes enters the structural stability constraint.
 
 A different design question arises if the allowed rows approach the physical edges. How many sites are necessary even if individual stiffness is unlimited? Sections 8.12–8.15 identify a logarithmic count threshold, the budget penalty below the critical log ratio and the compatible moment controlling its high-target limit. These are leading extreme-row laws. The unrestricted transverse design in this same clearance limit can use interior sites and has a different cost.
+
+Sections 8.16–8.18 return to fixed positive clearance and raise the target toward the rigid ceiling. The governing quantity is the loss in rigid stress per unit increase in clearance. It determines both the leading continuous budget and the length scale that a discrete layout must resolve.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -326,7 +328,7 @@ $$
  \left[d+\frac{d^2(1-d_{\rm inv}/\Gamma)}{d_{\rm inv}-d}\right],
  \qquad \Gamma=\min(s_1,s_2)-\sigma_0 .
 $$
-Thus the required budget diverges at least inversely with distance from the ceiling. The complementary energy inequality further yields $d_{\rm inv}\ge \mathfrak b^2/(J_{\rm up}+\mathfrak b^2/\Gamma)$. The resulting directed ceiling brackets are $[0.0006771550846428,0.0356491789100708]$ MPa for $(o,\epsilon)=(20,5)$ and $[0.0018822801897909,0.0443275868914473]$ MPa for $(40,10)$. No matching upper divergence exponent or actual first placement transition has been established. The executed checks concern the symmetry screen and these scalar bounds; the full Gram-matrix continuation remains to be evaluated.
+Thus the required budget diverges at least inversely with distance from the ceiling. The complementary energy inequality further yields $d_{\rm inv}\ge \mathfrak b^2/(J_{\rm up}+\mathfrak b^2/\Gamma)$. The resulting directed ceiling brackets are $[0.0006771550846428,0.0356491789100708]$ MPa for $(o,\epsilon)=(20,5)$ and $[0.0018822801897909,0.0443275868914473]$ MPa for $(40,10)$. Section 8.16 sharpens the divergence bound at fixed clearance. The actual first transition for the two reference clearances remains undetermined. The executed checks concern the symmetry screen and these scalar bounds; the full Gram-matrix continuation remains to be evaluated.
 
 ### 8.9 Failure of universal all-load placement: a singular-clearance counterexample
 
@@ -427,13 +429,54 @@ $$
 $$
 The count and clearance limit comes first. No fixed-positive-clearance divergence exponent follows from this expansion.
 
+### 8.16 Fixed positive clearance and the sharp inverse cube
+
+Fix $e=\epsilon\in(0,o/2)$ and put $I(e)=\sigma_{\rm inv}(e)$, $S(e)=-I'_+(e)$, $\Delta=I(e)-\sigma_\star$, $D=D_r=D_s/2$. The [fixed-clearance theorem](../docs/FIXED_CLEARANCE_CEILING.md) gives $\sigma_0<I(e)<\sigma_C$ and $0<S(e)<\infty$ for the geometry and material range of §2. It needs no single-mode or odd-sector screen. For total stiffness $K$, put $\ell=(2LD/K)^{1/3}$ and $c=(3/4)^{1/3}$. For both the equal continuous extreme rows and the supremum over unrestricted positive measures on the permitted strip,
+$
+ F_Y(K)=I(e+c\ell)+o(\ell)=I(e)-cS(e)\ell+o(\ell).
+$
+Inverting at this fixed clearance gives
+$
+ \boxed{\lim_{\Delta\downarrow0}\Delta^3 K_R^\star
+ =\lim_{\Delta\downarrow0}\Delta^3 K_\infty^\star
+ =\tfrac32 LD S(e)^3.}
+$
+This equivalence at the ceiling permits strict loss of the extreme pair at intermediate loads. Asymptotically optimal measures concentrate a fraction tending to one within distance $\eta\ell$ of the cuts for every fixed $\eta>0$.
+
+The mechanical origin is a slope release. A rigid interior zero of a nonnegative gap also has zero slope. At each cut let $s$ point into the outer clearance and let $m$ be the outer curvature of the rigid gap in the strong averaged sense of (FZ4). With $G=1$, $S$ is the maximum of $D\sum_i\|m_i\|_2^2$ over the rigid minimizing fields. Identity (FZ7) evaluates this quantity by a bulk integral. On the central side set the opening scale to $\ell^2$ and the length scale to $\ell$. With $a=6^{1/3}$ the exact cell is
+$
+ \min_{H\in H^2(0,a),\ H\ge0}
+ \left\{\int_0^a H''{}^2\,dr+H(0)^2+2m H'(0)\right\}
+ =-c m^2,\qquad H_m(r)=\frac{m}{6a}(a-r)^3 .
+$
+The remainder after subtracting the minimum is the squared curvature and endpoint error plus $2mH(a)/a$. Since this profile is largest at the cut, the recovery trial also bounds designs with interior sites. The supplement proves the trace, moving-cut identity, lower bound on the full fields and recovery, and gives a finite-matrix closed-limit evaluation of the rigid input.
+
+### 8.17 Prescribed density and change of exponent
+
+If instead the stiffness is spread uniformly over the permitted area, the exact leading budget becomes
+$
+ \boxed{K_{\rm area}^\star\sim L(o-2e)D
+ \left(\frac{\sqrt2\tanh(\pi/2)\,S(e)}{\Delta}\right)^4 .}
+$
+More generally a prescribed longitudinally uniform density proportional near both cuts to the same power $\alpha>-1$ of distance from the nearest cut, with equal leading amplitudes, gives exponent $4+\alpha$. The [weighted layer equation](../docs/FIXED_CLEARANCE_CEILING.md) gives its coefficient by a convergent Volterra series and a scalar root. These are different constraints on purchased stiffness. No change to the prestress or contact model is involved.
+
+### 8.18 Finite counts close to the fixed-clearance ceiling
+
+Let $N_f(\Delta)$ be the least count admitting a finite feasible budget on the permitted strip. The [discrete proof](../docs/FIXED_CLEARANCE_COUNT.md) gives
+$
+ N_f(\Delta)=\Theta(LS/\Delta),\qquad
+ \boxed{\frac{K_N^\star}{K_\infty^\star}\to1
+ \quad\Longleftrightarrow\quad \frac{N\Delta}{LS}\to\infty.}
+$
+The same statements hold on the extreme pair. A periodic trace sampling estimate proves sufficiency on equal grids. Empty longitudinal intervals allow nonnegative gap perturbations with zero additional work at every sample. They give strict loss whenever the number of points per layer length stays bounded. The exact finite-ratio cost remains open.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 
-Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof of (7). That law concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Extending the fixed-clearance excess-cost coefficient to that limit, finite-footprint shear transfer, initial interface pressure and post-buckling strength requires additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
+Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof of (7). That law concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.18 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 

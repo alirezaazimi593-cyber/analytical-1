@@ -275,3 +275,7 @@ New results: exact global exposure-mixture criterion, single-orbit loss test, cl
 ## Subsequent all-load continuation
 
 [ALL_LOAD_PLACEMENT.md](ALL_LOAD_PLACEMENT.md) extends the odd screen to every symmetric measure at a sufficient budget and throughout the attainable range for the two reference geometries. It removes the design variable by minimax under the screen, constructs two-sided convergent budget bounds, and proves the common ceiling cannot be attained with finite stiffness. The first placement-loss value is given an exact closed-limit characterization, not an evaluated sign theorem. The new lower ceiling bounds do not extend the previously certified global placement endpoints in Section 5.
+
+## Subsequent ceiling asymptotics
+
+[Fixed-clearance ceiling](FIXED_CLEARANCE_CEILING.md) proves the common-ceiling statement without a width screen by integrating the clamped gap determinant. It also gives the positive fixed-clearance shape factor and sharp continuous budgets. [Discrete ceiling limit](FIXED_CLEARANCE_COUNT.md) supplies the discrete recovery criterion. These results do not locate the first finite-load placement transition.

@@ -225,3 +225,7 @@ The new results separate the exact full-interval symmetry, design-variable elimi
 ## Subsequent resolution of the universal question
 
 [EDGE_CLEARANCE_TRANSITION.md](EDGE_CLEARANCE_TRANSITION.md) supplies a full coupled-plate counterexample to universal all-load extreme-pair optimality. The nonzero compatible moment, nonnegative global trial, and explicit strictly feasible trimmed area competitor prove actual strict loss for sufficiently small positive clearance. This is not the preceding local parabola. A general long-wave class satisfies the hypotheses; the explicit certificate in the original dimensional sheets concerns an exceedingly small positive clearance, not the 5/10 mm cases. No exact d_end at a prescribed clearance or minimum support cardinality is established.
+
+## Fixed-clearance continuation
+
+[Fixed-clearance ceiling](FIXED_CLEARANCE_CEILING.md) strengthens the earlier inverse lower bound to an equivalent for both continuous designs, without the odd screen. It gives an independent proof of strict separation of the rigid and compatible ceilings and explains the role of the one-sided shape derivative. [Discrete ceiling limit](FIXED_CLEARANCE_COUNT.md) treats point counts approaching this ceiling.
