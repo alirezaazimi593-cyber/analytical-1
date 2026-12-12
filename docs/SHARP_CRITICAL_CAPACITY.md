@@ -201,3 +201,7 @@ print('Exact polynomial checks passed')
 ~~~
 
 No finite-count tolerance, exterior placement transition, fixed-positive-clearance near-ceiling exponent or numerical evaluation of $F_s$ follows from H1–H9. The [compatible-ceiling expansion](ROTATIONAL_CEILING.md) evaluates the leading macroscopic factor as the target subsequently approaches $\sigma_C$.
+
+## Equality-limit paths
+
+[FINITE_COUNT_CLOSURE.md §6](FINITE_COUNT_CLOSURE.md) constructs two diagonal paths with the same limiting critical ratio rho_c, one finite-feasible and one rigid-infeasible, using strict H2/H8 comparisons. Thus no path-independent finite feasibility conclusion at limiting equality is possible; an exact prescribed equality schedule is still undecided. An unrounded constant-plus-o(1) expansion for the integer count over all continuous clearances is impossible; no log-log coefficient is claimed.

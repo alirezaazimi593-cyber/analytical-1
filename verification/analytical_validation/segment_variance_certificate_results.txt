@@ -1,0 +1,2 @@
+20 5 new strict row endpoint MPa 0.019662 margin floor x10^25 76928632132680 K floor N/mm 12284
+40 10 new strict row endpoint MPa 0.013938 margin floor x10^25 25601108018134088 K floor N/mm 1563

@@ -333,3 +333,7 @@ The first algebra check of the sparse construction exposed reversed mean shifts.
 The calculations verify identities and deterministic enclosures. The analysis has not received independent peer review.
 
 A38 needs A1 and coercivity from two or more distinct charged levels. The flat interior row coefficient retains the U5 direct term as well as the curvature work. No boundary-row equivalent is inferred.
+
+## Segment variance, mixed count, and finite-count enclosures
+
+[FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md) derives F18 and X1–X9. F18 inherits the certified free root, F16 convexity, A1 and F17 ceiling brackets; the newly executed directed interval script gives strict row-only endpoints 0.019662 and 0.013938 MPa. The reference C17 sign is still open. X1–X2 require uniform complement coercivity on compact strict targets (the stated variance condition suffices); matching orders use nonconcentration, not a general sharp mixed coefficient. X3–X5 require fixed finite levels and the simple translated orbit/coercive complement. X6–X9 give explicit coarse finite-count error and exact convergent representations, not numerical solution of growing programs. H8/M3 leading-equality path dependence is shown by diagonal strict comparisons. No new finite-pitch optimum, exact transition, external theorem review, full test suite, FE or experiment.

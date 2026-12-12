@@ -234,3 +234,7 @@ $$
        dy\right)^3 .
 $$
 Exceptional points may be omitted as in A37. The order of limits is local width, integration, then supremum over strict loads. C21 eliminates most of the load interval before this test. Neither the upper bound nor the fifth-order identity proves that the remaining supremum is positive or zero.
+
+### 9.4. Improved remaining stress and budget strip
+
+By F18 of [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md), replace the necessary conditions C21 by $0.019662<d<0.021055$, $K>12284$ for $(20,5)$ and $0.013938<d<0.016048$, $K>1563$ for $(40,10)$ (MPa and N/mm). The previous ceiling brackets are unchanged. These budget floors use the full A9 prefactor, rather than the conservative half used in C21. For $k_0=1$ the whole-load upper bounds are consequently $12284^2/12285^3$ and $1563^2/1564^3$. No sign of the remaining supremum is decided.

@@ -156,3 +156,12 @@ The simultaneous onset order and the sharp resolved-patch sum are derived in [§
 2. The global elementary expression holds through $8e^{-17/10}$ and fails above $8\sqrt2e^{-3/2}$. U57 proves that varying pitch can beat the best weights on one staggered grid. U58 evaluates every given periodic pattern finitely. The exact endpoint and a simple evaluation of the unrestricted optimizer beyond it remain open. U48 still gives a convergent coefficient series.
 3. G47–G49 handle hard continuum steps under a strict lift and coercivity. G50–G51 give a small-friction vector time limit for finite patches. General continuous vector histories with compact continuum compliance, and selection at nonunique states, require more information. The general counterexamples G38 and G45 continue to exclude a universal contact-count exponent.
 4. Independent mathematical review and validation against a specified folded-section member are separate from the derived plate results.
+
+## After F18 and X1–X9 (overlapping-plate manuscript)
+
+1. The residual reference C17 search now starts above increments 0.019662 and 0.013938 MPa, with old strict upper ceiling bounds 0.021055 and 0.016048. Actual signs, first loss and support sequence are still undecided.
+2. X1–X2 give uniform order bounds on compact strict intervals with complement coercivity, matching for nonconcentrating diffuse mass. Resolve the sharp shrinking-band crossover and mixed subleading coefficient.
+3. X3–X5 solve fixed finite-level equal-strength arithmetic order and commensurate simple-orbit sharp recovery. Free movement, sharp area recovery and physical minimum spacing remain open.
+4. X6–X9 provide finite-count spatial and weight error bounds and exact two-sided stress/extended-real budget limits. Evaluate particular finite optima and sharpen the remainder. The leading-equality path ambiguity in H8 and M3 is now proved; prescribed equality schedules, subleading thresholds and C_P/C_R cell optima are not solved.
+5. U56–U58's finite-pitch exact optimizer beyond the proved elementary range remains open. No further continuum friction or folded-member proof is claimed here. Independent review and physical validation remain separate.
+See [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md) for assumptions and the explicit closure ledger.

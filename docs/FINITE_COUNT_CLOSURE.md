@@ -1,0 +1,211 @@
+# Finite-count enclosure, uniform mixed-order estimates and equal-strength arithmetic
+
+Continuation of [U1–U14](ALL_TARGET_DISCRETENESS.md), [D1–D8](SHARP_AREA_DISCRETENESS.md), [F14–F17](FINITE_LOAD_PLACEMENT.md) and [H8–H9](SHARP_CRITICAL_CAPACITY.md) at 3c0130e41243c534131eaab6a5997b2ee87a8944. The reference is the scalar opening-only periodic two-sheet Kirchhoff–Love lap, full unilateral cone, prescribed uniform compression, no initial pressure, fixed positive clearance e, free longitudinal edges. Both full fields are retained modulo common affine motions only. No half factor in the forms. Write D=D_r=D_s/2, q=2pi/L, P=[e,o-e], and use the original units. Norms and implicit constants below use fixed length and stiffness units.
+
+Results in this continuation: a strict improvement of the two reference row-only intervals; uniform (not sharp equivalent) mixed-support count bounds on compact strict target sets; a sharp order characterization and rational-proportion leading coefficient for equal strengths on fixed finite levels; an exact two-sided closed-limit evaluation of finite-count maximum stress plus a Fourier-series spatial rounding error bound; and a proof that leading-order critical equalities do not decide pathwise finite feasibility. The unresolved area signs, exact first transition, general sharp uniform crossover, universal finite-ratio cell optimizer, and finite-pitch optimizer are not asserted solved.
+
+## 1. Improving the strict exposure certificate (F18)
+
+Use F14–F17, including the same isolation, all-design odd screen and the verified convexity of P(v) on [0,H], P(H)<P(0), H=w/(2b), w=o-2e. Here P(v) is the stable slope compliance at the upper target sigma_U, not the permitted interval. Write ell_v(W)=(W'(c-bv)+W'(c+bv))/2 in physical transverse coordinates, with the center c as in F16. The stable projection excludes the positive free transverse shape phi. For 0<=s<v<=H, choose W' zero in [c-bs,c+bs], one outside [c-bv,c+bv], and linear on the two intervening intervals. Set the additive constant of W to make its phi-weighted integral zero. Positivity of phi makes |W|<=b; W is nondecreasing, 0<=W'<=1, and int |W''|²=2/[b(v-s)]. Also int W W''>=0 because the rising ramp on the right integrates larger values of W than the falling ramp on the left. All ramps are inside the physical sheet. The single-sheet stable target norm of F16 is consequently at most
+$$
+ D_s\{2/[b(v-s)]+2(1-\nu)q^2 b+q^4 b^3\}.
+$$
+The target stress term is nonpositive and has been dropped. The difference of the two functionals on W is one. The dual variational bound therefore gives
+$$
+ \|\ell_v-\ell_s\|_*^2\ge
+ \frac{b|v-s|}{D_s(2+c_0|v-s|)},\qquad
+ c_0=2(1-\nu)(qb)^2+(qb)^4 .
+$$
+There is no unregularized point slope in two dimensions: these are one-dimensional, fundamental-harmonic observations.
+
+A segment issuing from a cut averages ell_(H|t|) with t uniform on [-1,z], -1<z<=1 (reflect for the other cut). In the Hilbert dual use the exact variance identity
+$$
+ \|\mathbb E\ell\|_*^2=\mathbb E P(H|t|)
+                 -\tfrac12\mathbb E\|\ell-\ell'\|_*^2
+$$
+for independent copies. The convexity of P bounds the first term by the secant. For z<=0, E|t|>=1/2. For z>=0, E|t|>=sqrt(2)-1, as in F16, and
+$$
+ \mathbb E\big||t|-|t'|\big|
+ =\frac{1/3+z-z^2+z^3}{(1+z)^2}\ge1/4 .
+$$
+The last inequality after multiplying by 12(1+z)^2 is 1+3z(2-5z+4z²)>=0. This gives a strictly improved F15 constant
+$$
+ \boxed{A_{\rm new}^2=w^2\max\left\{
+ \tfrac12(P(0)+P(H)),\
+ (2-\sqrt2)P(0)+(\sqrt2-1)P(H)
+ -\frac{bH}{8D_s(2+c_0H)}
+ \right\}.}\tag{F18}
+$$
+Keep B=w(m(0)+m''(0)H²/8) and C_f from F15. All inequalities preserve the correct order of the pole subtraction in F16; the variance term uses the stable dual at sigma_U, not the indefinite full inverse. Form ordering still bounds the smaller stress norms by this fixed upper-stress estimate. F15 with A_new is strictly sufficient on an entire increment interval, including possible contact at the soft rows.
+
+The new standalone [directed script](../verification/analytical_validation/segment_variance_certificate.py) evaluates F16 at 0,H with 65-digit outward intervals, using the inherited free-root bracket, 38-term transfer sum and norm remainder 2*3^39/39!. It relies on the previously certified convexity and F17 trial upper/lower ceiling bounds; it does not rerun their rational scripts. Its actual output is [recorded](../verification/analytical_validation/segment_variance_certificate_results.txt).
+
+| (o,e) mm | new strict row increment d_* (MPa) | inherited lower/upper d_I (MPa) | lower margin times 10^25, rounded down |
+|---|---:|---:|---:|
+|20,5|0.019662|0.020833 / 0.021055|76928632132680|
+|40,10|0.013938|0.015688 / 0.016048|25601108018134088|
+
+Thus the reference signs can only remain nonzero above these new endpoints. A9 with its full factor 2L/beta gives, conservatively, K>12284 N/mm and K>1563 N/mm respectively whenever an interior exposure tie/excess could occur above the new endpoint; the integer floors follow from the printed lower endpoints. C21 previously used a weaker factor L/beta. The lower bound uses the upper d_U, lower complementary gap and d_*, not an estimate of the actual first transition. The earlier lower ceiling bounds prove both new endpoints are strictly attainable. No claim that an interior maximum or area actually occurs in the remaining interval.
+
+## 2. Uniform mixed-order count bounds on compact strict ranges
+
+Let J be a compact set of targets in (sigma0,I(e)), e fixed. In addition to U1–U11 and T1–T7 assume the continuous optimal measures on J are not single-level measures, with normalized transverse variance bounded below by a positive constant. By U14 weak continuity this condition is automatic on a compact J having no single-level optimum. It is not inferred globally for the reference geometries. This condition can be replaced by a uniform complement coercivity estimate of the kind used in U8, with all constructed work differences annihilating its kernel. Write
+$$
+ m_A=\int_P f\,dy,\quad A_b=\sum_i\sqrt{b_i},\quad
+ F_A=\|f\|_\infty/L,\quad \delta_N=K_N^\star-K .
+$$
+At m_A=0 expressions involving m_A^3/F_A mean zero. There are positive finite constants independent of sigma in J and sufficiently large N such that
+$$
+ \boxed{c\left(N^{-3}+\frac{m_A^3}{F_A N^2}\right)
+ \le\delta_N
+ \le C\left(N^{-3}+\frac{m_A^2}{N^2}\right).}\tag{X1}
+$$
+The constants absorb fixed dimensional scales; this is a two-sided order result, not a leading equivalent or sharp coefficient. In particular on a family with F_A<=C_0 m_A (a nonconcentration condition in fixed units), the two orders match uniformly:
+$$
+ \delta_N\asymp N^{-3}+m_A^2 N^{-2}. \tag{X2}
+$$
+Thus the balance in such a family is m_A of order N^{-1/2}; a shrinking or concentrating band need not obey that balance.
+
+**Uniform inputs.** U14 bounds the masses on J above and below. U4's normalized critical fields have bounded H² by cone coercivity uniformly at these masses and fixed positive clearance. Their spring work has a positive lower bound by the same compactness and mean-gap variation proof of U4: a sequence tending to zero work would have a critical limit at a strict target with zero work. Hence M is uniformly bounded away from zero. For the fixed-projection family in U8 choose the free projection space once, including all free modes with eigenvalues <=max J. On its affine-free complement the gap to the next free eigenvalue is uniform. The variance condition controls the relative affine coordinates by spring work, uniformly over J, even on the linear space. Consequently H in U8 has a uniform coercivity constant; the fixed-projection minimizing fields and their multipliers in T1 have uniformly bounded norms. Compactness, feasibility by a constant lift, and coercivity prove continuity of the minimized values and compactness of the minimizing family in the parameters, just as U8 does at one target. The positive work near zero minimized values and the positive margin away from that neighborhood can therefore be chosen uniformly. The proofs of T2–T6 use only these bounds, the fixed interior band and bounded stress; their constants are uniform here. T7 gives a uniform bound on A_b: divide the gap trace estimates by M, sum sqrt(length times variation) and add the finitely many endpoint/exceptional terms using bounded K and trace norms. It also bounds F_A uniformly. U6 follows with uniform constants by its product estimate and U4. These arguments do not apply as e vanishes or sigma approaches either endpoint of the attainable interval.
+
+**Upper bound.** Choose m=floor(eta sqrt(N)) with eta>0 a sufficiently small fixed constant in fixed units. For a uniform B_*>0 with A_b<=B_*, set
+$$
+ b_0=m_A/m+B_*^2/m^2 .
+$$
+Keep atoms larger than b_0. Their number is at most B_*/sqrt(b_0)<=m. The residual mass M_0 is at most m_A+B_*sqrt(b_0)<=C(m_A+1/m), and M_0/b_0<=C m. Use the U10 moment partition with length O(1/m), mass <=2b_0 per interval, and at most five nodes per interval. Assign m longitudinal sites to each residual node. Assign the other reserved counts to the kept rows proportionally to sqrt(b_i), rounded down. Each nonempty kept count is at least c N sqrt(b_i)/B_* >= c N/m, eventually; the count fits by choosing eta small enough. The kept U11 squared residual is O(N^-3); its direct diagonal error is bounded by
+$$
+ C N^{-5}\sum_{\rm kept}b_i^{-3/2}
+ \le C N^{-5}b_0^{-2}B_*=O(N^{-3}).
+$$
+Use U10–U11 for the residual nodes. Their squared norm bounds are C m^-3 b_0 M_0 (since sum p_j²<=2b_0 M_0), and their absolute diagonal errors are bounded by C(m^-4 b_0+m^-3 b_0 M_0+m^-5 M_0). All these are at most C(N^-3+m_A² N^-2), using m_A/m^5 <=(m_A²/m^4+1/m^6)/2. The triangle inequality for squared norms only changes the constant. U8 and its uniform strengthening argument give the desired upper bound. Form convergence required there also follows from the vanishing (H²)' norm and the H² product estimate, not a growing set of separated rows. This proof includes arbitrarily many accumulating atoms and contact at an observed level.
+
+**First lower bound.** On a near-optimal competitor of at most N sites and bounded mass apply U7 once to all sites and use a fixed smooth transverse cutoff equal to one on P and supported strictly inside the overlap. The resulting q_N has zero longitudinal mean at each level, is one at all sites, has |q_N|<=8 and H² norm squared <=C(N³+1). The sign-preserving test u-s V_u(q_N) on the U4 mixture has linear spring pairing
+$$
+ \mathbb E Q_\mu(u,V_u(q_N))
+ =\int\psi\,d\mu\ge MK,
+$$
+because the optimal spring pairing vanishes by longitudinal mean, and U5 gives the inequality. Its quadratic work is bounded above by C N³ for N>=1 from the H² product bound, bounded fields/masses and the trace theorem. Test s=MK/(C N³) with C large enough, so the obstacle is preserved. U5 gives M delta_N>= (MK)²/(C N³), after infimizing; uniform positive K,M prove the first lower order. Competitors with large excess already satisfy a weaker uniform lower bound.
+
+**Area lower bound.** For m_A>0 use a union of disks around the at most N point sites of radius h, mollified as in C1 of LOGARITHMIC_COUNT_CAPACITY; let chi=1 on the sites, zero at distance >=2h, 0<=chi<=1 with derivatives O(h^-j), j=1,2. Multiply 1-chi by the same transverse cutoff. Then its integral against the competitor is zero. Its integral against mu_* is >=m_A-4pi F_A N h², since the atom contribution is nonnegative and the missing area lies in that union. Choose h²=m_A/(8pi F_A N) for sufficiently large N, so h is within the fixed geometric margins uniformly (m_A/F_A<=Lw). The H² norm of the test is <=C(1+sqrt(N)/h), by the derivative bounds and the union area estimate, valid even for clustered sites. U6 on bounded excess now yields sqrt(delta_N)>=c m_A h/sqrt(N); squaring proves the second lower order in X1. Combining the two bounds by max>=half their sum proves X1. This step does not claim a uniform sharp planar cubature constant as the band disappears.
+
+## 3. Equal spring strengths: arithmetic obstruction and sharp special case
+
+Fix a strict target and a *finite prescribed set of transverse levels*, with continuous optimizer charging all of them at masses b_i>0, i=1,...,r. Take the set to contain two distinct levels so relative affine coordinates are controlled. Set p_i=b_i/K, and define the count-lattice distance in Euclidean norm
+$$
+ d_n=\min_{\substack{n_i\in\mathbb Z_{\ge0}\\\sum_i n_i=n}}
+                 \|(n_i/n)_i-p\| .
+$$
+This section assumes a simple translated critical orbit and a coercive complementary space as in A1 of ALL_LOAD_PLACEMENT with two or more charged levels. More explicitly the only carrier is the even fundamental sine/cosine pair, all its normalized phases have critical minimizers, and Q_mu* is positive definite with a coercive gap on the carrier complement, including the odd sector and relative affine motions. For A1 the odd lower estimate holds on the linear space, and the two distinct levels exclude the zero tilt. This is precisely what permits use of U8 with that two-dimensional projection; it is not a claim for arbitrary multiplicity.
+
+Write K^{eq}_{n,=}(sigma) for equal individual stiffness with exactly n installations, and K^{eq}_N for at most N. No positive minimum spacing is imposed. There exist c,C>0, depending on the fixed target and levels, such that for large n,
+$$
+ \boxed{c(n^{-3}+d_n^2)
+ \le K^{eq}_{n,=}-K
+ \le C(n^{-3}+d_n^2).}\tag{X3}
+$$
+Consequently
+$$
+ \boxed{K^{eq}_N-K\asymp\min_{1\le n\le N}(n^{-3}+d_n^2).}\tag{X4}
+$$
+For the lower bound U6 with smooth transverse tests equal to the indicator of each allowed level gives |K^{eq}_{n,=} n_i/n-b_i|<=C sqrt(delta) for small delta. Subtract the mass excess to deduce ||(n_i/n)-p||<=C sqrt(delta). The sharp U2 lower bound for at most n variable strengths supplies c n^-3. For bounded n strict positive excess follows by compactness and uniqueness U1 (a finite measure of points cannot be longitudinally uniform with positive mass). Large excess is harmless. These arguments justify taking the minimum in X4, even if a few small counts are infeasible.
+
+For the upper bound use the nearest count vector (elementary rounding gives d_n<=sqrt(r)/n, with all counts eventually positive), and equal grids on each level with total masses K n_i/n. At each normalized phase u_a of the critical orbit the longitudinally averaged mass perturbation has zero direct work, because psi_u(y_i)=M at every charged level and the mass changes sum to zero. Its linear dual norm is O(d_n) by the bounded evaluations. The grid error on those masses has direct work O(n^-5) and dual norm O(n^-3/2) by U9–U11, uniformly in phase, as all n_i are proportional to n. Apply U8 on the carrier complement; completing the square costs O(d_n²+n^-3). Proportional strengthening pays this work because the orbit has positive work KM. This preserves the common spring strength exactly. Both comparisons are on the original full cone.
+
+In particular for rational p_i, choose n divisible by a common denominator, with N-n bounded, so d_n=0. More generally if available counts n<=N satisfy n/N->1 and d_n=o(N^-3/2), then a sharp coefficient is
+$$
+ \boxed{\lim N^3(K^{eq}_N-K)
+ =\frac{H_I L^2}{D}K^3\sum_{i=1}^r b_i^{-1}.}\tag{X5}
+$$
+For the upper bound U9 with masses K n_i/n=b_i+o(n^-3/2) gives the squared dual norm at every normalized critical phase M (H_I L²/D) sum b_i²/n_i³+o(n^-3). The mass-rounding dual error is o(n^-3/2), so its cross term is o(n^-3), and its direct error is identically zero. Increase the total mass proportionally by the coefficient in X5 plus an arbitrarily small positive multiple of n^-3. U8 proves feasibility; the added direct work is M times this excess. The lower bound of U2 §4 with equal weights forces count fractions n_i/n->p_i by U6 and gives the coefficient sum b_i²/p_i³=K³ sum b_i^-1 (if n/N<1 the lower bound is only larger). This supplies matching recovery for unequal rational row masses on this fixed-level simple-orbit class, beyond the equal-row case of D8.
+
+For exactly n installations at any count with n d_n bounded below, X3 instead gives order n^-2. If any p_i is not an integer (here 0<p_i<1), dist(n p_i,Z) cannot tend to zero along all consecutive n: otherwise the differences of successive nearest integers tend to p_i, impossible. There are infinitely many such counts. Thus no unconditional inverse-cube equivalent for the equal-strength, exactly-n problem is valid, even with the fixed finite row class. With at most N, X4 specifies the arithmetic relaxation; X5 does not assert its condition for every irrational vector. If transverse locations can move, mass imbalance can be traded against relocation and the fixed-level lower bound in X3 need not apply. Neither the general equal-strength area recovery nor a minimum-spacing problem is settled by this result.
+
+## 4. Explicit full-field spatial rounding bound at finite count
+
+This estimate is independent of the simple orbit assumption. Define F(mu)=inf_(cone,G=1)(B+S_mu), and F_N(K) as the maximum over at most N sites with total cost K>0, allowing coincident sites (weights then merge). A compatible constant transverse cosine gives the upper stress s_bar=D_s q²/t; it is also valid for checked-contact and rigid designs. The normalization G=1 is used throughout. The energy of minimizing fields is at most s_bar. For one sheet let W_j be its longitudinal Fourier coefficient, k=|j|q, and E_j=int(|W_j''|²+2k²|W_j'|²+k^4|W_j|²) for j!=0, E_0=int|W_0''|². Use length l_j=min(b,1/k) and
+$$
+ a_j=l_j^{-1/2}/k^2+\sqrt{l_j}/(\sqrt2 k),\quad
+ b_j=l_j^{-1/2}/(\sqrt2 k)+\sqrt{l_j}.
+$$
+These follow from the average-plus-derivative bound for any interval of length l_j containing the observation point: |W_j|<=a_j sqrt(E_j), |W_j'|<=b_j sqrt(E_j). For two points with both periodic longitudinal distance and transverse distance <=h, the difference is bounded by min(2a_j,(k a_j+b_j)h)sqrt(E_j). For the mean remove W_0(0)+yW_0'(0), giving bounds b^{3/2}/sqrt(3) and sqrt(b)h times sqrt(E_0). Parseval and B>=D_s(1-nu) sum ||D²w_i||² give the full gap g=l(y)+v(x,y) with relative affine l and
+$$
+ R=\sqrt{\frac{2s_{\rm bar}}{L D_s(1-\nu)}
+           \left(b^3/3+\sum_{j\ne0}a_j^2\right)},\quad
+ V(h)=\sqrt{\frac{2s_{\rm bar}}{L D_s(1-\nu)}
+           \left(bh^2+\sum_{j\ne0}\min(2a_j,(k a_j+b_j)h)^2\right)}.
+$$
+Then ||v||_infty<=R and |v(z)-v(z')|<=V(h). The factor two comes from the two sheets by Cauchy–Schwarz. The series converge absolutely with explicit polynomial tails (for k b>=1, a_j=(1+1/sqrt2)k^-3/2 and b_j=(1+1/sqrt2)k^-1/2). Also V(h)=O(h sqrt(1+|log h|)) in fixed units, by splitting at k=1/h. The estimates use Fourier sums of values, not point evaluation of a slope.
+
+For any positive measure of mass K in the permitted strip, a minimizing field has some observed point with g<=sqrt(s_bar/K). The cone implies l(0)+R,l(o)+R>=0; their affine interpolation at the observed point is at most sqrt(s_bar/K)+2R, and each interpolation weight is >=e/o. Therefore
+$$
+ 0\le g\le U_K=(o/e)(\sqrt{s_{\rm bar}/K}+2R),\qquad
+ |g(z)-g(z')|\le V_K(h)=V(h)+(h/e)(\sqrt{s_{\rm bar}/K}+2R).
+$$
+These same estimates also prove compactness of normalized minimizing sequences; use s_bar+o(1) if necessary, then the limit has energy <=s_bar. They are valid for both arbitrary nonuniform measures and finite measures, regardless of clustering. In particular F(mu) is attained. If nu is obtained by moving mass K by distance at most h (coordinatewise), testing the minimizers for each measure in the other form gives
+$$
+ \boxed{|F(\mu)-F(\nu)|\le {\cal E}_K(h)=2KU_K V_K(h).}\tag{X6}
+$$
+The identical two-sided argument for a change of weights at equal mass gives U_K²||mu-nu||_TV, where TV is the sum of absolute weights for discrete differences. More generally for unequal positive masses use the larger U at the smaller mass. The bounds establish continuity of F_N(K) on K>0 and attainment by compactness of the site/weight tuple; extra mass can always be added without reducing first stress. They do not require monotonicity in clearance.
+
+Round arbitrary sites to a prescribed rectangular grid with n_x periodic nodes and n_y transverse nodes including the cuts. Set h=max(L/(2n_x),(o-2e)/(2(n_y-1))) for n_y>=2. The best grid-restricted design at mass K and at most N points loses at most E_K(h) relative to F_N(K), by rounding the sites of a maximizing design, merging coincidences. If n_x n_y<=N the same inequality relative to the continuous optimum holds by rounding the whole measure. The constants and series are explicit and tails can be bounded by integral comparisons to inverse powers. Consequently, for any higher strict stress tau with finite continuous budget K(tau),
+$$
+ {\cal E}_{K(\tau)}(h)\le\tau-\sigma,\quad n_xn_y\le N
+ \quad\Longrightarrow\quad K_N(\sigma)\le K(\tau). \tag{X7}
+$$
+On compact strict target ranges choose a slightly larger strict range for tau, bound K above/below there and use convexity of K to bound its Lipschitz constant by a secant to a still higher strict target. With n_x,n_y of order sqrt(N) this yields a fully specified error test and a coarse O(N^-1/2 sqrt(log N)) upper budget error on every such compact range without the variance assumption of X1. The order is deliberately weaker than U2/D1, but X6–X7 give an absolute finite-N guarantee once the continuous input budgets are bounded. It is not a sharp remainder after subtracting the U2/D1 leading term.
+
+For equal strengths round the grid masses to integer multiples of K/N, keeping exactly N copies and with total variation error <= K n_x n_y/N by floor and largest remainders. Then the stress loss is at most E_K(h)+U_K²K n_x n_y/N. If copies must be distinct, move the repeated points arbitrarily small distances in the permitted set; X6 preserves every strict margin and gives the same bound on the supremum. Positive minimum distance is a different constraint. Choosing n_x,n_y of order N^(1/3) gives a coarse uniform O(N^-1/3 sqrt(log N)) budget recovery at strict targets by the higher-target method. Thus equal-strength designs converge to the free continuous optimum even for area support, but this bound does not evaluate their sharp leading coefficient.
+
+## 5. Exact finite-count closed-limit optimization and threshold logic
+
+The finite-count question can also be answered by an exact convergent representation with independent upper and lower stress bounds at every fixed finite N,K>0. It includes arbitrary longitudinal and transverse positions, nonuniform positive weights and all plate fields.
+
+For the upper sequence enumerate a dense set of cone-admissible rational Fourier-polynomial trials u_j with G>0, as in U12, and include the compatible constant cosine as a first trial (its G can be kept exact without normalization). For a tuple z_i,k_i with at most N entries (zero weights allowed), sum k_i=K, define
+$$
+ U_m=\max_{\text{tuples}}\min_{1\le j\le m}
+          \frac{B[u_j]+\sum_i k_i g_j(z_i)^2}{G[u_j]}.
+$$
+These are finite real polynomial optimization problems in the y coordinates, weights, and longitudinal cosine/sine pairs with circle equalities. Energies are analytical Fourier-polynomial integrals; input coefficients may be treated as exact real parameters. For rational/algebraic coefficients the semialgebraic feasibility tests use real quantifier elimination, not a local optimizer. U_m decreases to F_N(K) by compactness of tuples: along maximizers take a subsequence, pass every fixed test, then use density and continuity of the work. The same reasoning yields
+$$
+ \boxed{K_N(\sigma)=\lim_{m\to\infty}\min_{\text{tuples}}
+ \{\textstyle\sum_i k_i:
+       \sum_i k_i g_j(z_i)^2\ge \sigma G[u_j]-B[u_j],
+        \ j\le m\}.}\tag{X8}
+$$
+The minima are nondecreasing, with empty infimum infinity; if they are bounded, extract a compact sequence at bounded mass and pass to every trial. This proves the extended-real identity also at a threshold, without requiring strict feasibility at that count. For equal strengths enumerate counts n<=N and set k_i=K/n. For exact distinct positions without a minimum separation the infimum in this representation is over the closure; a strict feasible margin permits perturbations, but equality at a limiting coalescence must be handled separately.
+
+For lower stress bounds enumerate a countable dense set of site/weight tuples at mass K (rational coordinate and proportion grids in fixed units, including the permitted endpoints). For a fixed tuple retain the full plate energy space but relax contact to nested finite point sets dense in the whole closed overlap, including one point at each physical boundary from the first stage. Denote the checked first stress by F_m^check. For a minimizing sequence B and sampled spring work are bounded by the compatible trial; subtract affine fields, use the two boundary checks to bound the relative affine line from below at both ends and the observed work at some interior site to bound it from above. This is the same affine estimate as X6, with absolute value at the interior sample. Then weak H² and strong H¹, uniform gap convergence give a fully nonnegative normalized limit. Thus F_m^check increases to the actual stress of the tuple. No point slope is sampled. Each finite contact test has an exact finite Green-matrix reduction:
+- Choose the free spectral carrier containing all free modes at or below s_bar, plus relative affine modes. This finite subspace is orthogonal for Q_s to its stable complement F, uniformly coercive in the affine-free bending norm for 0<=s<=s_bar.
+- At prescribed s form the stable Green Gram matrix of the finitely many connector and contact evaluations in Q_s|F. Orthogonal projection onto the span of their Riesz representers preserves all those values, reduces the stable energy, and leaves Q_s cross work with the carrier zero.
+- The resulting stability test is nonnegativity of a finite quadratic form on a polyhedral cone: variables are the carrier coordinates and Riesz coefficients, the finite contact inequalities are linear, and the purchased work is an explicit positive quadratic. Singular Gram matrices cause no problem because spanning coefficients need not be unique. Nonnegativity is a finite real algebraic test, including equality directions. Green entries use the analytical transverse transfers and convergent Fourier tails of the stable inverse, plus the explicit mean block. They are not FE stiffness matrices. Exact real-coefficient formula does not guarantee that floating interval tests terminate at every equality.
+
+Take L_m=max of the checked stresses at stage m for the first m dense tuples. This increases to F_N(K), since continuity X6 (including weight variations) gives density for the true optimum, and each fixed tuple has convergence. Together,
+$$
+ \boxed{L_m\uparrow F_N(K),\qquad U_m\downarrow F_N(K).}\tag{X9}
+$$
+One can combine spatial rounding error X6 with the checked lower tests on a finite grid. Every strict stress comparison is eventually certified in X9 with exact coefficient evaluations; the equality case need not terminate. The finite-dimensional reductions and estimates are derived here; the growing sequences have not been executed for the reference branch.
+
+There is a useful finite-count ceiling identity. For a fixed rigid site tuple, putting a positive common weight tending to infinity on each site increases its stress to its rigid constrained stress by the same compactness argument (sample values tend to zero). Taking the supremum over tuples and over weights in either order gives Sigma_N=sup_{K>0}F_N(K). Thus sigma<Sigma_N implies finite feasibility, sigma>Sigma_N implies impossibility, and equality requires X8 or a separate endpoint theorem. No attainment of the supremum over rigid tuples is presumed. The elastic F_N has a compact maximization at fixed finite positive budget, but this does not establish continuity of the rigid value at colliding sites.
+
+## 6. Two critical equalities are intrinsically path dependent
+
+The leading equality in H8 is insufficient to determine eventual finite feasibility; one can strengthen that observation to a rigorous negative conclusion about any path-independent equality classification. Fix sigma_E<sigma<sigma_C and choose positive ratios rho_j^-<rho_c<rho_j^+ converging to rho_c. For each fixed ratio use eps=h exp(-n rho_j^±), n->infinity. H2/H8 guarantee finite feasibility eventually on the minus branch, and failure even of rigid arrays eventually on the plus branch. Choose an increasing integer n_j sufficiently large for both strict comparisons (and eps tending to zero). Both resulting sequences have the same limiting ratio rho_c, but one has finite feasibility at every chosen stage and the other does not. On the feasible branch the scaled cost still diverges by H8. This proof uses an iterated diagonal choice, not an unproved uniform error. It does not answer a specified exact equality schedule rho_n=rho_c.
+
+Exactly the same diagonal argument using M1–M3 at fixed positive clearance works for lambda_N=Delta/(S d)->C_Y(infinity). For any fixed lambda>C_Y(infinity) a finite scaled purchase works eventually (choose w with C_Y(w)<lambda). For lambda<C_Y(infinity) even rigid layouts fail eventually. Approach the constant from the two strict sides and choose large counts for each. The two equality-limit paths give opposite finite-feasibility outcomes, while M3 still forces divergence of scaled budgets along the feasible one. This does not evaluate either C_Y(infinity), classify the cell optimizer or decide a schedule with lambda_N identically equal to that constant.
+
+A further point about subleading expansions: H9 has positive leading coefficient. An expansion N_min=a_1 log(L/eps)+a_2 log log(L/eps)+a_3+o(1) with a fixed real a_3 for *all* real eps tending to zero is impossible, even if the log-log coefficient exists: the right side without its remainder is continuous, eventually strictly increasing without bound as log(L/eps) increases, and equals half-integers along a sequence; N_min is integer. One must formulate a rounded law, a bounded oscillatory term, or subsequential/asymptotic envelope statements. H9 alone does not supply the log-log coefficient or an O(1) remainder. These observations rule out two unjustified universal refinements rather than pretending to determine the finer threshold.
+
+## 7. Closure ledger for the overlapping-plate manuscript
+
+| Previous open question | New result and remaining limitation |
+|---|---|
+| Reference area sign, first loss and full support sequence | F18 enlarges the strict two-row intervals, not a sign determination in the residual intervals. Both C17 and exact first transition remain open. |
+| Uniform row/area crossover | X1–X2 provide uniform order under stated compactness/nonconcentration conditions; sharp mixed coefficient and shrinking-band concentration remain open. |
+| Finite-ratio near-ceiling C_P,C_R | Exact X8–X9 for the finite physical problem; equality-limit feasibility is path dependent. The universal cell optimizer and exact constants remain open. |
+| Logarithmic count threshold | Equality-limit paths can have opposite feasibility, and unrounded constant-plus-o(1) expansions cannot hold globally. A prescribed exact-equality schedule and subleading threshold remain open. |
+| Contact-check finite-pitch | U48,U56–U58 already give closed convergent coefficients and partial elementary intervals; no new optimizer or threshold obtained here. X9 treats prescribed finite contact tests, not the optimized check cost. |
+| Identical spring strengths | X3–X5 solve the fixed finite-level simple-orbit arithmetic order and sharp commensurate recovery; X6–X7 give general convergence. Free relocation and sharp area recovery remain open. |
+| Finite counts and engineering error | X6–X9 give absolute spatial/weight error and two-sided convergent exact stress, extended-real budget limits. Sharp remainder after subtraction of a leading term and computed full-reference certificates still open. |
+| Independent validation | Directed F18 arithmetic executed. Inherited proofs, external Gaussian theorem, full contact branches, full FE, physical validation and literature priority not independently verified here. |
+
+No project-wide completion or proof of all previous conjectures is claimed. All new analytical arguments retain the full cone and use the previously stated hypotheses of their cited results. They require independent review before being treated as publication-grade guarantees.

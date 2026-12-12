@@ -446,3 +446,7 @@ $$
 uniformly in translation. This step is needed since the check points themselves can have strictly positive gap.
 
 For the squared residual, first approximate each fixed $p_i$ by a finite trigonometric sum. U22 gives $H_i h_i^3\|p_i\|_2^2$ to leading order by the separated symbol of U23, using the continuing profile on both sheets at an interior line. Pass to $L^2$ by the uniform interpolation bound of U22 and the triangle inequality on the norm. All bounded modes have residual $O(h_i^2)$ at fixed load. Thus the separated spring and check terms add as in U23. Completion of the square with proportional additional stiffness proves U50. If some separated physical edge lines instead satisfy the genuine nonzero tip hypotheses of U18, those lines alone determine the leading logarithmic check term. Allocate $m/(\log m)^{1/4}$ sites per remaining square-integrable line, which costs $o(m^{-3}\log m)$ on each and uses $o(m)$ sites in total. Use the lower tests just on the singular lines for that leading equivalent.
+
+## Finite-count and uniform mixed continuation
+
+[FINITE_COUNT_CLOSURE.md §§2–5](FINITE_COUNT_CLOSURE.md) derives X1–X2, uniform compact-strict-range count orders subject to variance/coercivity and the specified area nonconcentration for matching orders; X6–X9 give an explicit full-field spatial rounding bound and two-sided closed-limit finite-count stress evaluation, including arbitrary locations. X8 gives an extended-real exact budget limit even at equality. This is not a sharp remainder or an evaluated optimum for a particular finite count.

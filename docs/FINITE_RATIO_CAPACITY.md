@@ -229,3 +229,7 @@ for m in range(13):
     assert prod([1,-1],[1]*(m+1))==[1]+[0]*m+[-1]
 print("Exact checks passed.")
 ~~~
+
+## Equality-limit paths and finite counts
+
+[FINITE_COUNT_CLOSURE.md §§4–6](FINITE_COUNT_CLOSURE.md) gives exact finite physical count stress/budget limits and explicit spatial rounding errors. A diagonal argument from M1–M3 yields both feasible and rigid-infeasible paths at limiting lambda=C_Y(infinity). A prescribed exact equality schedule, universal cell optimizer, and comparison of C_P with C_R remain unresolved.
