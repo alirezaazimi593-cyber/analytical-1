@@ -595,3 +595,46 @@ $$
  \boxed{0\le\Lambda_h-\Lambda_R\le {\cal E}_h/(2r_0^2).}\tag{F21}
 $$
 The budget error is 2L times this. The repaired checked field has energy <=Eerr at the true critical Lambda_R (its row work is nonnegative). The a posteriori F13–F14 bounds of §7 now apply with Eerr and the positive lower bound for Lambda_R from F21. A strict positive interior exposure excess, or strict row dominance with strict negative inward slopes, is consequently certified after finite refinement: use the derivative bound in fixed cut collars and the exposure bound on the compact remainder. The rate is valid at fixed strict target and on compact ranges with common bounds and positive r_0, not uniformly through the ceiling. Exact exposure ties need not be detected in finite time. This is not the sharp finite-spring-count remainder. No growing Green program or actual remaining reference sign has been evaluated here.
+
+
+## 14. Exact joint opening and nonnegative-gap screen (F22)
+
+Use the hypotheses and constants of F19. For a translated real fundamental amplitude f_1(y), nonnegativity gives
+$$
+ |f_1(y)|=2|\langle g\cos(qx)\rangle|\le
+ 2\|g\|_x\|(\cos(qx))_+\|_x=\|g\|_x
+$$
+(the negative part of cosine has the same norm). F19's full-segment slope bound gives |f_1(e)|>=F, where F=(B_1-A_1 X)_+ with subscript 1 denoting the entire segment z=1. Indeed integration of f_1'/2 across P yields |f_1(e)| by midpoint oddness whenever the lower bound is positive; otherwise use zero. With r the row rms, R_b=sqrt(beta/2), v=X/sqrt(d), s=1-v² and h=1-(X²+Y²)/d, F14 and A9 imply
+$$
+ F\le r\le R_b\min(h,\sqrt{jh}),\quad
+ h_{\min}=\max\{F/R_b,F^2/(R_b^2j)\}\le h\le s,\quad
+ j=\frac{1-d/d_U}{1-d/\Gamma}.
+$$
+If h_min>s the energy coordinates are infeasible. Set r_max=R_b min(s,sqrt(js)). For feasible coordinates with positive r_max, put
+$$
+ \eta=\tfrac12(1+\sqrt{1-F^2/(2r_{\max}^2)}).
+$$
+If F=0 use eta=1, including the r_max=0 limit. The rationalization in §9.2 can be improved: the denominator is at most r+sqrt(r²-f_1(e)²/2)<=2r eta. This follows from |f_1(y)|²>=0 and the endpoint's exact remaining-harmonic squared norm. It does not discard the quadratic chord term: rationalize the two square roots at the required tie threshold before using the linear chord remainder.
+
+The exact maximum of sqrt(s-h) min(h,sqrt(jh)) on [0,s] occurs at
+$$
+ h_*=\begin{cases}s/2&j\le s/2,\\
+ j&s/2<j<2s/3,\\2s/3&j\ge2s/3.\end{cases}
+$$
+Indeed on h<=j the square is h²(s-h) and on h>=j it is j h(s-h). The function increases to the indicated point and then decreases. Thus the maximum on [h_min,s] is its value at h_c=max(h_min,h_*), and in the unrestricted interval its value is respectively s sqrt(j)/2, j sqrt(s-j), 2s^(3/2)/(3sqrt(3)). This includes the continuous endpoints s=0. A sufficient strict screen is positivity of the two F19 left factors and
+$$
+ \boxed{(B_z-A_z\sqrt d\,v)(B_{-z}-A_{-z}\sqrt d\,v)
+ > C_f\sqrt d\,\eta\sqrt{s-h_c}\min(h_c,\sqrt{j h_c}).}\tag{F22}
+$$
+Check all feasible v,z in [0,1]. Reflection covers the other half. The cut slopes are strictly inward-negative by the same rationalized linear chord comparison in the limit to each cut. This is an improvement of a sufficient inequality only, not a necessity or a new assumption about the contact topology.
+
+For a closed box of loads and energy coordinates use the upper load in the left and the prefactor, the lower load for the upper j, the lower v for the upper s and the upper v and load for the lower F. The maximum over h is nondecreasing in s,j and nonincreasing in h_min. The eta bound is nondecreasing in r_max and nonincreasing in F. Thus the conservative point bounds in the script cover the whole box, including the case in which actual coordinates are excluded. At an uncertain comparison of the three branches one may use F19's minimum of separate maxima instead.
+
+The [65-digit script](../verification/analytical_validation/positivity_joint_certificate.py) reuses exactly F19's segment-polynomial and error construction, not a new free-root solve. Eight closed rational load subintervals from the F19 endpoints and closed dyadic z,v rectangles certify the following. [Executed output](../verification/analytical_validation/positivity_joint_certificate_results.txt):
+
+| (o,e) mm | strict row endpoint MPa | accepted boxes | excluded infeasible boxes | positive margin floor times 10^14 | A9 budget floor N/mm |
+|---|---:|---:|---:|---:|---:|
+|20,5|0.019770|4104|0|9034|13389|
+|40,10|0.014090|3282|0|113272|1702|
+
+The inherited F17 lower ceiling bounds exceed both new endpoints. All boxes were accepted by strict margin, without needing an infeasible-box exclusion. The necessary budget floors are lower integer floors of the A9 expression, not rounded-to-nearest. Thus every positive fixed target through these endpoints has unique global extreme-pair placement, strict inward cut slopes and the U2 sharp inverse-cube coefficient. The remaining strips are still unresolved; failure of this sufficient screen above the endpoints gives no actual exposure sign.

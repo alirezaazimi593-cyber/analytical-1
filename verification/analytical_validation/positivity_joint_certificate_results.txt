@@ -1,0 +1,4 @@
+20 5 strict endpoint MPa 0.019770 accepted boxes 4104 infeasible energy boxes 0 positive margin floor x10^14 9034
+Necessary budget floor N/mm 13389
+40 10 strict endpoint MPa 0.014090 accepted boxes 3282 infeasible energy boxes 0 positive margin floor x10^14 113272
+Necessary budget floor N/mm 1702
