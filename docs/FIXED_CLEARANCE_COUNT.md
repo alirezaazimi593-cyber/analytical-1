@@ -12,7 +12,7 @@ $$
  \boxed{ K_N^\star/K_0\longrightarrow1
  \quad\Longleftrightarrow\quad N\Delta/(LS)\longrightarrow\infty . } \tag{FC2}
 $$
-Both assertions continue to hold if all points must lie on the two cuts. The constants in FC1 may depend on the fixed model. No sharp prefactor at finite positive $N\Delta/(LS)$ is asserted.
+Both assertions continue to hold if all points must lie on the two cuts. The constants in FC1 may depend on the fixed model. The [finite-ratio continuation](FINITE_RATIO_CAPACITY.md) determines the leading prefactor by a universal matrix limit.
 
 ## 1. Dense equal grids recover the continuous coefficient
 
@@ -73,3 +73,7 @@ $$
 It is strictly negative of order $\tau\ell$, uniformly when the approximants are close to the two traces, by nonnegativity and FZ8. Choose $\tau$ small relative to the uniform quadratic cost, then make the approximation and cutoff errors in FZ1 smaller than half of the resulting strict gain. All denominator changes tend to zero, and the shifted target numerator is $O(\ell)$. This proves FC3. If $K_N^\star/K_0\to1$, take feasible budgets approaching that infimum in relative error. Then $\ell\sim\Delta/(cS)$, so a bounded subsequence of $N\Delta/(LS)$ would violate feasibility by FC3. This proves necessity in FC2.
 
 The layer length here is set by purchased stiffness. The finite-count error is not obtained by extrapolating the near-onset $N^{-3}$ coefficient to a moving target.
+
+## Further results
+
+[Finite-ratio theorem](FINITE_RATIO_CAPACITY.md) gives the scaled rigid threshold, exact limit characterization and inverse budget for both placement classes. [Dense expansion](DENSE_CEILING_CORRECTION.md) shows that the normalized excess tends to the interior zeta coefficient after the finite-ratio limit and then a separate dense limit. These results leave the sign of finite-count feasibility exactly at the rigid threshold undecided.

@@ -171,3 +171,7 @@ print("Exact cell, density, inverse and flux identities passed.")
 ~~~
 
 They test algebra and normalization only. No stress, limiting error tolerance or practical count was computed.
+
+## Finite-ratio reference identities
+
+[Finite-ratio theorem](FINITE_RATIO_CAPACITY.md) §8 records reproducible exact arithmetic. The positive polynomial trial at transverse scale 3/8 has separated Hessian factors 4096/5775, 4096/33075 and 256/3675. Their scaled sum is 32696/121275 and the optimized lower release is 539/130784. The full-line mode costs four times the cubed wave number per squared amplitude. [Dense expansion](DENSE_CEILING_CORRECTION.md) uses the exact cutoff bounds 409600 and 6016, the latter dominated by the reciprocal truncated Fourier weight. These are symbolic bounds, not fitted capacity values. The scaled budget uses the total count through d = 2L/N.

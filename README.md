@@ -103,4 +103,15 @@ $$
  \qquad K_N^\star/K_\infty^\star\to1
  \ \Longleftrightarrow\ N\Delta/(LS)\to\infty .
 $$
-The inverse cube holds with free transverse placement and also with two continuous extreme rows. Uniform area distribution instead costs an inverse fourth power. The rigid input admits a volume formula and a convergent matrix construction. The exact discrete cost at a finite positive count-to-layer ratio and any simultaneous limit with vanishing clearance remain separate questions.
+The inverse cube holds with free transverse placement and also with two continuous extreme rows. Uniform area distribution instead costs an inverse fourth power. The rigid input admits a volume formula and a convergent matrix construction. The following continuation treats a finite positive count-to-layer ratio. Clearance stays fixed throughout it.
+
+### Universal count transition and zeta correction
+
+[Finite-ratio capacity](docs/FINITE_RATIO_CAPACITY.md) · [Explicit bounds and exponential refinement](docs/DENSE_CEILING_CORRECTION.md) · [Manuscript §§8.19–8.20](manuscripts/optimal-connector-placement.md)
+
+With nominal spacing $d=2L/N$ and scaled budget $w=Kd^3/(2LD_r)$, the optimal stress deficit divided by $Sd$ tends to a universal function $C_Y(w)$. Separate functions cover unrestricted sites and the extreme pair. M3 gives the least feasible count prefactor and inverse law by ordered finite-matrix limits. At the dense end, with $c=(3/4)^{1/3}$,
+$$
+ (C_Y(w)/c)^3=w^{-1}+\zeta(3)/(16\pi^3)
+ +O\!\left(w^{-2/3}e^{-\pi w^{-1/3}/16}\right).
+$$
+The coefficient matches the near-onset theorem in an iterated high-target limit. No equality of the two placement classes for general finite ratio, elementary best pattern or uniform moving-clearance error is claimed.
