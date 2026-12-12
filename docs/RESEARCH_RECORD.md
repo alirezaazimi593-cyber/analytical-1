@@ -79,3 +79,7 @@ Inner N^-9/2 detuning scale, exact second oscillatory disk coefficient, refined 
 ## Planar factor and local design
 
 The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_CUBATURE_CONSTANT.md) replace a two-sided estimate in the area law. P11–P12 and [D7–D8](SHARP_AREA_DISCRETENESS.md) give typical patches, individual stiffness, pitch and penalties for identical springs. The scope is the scalar two-sheet fixed-target problem. See [provenance](PROVENANCE.md) for the external theorem and [audit](AUDIT.md) for limitations.
+
+## From spectral reachability to graph-coupled area design
+
+[General inverse problem](GENERAL_SPECTRAL_CONTROL.md) gives the cone dual, strict reachability, finite-budget reaction criterion, rigid-cluster correction and pole counts. [Plate application](GRAPH_PLATE_DESIGN.md) supplies a positive area optimum, a sharp coupled cell limit, closed star, path and bipartite coefficients and a sign-sensitive comparison of layouts. These are analytical results for the stated families. See [claim ledger](AUDIT.md) and [identity checks](BENCHMARKS.md).

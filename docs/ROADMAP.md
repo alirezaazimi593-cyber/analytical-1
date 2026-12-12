@@ -109,3 +109,7 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 ## Fixed-target area branch after the weighted comparison
 
 [P8–P12](PLANAR_CUBATURE_CONSTANT.md) and [D7–D8](SHARP_AREA_DISCRETENESS.md) give a special value using sharp Gaussian minorants, typical local triangular geometry and constrained lower bounds. Remaining questions include actual occurrence of a band in the reference designs, sharp recovery for identical strengths, uniform transition estimates, and the subleading mixed term. A single global orientation is not required by the local result.
+
+## General inverse classification and the graph application
+
+[G1–G10](GENERAL_SPECTRAL_CONTROL.md) resolve the conditional duality and pole questions of the introductory framework under explicit hypotheses. [H1–H9](GRAPH_PLATE_DESIGN.md) give a full-field positive band family and a coupled count limit. Open extensions include loss of connectedness of the saturated flow, classification of general matrix cells beyond the stated arithmetic cases, and the effect of nonzero Poisson coupling or a prestress depending on the design. The two original contact geometries still require separate tests. Independent review of the proofs precedes engineering validation.

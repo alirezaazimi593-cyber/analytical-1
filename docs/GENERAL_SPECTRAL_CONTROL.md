@@ -1,0 +1,180 @@
+# Target reachability, optimal cost and the rigid limit for many components
+
+This extends [Theory §§1–4, 9](THEORY.md). The same observation family is used in the direct problem, the inverse problem and the limit. A change of footprint, permitted set or prestress can change the ceiling. [A plate application](GRAPH_PLATE_DESIGN.md) gives a finite graph formula and a sharp count limit.
+
+## 1. Model and strict reachability
+
+Let $V$ be a real separable Hilbert space of full component fields modulo common gauges. Let $B\ge0$ be bounded, coercive off its finite dimensional kernel, and let $G\ge0$ be compact symmetric in this metric. Use a weakly closed cone $H$ (possibly $V$), a nonempty compact metric dictionary $P$, and operator-norm continuous maps $C_p:V\to\mathbb R^k$. Varying block sizes can be zero padded. A unit of cost purchases $|C_pu|^2$, including any fixed channel matrix square root and inverse square root of the price. For nonnegative finite measures write
+$$
+ S_\mu[u]=\int_P |C_pu|^2\,d\mu,\quad Q_s=B-sG,\quad
+ X=\bigcap_p\ker C_p,\quad
+ d=\inf_{u\in H\cap X,\,G[u]=1}B[u].
+$$
+Empty infima are infinite. Assume $H\cap X\cap\ker B=\{0\}$ after gauges. Retain relative affine fields. In a bilateral problem a common nullspace of $B,G,C$ can instead be factored for testing forms and restored as zero-work coordinates. No factor $1/2$ is used. With displacements in mm, normal stiffness cost in N/mm gives work in N mm, and $sG$ has the same units. For heterogeneous prices use one common cost unit. The spectral statements require prescribed prestress. These hypotheses cover bounded point openings on two-dimensional $H^2$ plates and norm-continuous finite footprint averages. They exclude unregularized point slopes and point $H^1$ slips. Unilateral constraints here are homogeneous and independent of design.
+
+Define $K(s)$ by minimizing mass subject to $Q_s+S_\mu\ge0$ on $H$, and $K_N$ by allowing at most $N$ atoms. For nonnegative targets,
+$$
+ \boxed{s<d\ \Rightarrow\ \text{some finite layout is strictly coercive on }H,\qquad
+ s>d\ \Rightarrow\ K(s)=\infty.} \tag{G1}
+$$
+At finite $d$ the constrained infimum is attained if finite: $B$ controls the norm on $H\cap X$ by the kernel assumption and the gap off $\ker B$, and $G$ is weakly continuous on bounded sets. For strict reachability take a dense list of ports and put strength $n$ on each of the first $n$. If the infimum on the unit cone never becomes positive, choose unit tests with energy $\le1/n$. A weak limit belongs to $H\cap X$ and satisfies $Q_s\le0$ by lower semicontinuity. It must be zero. Then $G[u_n]\to0$ and $B[u_n]\to0$, impossible by the finite kernel and its complementary gap. The second implication is a direct test. Thus $d$ is the supremal attainable load with arbitrarily many finite connectors. G1 alone makes no endpoint assertion.
+
+## 2. Exact general dual and a closed limit for finite counts
+
+For a finite list $U=(u_i)$ in $H$ put $b_U=\sum_i B[u_i]$, $g_U=\sum_i G[u_i]$, $h_U(p)=\sum_i |C_pu_i|^2$. Then even at a pole or at the ceiling,
+$$
+ \boxed{K(s)=\sup_{U:\,\max_P h_U\le1}(s g_U-b_U).} \tag{G2}
+$$
+Include the zero list. To prove the converse to weak duality, fix $0\le t<K(s)$. In the compact set of measures of mass at most $t$, the closed test constraints have empty intersection. A finite subfamily already has empty intersection. Its attainable vector of spring works is compact convex and disjoint from the translated positive orthant of demands. Strict separation gives nonnegative multipliers, absorbed as square roots into the fields, with $t\max h_U<s g_U-b_U$. Normalize or scale without bound if the maximum vanishes. This also proves the infinite case. Compactness gives a minimizing measure whenever the cost is finite. No finite dual attainment or uniqueness is presumed.
+
+In particular $K$ is convex and nondecreasing. The maximum stable stress at budget $t$, when there are positive-work tests, is
+$$
+ \inf_{U:g_U>0}\frac{b_U+t\max_P h_U}{g_U}.
+$$
+This follows by homogeneity and compactness, also for lists invisible at every port. At $d<\infty$, $K(d)=\lim_{s\uparrow d}K(s)$ for $d>0$ by G2. For a cone with no linear modal decomposition the same formula gives the exact rate envelope
+$$
+ K(d-\delta)=\sup_{r\ge0}\{F(r)-\delta r\},\quad
+ F(r)=\sup_{\max h_U\le1,\ g_U\le r}(d g_U-b_U).
+$$
+One inequality uses $g_U\le r$, the other takes $r=g_U$. For example if $F(r)\sim c r^\alpha$, $0<\alpha<1$, $c>0$, maximizing upper and lower power bounds beyond a fixed cutoff gives $K\sim(1-\alpha)c^{1/(1-\alpha)}(\alpha/\delta)^{\alpha/(1-\alpha)}$. This does not assume a universal rate.
+
+**Ordered finite formula.** For fixed $N$ restrict the dictionary to any list of $N$ sites, apply G2 there and minimize over lists. The order matters. A direct alternative using only finite comparisons follows. Take dense unit cone tests $v_i$ and dense site lists and nonnegative rational weights with sum at most integer $T\ge1$. For the first $m$ tests evaluate
+$$
+ a_{N,T,m}=\lim_{j\to\infty}\min_{\text{first }j\text{ layouts}}
+ \left\{\sum k_i +m\max_{i\le m}[-Q_s[v_i]-S[v_i]]_+\right\}.
+$$
+The limit equals the compact minimum by continuity. As $m$ increases, the minima increase to the exact capped cost: a bounded subsequence has a compact limit satisfying every test, and the mass is continuous. Thus $K_N=\inf_{T\ge1}\lim_m a_{N,T,m}$, including infeasibility. For unrestricted measures G2 has the analogous countable supremum over dense finite lists using the ratio $(s g_U-b_U)_+/\max h_U$ with $0/0=0$ and the positive-over-zero convention. The maxima are limits of finite dense maxima. These are closed limits given the input evaluations, without a general effective stopping time.
+
+For $s<d$, $K_N\downarrow K$: mix an optimizer with an arbitrarily small proportion of a strictly coercive layout, then approximate the measure by atoms in operator norm using continuity of $C_p^*C_p$. More quantitatively, let the strict layout have $n_0$ sites, mass $T_0$ and margin $a>0$. If $m$ representatives cover the dictionary in operator distance $\|C_p^*C_p-C_q^*C_q\|\le h$, moving the optimum costs at most $Kh$ in form norm. Mixing the moved measure with fraction $Kh/(a+Kh)$ of the strict layout gives
+$$
+ 0\le K_{m+n_0}-K\le(T_0-K)\frac{Kh}{a+Kh}. \tag{G3}
+$$
+At the endpoint strict mixing can fail. For example on $V=\mathbb R\oplus\ell^2$ take $C_n=y_n/n$, $C_\infty=0$, $B[x,y]=\|y\|^2+(x+\langle b,y\rangle)^2$, $G=x^2$, $b_n=2^{-n}$. Here the compact port space is the one-point compactification of the positive integers, $d=1$ and the cross term forbids even a continuous finite endpoint budget. A finite continuous endpoint with no finite atomic optimizer is provided in §5.
+
+## 3. Necessary critical mixtures and an exact sparsification criterion
+
+Suppose $0<K<\infty$ and a strict layout exists. For an optimizer $\mu$ write $A=Q_s+S_\mu$. The unit zero set $Z=\{u\in H:\|u\|=1,A[u]=0\}$ is nonempty and compact in norm. Indeed unit almost-zero fields have a weak limit and the compact parts ($S_\mu$ is norm approximable by finite rank) converge. Lower semicontinuity and feasibility force equality in the $B$ limit, hence strong convergence by the gap and finite kernel. A positive margin would permit reducing mass.
+
+There is a probability $\pi$ on $Z$ and a number $M>0$ with
+$$
+ \psi(p)=\int_Z |C_pu|^2d\pi(u)\le M,\qquad
+ \psi=M\quad\mu\text{-a.e.},\qquad
+ KM=\int_Z S_\mu[u]d\pi. \tag{G4}
+$$
+Indeed no layout of mass $K$ can have strictly greater work than $\mu$ on all of $Z$. Otherwise a small convex step gives a strict margin by compactness of almost-zero tests and bounded perturbation on their complement. Finite-dimensional separation on finite nets, followed by compactness of probabilities on $Z$, gives a mixture with $\int_Z(K|C_pu|^2-S_\mu[u])d\pi\le0$ for every $p$. Explicitly for finitely many ports the convex hull of their difference vectors over $Z$ must intersect the nonpositive orthant, or a positive combination would improve every zero test. Integrate in $\mu$ to obtain equality. The **average** is positive because zero average in the inequalities would make $\pi$-almost every field invisible on a countable dense port set, contradicting strictness. Individual positivity is not required. Conversely G4 and feasibility imply optimality by testing competitors. For $H=V$ the kernel is finite dimensional by the gap and compact perturbation, so the mixture covariance on the kernel has a spectral decomposition giving at most $\dim\ker A$ fields.
+
+For any feasible competitor of excess $\epsilon$, integration gives $0\le\int_Z (Q_s+S_{\tilde\mu})[u]d\pi\le M\epsilon$. On the bilateral space the positive form Cauchy inequality implies for every $v$
+$$
+ \int_Z |(S_{\tilde\mu}-S_\mu)(u,v)|^2d\pi
+ \le M\epsilon\,(Q_s+S_{\tilde\mu})[v]. \tag{G5}
+$$
+At equality every mixture mode in the support has the same full reaction functional for all optimizers. In particular any optimizer with $N$ sites must reproduce those reactions by those $N$ blocks, not just their modal work. To characterize exact finite realization, use a full-rank mixture on its own span $W$, restrict sites to $\{\psi=M\}$, impose mass $K$ and the reaction identities on $W$, and test positivity on $W^\perp$. These are necessary and sufficient: the identities kill the diagonal and cross blocks on $W$. For a cone use G4 for optimality only.
+
+## 4. Exact bilateral test at any target, including poles
+
+For a fixed finite dictionary stack its maps into $C:V\to Z_0=\operatorname{ran}C$ with the induced Euclidean metric. Let $X=\ker C$, $J$ a bounded right inverse, $P_i$ the coordinate block restrictions on $Z_0$, $H_i=P_i^*P_i$, so $\sum H_i=I$. Recompute $X$ for the chosen dictionary. Use $H=V$. If $Q_s|_X$ has a negative direction no budget suffices. Otherwise let $E=\ker(Q_s|_X)$, $F=X\ominus E$, and $T=Q_s|_F$. The gap on $F$ follows by the same compactness argument as for G4. If $Q_s(E,JZ_0)\ne0$, scaling the null coordinate with either sign rules out every finite design. Otherwise put
+$$
+ Lz=Q_s(Jz,\cdot)|_F,\quad
+ M_s=J^*Q_sJ-L^*T^{-1}L,\qquad
+ \boxed{\sum_i k_i H_i+M_s\succeq0,\quad k_i\ge0.} \tag{G6}
+$$
+This test is necessary and sufficient. Complete the square in $f$ for $u=e+f+Jz$. The residual is $T[f+T^{-1}Lz]$. Hence the condensed form is independent of the lift and all critical fields are $e+Jz-T^{-1}Lz$ with $z$ in the matrix kernel. The nullity adds to $\dim E$; discard zero geometric work when counting physical loads. No inverse of the full target pencil is needed. If $aI\le T\le bI$, use $T^{-1}=b^{-1}\sum_{j\ge0}(I-T/b)^j$ with operator error $\le(1-a/b)^{m+1}/a$ after degree $m$ in a fixed Hilbert metric.
+
+For symmetric $D$ on $Z_0$ define
+$$
+ \Phi(D)=\min_{k_i\ge0}\{\sum k_i:\sum k_iH_i\succeq D\}
+ =\max_{W\succeq0,\ \operatorname{tr}(H_iW)\le1}\operatorname{tr}(DW).
+$$
+This follows from G2 applied to the finite quadratic demand $D$ (factor $W$ as a sum of outer products), or separation. The maximum is compact since $\operatorname{tr}W\le m$ for $m$ blocks. Thus $K=\Phi(-M_s)$ and $\Phi$ is $m$-Lipschitz in operator norm. If arbitrary coupled PSD purchase is allowed at trace price, the value becomes $\operatorname{tr}(-M_s)_+$ by projection onto the positive demand space and purchase of its positive part. For prescribed ratios $p_i$ summing to one with $H_p=\sum p_iH_i>0$ the exact price is $\max(0,\lambda_{\max}(-H_p^{-1/2}M_sH_p^{-1/2}))$. Minimize over positive rational ratios in a dense sequence, retaining running minima. This converges to the optimal price since one may add arbitrarily small uniform positive stiffness to an optimum and then perturb within the strict margin. Zero-dimensional observation spaces require only the original $X$ test.
+
+## 5. Ceiling classification for a compact continuum of bilateral ports
+
+Assume $H=V$, $0<d<\infty$ and the hypotheses of §1. Choose a $G$-orthonormal basis $U=(u_1,\ldots,u_r)$ of the first rigid eigenspace in $X$. This is possible since $B$ is coercive on $X$ and $G$ compact. Set
+$$
+ Y=\{v:G(U,v)=0\},\qquad Rv=Q_d(U,v)\in\mathbb R^r .
+$$
+The entries are full weak reaction functionals with one fixed sign. The basis rotation is immaterial. On $X\cap Y$ there is a positive gap at $d$. Applying the strict argument of G1 on $Y$ gives a finite layout $\tau$ with $Q_d+S_\tau$ coercive there. For $s=d-\delta$, $\delta>0$, completing the square in $a$ for $Ua+v$ gives exactly
+$$
+ \delta |a+\delta^{-1}Rv|^2+
+ (Q_d+\delta G+S_\mu)[v]-\delta^{-1}|Rv|^2.
+$$
+Define the reaction price
+$$
+ \Gamma=\min_{\eta\ge0}\{\eta(P): S_\eta[v]\ge|Rv|^2\ (v\in Y)\}.
+$$
+An infeasible minimum means infinity. Then
+$$
+ \boxed{K(d)<\infty\ \Longleftrightarrow\ R=0,\qquad
+ \lim_{\delta\downarrow0}\delta K(d-\delta)=\Gamma.} \tag{G7}
+$$
+Indeed at $\delta=0$ the cross term must vanish and $\tau$ then suffices. For finite $\Gamma$, $\mu=\eta/\delta+\tau$ is feasible and $\delta K\le\Gamma+\delta\tau(P)$. Conversely take any bounded subsequence of rescaled optimal measures $\delta\mu_\delta$. Weak compactness and the square identity give the reaction inequality in the limit for every fixed $v$. This proves G7 including divergence to infinity. When finite, all limit points are reaction-price optimizers. In particular one has exactly three possibilities: finite endpoint, inverse first power with positive coefficient, or growth faster than the inverse first power. No universal power in the last case follows. In the first case an optimum at $d$ need not have finite support even though some finite layout works.
+
+**Example at the endpoint.** On $\mathbb R\oplus H^1(0,1)$ use $B=x^2+\int(y'^2+y^2)$, $G=x^2+2\int y^2$, $C_p=y(p)$ for $p\in[0,1]$. Here $d=1$, $R=0$. Testing $y=1$ forces mass at least one and Lebesgue measure attains it. Equality makes this test a null vector, so polarization against all $H^1$ functions forces exactly Lebesgue measure. No finite atomic optimum exists.
+
+**Closed reaction formula.** In the following $W:\mathbb R^r\to Y$ has arbitrary columns, $\|\cdot\|_F$ is Frobenius norm, and $A$ is a real $r\times r$ matrix. Then
+$$
+ \boxed{
+ \sqrt\Gamma=\sup_{\sup_p\|C_pW\|_F\le1}\|RW\|_F
+ =\sup_{\|A\|_F=1}\min_{\int C_p^*\,d\Lambda(p)=R^*A}
+ \|\Lambda\|_{\rm TV,F}.} \tag{G8}
+$$
+The equality of functionals is on $Y$ and $\Lambda$ is a $k\times r$ matrix measure with Frobenius variation. Apply the separation proof of G2 to demand $|Rv|^2$. Arbitrarily many test columns can be reduced to at most $r$ by right projection onto the row space of $RW$ followed by an isometry onto that space. The numerator is unchanged and every observation norm can only decrease. Dualize the Frobenius norm with $A$. For each fixed $A$, the functional $\langle A,RW\rangle_F$ on $p\mapsto C_pW$ is well-defined since $R$ vanishes on $X\cap Y$. If bounded, extend it with the same norm by Hahn–Banach to the continuous matrix functions, then represent by a matrix measure by the Riesz representation theorem. The representing norm is the total variation in the dual Euclidean metric. Unboundedness precludes representation. This proves G8 with the stated conventions. In particular finiteness is equivalent to representability of all $r$ reaction components by finite vector measures. With one mode the optimal measure for G7 is $\|\lambda\|_{\rm TV}|\lambda|$ for a least-variation reaction $\lambda$, by Cauchy–Schwarz and G8. A derivative of a line load that is unbounded in the observation sup norm cannot be replaced by a finite force measure.
+
+**Realization of the third case.** In the sequence example of §2 replace $b_n$ by $1/n$. Then $R y=\sum y_n/n$ and representation by the ports $y_n/n$ requires all coefficients equal to one, of infinite variation. In fact for $s=1-\delta$ the exact condition is
+$$
+ \sum_{n\ge1}\frac1{n^2+k_n}\le\frac{\delta}{1-\delta}.
+$$
+Complete the square in $x$, then use the norm of the linear functional on the weighted $\ell^2$ space. For small positive $\delta$ the least cost has $k_n=(t^2-n^2)_+$ where $t>1$ makes the inequality tight. Pointwise minimization of $k+t^4/(n^2+k)$ proves optimality by summation. Integral comparison gives $\delta\sim2/t$, $K\sim2t^3/3$, hence $\delta^3 K\to16/3$. This is an abstract compact-port example, not a coefficient for either physical plate benchmark.
+
+
+**Every faster power is possible in this operator class.** Keep $C_n=y_n/n$ and put $b_n=n^{-\beta}$, $1/2<\beta<2$. The same completion gives demand $\sum n^{2-2\beta}/(n^2+k_n)\le\delta/(1-\delta)$. The multiplier $t^{2+2\beta}$ gives
+$$
+ k_n=(t^{1+\beta} n^{1-\beta}-n^2)_+,\qquad
+ \delta\sim C_\beta t^{1-2\beta},\quad
+ K\sim H_\beta t^3,
+$$
+$$
+ C_\beta=\frac1{2-\beta}+\frac1{2\beta-1},\qquad
+ H_\beta=\frac1{2-\beta}-\frac13 .
+$$
+Indeed the active and inactive sums are $t^{-1-\beta}\sum_{n<t}n^{1-\beta}$ and $\sum_{n\ge t}n^{-2\beta}$, respectively. Integral comparison gives the constants and subtraction of $\sum_{n<t} n^2$ gives the price. Thus $K\sim H_\beta(C_\beta/\delta)^{3/(2\beta-1)}$. For any prescribed exponent $\gamma>1$ choose $\beta=(1+3/\gamma)/2$. At $\beta=2$ the active sum is harmonic, giving $\delta\sim t^{-3}\log t$, $K\sim t^3\log t$ and $K\sim\log^2(1/\delta)/(9\delta)$. For $\beta>2$ G8 gives $\Gamma=(\sum n^{1-\beta})^2$ because the coordinate reactions determine every finite-index mass. This exhibits a boundary between a finite reaction price, a logarithmic enhancement and a continuum of powers with the very same dictionary. These examples concern growth with load, not convergence with count.
+
+## 6. Finite ports, arbitrary multiplicity and the bounded correction
+
+Keep §5 with a fixed finite dictionary and the notation of §4. Choose a lift $J$ in $Y$ by subtracting $U G(U,J)$. On $F=X\cap Y$ condense as in G6 but now at $s=d-\delta$ **without** eliminating $U$, and denote the regular matrix by $M(s)$. Put $R_0=RJ$, $D=R_0^*R_0$. Since $R|_F=0$,
+$$
+ K(d-\delta)=\Phi(D/\delta-M(d-\delta)).
+$$
+The complementary gap makes $M(d-\delta)=M(d)+O(\delta)$ by the resolvent identity. Let $\mathcal W$ be the compact dual set of §4 and $\mathcal W_D$ its maximizing face for $D$. Then
+$$
+ \boxed{
+ K(d-\delta)=\frac{\Phi(D)}{\delta}
+ +\max_{W\in\mathcal W_D}-\operatorname{tr}(M(d)W)+o(1).} \tag{G9}
+$$
+A maximizer on the face gives the lower expansion. Every limit of maximizing matrices belongs to the face by boundedness of the remaining term. Dropping the nonpositive leading difference gives the upper expansion. This argument permits a multiple rigid load and vanishing optimal fractions. When $\Phi(D)>0$ the optimized stress at large budget $t$ is $d-\Phi(D)/t-\Phi(D)c/t^2+o(t^{-2})$ where $c$ is the bounded term in G9, by bracketing the inverse with $c\pm\epsilon$. For a finite catalogue with at most $N$ purchased sites, enumerate subsets. Maximize their ceilings first, then minimize the leading price and then the bounded correction among ties. This statement assumes each retained subset satisfies §1, or has had a common zero-work radical removed, and the maximal ceiling is positive finite. A continuum of moving subsets does not justify this finite exchange of limits.
+
+For independent full block coordinates ($Z_0$ a direct product), write $R_0=(R_1,\ldots,R_m)$. Applying G8 and blockwise Frobenius duality gives
+$$
+ \sqrt{\Phi(D)}=\max_{Z\succeq0,\ \operatorname{tr} Z=1}
+ \sum_i\sqrt{\operatorname{tr}(Z R_iR_i^*)}.
+$$
+Indeed $Z=AA^*$ and the representing blocks for $R_0^*A$ are unique. In the single-mode case the coefficient is $(\sum_i\|R_i\|)^2$ and the limiting fractions are proportional to the reaction norms by equality in Cauchy–Schwarz. In a redundant system the minimum over representations in G8 is essential.
+
+## 7. What the classification covers
+
+G1–G5 include fixed homogeneous contact cones where indicated. The linear splitting G6–G9 is bilateral. In particular the compact-dictionary example in §5 is independent of the unilateral boundary-layer proof in [Fixed clearance](FIXED_CLEARANCE_CEILING.md). No claim of one common microscopic exponent follows from spectral reachability. The graph application derives a count law using additional local bending and observation information. The formulae are invariant under orthogonal changes of normalized port axes, sign reversals of individual observations and orthogonal changes of rigid basis. A change of physical units must transform the purchase metric too.
+
+## 8. Counting the entire bilateral spectrum through a pole
+
+For the finite dictionary of §4 let $s$ now be arbitrary, including $s>d$. In $X$ use the negative, zero and positive spectral spaces of $Q_s|_X$, denoted $X_-,E,F$. Negative and zero spaces are finite dimensional and the positive block has a gap because the form is a compact perturbation of a coercive operator (add a positive projection on the finite kernel of $B$). Put $Y_0=X_-\oplus F$, $T=Q_s|_{Y_0}$ and form $M_s$ by G6 on $Y_0$, now using an invertible indefinite $T$. Write $R_E=Q_s(E,J)$ in an orthonormal basis of $E$, $r_E=\operatorname{rank}R_E$, and let $Z$ be an isometry onto $\ker R_E$ in $Z_0$. Set $P_s=Z^*(M_s+\sum k_iH_i)Z$. Then
+$$
+ \boxed{\begin{aligned}
+ n_-(Q_s+S)&=\dim X_-+r_E+n_-(P_s),\\
+ n_0(Q_s+S)&=\dim E-r_E+n_0(P_s).
+ \end{aligned}} \tag{G10}
+$$
+Eliminating $Y_0$ by an invertible triangular change of variables contributes its inertia and leaves the bordered matrix with blocks $0,R_E,R_E^*,M_s+\sum k_iH_i$. Split off $\ker R_E^*$ and split the ports into $(\ker R_E)^\perp$ and $\ker R_E$. The coupled $2r_E$ block has form $\left(\begin{smallmatrix}0&D\\D^*&H\end{smallmatrix}\right)$ with $D$ invertible. Shifting the first coordinate removes $H$, giving $r_E$ signs of each kind. Its inverse has zero lower right block, hence elimination leaves exactly $P_s$. This proves both counts. At a zero, lift $z\in Z\ker P_s$ by solving $R_E^*e=-(M_s+\sum k_i H_i)z$ and add $Jz-T^{-1}Lz$ to the resulting rigid field. The homogeneous choices account for the missing nullity.
+
+If $B+S$ is coercive, compact spectral decomposition of $(B+S)^{-1/2}G(B+S)^{-1/2}$ identifies the two counts at $s>0$ with loads strictly below and exactly at $s$. Thus the $j$th load is at least $s$ iff the first count is below $j$. At most $\dim Z_0$ loads can be lifted across a given target by a finite port family, by restricting to the kernel of its observation on any negative subspace. The test remains valid when the unconstrained or rigid spectrum has a multiple pole. If the installed elastic form is singular, the inertia identities still hold, but physical interpretations must account for zero-work gauges and mechanisms.
+
+For example the single block $\left(\begin{smallmatrix}0&r\\r&m+k\end{smallmatrix}\right)$ with $r\ne0$ has negative determinant for every finite $k$. Its rigid null coordinate costs one unavoidable negative direction. When $r=0$ the same coordinate is an exact surviving zero and the other sign is decided by $m+k$. Replacing the zero by a small artificial stiffness would lose this distinction.

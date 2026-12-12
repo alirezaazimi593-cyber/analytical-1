@@ -24,7 +24,7 @@ For invertible Q0 and finite observation space let $R=CQ_0^{-1}C^*$. When $n_-(R
 ## 4. Measure-valued design and witness
 Let $\mu=\sum_j k_j\delta_{P_j}$ or a nonnegative finite measure. Minimize $K=\mu(\mathcal P)$ subject to
 $$ Q_0[u]+\int |C_Pu|^2\,d\mu(P)\ge0 $$
-for all u in the relevant space or cone. A sufficient global certificate uses critical admissible fields u_l and positive weights absorbed into their normalization, $\Psi(P)=\sum_l|C_Pu_l|^2\le1$, with $\Psi=1$ on the support of a feasible candidate $\mu^\star$. Then every feasible K obeys $K\ge\int\Psi d\mu\ge-\sum_lQ_0[u_l]=K^\star$. Averaging translations is allowed by periodicity/convexity. Necessity, strong duality, existence and uniqueness require separate proofs. The mere maximum of a first-mode displacement is not sufficient.
+for all u in the relevant space or cone. A sufficient global certificate uses critical admissible fields u_l and positive weights absorbed into their normalization, $\Psi(P)=\sum_l|C_Pu_l|^2\le1$, with $\Psi=1$ on the support of a feasible candidate $\mu^\star$. Then every feasible K obeys $K\ge\int\Psi d\mu\ge-\sum_lQ_0[u_l]=K^\star$. Averaging translations is allowed by periodicity/convexity. For existence and exact duality see G1–G4 in §11 below. Uniqueness needs additional information. The mere maximum of a first-mode displacement is not sufficient.
 
 Exact 1D periodic model with stiffness D_s and deficit d: for N nodes, admissible if $L\sqrt{d/D_s}/(2N)<\pi/2$,
 $$ K_N^\star=2N\sqrt{D_sd}\tan[(L/2N)\sqrt{d/D_s}]. $$
@@ -146,10 +146,23 @@ Thus a stable target with exact nullity p requires and suffices that \(n_0(J)=p,
 
 For maximal multiplicity p=r, J must be PSD of rank m-r. Hence all such positive stiffnesses satisfy \(K^{-1}=N+Y^*Y\succ0\), \(\operatorname{rank}Y=m-r\). When m=r this is the unique \(K=N^{-1}\) provided \(N\succ0\). If springs are scalar independent, this requires \(N_{ij}=0\) for i≠j and \(N_{ii}>0\), giving \(k_i=1/N_{ii}\). For m=3,r=2 and nonzero off-diagonal entries, rank-one completion requires \(N_{12}N_{13}N_{23}<0\) and positive denominators; \(1/k_i=N_{ii}-N_{ij}N_{ik}/N_{jk}\) for distinct indices. If N can be made entrywise nonnegative off diagonal by sign changes and its interaction graph is connected, a PSD J has at most simple zero by Perron–Frobenius; maximal degeneracy r≥2 is then impossible with independent scalar springs.
 
-For two vector observation sites each with a two-dimensional direction space, fix unit v at site 1. If \(z=N_{21}v\ne0\), choose \(w=J_2 z/\|z\|\), where \(J_2\) is the 90-degree rotation. This enforces \(w^TN_{21}v=0\). If both diagonal projected compliances are positive and r=2, the two independent directional stiffnesses are their reciprocals. This is a sufficient exact construction, not a claim of optimal orientation, feasibility for isotropic screws, or arbitrary multimode crossing. The separate four-channel example from the chat has different boundary conditions; its historical numerical results are not imported or rerun here. Pole targets and unilateral contact require different arguments.
+For two vector observation sites each with a two-dimensional direction space, fix unit v at site 1. If \(z=N_{21}v\ne0\), choose \(w=J_2 z/\|z\|\), where \(J_2\) is the 90-degree rotation. This enforces \(w^TN_{21}v=0\). If both diagonal projected compliances are positive and r=2, the two independent directional stiffnesses are their reciprocals. This is a sufficient exact construction, not a claim of optimal orientation, feasibility for isotropic screws, or arbitrary multimode crossing. The separate four-channel example from the chat has different boundary conditions; its historical numerical results are not imported or rerun here. G6 and G10 below treat bilateral poles. For contact use the cone conditions of G1–G4.
 
 Small algebraic regressions are in verification/test_periodic_design.py.
 
 ## 10. Affine observability and sharp multirow continuation
 
 The scalar result of §8 cannot stabilize the two-sheet fundamental with just one opening row. The affine-eliminated station rank determines strict uplift. For the symmetric internal pair, finite-frequency cross compliance and the two independent plate amplitudes enter the continuous budget through a two-by-two Hermitian matrix. The new proof gives both the sharp coefficient and the optimal split of the total station count. A critical-field dual inequality also extends the lower bound to arbitrary transverse positions in the permitted strip near bilateral onset. [Affine projection and matrix theorem](MULTIROW.md) · [Free-placement proof](FREE_PLACEMENT.md)
+
+## 11. General inverse theorem and full spectral count
+
+[General spectral control G1–G10](GENERAL_SPECTRAL_CONTROL.md) supplies the hypotheses missing from the opening summary. It permits a finite elastic kernel and norm-continuous compact families of bounded, price-normalized ports. G1–G4 give strict subceiling feasibility, the exact finite-list dual, count approximation and a necessary supporting mixture on a fixed cone. G5 gives a bilateral reaction test for uniqueness. G6 and G10 count through target poles by eliminating only the gapped complement. For fixed bilateral prestress, let $d$ be the rigid ceiling, $U$ a $G$-orthonormal rigid first cluster, $Y=U^{\perp_G}$ and $Rv=(B-dG)(U,v)$. Then
+$$
+ \lim_{\delta\downarrow0}\delta K(d-\delta)
+ =\min_{\eta\ge0}\{\eta(P):\int|C_pv|^2d\eta\ge|Rv|^2\quad(v\in Y)\}.
+$$
+G7–G9 distinguish zero, finite positive and infinite values, give the measure representation and derive the bounded correction for a finite catalogue. Only the bilateral results permit free elimination of the rigid amplitudes.
+
+## 12. A full-field graph realization
+
+[Graph plate design H1–H9](GRAPH_PLATE_DESIGN.md) derives the graph from a family of complete periodic sheet fields with internal observations, a prescribed stepped membrane stress and zero Poisson ratio. For a fixed target and sign-normalized unit jumps, the active vertex forces determine a positive area distribution. The leading discrete cost uses the signed incidence matrix and the inverse bending rigidities. A coupled periodic cell series covers positive trees and connected saturated graphs with a positive flow. Special values include complete bipartite transfers, a directed three-sheet path and an arithmetic restriction on star designs. The graph is an installation dictionary, not a truncation of the admissible displacements.

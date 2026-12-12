@@ -4,6 +4,18 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)
 
+## General target theorem and multicomponent plate application
+
+[Reachability, duality, reactions and spectral counts G1–G10](docs/GENERAL_SPECTRAL_CONTROL.md) · [Plate graphs, cycles and sharp count constants H1–H9](docs/GRAPH_PLATE_DESIGN.md)
+
+With prescribed prestress and a compact family of bounded connector observations, any strict subceiling target admits a finite design under G1's gauge hypothesis. For a bilateral rigid first cluster the least measure dominating its squared reactions gives the exact limit of $(d-s)K(s)$. A zero value permits finite endpoint attainment. An infinite value rules out a finite inverse-first-power coefficient. The finite-port formula also counts multiple modes at poles.
+
+The plate example uses a tailored prestress and free longitudinal edges. The summed optimal stiffness is forced to occupy the interior band. For two equal classes of $m$ sheets with every cross connection allowed, equal rigidity $D_s$, band area $A$ and total continuous cost $K$, H9 gives
+$$
+ K_N-K\sim\frac{2m\mathcal Q_2 A K^2}{D_s N^2}.
+$$
+These assumptions differ from the unilateral overlapping-sheet benchmark. Its reference-case band occurrence remains undecided.
+
 | Research question | Derivation or record |
 |---|---|
 | How much stiffness does allowing only N screws cost when their positions are free across the lap? | [Sharp free-placement theorem near bilateral onset](docs/FREE_PLACEMENT.md) · [Matrix proof and affine observability](docs/MULTIROW.md) |

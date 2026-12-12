@@ -258,3 +258,79 @@ $$
  0.0037107414964353046<\mathcal Q_2<0.0037107414964353047 .
 $$
 The check uses 120 terms of the integrated positive geometric expansion and Machin bounds. It tests the special value, independently of evaluating a two-dimensional lattice cutoff. It does not verify the minorant theorem, prove convergence of physical layouts or solve either reference design.
+
+## General inverse and graph identities
+
+The following standalone Python check passed. It checks the pole congruence, reaction expansion in one mode, graph balances, signed energy, triangular norm multiplication and count factors. It is not a numerical proof of a continuum limit.
+
+~~~python
+from fractions import Fraction as F
+from itertools import product
+
+def form(A,x):
+    return sum(x[i]*a*x[j] for i,row in enumerate(A) for j,a in enumerate(row))
+
+# G6, G9: rigid stiffness d, coupling r, port block m-s*g.
+d,r,m,g=F(7),F(5,3),F(-2),F(1,4)
+for delta in (F(1,4),F(1,8),F(1,32)):
+    s=d-delta
+    k=r*r/delta-m+s*g
+    assert k-r*r/delta == -m+d*g-delta*g
+    assert delta*(m-s*g+k)==r*r
+    for x,z in product(range(-2,3),repeat=2):
+        assert form([[delta,r],[r,m-s*g+k]],[x,z])==delta*(x+r*z/delta)**2
+
+# G10: one coupled null vector, two ports. Congruence removes
+# both the port diagonal a and the off-diagonal b.
+for c in (-4,0,7):
+    a,b,r=F(2),F(-3),F(5,2)
+    for x,y,z in product(range(-2,3),repeat=3):
+        assert form([[0,r,0],[r,a,b],[0,b,c]],[x,y,z])==2*r*(x+a*y/(2*r)+b*z/r)*y+c*z*z
+
+# H1-H2 full edge balances, signed incidence, ground-state identity.
+def tree(a,edges):
+    n=len(a)
+    L=[[F(0) for j in range(n)] for i in range(n)]
+    for i,j,k in edges:
+        assert a[i]-a[j]==1
+        L[i][i]+=k
+        L[j][j]+=k
+        L[i][j]-=k
+        L[j][i]-=k
+    d=[-sum(u*v for u,v in zip(row,a))/a[i] for i,row in enumerate(L)]
+    assert sum(d)==sum(k/(a[i]*a[j]) for i,j,k in edges)>0
+    assert -sum(x*x*y for x,y in zip(a,d))==sum(k for i,j,k in edges)
+    for x in product((-1,0,2),repeat=n):
+        assert form(L,x)+sum(t*t*y for t,y in zip(x,d))==sum(
+            k*a[i]*a[j]*(x[i]/a[i]-x[j]/a[j])**2 for i,j,k in edges)
+    return d
+k=F(1,7)
+assert tree(list(map(F,[2,1,1,1])),[(0,j,k) for j in (1,2,3)])==[-3*k/2,k,k,k]
+assert tree(list(map(F,[3,2,1])),[(0,1,k),(1,2,k)])==[-k/3,0,k]
+tree(list(map(F,[3,2,1,3,2])),[(0,1,k),(1,2,2*k),(3,1,3*k),(3,4,4*k)])
+
+# H6: columns of multiplication by u+v exp(i*pi/3)
+norm=lambda x,y:x*x+x*y+y*y
+for u,v,x,y in product(range(-3,4),repeat=4):
+    assert u*(u+v)+v*v==norm(u,v)
+    assert norm(u*x-v*y,v*x+(u+v)*y)==norm(u,v)*norm(x,y)
+assert 3**3+3**2==4*3**2==36
+assert 2*2**2==8
+assert 2 not in {norm(u,v) for u,v in product(range(3),repeat=2)} # mod 3 check below
+assert 2 not in {norm(u,v)%3 for u,v in product(range(3),repeat=2)}
+# H8-H9: four-cycle, positive flow and a flow with zero edges.
+for z in [F(0),F(1,4),F(1,2)]:
+    flow=[[z,F(1,2)-z],[F(1,2)-z,z]]
+    assert [sum(row) for row in flow]==[F(1,2)]*2
+    assert [sum(col) for col in zip(*flow)]==[F(1,2)]*2
+for p,r in [(1,3),(2,2),(3,4),(6,8)]:
+    n=p*r*11
+    for m in [p,r]:
+        assert n*n*m*(F(1,m)/(n//m))**2==m
+print("G6/G9/G10 and H1/H2/H6-H9 identities passed.")
+for g in [F(3,2),F(2),F(3),F(8)]:
+    beta=(1+3/g)/2
+    assert F(1,2)<beta<2 and 3/(2*beta-1)==g
+assert (F(1)-F(1,3))*2**3==F(16,3)
+print("power inversion passed")
+~~~
