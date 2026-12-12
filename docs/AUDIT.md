@@ -316,3 +316,7 @@ Exact algebraic checks are in [Benchmarks](BENCHMARKS.md). They do not validate 
 | [G45–G46](GENERAL_SPECTRAL_CONTROL.md) | Exact tail prices at fixed negative dimension, sharp sphere-class constant via cube coverings | These are analytical comparison models. They do not predict a count law for a particular folded member. |
 
 The first algebra check of the sparse construction exposed reversed mean shifts. U43 uses the opposite signs with endpoint clipping. A separate G45 regression initially used $w_i$ in place of $c_i w_i$ in a squared coordinate. The final test uses the actual coordinate. The corrected rational checks pass. They are not independent mathematical review of these arguments.
+
+### Transition across unit pitch ratio
+
+[U53–U55](FINITE_PITCH_CONTACT.md) extend the global elementary expression to $8e^{-19/10}$ and disprove it above $8\sqrt2 e^{-3/2}$. U54 optimizes the weights on two specified grids through $16e^{-3/2}$. The latter is an upper bound for arbitrary patterns. No uniqueness or sharp transition location between the two global thresholds is claimed. The proof of U53 compares the possible local loss with a margin whose weighted sum is valid over each **whole** enclosing gap.

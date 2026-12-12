@@ -417,3 +417,100 @@ $$
  o\left(X+\frac ZM\mathcal F(r)\right).}\tag{U52}
 $$
 Use U47 and U43 at zero, continuity and U29 at each finite positive limit, and U51 and U25 at infinity. Every sequence has a subsequence in one of these three regimes. The leading check factor is comparable to $\mathcal F$ along those subsequences, so U52 is a relative equivalent for the total excess. The physical parameters and strict symmetric onset hypotheses are fixed before taking these limits. Neither U51 nor U52 determines the microscopic optimizer for every finite $r$.
+
+## 11. An elementary formula through unit pitch ratio
+
+It is possible to go beyond U47 even though its single-gap bracketing lemma can fail at some of the shorter gaps. A small union interval near an endpoint is precisely where this failure could matter. The strict margin in the tangent comparison at such intervals absorbs the resulting loss. The sharper conclusion is
+$$
+ \boxed{\mathcal C(r)=\frac{r^2}{8}+\frac32\left(\log(8/r)-\frac32\right)
+ \quad\text{for }0<r\le8\exp(-19/10).}\tag{U53}
+$$
+In particular this covers $r=1$. The uniqueness assertion for attaining periodic mixtures in U37 holds throughout this range.
+
+**Step 1. A cutoff for very short gaps.** It suffices to treat $2/5\le c=\log(8/r)-3/2\le2/3$. Use the length-weighted midpoint proof of U38, with $l=2x$ the enclosing single-line gap and $y\le2x$ the union interval. Use the following rational constants (all terminating decimals in this proof are exact).
+
+| Range of $c$ | $x_0$ | $g$ |
+|---|---:|---:|
+| $[2/5,4/9]$ | $0.75$ | $0.112$ |
+| $[4/9,2/3]$ | $0.73$ | $0.128$ |
+
+For $x<x_0$ the tangent in U38 is strictly negative. Indeed its value times twelve is at most
+$$
+ 48e^{-3-2c}+9c+(16c+9)(1-1/x_0)+2c(1-1/(2x_0)).
+$$
+This is convex in $c$ and negative at both endpoints in each row of the table. Hence nonnegativity of the exact energy suffices there. For $x\ge x_0$ put $a=c+\log x$, so $a\ge g$. For all exponential comparisons here one can use the first 13 terms of the exponential at the positive argument as a lower bound, as in [the rational checks](../verification/analytical_validation/contact_extension_checks.py).
+
+**Step 2. Loss from using the two bracketing sites.** At the midpoint of a union interval write $u$ for the barycentric weight at the right end of the enclosing gap. Both $u$ and $1-u$ are at least $y/(4x)$. In the potential comparison of §8, an exterior site at relative offset $w>0$ beyond the left end has normalized deficit bounded above by
+$$
+ w(1+w)\left[P(w)-a-(1+P(w))u\right]_+,
+ \qquad P(w)=\frac{-w\log w}{1+w}
+$$
+for $w<1$, and zero otherwise. Use $\log(1+w)\ge w/(1+w)$ in the formula of §8. Reflect for the other end. A positive deficit requires $w<(1-g)/(1+g)$ since $-w\log w\le1-w$. Hence the following pairs $(p,b)$ bound $P(w)$ and $w(1+w)$ respectively whenever the deficit is positive.
+$$
+ (0.28,0.75)\quad(0<w\le1/2),\qquad
+ (0.24,1.5)\quad(1/2<w<1).
+$$
+Indeed $W_0(1/\mathrm e)<0.28$, and $P$ decreases from $1/2$ onward, with $P(1/2)=(\log 2)/3<0.24$.
+
+By U33 the quadratic work on the difference of rules is nonnegative. The affine part of the potential cancels by the two moments. The potential deficit, multiplied by twice the scale $l^2/2$, therefore bounds the possible energy decrease for **any** competing probability rule, even one using many exterior sites. Thus twelve times the energy loss is bounded by the maximum of
+$$
+ E_{p,b}=48 b x^2\left[p-a-(1+p)y/(4x)\right]_+
+$$
+over the two listed pairs. This estimate is pointwise at the actual midpoint, before averaging.
+
+**Step 3. Absorption by the tangent margin.** The bracketing midpoint costs, averaged over a whole enclosing gap with weights $y$, give the expression above U38. After this replacement, the margin over the tangent times twelve at each union interval is at least
+$$
+ S=c[8D(x)+D(y)]+(8x^2+y^2-9)(1-1/x),\qquad D(v)=v^2-3+2/v.
+$$
+This is strictly positive except at $x=y=1$ by §8, since $c(8c+8)>4$ also at $c=2/5$. If $E_{p,b}>0$ then $x<\exp(0.28-0.4)<0.9$. Put $z=p-c-\log x$. We have
+$$
+ y<\frac{4xz}{1+p}\le\frac{4x_0(p-g)}{1+p},
+ \qquad y E_{p,b}\le\frac{48b x^3 z^2}{1+p}
+ \le\frac{48b x_0^3(p-g)^2}{1+p}.
+$$
+The first bound on $y E_{p,b}$ maximizes the quadratic in $y$. Both $xz$ and $x^3z^2$ decrease where $0<z\le0.28$. The table gives $y<0.40$, $yE_{p,b}<0.335$ for the first pair and $y<0.31$, $yE_{p,b}<0.402$ for the second. Since $x,y<1$, the term $(y^2-1)(1-1/x)$ is nonnegative, so
+$$
+ y S\ge 8(c+1)(1-x)^2y+c(2-3y)
+ \ge 0.08y+0.4(2-3y).
+$$
+This exceeds the respective upper bounds in both cases. Thus every possible loss is absorbed with strict slack. Summation over whole enclosing gaps is legitimate because the losses were bounded individually and the midpoint replacement preserves their weighted bracketing **sum**. U38's density argument now proves the lower bound. At pitch two one has $a=c>W_0(1/\mathrm e)$, so the staggered pattern attains it by the original two-site rule. Strictness away from $x=y=1$ gives the stated equality condition. No loss estimate here identifies a transition to another optimizer at the endpoint of U53.
+
+## 12. Exact price of staggering beyond the bracketing regime
+
+The continuation of U53 to all $r$ is false. We can show this while solving the unrestricted pressure problem on the aligned, staggered pitch-two lists over a larger interval. Write
+$$
+ b=\log 2,\qquad a=\log(r/8)+3/2,\qquad r_*=8e^{-3/2}
+$$
+and let $\mathcal C_{\rm st}$ be the worst-phase price of these particular lists, allowing all admissible nonnegative weights. Then
+$$
+ \boxed{\mathcal C(r)\le\mathcal C_{\rm st}(r)=\frac{r^2}{8}+
+ \begin{cases}
+ -3a/2,&a\le0,\\
+ -a-a^2/b,&0\le a\le b/2,\\
+ -2a^2/b-(b-a)/2,&b/2\le a\le b .
+ \end{cases}}\tag{U54}
+$$
+For $a\ge b$ the upper bound $\mathcal C_{\rm st}(r)\le r^2/8-3a+b$ suffices. In particular
+$$
+ \boxed{\mathcal C(r)<r^2/8-3a/2\quad
+ \text{for every }r>\sqrt2\,r_* .}\tag{U55}
+$$
+Thus there is a finite upper bound on the range of the elementary expression itself, even allowing nonperiodic physical purchases and mixtures. Equality for a prescribed pattern alone need not give the global minimum.
+
+**Pressure at fixed center.** On a single list take the nearest site as zero and use site indices in units of pitch two. Reflect so the center $t$ lies in $[0,1/2]$. On indices $-1,0,1$ assign weights
+$$
+ ((w-t)/2,\ 1-w,\ (w+t)/2),\qquad w=\max(t,a/(2b))\quad(a\le b).
+$$
+They are feasible and the nonconstant part of the price is
+$$
+ F(t)=4\{ -a w+b w^2-(b-a)t^2\}.
+$$
+This is the minimum even over all other grid sites. To see this, divide the kernel by two, obtaining $K(n)=n^2(\log|n|-a)$ for nonzero integer $n$ and $K(0)=0$. Write $V$ for the potential of the three weights. When $w=t$, the chord through $V(0),V(1)$ is $\ell(j)=-at-a(1-2t)j$. For $a\le0$ the comparison follows directly from the exterior formula in §8 since all exterior offsets are at least one. For $0\le a\le b$ and $w=t$ one has $V(-1)-\ell(-1)=4bt-2a\ge0$. When $w=a/(2b)>t$, the potential on all three charged sites agrees with $\ell(j)=-aw-2(b-a)tj$.
+
+In both cases for $0\le a\le b$ the line has intercept $-aw$ and nonpositive slope of magnitude at most $b-a$, since $a\le2bt$ in the two-site case. For $|j|\ge2$ the central weight contributes at least $(1-w)j^2(b-a)$ to the potential. The only possibly negative interactions are at distance one and cost at most $aw$ in total. As $1-w\ge1/2$, $V(j)\ge\ell(j)$ everywhere. Expansion with U33 proves global optimality at the given center, including single-site ties.
+
+**Worst phase.** The two nearest distances in pitch units are $t$ and $1/2-t$. By symmetry take $0\le t\le1/4$. For $a\le0$ both rules bracket and the maximum is at $1/4$. For $0<a\le b$ the three-site expression for $t\le a/(2b)$ reduces to $-a^2/b-4(b-a)t^2$, and the two-site expression elsewhere is $-4at(1-t)$. When just the nearer rule has three sites the sum equals
+$$
+ -a-a^2/b+4(2a-b)t^2.
+$$
+When both bracket, the sum decreases to the midpoint of the two distances. When both use the three-site expression, it increases to that midpoint. Thus the worst phase occurs at $0$ for $0<a<b/2$, at $1/4$ for $b/2<a<b$, and all phases tie at $b/2$ and $b$. This proves U54. For $a\ge b$ simply choose $w=1/2$ on both lists, maximizing the resulting sum at zero. Subtracting the U53 continuation for $b/2<a\le b$ leaves $-2(a-b/2)^2/b$, and for $a\ge b$ the upper difference is $b-3a/2<0$. This proves U55. The unrestricted optimizer above the certified interval of U53 still requires a comparison with other patterns.

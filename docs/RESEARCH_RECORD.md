@@ -111,3 +111,5 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Contact resolution and pressure feedback
 
 [F13](FINITE_LOAD_PLACEMENT.md) gives larger verified row-only intervals for both original examples. [U43–U48 and U51–U52](FINITE_PITCH_CONTACT.md) close the symmetric sparse coefficient and supply an explicit finite-term series at all finite ratios. [U49–U50](ALL_TARGET_DISCRETENESS.md) derive the general A1 reaction equivalent and the integrable-square pressure law. [G39–G46](GENERAL_SPECTRAL_CONTROL.md) treat pressure feedback with memory and establish fixed-dimension count counterexamples. See [manuscript §§8.39–8.41](../manuscripts/optimal-connector-placement.md), [arithmetic checks](BENCHMARKS.md) and [scope](AUDIT.md).
+
+[U53–U55](FINITE_PITCH_CONTACT.md) establish the elementary optimum through the unit pitch ratio, solve the three-site pressure assignment on staggered grids and give a strict counterexample to unrestricted extrapolation of the elementary coefficient. The new rational inequalities and example identities passed.

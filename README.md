@@ -7,7 +7,7 @@ Which buckling mechanisms can screws restrain, what critical load remains attain
 ## Latest analytical results
 
 - [Manuscript §§8.39–8.41](manuscripts/optimal-connector-placement.md) and [F13](docs/FINITE_LOAD_PLACEMENT.md) certify a pure pair of extreme rows for $0<\sigma-\sigma_0\le0.01635$ MPa at $(o,e)=(20,5)$ mm and through $0.01065$ MPa at $(40,10)$ mm. Both are sufficient intervals. The sign of the whole-load area statistic outside them remains open.
-- [U43–U48, U51–U52](docs/FINITE_PITCH_CONTACT.md) include the odd-mode correction in the sparse limit, extend the elementary staggered optimum through $8\exp(-13/6)$ and specify an absolutely convergent series with finite terms and error bounds at every positive ratio.
+- [U43–U48, U51–U55](docs/FINITE_PITCH_CONTACT.md) include the odd-mode correction in the sparse limit, extend the elementary staggered optimum through $8\exp(-19/10)$ and specify an absolutely convergent series with finite terms and error bounds at every positive ratio.
 - [U49–U50](docs/ALL_TARGET_DISCRETENESS.md) give the fixed-target reaction equivalent under A1 and an explicit coefficient for square-integrable line pressures. [G45–G46](docs/GENERAL_SPECTRAL_CONTROL.md) prove that even fixed negative dimension does not select a universal exponent.
 - [G39–G44 and §16.5](docs/GENERAL_SPECTRAL_CONTROL.md) treat pressure-dependent friction in specified histories, including switches, an exact scalar continuous-time law and a continuum obstruction. The distinction between a residual singularity and a conservative buckling load matters.
 
@@ -207,6 +207,6 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 
 [Manuscript §§8.37–8.38](manuscripts/optimal-connector-placement.md) now separate three results.
 
-- [U29–U39 and U47](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-13/6)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers.
+- [U29–U39 and U53](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-19/10)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers. U54 solves the staggered pressure problem through $16\exp(-3/2)$. U55 rules out continuing that elementary global formula above $8\sqrt{2}\exp(-3/2)$.
 - [U40–U42](docs/ALL_TARGET_DISCRETENESS.md) characterize convergence for prescribed checks at every fixed strict A1 target. [G35–G38](docs/GENERAL_SPECTRAL_CONTROL.md) give the spectral coverage criterion and a finite matrix test for general assemblies.
 - [A32–A34](docs/AREA_FORMATION.md) reduce the positive-band residual to second derivatives and a conserved transverse quantity. The actual signs for the two reference geometries remain open.

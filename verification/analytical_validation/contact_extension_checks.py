@@ -71,3 +71,45 @@ for n in range(1,10):
     cost=lambda z:3*z*z+sum((F(1,2**(2*i+1))+2**i*(1-z))**2 for i in range(1,n+1))
     assert cost(F(1))-cost(1-x)>=x
 print("Sparse slopes, staggering, chord, pressure, history and tail checks passed.")
+
+# U53. Rational proof of all table bounds, independent of floating point.
+def exp_lower(x):
+    assert x>0
+    return partial(x,13)
+assert exp_lower(F('1.28'))*F('.28')>1
+assert exp_lower(F('.72'))>2
+assert exp_lower(F('.12'))*F('.9')>1
+for lo,hi,x,g in [(F(2,5),F(4,9),F('.75'),F('.112')),
+                  (F(4,9),F(2,3),F('.73'),F('.128'))]:
+    assert x*exp_lower(lo-g)>1
+    assert lo*(8*lo+8)>4
+    for c in (lo,hi):
+        assert (48/exp_lower(3+2*c)+9*c+(16*c+9)*(1-1/x)
+                +2*c*(1-1/(2*x)))<0
+    w=(1-g)/(1+g)
+    assert w*(1+w)<F('1.5')
+    for p,b,ymax,loss in [(F('.28'),F('.75'),F('.40'),F('.335')),
+                          (F('.24'),F('1.5'),F('.31'),F('.402'))]:
+        assert 4*x*(p-g)/(1+p)<ymax
+        assert 48*b*x**3*(p-g)**2/(1+p)<loss
+        assert F('.08')*ymax+F('.4')*(2-3*ymax)>loss
+print("U53 tangent and exterior-site loss bounds passed.")
+
+# U54. Normalize log(2) to one by homogeneity in (a,b).
+for i in range(-4,17):
+    a=F(i,16)
+    def price(t):
+        w=max(t,a/2)
+        l,c,r=(w-t)/2,1-w,(w+t)/2
+        assert min(l,c,r)>=0 and l+c+r==1 and r-l==t
+        v0=-a*w
+        vl=-a*c+4*(1-a)*r
+        vr=-a*c+4*(1-a)*l
+        assert vl>=2*v0-vr and (l==0 or vl==2*v0-vr)
+        assert 2*(l*vl+c*v0+r*vr)==4*(-a*w+w*w-(1-a)*t*t)
+        return 2*(l*vl+c*v0+r*vr)
+    upper=(-3*a/2 if a<=0 else -a-a*a if a<=F(1,2) else -2*a*a-(1-a)/2)
+    assert max(price(F(j,32))+price(F(16-j,32)) for j in range(9))==upper
+    if a>F(1,2):
+        assert upper+3*a/2==-2*(a-F(1,2))**2<0
+print("U54 and U55 three-site identities passed.")
