@@ -163,3 +163,7 @@ Use assertions (not -O). [Raw results](../verification/analytical_validation/slo
 ## 8. Scope
 
 The general result resolves the inverse-square exponent, the exact limit functional, the entire stiffness-clearance crossover, and the sharp divergence of the relative cost of the extreme pair for all fixed intermediate targets. It strengthens the singular-clearance counterexample, without assuming a selected mode, contact patch, or finite-dimensional shape. The unilateral coefficient has a closed convergent representation and two-sided numerical bounds, not an evaluated exact elementary expression. The first transition stress at the original 5 or 10 mm clearance remains unresolved; even in the singular family no matching limit for the first transition location is asserted. No finite-clearance error rate, joint load-clearance asymptotic near the two ceilings, optimal support cardinality, old full test suite, full FE or experiment is claimed.
+
+## Subsequent first-transition and joint-limit results
+
+[First loss below the edge ceiling](FIRST_LOSS_BEFORE_EDGE_CEILING.md) proves a strictly positive separation in (E12) for every strict two-ceiling geometry, using an admissible release of the mean gap. [Joint count and clearance](JOINT_COUNT_CLEARANCE.md) proves (S7) for sufficiently dense discrete rows along (J1) and gives joint paths of rigid-row infeasibility.

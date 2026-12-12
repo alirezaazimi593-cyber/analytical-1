@@ -73,3 +73,9 @@ The [extended verification](verification/analytical_validation/EXTENDED_CHECKS.m
 [Singular-clearance placement counterexample](docs/EDGE_CLEARANCE_TRANSITION.md): the universal all-load extreme-pair claim is false. Nonzero compatible interface moment produces a full-domain admissible trial and strictly better feasible interior area design for sufficiently small positive clearance. General long-wave proof and explicit directed example; practical clearances and exact transition remain unresolved.
 
 [Sharp singular-clearance law](docs/SINGULAR_CLEARANCE_LAW.md): rigorous full-cone rotational line limit, complete stiffness-clearance crossover, exact inverse-square row budget coefficient for every fixed target between the ceilings, global budget convergence and sharp relative inefficiency. Includes executed bilateral Schur/one-sided trial bounds; fixed practical clearance transition remains open.
+
+### First loss of two-row optimality and joint connector limits
+
+For strictly separated edge and compatibility ceilings the first loss stays strictly below the edge-ceiling increment as clearance vanishes. The proof gives both a finite-clearance stress bound and a positive separation in terms of geometry and stress certificates. [First-transition theorem](docs/FIRST_LOSS_BEFORE_EDGE_CEILING.md).
+
+For two extreme rows the sharp continuous inverse-square coefficient survives along the joint count/clearance paths (J1); other paths are infeasible even with rigid springs. The unrestricted-strip budget has a finite path-independent limit at the same target. [Joint count and clearance](docs/JOINT_COUNT_CLEARANCE.md).

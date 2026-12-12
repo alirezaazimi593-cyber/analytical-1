@@ -286,10 +286,10 @@ A separately assembled real-space tensor plate model searches the entire overlap
 ### 8.7 Finite-load continuation, placement loss and invisible ceiling
 
 A quantitative continuation beyond the preceding near-onset certificate is available in the [finite-load analytical supplement](../docs/FINITE_LOAD_PLACEMENT.md). It separates global continuous placement, the contact-free neighborhoods needed for the sharp count law, and absolute target attainability. Let $\beta=\mathfrak b$, $\Gamma=\min(s_1,s_2)-\sigma_0$ with $s_1,s_2$ the spectral lower bounds of Appendix A, and $\overline J_d=J_{\rm up}/(1-d/\Gamma)$, where $J_{\rm up}\ge J$. For positive denominator and the explicit odd-sector screen in the supplement, the exact two-row target density $\Lambda_R$ and its normalized stable complementary energy $X^2=(B-\sigma_\star G)[f]/L$ obey
-$
+$$
  \frac d\beta\le\Lambda_R(d)\le\frac{d\beta}{\beta^2-d\overline J_d},
  \qquad X\le\Lambda_R\sqrt{\overline J_d}.
-$
+$$
 The second inequality follows from the variational inequality toward the feasible free carrier, not from an assumed contact pressure. Full-width trace inequalities and separation of the harmonic energies then give explicit uniform lower margins for transverse exposure and the row gap. Directed evaluations using the previously enclosed $J$ give the following **sufficient** ranges, each covering every positive increment up to the stated endpoint.
 
 | $(o,\epsilon)$ (mm) | Global continuous placement $d_{\max}$ (MPa) | Placement and contact-free rows $d_{\max}$ (MPa) |
@@ -306,32 +306,32 @@ For the invisible ceiling, nonpenetration and zero gap at the two interior rows 
 ### 8.8 All-load inverse design and the unattainable ceiling
 
 The [all-load supplement](../docs/ALL_LOAD_PLACEMENT.md) gives a sufficient symmetry screen for the entire attainable interval, a design-variable elimination, and a constructive exact closed-limit criterion for the first placement transition. Let $\sigma_U=\sigma_0+d_U$ be an upper bound on the common invisible ceiling, with $\sigma_U<\min(s_1,s_2)$. Put $S_{\min}=2\phi((b-o)/2)$ and $A_1^2=b/[(1-\sigma_U/s_1)D_s\,2(1-\nu)q^2]$. The screen
-$
+$$
  S_{\min}^2>\mathfrak b+4d_U A_1^2
-$
+$$
 ensures that the odd carrier is strictly stable for every symmetric continuous design with at least the necessary budget $2Ld/\mathfrak b$, throughout the attainable interval. A pure invisible affine tilt for a midpoint-only design has zero geometric work and is harmless for this stability test. Both reference geometries pass the screen with directed lower margins exceeding 454 and 447, respectively. In particular the two-row critical orbit cannot undergo an odd-carrier crossing at any attainable target in these geometries.
 
 Normalize the even free carrier to $u_0$, write $g=g_0+Cf+a\ge0$, and let $X_d^2=(B-\sigma_\star G)[f]/L$ on the stable affine-free complement. Define $V_Y(d,r)$ as the minimum of $X_d^2$ under full nonpenetration and $\|g(\cdot,y)\|_{L^2(dx/L)}\le r$ at every $y\in Y$. For $Y=R$ the set comprises the two extreme rows; for $Y=P$ it is the whole permitted transverse strip. Convex minimax eliminates the continuous stiffness distribution exactly, giving under the screen
-$
+$$
  K_Y(d)=L\sup_{r>0}\frac{(d-V_Y(d,r))_+}{r^2},
  \qquad K_P=K_\infty^\star .
-$
+$$
 Nested dense linear contact and longitudinal norm tests give monotonically converging finite Gram-matrix expressions for $V_Y$, with entries from the projected analytical Green kernel, and hence decreasing upper budget bounds. Repaired admissible polynomial trials give increasing lower budget bounds. A strictly positive budget advantage $K_R-K_P$ is detected eventually by a strict lower-row/upper-global comparison; since the advantage is continuous below the ceiling, rational target loads suffice in an exact countable-infimum representation of the first transition. Without the screen, a finite polynomial positive-measure LP dual gives a general monotone closed-limit representation of both budgets, but the difference of its two lower endpoints is not itself certified. These are constructive closed-limit formulas, not evaluated transition values or a proof that an interior transition exists.
 
 The ceiling itself has the unique scalar characterization $V_R(d_{\rm inv},0)=V_P(d_{\rm inv},0)=d_{\rm inv}$ within the stable interval. It cannot be attained by finite stiffness: test a common strip-invisible ceiling minimizer plus a small positive multiple of the feasible free carrier. The cross bending/geometric work is negative and the spring penalty starts only at quadratic order. The same trial gives a universal lower bound for every feasible layout below the ceiling,
-$
+$$
  K_\infty^\star(d)\ge \frac{2L}{\mathfrak b}
  \left[d+\frac{d^2(1-d_{\rm inv}/\Gamma)}{d_{\rm inv}-d}\right],
  \qquad \Gamma=\min(s_1,s_2)-\sigma_0 .
-$
+$$
 Thus the required budget diverges at least inversely with distance from the ceiling. The complementary energy inequality further yields $d_{\rm inv}\ge \mathfrak b^2/(J_{\rm up}+\mathfrak b^2/\Gamma)$. The resulting directed ceiling brackets are $[0.0006771550846428,0.0356491789100708]$ MPa for $(o,\epsilon)=(20,5)$ and $[0.0018822801897909,0.0443275868914473]$ MPa for $(40,10)$. No matching upper divergence exponent or actual first placement transition has been established. The executed checks concern the symmetry screen and these scalar bounds; the full Gram-matrix continuation remains to be evaluated.
 
 ### 8.9 Failure of universal all-load placement: a singular-clearance counterexample
 
 The near-onset optimality theorem cannot in general be extended to every attainable target. The [singular-clearance supplement](../docs/EDGE_CLEARANCE_TRANSITION.md) establishes an open class of counterexamples in the same scalar full-domain cone, with strictly positive permitted clearance. Let $\sigma_C$ denote the first stress of the fully compatible subspace $g=0$ on the entire overlap. It is obtained by a single-field weighted plate on the union, with transverse multiplicity two in the overlap and one on each wing. Its even fundamental follows from a four-state transfer determinant with continuity of displacement, slope and multiplicity-weighted moment and shear. Let $M_C$ denote the per-sheet moment at an overlap edge in that compatible field. For fixed $0<o<b$ and $0<\nu<1/2$, a long-wave expansion with transverse center value one gives
-$
+$$
  M_C=-\frac{D_s\nu(1-\nu)}2 b(b-o)q^4+O(q^6)<0
-$
+$$
 for sufficiently small $q$. In that class the onset and all-range odd screens also hold uniformly for $0<\epsilon\le o/4$.
 
 If $M_C\ne0$, a full-domain admissible variation of the compatible field is obtained by changing one sheet by $-f(y)(1-\operatorname{sign}(M_C)\cos qx)$, where $f(y)=y(1-y/h)^2$ for $0\le y\le h\le o/2$ and zero beyond. The gap is nonnegative everywhere and zero at both overlap endpoints. The cross target work at $\sigma_C$ is $-L|M_C|/2$ by the edge moment term. A small positive multiple produces a strictly smaller Rayleigh stress $\sigma_T<\sigma_C$. Thus the limiting boundary-only invisible stress $\sigma_E$ satisfies $\sigma_0<\sigma_E\le\sigma_T<\sigma_C$. For a fixed target $\sigma_T<\sigma_*<\sigma_C$, the trial forces the extreme pair at positive clearance to have budget $K_R\ge C_*/\epsilon^2$ with explicit $C_*>0$. A uniform areal density on the permitted strip has a finite budget bounded independently of sufficiently small clearance; the supplement derives an explicit sufficient density by a trace lift to the fully compatible subspace and an explicit trimming tolerance. Therefore $K_\infty^\star<K_R<\infty$ for a nonempty range of strictly positive clearances, at an attainable target. By the exact exposure criterion this implies a genuine interior exposure excess in the single-orbit regime. It is not a local polynomial gap counterexample.
@@ -343,26 +343,49 @@ Directed compatible roots for the two dimensional overlaps 20 and 40 mm lie in $
 ### 8.10 Sharp singular-clearance law and rotational limit
 
 The [singular-clearance supplement](../docs/SINGULAR_CLEARANCE_LAW.md) strengthens the counterexample in §8.9 to a sharp cost law at every fixed target between $\sigma_E$ and $\sigma_C$. Under the stated clamped-gap screen, define $K_E$ by nonpenetration and zero gap at both physical overlap boundaries and use the inward slope work
-$
+$$
  T_s[u]=\int_0^L (g_y(x,0)^2+g_y(x,o)^2)dx,\quad
  F_s(\kappa)=\min_{u\in K_E,G[u]=1}(B[u]+\kappa T_s[u]).
-$
+$$
 Both inward slopes are nonnegative almost everywhere. The exact full-domain limit is $\lim_{\epsilon\downarrow0}F_\epsilon(\kappa/\epsilon^2)=F_s(\kappa)$ for $\kappa>0$, where $F_\epsilon$ is the two-row stress. In the lower bound, nonpenetration prevents a positive boundary gap from cancelling the inward slope in the $L^2$ Taylor identity; fixed-edge derivative traces are compact in $L^2$ for bounded $H^2$ fields. Recovery uses any fixed edge-invisible field. This is a derived rotational line penalty, not a change of the physical point-opening model. The limit is $\sigma_E$ when $\Lambda\to\infty$ but $\epsilon^2\Lambda\to0$, and $\sigma_C$ when $\epsilon^2\Lambda\to\infty$.
 
 For $\sigma_E<\sigma<\sigma_C$ fixed, the unique root $F_s(\kappa_\star)=\sigma$ is positive and finite, and
-$
+$$
  \lim_{\epsilon\downarrow0}\epsilon^2 K_R^\star(\sigma,\epsilon)=2L\kappa_\star,\qquad
  \kappa_\star=\sup_{u\in K_E,T_s>0}\frac{(\sigma G[u]-B[u])_+}{T_s[u]} .
-$
+$$
 The global budget converges to the finite positive full-overlap optimum $K_P(\sigma,0)$ (clip a strict-feasible measure into the permitted strip). Hence the relative inefficiency of the extreme pair grows as $2L\kappa_\star/[K_P(\sigma,0)\epsilon^2]$. This extends the trial lower bound to a sharp exponent with exact limiting coefficient, without requiring the odd screen. Dense repaired polynomial trials and finite contact relaxations give two-sided convergent closed-limit evaluations of the coefficient. A bilateral two-slope Schur matrix calculated from a sixteen-equation analytical transfer system gives an explicit finite upper coefficient, while the admissible moment-release trial gives a lower bound. Directed evaluations enclose $\kappa_\star$ in $[38437.75361444,476146.97891630]$ N for $o=20$ mm at 1.514995 MPa and $[39657.40494251,361937.05733770]$ N for $o=40$ mm at 1.510060 MPa. These are limiting coefficient bounds, not the exact first transition or finite-clearance estimates. The first transition at the two original clearances remains unresolved; no uniform joint load/clearance limit is asserted.
+
+### 8.11 First loss strictly precedes the rigid-edge ceiling
+
+Let $d_c(\epsilon)$ be the first target increment at which the two extreme rows require more stiffness than unrestricted placement, with the invisible-ceiling increment as the empty-set convention. Assume $\sigma_0<\sigma_E<\sigma_C$ under the hypotheses of §8.10. Let $u_E$ minimize the edge-zero problem with $G[u_E]=1$. Write $P_0$ for longitudinal averaging, $b_0=B[P_0u_E]$, and $c=\max_y(P_0g_E)(y)$. The nonnegative gap is nonzero by strict separation from $\sigma_C$. Its mean vanishes at both endpoints and is positive somewhere inside, so $b_0,c>0$.
+
+Choose a rigid relative translation $r$ of unit opening. For every $\alpha\ge0$, $u_E+\alpha(c r-P_0u_E)$ has gap $g_E+\alpha(c-P_0g_E)\ge0$, with constant value $\alpha c$ at both edges. Its geometric norm stays one. Longitudinal orthogonality gives elastic energy $\sigma_E-2\alpha b_0+\alpha^2 b_0$. Every edge design of total stiffness $M$ stores $M c^2\alpha^2$ on this variation. Minimizing in $\alpha$ lowers the trial stress from $\sigma_E$ by $\Delta(M)=b_0^2/(b_0+M c^2)>0$. The fixed trial gap converges uniformly to its edge values on both approaching rows. Meanwhile the unrestricted budget reaching $\sigma_E$ tends to $M_E=K_P(\sigma_E,0)<\infty$. For each $M>M_E$ this proves strict loss at every fixed target in $(\sigma_E-\Delta(M),\sigma_E]$ for sufficiently small clearance. Consequently
+$$
+ \limsup_{\epsilon\downarrow0}d_c(\epsilon)
+ \le \sigma_E-\sigma_0-\frac{b_0^2}{b_0+M_E c^2}
+ < \sigma_E-\sigma_0 .
+$$
+Thus the edge ceiling cannot determine the first placement transition by the proposed equality. Its role in §8.10 is to mark the onset of the fixed-target inverse-square regime. The [first-transition proof](../docs/FIRST_LOSS_BEFORE_EDGE_CEILING.md) also gives a finite-clearance stress bound and a strictly positive margin expressed entirely through geometry and certified stress bounds. Its construction uses the relative zero-energy opening retained in §2.
+
+### 8.12 Simultaneous connector count and clearance
+
+Keep a fixed target $\sigma_E<\sigma<\sigma_C$, and use $K_{R,N}^\star$ for the best budget with at most $N$ points on the extreme pair. Put $n=\lfloor N/2\rfloor$ and $h=L/n$. The [joint-limit proof](../docs/JOINT_COUNT_CLEARANCE.md) gives
+$$
+ n\to\infty,\quad \epsilon\downarrow0,\quad
+ \frac{1+\max(0,\log(h/\epsilon))}{n}\to0
+ \quad\Longrightarrow\quad
+ \epsilon^2K_{R,N}^\star\to 2L\kappa_\star(\sigma).
+$$
+The lower bound relaxes the count constraint. Equal longitudinal grids attain the upper limit. In discrete test pairings the Fourier aliases of the inward gap difference have total squared-error bound proportional to $(1+\max(0,\log(h/\epsilon)))/n$ on bounded-energy fields. Positivity then recovers the continuum inward-slope penalty. For each fixed finite count, in contrast, smooth logarithmic cutoffs around finitely many limiting edge points impose exact rigid constraints at arbitrarily small energy cost on an edge-zero trial. This gives joint paths with increasing count for which no extreme-row layout attains the target, however stiff the springs. Unrestricted transverse placement still converges to the finite budget $K_P(\sigma,0)$ along every joint path. These results establish path dependence; the transition at a finite positive limit of $\log(h/\epsilon)/n$ remains open.
 
 ## 9. Discussion and conclusions
 
-The optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
+In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 
-Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof. The law concerns scalar opening transfer and a periodic elastic instability. A simultaneous zero-clearance limit, shear transfer through a finite footprint, an initially pressurized interface, and post-buckling strength are separate mechanical problems. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
+Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof. The law concerns scalar opening transfer and a periodic elastic instability. Section 8.12 treats simultaneous zero clearance for the extreme-row leading budget. Extending the fixed-clearance excess-cost coefficient to that limit, finite-footprint shear transfer, initial interface pressure and post-buckling strength requires additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 

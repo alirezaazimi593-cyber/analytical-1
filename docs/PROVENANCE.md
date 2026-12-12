@@ -86,3 +86,7 @@ Base 88d6dee4b6d5a9d255646f0d00cbaa83249a6820. EDGE_CLEARANCE_TRANSITION.md deri
 ## Sharp scalar singular-clearance continuation
 
 Baseline 997a2a9c04fb7f7ae87fb47ea6a4d252caa2d8bc. SINGULAR_CLEARANCE_LAW.md derives the rotational limit, exact inverse-square coefficient and full stiffness/clearance crossover; no additional connector physics assumed. New source and raw output committed at 61a761c641063e06c3ea8b48985a94b0a2e4171c, blobs 84266b6cfa85e8768a797f2527f3ef2f555cf428 and bc1888fc370134698c2a69903f3894c50b0c5b9e match executed files. Both slope Schur systems pass directed reciprocity and positivity checks; the unilateral lower trial uses the previous compatible moment and exact polynomial work. The earlier edge_clearance_transition.py output reran with unchanged hash f0428a254cd46eaa3a4f97d279e2610e01a905ec. No contact-branch computation, finite-clearance error estimate, full test suite, FE or experiment.
+
+## First loss below the ceiling and joint count/clearance
+
+Derived from the energies, rigid relative translation and stress certificates at baseline 4b5c5c9e877c7c66f28572f958b5ec63a1548839. Equations (T1)–(T6) use longitudinal averaging, full-area feasibility and the one-dimensional Dirichlet Green kernel. Equations (J1)–(J4) use sampling of positive-clearance differences and a local logarithmic cutoff. Both supplements are analytical. The illustrative input stress brackets come from the earlier (S10) checks; no new computed transition stress or FE case is reported.
