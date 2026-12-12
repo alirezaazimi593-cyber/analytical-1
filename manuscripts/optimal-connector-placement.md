@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A convergent series and certified bounds determine the universal planar factor. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. Distinct limits describe approach to the rigid ceiling and vanishing edge clearance.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. Distinct limits describe approach to the rigid ceiling and vanishing edge clearance.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -18,7 +18,7 @@ A different design question arises if the allowed rows approach the physical edg
 
 Sections 8.16–8.20 return to fixed positive clearance and raise the target toward the rigid ceiling. The governing quantity is the loss in rigid stress per unit increase in clearance. It determines both the leading continuous budget and the length scale that a discrete layout must resolve.
 
-The general fixed-target result in §§8.21–8.26 treats contact at a connector without moving the connector to a nominal row. Averaging longitudinal interpolants over oblique projections gives a sharp perturbation through all actual sites. A fourth-order identity for the averaged squared gap limits the possible forms of the continuous distribution. Together these tools separate changes in the optimal support from changes in the local plate compliance. The area case uses a second local result: optimal positive quadrature against a squared Hessian norm has the same scaled constant on periodic squares and clamped test squares. This identity allows a sharp comparison even when a competing layout transfers mass between neighborhoods.
+The general fixed-target result in §§8.21–8.28 treats contact at a connector without moving the connector to a nominal row. Averaging longitudinal interpolants over oblique projections gives a sharp perturbation through all actual sites. A fourth-order identity for the averaged squared gap limits the possible forms of the continuous distribution. Together these tools separate changes in the optimal support from changes in the local plate compliance. The area case uses a second local result: optimal positive quadrature against a squared Hessian norm has the same scaled constant on periodic squares and clamped test squares. This identity allows a sharp comparison even when a competing layout transfers mass between neighborhoods.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -587,7 +587,27 @@ The [planar constant proof](../docs/PLANAR_CUBATURE_CONSTANT.md) shows that the 
 $$
  0.003517<\mathcal Q_2<0.003712 .
 $$
-The upper comparison does not establish triangular optimality. The series controls the universal constant; its error does not bound the original finite-count remainder or the error in the continuous structural input.
+The independent bounds above can be replaced by an exact special value using [the sharp Gaussian minorant theorem of OpenAI, Theorem 1.2](https://github.com/openai/math/tree/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026). The following step accounts for the free stiffness of each connector. Compare the periodic heat sum, including self interactions, to a triangular lattice of cell area $v=\sum a_i^2$. The diagonal difference between the heat kernel and its minorant is weighted by exactly $v$. All other differences are nonnegative. The Fourier transform of the minorant is nonnegative and vanishes at the nonzero reciprocal lattice points of the comparison lattice. Thus the zero frequency plus the diagonal difference gives its exact triangular heat sum multiplied by $v$. Subtracting the common background and integrating against $s\,ds$ in heat time gives [P8–P10](../docs/PLANAR_CUBATURE_CONSTANT.md):
+$$
+ E\ge v^2\mathcal Q_2,\qquad
+ \mathcal Q_2=\frac{3L(2,\chi_{-3})}{64\pi^2}
+ =\frac{\psi_1(1/3)-\psi_1(2/3)}{192\pi^2}
+ =0.0037107414964353046\ldots .
+$$
+Here $E$ is the Fourier sum before multiplication by $j^2$, $L(2,\chi_{-3})$ is the Dirichlet value for the nontrivial character modulo three and $\psi_1$ denotes trigamma. The triangular limit is optimal against arbitrary positive rules. No finite square-periodic rule attains it. The special value fixes the universal part of the coefficient. The structural factor still depends on the optimal measure.
+
+### 8.27 Local arrangement and individual stiffness
+
+Assume a nonzero area part and attainment of the leading coefficient along a sequence. Put $J=\int\rho^{2/3}\,dA$ and $p=\rho^{2/3}/J$ on the open positive bands $\Omega$. At a site $z_i$ sampled uniformly by count, with nearest distance $s_i$ and stiffness $k_i$, one has in probability
+$$
+ k_i\sim\frac{J\rho(z_i)^{1/3}}{N},\qquad
+ s_i\sim\sqrt{\frac{2}{\sqrt3\,Np(z_i)}} .
+$$
+In units of $1/\sqrt{Np(z_i)}$ the local configuration tends to a triangular lattice up to rotation. In particular, there are six neighbors in the first shell in the limit. [P11–P12](../docs/PLANAR_CUBATURE_CONSTANT.md) recover the shells from the heat sums and transfer through the clamped boundary. [D7](../docs/SHARP_AREA_DISCRETENESS.md) uses equality in the full-field lower bound to localize this conclusion. It allows exceptional sites, including a vanishing count fraction carrying finite row mass, and gives no single global orientation.
+
+### 8.28 Equal spring stiffness as a design constraint
+
+When all installed springs have the same stiffness, their count distribution must reproduce the stiffness distribution if the budget converges to the continuous minimum $K$. The local lower bound then gives an inverse-square coefficient at least $\mathcal Q_2 K^2|\Omega|/D_r$ for positive area, strictly greater than the unrestricted value for a mixed design or a nonconstant positive density. For rows alone the inverse-cube lower coefficient becomes at least $\zeta(3)L^2K^3\sum_i b_i^{-1}/(16\pi^3D_r)$. This diverges for infinitely many rows. [D8](../docs/SHARP_AREA_DISCRETENESS.md) gives the hypotheses and proof. These constrained lower bounds do not imply matching constructions in general.
 
 ## 9. Discussion and conclusions
 
@@ -595,7 +615,7 @@ In the fixed-clearance near-onset regime, an optimal continuous design concentra
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 
-The original band proof of (7) uses contact-free rows. Sections 8.21–8.26 remove that restriction for the fixed-target count law and identify the dependence on the entire optimal distribution. The distinction between a row and a positive area band changes both the exponent and the limiting site allocation. It does not rely on an assumed microscopic lattice. The model concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.20 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
+The original band proof of (7) uses contact-free rows. Sections 8.21–8.28 remove that restriction for the fixed-target count law and identify the dependence on the entire optimal distribution. The distinction between a row and a positive area band changes both the exponent and the limiting site allocation. The triangular arrangement in the area limit follows from equality in the local estimates. Equal spring stiffness can strictly increase the leading cost. The model concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.20 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 

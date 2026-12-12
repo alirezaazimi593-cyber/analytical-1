@@ -105,3 +105,7 @@ The within-row mixed-order coupling and redundant carrier restriction are now re
 2. For a specific folded self-equilibrated assembly with known physical joint maps, use SELF_EQUILIBRATED_CEILING §§6–8.1 to screen its exact compatible spectrum with directed interval bounds. Then verify the actual connector common kernel and finite-stiffness target feasibility; the certified compatible ceiling alone is not sufficient. The two-plate physical-offset lap is now certified for this subspace, not for a tuned fractional geometry.
 3. Extend detuning to mixed/rotated critical spaces, then consider practical pitch and shrinking-radius limits. The original hybrid realization's tiny tuning scale and fixed-radius overlap remain severe practical restrictions.
 4. Continue free-transverse higher-order optimization, contact through footprints, moving radius arbitrary-layout optimum, folded corners, finite-member transfer, missing four-angle input and physical validation. No full FE or experiment has been authorized or run.
+
+## Fixed-target area branch after the weighted comparison
+
+[P8–P12](PLANAR_CUBATURE_CONSTANT.md) and [D7–D8](SHARP_AREA_DISCRETENESS.md) give a special value using sharp Gaussian minorants, typical local triangular geometry and constrained lower bounds. Remaining questions include actual occurrence of a band in the reference designs, sharp recovery for identical strengths, uniform transition estimates, and the subleading mixed term. A single global orientation is not required by the local result.

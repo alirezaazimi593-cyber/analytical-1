@@ -16,7 +16,7 @@ $$
  =\frac{\mathcal Q_2}{D}J^3
  =\frac{\mathcal Q_2 L}{D}\left(\int_P f(y)^{2/3}dy\right)^3.} \tag{D1}
 $$
-$\mathcal Q_2$ is the dimensionless number in P1–P7. If $J>0$ every sequence attaining D1 obeys
+$\mathcal Q_2$ is the dimensionless number in P1–P7, evaluated in P10. If $J>0$ every sequence attaining D1 obeys
 $$
  \boxed{\frac1N\sum_{\rm sites}\delta_{(x_i,y_i)}
  \ \rightharpoonup\ \frac{\rho(y)^{2/3}}{J}\,dx\,dy .} \tag{D2}
@@ -133,4 +133,47 @@ $$
 $$
 [P3](PLANAR_CUBATURE_CONSTANT.md) gives explicit two-sided prefactors and P7 gives a convergent positive series with a certified error **for the universal scalar**. A20 is an ordered limit for the specific continuous structure. An enclosure for P7 alone is not a finite-stage error bound for A20 or for the original plate budget. In terms of allocation, an area element with twice the optimal areal stiffness density gets $2^{2/3}$ times the site density, all else equal. On a region with constant $\rho_0$ and area $V$ carrying all the diffuse mass, the coefficient reduces algebraically to $\mathcal Q_2\rho_0^2 V^3/D_r$. This is a normalization check, not an assertion that such a plateau is attained in a reference geometry.
 
-The limit fixes clearance and target. It does not prescribe the count at which a very small area term dominates row effects. A sharp subleading mixed term, an elementary special-value evaluation of the planar constant, and classification of all optimal microscopic point patterns are not implied. Neither U2 nor D1 interchanges a load transition with the count limit.
+The limit fixes clearance and target. It does not prescribe the count at which a very small area term dominates row effects. A sharp subleading mixed term and a global classification of finite patterns remain outside this limit. Neither U2 nor D1 interchanges a load transition with the count limit.
+
+## 7. Stiffness and spacing of individual connectors in a positive band
+
+Use the hypotheses of D1 with $J>0$ and any feasible sequence attaining its coefficient. This section uses [P8–P12](PLANAR_CUBATURE_CONSTANT.md), hence input G there. Put $p=\rho^{2/3}/J$ on $\Omega$. Pick a site $z_i$ uniformly by count after merging and let $k_i$ denote its physical stiffness. With probability tending to one the root lies in $\Omega$. In probability,
+$$
+ \boxed{\frac{N k_i}{J\rho(z_i)^{1/3}}\to1,\qquad
+ \sqrt{Np(z_i)}\,\min_{h\ne i}|z_i-z_h|\to
+ d=\sqrt{2/\sqrt3}.} \tag{D7}
+$$
+Use periodic distance in $x$. More generally, after centering at $z_i$ and multiplying lengths by $\sqrt{Np(z_i)}$, every fixed patch converges up to rotation in the sense of P11. Thus a typical site has six near neighbors in the first shell. This assertion concerns count fractions. In a mixed design a vanishing count fraction can still carry finite row stiffness.
+
+**Proof of localization at equality.** Choose successive finite disjoint square families as in §2, with $\eta,l\to0$ and $\sum_B J_B\to J$, $J_B=\int_B\rho^{2/3}$. The squares are open with closures in $\Omega$. Put $r_B=\max_{\bar B}\rho$, side $l_B$, count $n_B$, and local error $e_B$. By D2 for each fixed family,
+$$
+ \frac{n_B}{N}\longrightarrow \frac{J_B}{J}>0 .
+$$
+The boundaries have zero limiting count. Take the family index increasing sufficiently slowly with $N$ that the relative errors tend to zero uniformly over each selected family and $\min_B n_B\to\infty$. Also ensure $\eta\min_B n_B\to\infty$. This diagonal choice is possible for any sequence under consideration. Put $X_B=n_B e_B/(r_B l_B^3)$. The local estimate of §2 and P2 give $X_B\ge\sqrt{\mathcal Q_2}-o(1)$ uniformly. Moreover
+$$
+ \sum_B\frac{n_B}{N}X_B^2
+ =(1+o(1))\frac{N^2}{J^3}\sum_B e_B^2
+ \le \mathcal Q_2+o(1)
+$$
+by D3 and attainment, since $J_B=(1+o(1))r_B^{2/3}l_B^2$. The selected squares contain $1-o(1)$ of the count. Hence outside squares of total count $o(N)$ we have $X_B\to\sqrt{\mathcal Q_2}$ uniformly, by choosing a slowly vanishing tolerance.
+
+On each retained square add the §2 centroid rule for $r_B-\rho$, retaining separate indices. Scale to the unit square and divide masses by $r_B l_B^2$. The new count $m_B$ is between $n_B$ and $(1+\eta)n_B$. Its clamped error multiplied by $m_B$ lies between $m_B\sqrt{A_{m_B}}$ and $(1+\eta)(X_B+C\eta)$, hence tends to $\sqrt{\mathcal Q_2}$. P12 and its patch conclusion apply uniformly along these squares: any failure would select a contradicting sequence of unit-square rules. Removing the added $o(n_B)$ sites changes a vanishing fraction of patches. Indeed the good roots with nearest distance at least $d/2$ in scaled units are separated, so each removed site affects boundedly many such roots at fixed range. Uniform count convergence on the unit square from §10 of the planar proof also makes a boundary layer of fixed scaled thickness negligible. Thus outside sites cannot affect the limiting patches.
+
+Finally $m_B/l_B^2=(1+o(1))Np(z)$ uniformly for $z\in B$. The mass unit $r_B l_B^2/m_B$ is $(1+o(1))J\rho(z)^{1/3}/N$. This gives D7 and the patch result. In physical units $p$ is inverse area and $J\rho^{1/3}$ is stiffness. The same comparison gives convergence of the marks of all neighbors in any fixed patch, since exceptional marks affect only a vanishing fraction of separated roots.
+
+**Design consequence.** On two compact positive subbands with a local density ratio of eight, the predicted ratios of count density, individual stiffness and pitch are respectively $4,2,1/2$. This is a local ratio at positive densities, independent of any common orientation.
+
+## 8. Penalty for prescribing identical connectors
+
+Suppose all installed springs in a design have the same stiffness, which may depend on $N$. Count every installation even if locations repeat. Write $K_N^{=}$ for the infimum with at most $N$ such springs. The following are necessary bounds with no assumption on a pitch or grid:
+$$
+ \boxed{\begin{aligned}
+ J>0:\quad &\liminf N^2(K_N^{=}-K)\ \ge\
+ \mathcal Q_2 K^2 |\Omega|/D,\\
+ J=0:\quad &\liminf N^3(K_N^{=}-K)\ \ge\
+ H_I L^2 K^3\sum_i b_i^{-1}/D,\qquad H_I=\zeta(3)/(16\pi^3).
+ \end{aligned}} \tag{D8}
+$$
+For a finite liminf take a subsequence realizing it up to negligible budget error. Let the installed fraction tend to $c\le1$. By U6 the count measure divided by $N$ converges to $c\mu_*/K$ because the weights are equal. In the area case use the local lower estimate of §2 on a fixed finite square family. Each limiting fraction is $c\int_B\rho/K$ since there are no atoms inside the compact subbands and square boundaries are null. If $c=0$ the bound diverges. Otherwise each term $r_B^2l_B^6/(c\int_B\rho/K)^2$ is at least $K^2 l_B^2/c^2$. Exhaustion and D3 give the first line, even with an extra factor $c^{-2}$. For rows use the arbitrary-count lower bound preceding U3 in [the row proof](ALL_TARGET_DISCRETENESS.md) with fractions $cb_i/K$, giving the second line with an extra factor $c^{-3}$. Repeated sites can only weaken these lower estimates when counted separately.
+
+Hölder gives $J^3\le|\Omega|(\int_\Omega\rho)^2\le|\Omega|K^2$. Thus the area bound strictly exceeds D1 if row mass coexists or the positive density is not essentially constant. For rows the strict allocation condition U3 gives a strict penalty unless all masses are equal. Infinitely many rows force divergence at the inverse-cube scale. For finitely many equal rows the unrestricted constant is attained along multiples of their number by U9 with equal counts, equal increments and a common final scaling. D8 does not assert sharpness in the other constrained cases.

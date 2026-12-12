@@ -250,3 +250,11 @@ for B in (F(8), F(9), F(10)):
     assert u-u*u/2+B*u*u*(2/(5*u)-1)==(1+2*B/5)**2/(2*(1+2*B))
 print("Residual, density allocation and heat-minorant identities passed.")
 ~~~
+
+## Exact planar value
+
+The standalone Python blocks in [the planar note](PLANAR_CUBATURE_CONSTANT.md) §§6 and 8 were run with rational arithmetic. Both passed, as did the preceding residual and density allocation check. With input G the §8 bounds are
+$$
+ 0.0037107414964353046<\mathcal Q_2<0.0037107414964353047 .
+$$
+The check uses 120 terms of the integrated positive geometric expansion and Machin bounds. It tests the special value, independently of evaluating a two-dimensional lattice cutoff. It does not verify the minorant theorem, prove convergence of physical layouts or solve either reference design.

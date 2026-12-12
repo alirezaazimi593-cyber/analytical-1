@@ -1,6 +1,6 @@
 # A universal planar constant for positive point quadrature
 
-This note evaluates the dimensionless constant in the [sharp area law](SHARP_AREA_DISCRETENESS.md) by a convergent series with two-sided finite bounds. The result needs no lattice optimality assertion. In particular a triangular lattice supplies a comparison, not the value by assumption.
+This note evaluates the dimensionless constant in the [sharp area law](SHARP_AREA_DISCRETENESS.md) by a convergent series with two-sided finite bounds. Sections 1–6 use no lattice optimality theorem. Sections 7–10 use a cited Gaussian minorant theorem to obtain the exact special value, a weight penalty and local rigidity.
 
 ## 1. Two local problems
 
@@ -145,3 +145,115 @@ assert [1, -2+2, 1-4, 2]==[1,0,-3,2]
 assert F(3712,3517)<F(1056,1000)
 print("Rational enclosures passed.")
 ~~~
+
+## 7. Exact weighted planar minimum
+
+The following evaluation uses one external mathematical result. Sections 1–6 remain an independent route to bounds if that input is set aside.
+
+**Input G.** Use [OpenAI, *An atomic certificate for triangular-lattice universal optimality*, 26 September 2026, Theorem 1.2](https://github.com/openai/math/tree/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026) (see also [formal statement inventory](https://github.com/openai/math/blob/main/lean/docs/090.md)). In the Fourier convention $e^{-2\pi i x\cdot\xi}$, for every Gaussian $K(x)=c e^{-\pi\alpha |x|^2}$ with $c,\alpha>0$ and triangular lattice $A$ of covolume one there exists a real Schwartz function $h$ satisfying
+$$
+ h\le K,\quad \widehat h\ge0,\quad
+ h=K\text{ on }A\setminus\{0\},\qquad
+ \widehat h=0\text{ on }A^*\setminus\{0\}.
+$$
+The same assertions hold for $\sqrt v A$ and its dual for any $v>0$, by applying G to $K(\sqrt v\,\cdot)$ and dilating back. We use the minorant theorem. A minimum over unweighted point sets alone would leave a gap for unequal spring weights.
+
+**Weighted theorem.** Let $\Lambda$ be any planar period lattice of area $V$, with sites $x_i$ and nonnegative weights $w_i$ of sum $V$. Retain self terms. Define
+$$
+ v=\frac{\sum w_i^2}{V},\qquad
+ H_s=\frac1V\sum_{i,k}w_iw_k\sum_{\lambda\in\Lambda}
+ K_s(x_i-x_k+\lambda),\qquad K_s(x)=\frac{e^{-|x|^2/(4s)}}{4\pi s}.
+$$
+Then, for every $s>0$,
+$$
+ H_s\ge v\sum_{a\in\sqrt v A}K_s(a)
+ =\sum_{\xi\in A^*} e^{-4\pi^2s|\xi|^2/v}. \tag{P8}
+$$
+Indeed replacing $K_s$ by its scaled minorant retains at least $v(K_s(0)-h(0))$ as diagonal surplus. All other differences are nonnegative, including for repeated sites. Poisson summation gives the minorant contribution
+$$
+ \sum_{\xi\in\Lambda^*}\widehat h(\xi)
+ \left|V^{-1}\sum_i w_i e^{-2\pi i x_i\cdot\xi}\right|^2\ge\widehat h(0).
+$$
+Poisson summation on $\sqrt v A$ gives $\widehat h(0)=v\sum_{a\in\sqrt v A}h(a)$. Add the surplus and use contact away from zero. This proves P8. Choosing the comparison area to equal the second weight moment is essential.
+
+Subtract one on both sides. Poisson summation for $K_s$ makes both remainders nonnegative. Multiply by $s$ and integrate over $(0,\infty)$ by Tonelli. Since $\int_0^\infty s e^{-us}ds=u^{-2}$, the result is
+$$
+ \sum_{0\ne\xi\in\Lambda^*}
+ \frac{|V^{-1}\sum_i w_i e^{-2\pi i x_i\cdot\xi}|^2}{(2\pi|\xi|)^4}
+ \ge v^2 Q_\triangle,\qquad
+ Q_\triangle=\sum_{0\ne\xi\in A^*}(2\pi|\xi|)^{-4}.
+$$
+In P1 take $V=1$, $w_i=a_i$. The upper construction in §2 approaches $Q_\triangle$. Consequently
+$$
+ \boxed{\mathcal Q_2=Q_\triangle,\qquad
+ j^2 E(\nu)\ge\mathcal Q_2
+ \left(1+\frac1j\sum_i(ja_i-1)^2\right)^2.} \tag{P9}
+$$
+Equivalently $E\ge\mathcal Q_2/N_{\rm eff}^2$ with $N_{\rm eff}=1/\sum a_i^2$. This is a finite periodic bound. It must not be applied to a whole nonuniform plate by substituting all physical spring stiffnesses for probability weights. The triangular period cell with one site attains the normalized constant. In a **square** cell equality is impossible for finite $j$: it would force equal weights and equality of the continuous heat sums for every $s$. The first nonzero squared reciprocal frequency on the right is $2j/\sqrt3$, whereas the left has only integer squared frequencies. Compare exponential decay at infinity. Compactness and continuity then give a strict gap at each fixed $j$.
+
+## 8. Special value and rational enclosure
+
+The unit-area triangular dual is congruent to the original lattice. Thus P3's upper sum is exact. For the real character $\chi$ modulo three taking values $0,1,-1$ on residues $0,1,2$,
+$$
+ \boxed{\mathcal Q_2=\frac{3}{64\pi^2}L(2,\chi)
+ =\frac{\psi_1(1/3)-\psi_1(2/3)}{192\pi^2}
+ =0.0037107414964353046\ldots .} \tag{P10}
+$$
+Here $\psi_1(z)=\sum_{n\ge0}(n+z)^{-2}$ is trigamma, unrelated to the exposure. To verify the factor, write $m^2+mn+n^2=|m-n\omega|^2$, $\omega=e^{2\pi i/3}$. The Eisenstein ring is Euclidean by rounding the two coordinates of a quotient (squared error at most $3/4$). Its six units supply a factor six. Modulo a rational prime the quotient ring is obtained by reducing $X^2+X+1$. At 3 there is a double root and $3$ is associate to $(1-\omega)^2$. At $p\equiv1\bmod3$ there are two distinct roots by cyclicity of the multiplicative group, giving two prime ideals of index $p$, both principal. At $p\equiv2\bmod3$ the quotient is a field of size $p^2$. Thus the norm series divided by six has Euler factors $(1-3^{-s})^{-1},(1-p^{-s})^{-2},(1-p^{-2s})^{-1}$ respectively. This is $\zeta(s)L(s,\chi)$ for $s>1$. Insert $\zeta(2)=\pi^2/6$ and split the residue sums to obtain P10.
+
+For a short rational check expand $(3n+1)^{-2}-(3n+2)^{-2}$ about $3(n+1/2)$, or use the following faster positive series. Integrating $(-\log x)/(1+x+x^2)$ from zero to one gives $L(2,\chi)$ by the geometric series for $(1-x)/(1-x^3)$. Expand instead in $(2-x-x^2)/3\in[0,2/3]$. The integrated remainder after $m$ terms is at most $(2/3)^m$ since $\int_0^1-\log x\,dx=1$.
+
+~~~python
+from fractions import Fraction as F
+def atan_bounds(k):
+    a=sum(F((-1)**j,(2*j+1)*k**(2*j+1)) for j in range(16))
+    return a,a+F(1,33*k**33)
+a,b=atan_bounds(5)
+c,d=atan_bounds(239)
+pl,pu=16*a-4*d,16*b-4*c
+poly=[1]
+lo=F(0)
+m=120
+for n in range(m):
+    lo+=sum(F(u,(i+1)**2) for i,u in enumerate(poly))/3**(n+1)
+    nxt=[0]*(len(poly)+2)
+    for i,u in enumerate(poly):
+        nxt[i]+=2*u
+        nxt[i+1]-=u
+        nxt[i+2]-=u
+    poly=nxt
+hi=lo+F(2,3)**m
+lower,upper=3*lo/(64*pu**2),3*hi/(64*pl**2)
+assert F(37107414964353046,10**19)<lower<upper<F(37107414964353047,10**19)
+print("P10 enclosure passed.")
+~~~
+
+## 9. Rigidity of asymptotically optimal periodic rules
+
+Here and below a typical site means a uniform random **index**, without weighting by stiffness. Suppose $j^2E\to\mathcal Q_2$ on the square torus. Dilate lengths by $\sqrt j$, put $w_i=ja_i$, and periodically extend the points. Then
+$$
+ \boxed{\frac1j\sum_i(w_i-1)^2\to0,\qquad
+ \text{a typical rooted neighborhood converges locally to }A
+ \text{ up to rotation}.} \tag{P11}
+$$
+The second assertion means that for any fixed radius avoiding lattice shells and any positive tolerance, all but $o(j)$ roots have a bijection inside that disk with a rotated lattice patch centered at the root, within that tolerance. Multiplicities count. The rotation may depend on the root.
+
+**Shell measures.** The first assertion is P9. Form the positive measure $\Gamma_j$ putting mass $w_iw_k/j$ at each squared distance $|x_i-x_k+\lambda|^2$ in the dilated cell, including the diagonal and summing all periods. Its heat transform $(4\pi s)^{-1}\int e^{-t/(4s)}d\Gamma_j(t)$ is $H_s$. By P8 and $v\ge1$ this dominates the triangular heat sum at unit area. The difference has integral against $s\,ds$ equal to $j^2 E-\mathcal Q_2\to0$. On each compact subinterval of positive times these heat sums are uniformly bounded and equicontinuous: the reciprocal series is decreasing, its excess over one has bounded integral against $s\,ds$, and differentiation is bounded by a constant times the series at half the time. Hence convergence is locally uniform. It follows that $\Gamma_j$ converges vaguely to $\sum_{a\in A}\delta_{|a|^2}$. Indeed, weight by $e^{-t}$ and push forward by $e^{-t}$ to $[0,1]$. All polynomial moments including the mass converge by the heat limits, and polynomials are dense. This proves convergence on bounded continuity intervals, including intervals starting at zero.
+
+**Removing exceptional sites.** Write $d=\sqrt{2/\sqrt3}$. The total ordered off-diagonal weight at distances below $d-\epsilon$ is $o(j)$ for every fixed $0<\epsilon<d$, since the diagonal alone contributes $j(1+o(1))$. Choose $\epsilon_j\downarrow0$ slowly so this still holds and the annulus $d\pm\epsilon_j$ has ordered weight $(6+o(1))j$ by shell convergence. Also require that weight between $d-\epsilon_j$ and $d+\epsilon_j$ uses a consistent endpoint convention, choosing radii avoiding the finite pair distances at each step. Discard sites with $|w_i-1|>\delta_j$ for suitably slow $\delta_j\downarrow0$ and both endpoints of remaining pairs closer than $d-\epsilon_j$. This discards $o(j)$ indices with sum of squared weights $o(j)$ by P9.
+
+For clarity, the discarded indices cannot carry a positive fraction of the annulus weight. Partition the torus into squares of diameter below $d/2$ with side bounded away from zero. The sum of squared discarded masses per square is $o(j)$ by the diagonal and close-pair estimates. The corresponding sum for all masses is $O(j)$. Every square has boundedly many neighbors at any fixed range. Cauchy–Schwarz bounds the discarded pair contribution there by $o(j)$. Thus the separated remaining set has average annulus degree tending to six. The cosine rule gives consecutive angular separations at least $\pi/3-o(1)$, hence degree at most six eventually. All but $o(j)$ sites have six neighbors with angular gaps $\pi/3+o(1)$.
+
+**From one ring to a patch.** Within any fixed distance of a remaining site there are boundedly many remaining sites by separation. Thus only $o(j)$ remaining roots see a discarded site or a deficient remaining site in a fixed enlarged disk. In any subsequential local limit around good roots, every interior point of that disk has a regular six-star. Rotate the central star to fix its direction. Each shared edge fixes the next star, so induction generates every lattice point reachable in the disk by lattice steps. For radius $R$ enlarge to $4(R+d)$: a lattice point within $R+d$ has a path along two basis directions of length at most $4(R+d)/\sqrt3$ by inversion of the triangular basis. No extra point within $R$ is possible since the lattice covering radius $d/\sqrt3$ is strictly smaller than $d$. Compactness of bounded separated patches now proves P11 by contradiction. This argument allows grain boundaries of vanishing count fraction.
+
+## 10. Transfer to clamped tests with free mass
+
+Let $\omega_j$ be any positive rule listed with $j$ indices in the closed unit square and $j^2\|\omega_j-dz\|_{-2,0;B}^2\to\mathcal Q_2$. Then the patch assertion of P11 holds on the actual square at scale $\sqrt j$, and
+$$
+ j\,\omega_{j,i}\to1\quad\text{in probability over indices}. \tag{P12}
+$$
+Here weights refer to listed indices, even if coincident. There is no global second-moment claim for invisible boundary weights.
+
+Apply §3 along any subsequence, extracting the weak bias there. Choose cutoffs equal to one on increasing inner squares exhausting $B$ and let $\eta\downarrow0$ by a slow diagonal choice. P5 and the following construction yield normalized periodic lists of length $m=j+o(j)$ with $m^2 E\to\mathcal Q_2$. Keep zero entries in the list. Each original weight on a fixed inner square has been multiplied by a common factor tending to one. For fixed cutoff the mass normalization tends to one, so the diagonal can enforce this as well. The periodic probabilities converge weakly to uniform area by P1. P9 and Cauchy–Schwarz imply the same for their unweighted counts divided by $m$. Only $o(j)$ entries were added. Consequently the original counts are asymptotically uniform, and on each fixed inner square P11 transfers the weight conclusion. Exhaustion gives P12.
+
+Deleting the added entries affects only $o(j)$ good roots at fixed range by the separated-set argument of §9. Original sites are retained at their exact positions, even those assigned zero weight. Ignore a thin boundary strip and then let its width decrease to zero. This removes periodic images, and $\sqrt{m/j}\to1$ preserves the patch assertion at continuity radii. Every subsequence has this further subsequence, as required.

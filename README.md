@@ -137,4 +137,15 @@ $$
  \frac{\mathcal Q_2}{D_r}J^3,\qquad
  0.003517<\mathcal Q_2<0.003712 .
 $$
-For $J>0$ the normalized count distribution converges to $\rho^{2/3}/J$ per unit area, even if some of the stiffness remains on rows. P7 gives a series with certified tails for the planar factor. C15 separately encloses the structural input. No elementary evaluation of the planar factor, proof of triangular optimality or occurrence of area bands at the reference geometries is claimed.
+For $J>0$ the normalized count distribution converges to $\rho^{2/3}/J$ per unit area, even if some of the stiffness remains on rows. P7 gives a series with certified tails for the planar factor. C15 separately encloses the structural input. The following evaluation uses an additional external theorem.
+
+## Exact triangular factor and local connector design
+
+[Planar proof P8–P12](docs/PLANAR_CUBATURE_CONSTANT.md) · [Plate transfer D7–D8](docs/SHARP_AREA_DISCRETENESS.md) · [Manuscript §§8.26–8.28](manuscripts/optimal-connector-placement.md)
+
+Using the cited sharp Gaussian minorant theorem with a comparison cell of area $\sum a_i^2$ for unit total mass gives
+$$
+ \mathcal Q_2=\frac{3L(2,\chi_{-3})}{64\pi^2}
+ =0.0037107414964353046\ldots .
+$$
+At a fixed target with a positive area component, almost all sites by count in a leading-order optimal sequence have locally triangular patches up to rotation. The individual stiffness scales as $J\rho^{1/3}/N$ and the nearest pitch as $\sqrt{2J/(\sqrt3 N\rho^{2/3})}$. Identical springs incur a strict leading penalty for mixed support or nonconstant positive density. These statements leave occurrence at the two reference geometries and exact finite layouts undecided.

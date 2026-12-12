@@ -75,3 +75,7 @@ Sharp slow-stress detuning and count crossover in FRACTIONAL_DETUNING, including
 ## Eighth continuation
 
 Inner N^-9/2 detuning scale, exact second oscillatory disk coefficient, refined grid comparison and sharp sextic arbitrary-layout law on h<=-H*. Coupled compatible Hamiltonian with nonzero first stress moment, rigid fold work map and full three-interval shifted lap with opposite offsets. Directed rational certificate of first compatible root at 2.7635332369185689–2.7635332369185690 MPa; no inference of target reachability. Six new and 26 recent checks passed. See AUDIT for the remaining h>-H* arbitrary-layout gap and physical realization limits.
+
+## Planar factor and local design
+
+The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_CUBATURE_CONSTANT.md) replace a two-sided estimate in the area law. P11–P12 and [D7–D8](SHARP_AREA_DISCRETENESS.md) give typical patches, individual stiffness, pitch and penalties for identical springs. The scope is the scalar two-sheet fixed-target problem. See [provenance](PROVENANCE.md) for the external theorem and [audit](AUDIT.md) for limitations.
