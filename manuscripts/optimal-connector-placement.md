@@ -862,6 +862,15 @@ For a fixed finite set of positively charged levels at a simple critical orbit w
 
 X6 gives an explicit full-field modulus for moving a measure of mass $K$ by coordinate distances at most $h$: $|F(\mu)-F(\nu)|\le2KU_K V_K(h)$, with $U_K,V_K$ expressed by absolutely convergent Fourier trace sums and relative affine control from nonpenetration. It gives a finite-count budget upper test by rounding a continuous design at a higher strict stress; equal weights can be rounded with an additional total variation error. X8 gives the exact extended-real finite-count minimum budget as an increasing limit of finite polynomial test optimizations. X9 encloses the best finite-count stress between increasing dense-tuple checked-contact Green-matrix lower bounds and decreasing dense-trial polynomial upper bounds. It guarantees convergence, not equality decisions in finite time or a computed branch. The two critical leading equalities in H8/M3 admit both finite-feasible and rigid-infeasible limiting paths by diagonal strict comparisons. Specified exact-equality schedules, sharp subleading thresholds and the universal cell optimizers are not determined.
 
+### 8.46 A further elementary finite-pitch interval
+
+U59 in [Finite-pitch contact](../docs/FINITE_PITCH_CONTACT.md) retains the exact exterior logarithmic deficit in the U56 affine comparison, and the combined monotone transverse variable in the tangent margin. It gives the same elementary coefficient
+$
+ \mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2)
+ \qquad(0<r\le8e^{-1.69}).
+$
+The added interval is verified by 1244 closed rational boxes; the existing equality condition for attaining periodic mixtures is unchanged. Attempts at a larger extension did not certify the full inequality. The actual endpoint and unrestricted optimizer above this new range are still unknown; the U55 failure interval and U57 mixture improvement are unchanged.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.

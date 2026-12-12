@@ -592,3 +592,43 @@ $$
 This inverse exists by strict positivity of U33 on $\ker A$ and full row rank. Its entries are finite real expressions in the site coordinates and logarithms. Keep the closed phase interval determined by $\omega\ge0$ and $K_{j,\cdot}\omega\ge (1,x_j)\ell$ for every omitted site in the finite list, using the corresponding rectangular interaction row. These conditions are necessary by first variation and sufficient by U33. The value there is $r^2/16+\ell_1(t)+t\ell_2(t)$, a quadratic since the solution is affine. Include singleton rules at their own phase only if a supporting affine minorant exists through the charged site, by intersecting the finitely many scalar slope inequalities. A minimizing rule always has such a minorant by linear programming on its first variation.
 
 Intersect the two lines' intervals. On each nonempty intersection evaluate the sum at its endpoints and any interior stationary point, keeping the largest value. The finite maximum gives the exact worst phase and cost for any specified periodic pattern, including ratios beyond U54. It can replace the weight and phase meshes in U48 by using exact pattern prices with the same enumeration of rounded site sets and fallback. Each new finite minimum still lies between U31 and the old upper bound. This removes two discretizations from the coefficient series. The outer search over patterns is still a limit.
+
+
+## 16. A further elementary interval by retaining the full exterior logarithm (U59)
+
+The elementary formula of U56 holds on the larger range
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2),
+ \qquad 0<r\le8\exp(-169/100).}\tag{U59}
+$$
+The equality condition of U37 for attaining periodic mixtures continues to hold. This proof uses U33, U38, U54 and the same density mixing as U56; its new finite rational verification covers the entire added parameter interval, not sampled values of r.
+
+Use the notation of §13 with $19/100\le c\le1/5$, $2x$ the enclosing gap, $y$ the union interval and $0<u\le1/2$ the nearer-end midpoint distance relative to the enclosing gap; $y\le4xu$, $a=c+\log x$. The tangent is negative for $x<3/4$: after multiplication by twelve its upper bound at that cutoff is $48e^{-3-2c}+9c-(16c+9)/3+2c/3$, convex in c and strictly negative at the two endpoints by the rational check below. The no-loss margin $S$ in U56 is strictly positive away from $x=y=1$ for $x\ge3/4$: the same two positive definite comparisons in §13 apply, since $16c(1+c)>25/9$ on the new interval (and $8(1+c)3c>1$ for the other cross term).
+
+Write $P(w)=-w\log w/(1+w)$ as before, and now keep
+$$
+ R_1(w)=\frac{1+w}{w}\log(1+w),\qquad R_1(0)=1 .
+$$
+It is increasing for $w>0$ by $w>\log(1+w)$. In the normalized interval [0,1], the potential of the bracketing masses $1-u,u$ uses kernel $k(s)=s^2(\log|s|+a)$. Subtract the potential at $-w$ from the affine chord through its endpoint values. Direct expansion gives the **exact** deficit divided by $1+w$:
+$$
+ w\{(1-u)P(w)-a-u R_1(w)\}.
+$$
+At the other end exchange $u$ and $1-u$. In particular the old §13 upper comparison still applies, since $R_1\ge1$. A positive loss requires $a+1.28u<.28$, with $P\le.28$ globally. The following slightly enlarged box bounds follow: $x<1.13$, $a>-.13$, $u<.321$, $y<.962$. For example $\log(.75)>-.29$ and $\log(1.13)>.12$; use $c\ge.16$ as a weaker bound in the decreasing function $4x(.28-c-\log x)/1.28$ at $x=.75$ for the y bound. For $w\ge1.3$, $P(w)\le-(w-1)/(1+w)<-.13$; since $R_1\ge1$ no positive left deficit is possible there. Set
+$$
+ L_1(t,v)=\max_{0\le w\le1.3}w[P(w)-t-v(R_1(w)-1)]_+,\quad
+ \alpha=(1-u)L_1((a+u)/(1-u),u/(1-u)).
+$$
+This bounds the deficit on the left by $\alpha(1-j)$ at site coordinate $j=-w$. At the endpoints the same affine bound holds. On the right the old comparison bounds the deficit by $-w(1+w)(a+1-1.28u)$. Its last factor exceeds $.354$, while $\alpha\le1/(2{\rm e})+1.3\cdot.13<.354$ (use $wP(w)\le1/(2{\rm e})$ for $w\le1$, and nonpositivity otherwise). Thus the affine bound holds on all permitted sites on both sides. Integrate using the first moment u, and apply U33. As in §13, the actual bracketing price is also an independent upper bound on the loss, since the exact price is nonnegative. Twelve times the loss is consequently bounded by the smaller of
+$$
+ E_1=48x^2(1-u)^2 L_1((a+u)/(1-u),u/(1-u)),
+ \quad B=48e^{-3-2c}+48x^2 a u(1-u).
+$$
+In the lower margin $S$ of §13 retain one additional nonnegative term when $x\le1$. For $y\le Y\le1$ the combination of all y-dependent terms is
+$$
+ (c+\log x)y^2+2c/y-3c-(1-1/x),
+$$
+decreasing in y since $c+\log x\le c$. Thus use the full expression at $Y=\min(.962,4XU)$ on every box whose x upper endpoint is $X\le1$. The interval lower bound for S is the one in §13, plus $Y^2(\log v_x-1+1/v_x)_+$ with the lower logarithm bound, where $v_x$ is the projection of one onto the x interval. When $X>1$ retain the original lower bound.
+
+The [extension certificate](../verification/analytical_validation/pitch_margin_extension.py) starts at the closed box $[.19,.20]\times[.75,1.13]\times[0,.321]$. It discards boxes with no possible positive deficit, or accepts boxes whose directed lower S exceeds the upper B or upper E_1. To bound L_1 use 260 consecutive w intervals of width .005, upper P from the right endpoint through .275, upper .28 on the turning interval, upper P from the left endpoint from .28 onward. Monotonicity follows by differentiating P: the sign changes at $\log w+1+w=0$, between .275 and .28, with both bounds verified. The lower R_1 is its lower logarithm formula at the left endpoint, or one at zero. The two arguments of L_1 increase in the relevant variables, and rounding them down to multiples of 1/1000 preserves the upper bound (L_1 is nonincreasing in both since R_1>=1). For each w box multiply the upper positive bracket by its right endpoint. The original rational Taylor log/exp bounds are used. Bisect the longest side in c,x,u in that order for ties. All 1244 terminal boxes are accepted or discarded; no unresolved depth guard is reached. [Raw output](../verification/analytical_validation/pitch_margin_extension_results.txt). Attempts at lower endpoints .16, .18 and .185 did not certify the complete box inequality with the tested bounds and depth guard. They are not counterexamples to the theorem, and no stronger interval is claimed.
+
+Consequently the positive-loss margin is strictly positive across the new interval. Sum over complete enclosing gaps exactly as in U38 and U56; the pointwise exterior loss is absorbed before the density averaging. For the matching upper bound use the staggered lists of U54 since $c>0$. Together with U56 this proves U59. It does not locate the actual final validity endpoint or classify optimal patterns beyond it; U55 and U57 still apply.

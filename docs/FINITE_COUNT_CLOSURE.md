@@ -209,3 +209,7 @@ A further point about subleading expansions: H9 has positive leading coefficient
 | Independent validation | Directed F18 arithmetic executed. Inherited proofs, external Gaussian theorem, full contact branches, full FE, physical validation and literature priority not independently verified here. |
 
 No project-wide completion or proof of all previous conjectures is claimed. All new analytical arguments retain the full cone and use the previously stated hypotheses of their cited results. They require independent review before being treated as publication-grade guarantees.
+
+## Follow-up: finite-pitch certificate
+
+U59 in [FINITE_PITCH_CONTACT.md](FINITE_PITCH_CONTACT.md) extends the elementary global formula to r<=8 exp(-1.69) using the exact exterior logarithmic deficit. The 1244-box rational check was executed; smaller c endpoint attempts did not certify the full inequality. The actual transition and optimizer beyond this range remain open. This updates the finite-pitch row of the closure ledger.

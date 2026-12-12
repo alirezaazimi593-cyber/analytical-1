@@ -226,3 +226,5 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 - [A32–A34](docs/AREA_FORMATION.md) reduce the positive-band residual to second derivatives and a conserved transverse quantity. The actual signs for the two reference geometries remain open.
 
 [Finite-count and mixed-support continuation](docs/FINITE_COUNT_CLOSURE.md): F18 improves the two reference strict row intervals to increments 0.019662 and 0.013938 MPa; X1–X2 give compact-target uniform mixed-order bounds, X3–X5 a fixed-level equal-strength arithmetic law and sharp commensurate recovery, X6–X9 explicit finite-count spatial errors and exact closed limits. H8/M3 equality-limit paths can have opposite feasibility. Remaining reference area signs and sharp crossover/cell optimizers are explicitly not resolved.
+
+[Further finite-pitch comparison U59](docs/FINITE_PITCH_CONTACT.md#16-a-further-elementary-interval-by-retaining-the-full-exterior-logarithm-u59): elementary optimum through r<=8 exp(-1.69), with the exact-logarithm deficit bound and executed rational box certificate; remaining endpoint and optimizer not determined.

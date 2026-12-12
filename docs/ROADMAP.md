@@ -165,3 +165,5 @@ The simultaneous onset order and the sharp resolved-patch sum are derived in [§
 4. X6–X9 provide finite-count spatial and weight error bounds and exact two-sided stress/extended-real budget limits. Evaluate particular finite optima and sharpen the remainder. The leading-equality path ambiguity in H8 and M3 is now proved; prescribed equality schedules, subleading thresholds and C_P/C_R cell optima are not solved.
 5. U56–U58's finite-pitch exact optimizer beyond the proved elementary range remains open. No further continuum friction or folded-member proof is claimed here. Independent review and physical validation remain separate.
 See [FINITE_COUNT_CLOSURE.md](FINITE_COUNT_CLOSURE.md) for assumptions and the explicit closure ledger.
+
+U59 now extends the elementary finite-pitch interval to r<=8 exp(-1.69); the exact endpoint beyond this new lower bound and the unrestricted optimizer are still unresolved. See FINITE_PITCH_CONTACT §16.
