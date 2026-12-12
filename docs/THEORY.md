@@ -198,3 +198,7 @@ For the staggered plates [A28–A31](ALL_LOAD_PLACEMENT.md) give strong price cu
 ## Counts at a moving onset target
 
 [U24–U28](SHARP_CONTACT_SAMPLING.md) prove a uniform comparison on the symmetric stable edge branch. The explicit width equivalent of [Five steps](FIVE_STEPS.md) can be inserted into the count condition. The result uses the $O(1/d)$ inverse on low harmonics and the uniform high-frequency inverse on the remaining plate modes. U26a gives the closed external gap profile from the angular pressure estimate.
+
+## Finite-ratio and all-target results
+
+[U29–U39](FINITE_PITCH_CONTACT.md) express the transition coefficient through the centered positive rules for a logarithmic kernel. The common phase and the permitted longitudinal spring modulation both enter the proof. [U40–U42](ALL_TARGET_DISCRETENESS.md) instead fix the load and characterize the requisite sampled set by the reaction projection. [G35–G38](GENERAL_SPECTRAL_CONTROL.md) give a multi-component criterion in the full negative space, including zero modes, and an obstruction to a common power law. [A32–A34](AREA_FORMATION.md) give an independent second-derivative formulation of the band criterion.

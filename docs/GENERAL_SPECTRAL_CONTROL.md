@@ -644,3 +644,64 @@ $$
 is strictly concave and has zero value and derivative at $b_\delta$ by the continuous optimality equation. Also $2b-b^2-\delta\le0$ whenever $b\le y_\delta^{m-1}$ for small $\delta$, since $y_\delta^{m-1}=b_\delta/m\sim\delta/(m+1)$. Thus the single contact inequality at $y_\delta$ suffices on the positive branch. Zero and both endpoints keep the other branches harmless as above. In fact **four** contact checks at $-1,0,y_\delta,1$ suffice for the exact price, however close to the ceiling, if locations can depend on the target. This is an exact reduction of the contact constraints of this example, not a prescription of four springs.
 
 The same argument determines when G33 equals the continuum coefficient. For positive feasible $\lambda$ put $Y_*=(m+1)^{-1/(m-1)}$. Equality holds precisely when $Y_*/\lambda$ is a positive integer. Necessity uses the unique continuum maximizer at $t=m/(m+1)$ and its unique supporting location $Y_*$. For sufficiency the single denominator term $(tY_*-Y_*^m)^2$ is positive for $t>1/2$ and its ratio is maximized at that same $t$. Thus a nonzero scaled spacing need not introduce any leading penalty, but an arbitrary one generally does.
+
+## 15. Exact spectral coverage for moving or sampled homogeneous contact
+
+Use §1 at a fixed target with a fixed purchased form $S_\mu$. Allow any number of components and bounded vector ports. Contact now means $A_z u\ge0$ with scalar norm-continuous traces on a compact index set $Z$. Assume a strict opening $A_z e\ge1$ for the continuum argument. Finite lists will not need it. Remove only common gauges. Split the *purchased* form $B+S_\mu-sG$ spectrally as
+$$
+ -|a|^2+Q_+[w],\qquad u=Ua+v+w,\quad v\in V_0,\ w\in V_+ .
+$$
+Here $U$ scales the negative eigenvectors to work $-1$, $V_0$ is the entire kernel and $Q_+$ is coercive on the positive subspace. Both nonpositive blocks are finite by the gap off the bending kernel and compactness of $G$. Equivalently when springs and checks are finite one may instead use the free splitting described below. Write $A^*\omega=\int A_z^*d\omega$.
+
+Define the convex set in the $p$ negative coordinates
+$$
+ \mathcal R_Z=\{-U^*A^*\omega:\ \omega\ge0,\
+ A^*\omega|_{V_0}=0,\quad
+ \|A^*\omega|_{V_+}\|_{Q_+^{-1}}\le1\}.
+$$
+With $\mathbb B_p$ the Euclidean unit ball, the exact criterion is
+$$
+ \boxed{B+S_\mu-sG\ge0\ \text{on the checked cone}
+       \iff \mathbb B_p\subseteq\mathcal R_Z.}\tag{G35}
+$$
+It handles active zero modes without discarding their contact work. Under strict opening the set is closed since bounded images and bounded positive dual norm imply bounded mass by testing $e$. The zero-dimensional case is automatic.
+
+For the proof define the least complementary norm at fixed $a$ by
+$$
+ f(a)=\inf\{\sqrt{Q_+[w]}:\ A(Ua+v+w)\ge0,\ v\in V_0\}.
+$$
+The support function of $\mathcal R_Z$ is the lower semicontinuous envelope of $f$. To see this, consider the closed cone
+$$
+ \mathcal D=\{(-U^* A^*\omega,\tau):
+ \omega\ge0,\ A^*\omega|_{V_0}=0,\
+ \|A^*\omega|_{V_+}\|_{Q_+^{-1}}\le\tau\}.
+$$
+Its polar tests $(a,-t)$, $t\ge0$, say exactly that
+$-\omega(AUa)\le t\|A^*\omega|_{V_+}\|$ for every positive $\omega$ annihilating $V_0$. This means $-AUa$ lies in the **closure** of $A(V_0)+A(\{w:\sqrt{Q_+[w]}\le t\})-C(Z)_+$ by linear separation. Indeed those are precisely the functionals with finite support function on this sum. Uniform errors can be repaired by adding vanishing multiples of $e$ to the full field. Hence if $t<|a|$ a genuinely negative feasible field exists, even if the repaired negative coordinates move slightly. Conversely such a field gives this polar inequality at $t<|a|$. Bipolarity proves G35. The same argument identifies the polar with the reflected closed epigraph of $f$, including limits of the norm bound by radial truncation of $w$. Scaling in $\mathcal D$ (and adding arbitrarily small positive $\tau$ when it is zero) gives
+$$
+ \sup_{y\in\mathcal R_Z}y\cdot a=\liminf_{a'\to a} f(a').\tag{G36}
+$$
+This closure avoids assuming that a slice of the continuous cone projects to a closed set.
+
+### 15.1. A finite matrix at every trial load
+
+For a finite list of checks and finite purchased ports use the **free** form $B-sG$ with negative coordinates $a$, kernel coordinates $v$ and positive part $H$. Stack the check traces and all purchased vector traces into $T$, and put
+$$
+ L=T|_+ H^{-1}(T|_+)^*,\qquad z=T(Ua+v)+y .
+$$
+Then the necessary and sufficient finite test is
+$$
+ \boxed{-|a|^2+y^TL^\dagger y+\sum_j k_j|z_j^{\rm port}|^2\ge0
+ \quad\text{whenever }y\in\operatorname{ran}L,\ z^{\rm check}\ge0 .}\tag{G37}
+$$
+Indeed the minimum positive energy at prescribed positive-block trace $y$ is achieved by $H^{-1}(T|_+)^*L^\dagger y$. Zero trace directions only add energy. Include all free poles in $v$. Neither the positive opening hypothesis nor any inverse of a zero stiffness is needed. The entries of $L$ use the positive spectral Green sum on the complete components. Absolute convergence for two traces follows from Cauchy–Schwarz and bounded evaluation. G37 is a finite quadratic inequality on a polyhedral cone. For example intersect that cone in independent coordinates with each face of a unit sup-norm cube. Minimize the quadratic on every face of the resulting compact polytopes by testing the linear stationarity equations on its affine hull and checking feasibility. Singular stationary sets give a common quadratic value along each affine solution space. Include vertices. This gives an exact finite decision at specified Green entries even at a multiple crossing.
+
+### 15.2. Why a single sharp count exponent cannot hold for arbitrary components
+
+A family with arbitrary negative dimension gives explicit obstructions. In normalized coordinates $x\in\mathbb R^p$, $z\in\mathbb R$, take $G=|x|^2$, $B=b|x|^2+e z^2$, $b,e>0$, spring work $kz^2$ and contact $z\ge u\cdot x$ for every unit $u$. At $s>b+e$ continuous price is $s-b-e$. With optimally located $m$ checks the excess is
+$$
+ \boxed{(s-b)\tan^2\theta_{p,m},}\tag{G38}
+$$
+where $\theta_{p,m}$ is the least angular covering radius of $m$ points on the unit sphere in $p$ dimensions. The price is infinite at radius at least $\pi/2$. Indeed the smallest feasible squared opening at fixed direction is the squared positive part of the largest dot product. The worst direction proves the formula and compactness attains the best radius. For $p=1$ both signs suffice exactly. For $p=2$ the largest cyclic gap gives $\theta_{2,m}=\pi/m$, so the sharp coefficient is $(s-b)\pi^2$ at exponent two. For $p\ge2$ cap area is proportional to $\int_0^\theta\sin^{p-2}t\,dt$, comparable to $\theta^{p-1}$ at small angles. Covering gives the lower count bound and a maximal separated set gives the reverse bound by disjoint half caps. The exponent is $2/(p-1)$. For a prescribed radius the condition is a finite quantified polynomial test on dot products with unit vectors, yielding nested bounds on the optimal cosine by bisection.
+
+These examples can be orthogonally summed with any coercive stable field block invisible to checks and ports. They show that the assumptions of §1 cannot give one universal contact count exponent. They do not identify a particular folded member with a spherical contact law. Moving prestress, frictional history and unbounded slope ports are outside G35–G38.

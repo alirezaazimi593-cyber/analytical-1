@@ -296,3 +296,7 @@ $$
  -\frac{a_1}{\kappa m_1}+\frac{a_0m_2}{\kappa m_1^2}\right].
 $$
 One may replace $W$ by $W_{\rm as}$ in U24–U28 wherever it occurs in the **count scales** and in the leading equivalent $C_Z\sim32H_e L^3 m_1^2d^2/(\pi^2 M W)$. Indeed $W/W_{\rm as}\to1$ and the absolute logarithmic derivative of $\mathcal F$ is at most one on either side. The local physical gap estimate U26 still refers to actual endpoints. These results leave the sharp prefactor at bounded $mW/L$, general contact sets away from onset, and the reference area-formation tests open.
+
+### 7.6. Subsequent coefficient and coverage results
+
+[U29–U39](FINITE_PITCH_CONTACT.md) now give the coefficient for every strictly positive finite limiting ratio, an elementary optimum up to $8\exp(-7/2)$ and a further vanishing-ratio equivalent at the exponential threshold. [U40–U42](ALL_TARGET_DISCRETENESS.md) characterize all-target convergence under A1 using the translated reaction support.

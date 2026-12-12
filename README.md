@@ -193,3 +193,11 @@ At fixed positive clearance and fixed load in the strict edge-contact onset regi
 ## Simultaneous onset and count limits
 
 At fixed clearance on the symmetric stable onset branch the governing count ratio is $r=mW/L$. [U24–U28](docs/SHARP_CONTACT_SAMPLING.md) give a uniform two-sided estimate through $r=1$. When $r\to\infty$, the leading check term uses $\log r$ in place of $\log m$. When $d\log m\to0$, it is of order $d/m^2$ in fixed units. [Manuscript §8.36](manuscripts/optimal-connector-placement.md) states the resulting necessary and sufficient count condition and a closed formula for the edge gap outside a shrinking patch.
+
+## Finite-pitch coefficient and spectral coverage
+
+[Manuscript §§8.37–8.38](manuscripts/optimal-connector-placement.md) now separate three results.
+
+- [U29–U39](docs/FINITE_PITCH_CONTACT.md) give the joint coefficient for every positive finite limit of $r=mW/L$. For $r\le8\exp(-7/2)$ the coefficient is $r^2/8+(3/2)(\log(8/r)-3/2)$ and staggered checks attain it after aligning patch centers.
+- [U40–U42](docs/ALL_TARGET_DISCRETENESS.md) characterize convergence for prescribed checks at every fixed strict A1 target. [G35–G38](docs/GENERAL_SPECTRAL_CONTROL.md) give the spectral coverage criterion and a finite matrix test for general assemblies.
+- [A32–A34](docs/AREA_FORMATION.md) reduce the positive-band residual to second derivatives and a conserved transverse quantity. The actual signs for the two reference geometries remain open.

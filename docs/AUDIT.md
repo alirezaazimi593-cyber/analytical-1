@@ -299,3 +299,7 @@ Exact algebraic checks are in [Benchmarks](BENCHMARKS.md). They do not validate 
 ## Moving-load qualifications
 
 [U24–U28](SHARP_CONTACT_SAMPLING.md) concern one shrinking interval on each edge under the strict symmetric onset assumptions at fixed clearance. Review the marginal concentration argument after division by load increment, the affine and odd inverse bound, preservation of pressure first moments and the distinction between the two logarithms. U24 is a comparison with unspecified constants. U25 gives the sharp sum only for diverging pitches per patch. U26a is a joint equivalent. No finite-load error tolerance or sign of C17 follows. Independent mathematical review is pending.
+
+## Finite-pitch, coverage and transverse transport
+
+[U29–U39](FINITE_PITCH_CONTACT.md) are new analytical arguments. Independent review should focus on compact-test exhaustion, long-block periodization, the transfer asymptotic U36 and the order of limits. The cell optimum is elementary only on the range stated in U37. The vanishing-ratio extension U39 assumes a logarithm small compared with log count. [U40–U42](ALL_TARGET_DISCRETENESS.md) require A1 and a fixed target. The stress deficit is still an optimized direct quantity. [G35–G38](GENERAL_SPECTRAL_CONTROL.md) assume fixed forms and homogeneous contact, with strict opening in the closed continuous-image argument. The sphere examples are abstract. [A32–A34](AREA_FORMATION.md) do not decide reference band occurrence. None of these statements has independent proof review.

@@ -138,3 +138,7 @@ The preceding items 2 and 3 now have partial answers. [H21](UNIFORM_GRAPH_PLATES
 ## After U24–U28
 
 The simultaneous onset order and the sharp resolved-patch sum are derived in [§7](SHARP_CONTACT_SAMPLING.md). The next coefficient problem is the finite-pitch transition, where the pressure rules may have to place mass outside the active interval. Determine the optimum over arbitrary projections and relative phases. Contact away from this branch and occurrence of a positive band in the two reference examples remain separate problems.
+
+## After U29–U42, G35–G38 and A32–A34
+
+[Finite pitch](FINITE_PITCH_CONTACT.md) supplies a general converging coefficient and an elementary staggered optimum on a strict range. The regime in which log pitch-to-width is comparable to or greater than log count still has only the U24 order. Identify the sharp direct stress deficit in U40 for reaction sets beyond edge intervals. G38 rules out a single exponent over unrestricted assemblies. For C17 use A33 to check the interior constant on disjoint intervals and A34 to bound the second-derivative residual. The two reference signs are unresolved. History-dependent friction, actual member inputs and independent validation remain outside these fixed-form results.

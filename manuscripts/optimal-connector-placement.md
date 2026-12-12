@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. A sharp Gaussian minorant gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. In a positive band, asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law. We derive a finite-ratio coefficient and an explicit optimal staggering range. At fixed target under a strict spectral screen, coverage of the translated reaction support characterizes convergence of sampled prices.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -434,42 +434,42 @@ The count and clearance limit comes first. No fixed-positive-clearance divergenc
 ### 8.16 Fixed positive clearance and the sharp inverse cube
 
 Fix $e=\epsilon\in(0,o/2)$ and put $I(e)=\sigma_{\rm inv}(e)$, $S(e)=-I'_+(e)$, $\Delta=I(e)-\sigma_\star$, $D=D_r=D_s/2$. The [fixed-clearance theorem](../docs/FIXED_CLEARANCE_CEILING.md) gives $\sigma_0<I(e)<\sigma_C$ and $0<S(e)<\infty$ for the geometry and material range of §2. It needs no single-mode or odd-sector screen. For total stiffness $K$, put $\ell=(2LD/K)^{1/3}$ and $c=(3/4)^{1/3}$. For both the equal continuous extreme rows and the supremum over unrestricted positive measures on the permitted strip,
-$
+$$
  F_Y(K)=I(e+c\ell)+o(\ell)=I(e)-cS(e)\ell+o(\ell).
-$
+$$
 Inverting at this fixed clearance gives
-$
+$$
  \boxed{\lim_{\Delta\downarrow0}\Delta^3 K_R^\star
  =\lim_{\Delta\downarrow0}\Delta^3 K_\infty^\star
  =\tfrac32 LD S(e)^3.}
-$
+$$
 This equivalence at the ceiling permits strict loss of the extreme pair at intermediate loads. Asymptotically optimal measures concentrate a fraction tending to one within distance $\eta\ell$ of the cuts for every fixed $\eta>0$.
 
 The mechanical origin is a slope release. A rigid interior zero of a nonnegative gap also has zero slope. At each cut let $s$ point into the outer clearance and let $m$ be the outer curvature of the rigid gap in the strong averaged sense of (FZ4). With $G=1$, $S$ is the maximum of $D\sum_i\|m_i\|_2^2$ over the rigid minimizing fields. Identity (FZ7) evaluates this quantity by a bulk integral. On the central side set the opening scale to $\ell^2$ and the length scale to $\ell$. With $a=6^{1/3}$ the exact cell is
-$
+$$
  \min_{H\in H^2(0,a),\ H\ge0}
  \left\{\int_0^a H''{}^2\,dr+H(0)^2+2m H'(0)\right\}
  =-c m^2,\qquad H_m(r)=\frac{m}{6a}(a-r)^3 .
-$
+$$
 The remainder after subtracting the minimum is the squared curvature and endpoint error plus $2mH(a)/a$. Since this profile is largest at the cut, the recovery trial also bounds designs with interior sites. The supplement proves the trace, moving-cut identity, lower bound on the full fields and recovery, and gives a finite-matrix closed-limit evaluation of the rigid input.
 
 ### 8.17 Prescribed density and change of exponent
 
 If instead the stiffness is spread uniformly over the permitted area, the exact leading budget becomes
-$
+$$
  \boxed{K_{\rm area}^\star\sim L(o-2e)D
  \left(\frac{\sqrt2\tanh(\pi/2)\,S(e)}{\Delta}\right)^4 .}
-$
+$$
 More generally a prescribed longitudinally uniform density proportional near both cuts to the same power $\alpha>-1$ of distance from the nearest cut, with equal leading amplitudes, gives exponent $4+\alpha$. The [weighted layer equation](../docs/FIXED_CLEARANCE_CEILING.md) gives its coefficient by a convergent Volterra series and a scalar root. These are different constraints on purchased stiffness. No change to the prestress or contact model is involved.
 
 ### 8.18 Finite counts close to the fixed-clearance ceiling
 
 Let $N_f(\Delta)$ be the least count admitting a finite feasible budget on the permitted strip. The [discrete proof](../docs/FIXED_CLEARANCE_COUNT.md) gives
-$
+$$
  N_f(\Delta)=\Theta(LS/\Delta),\qquad
  \boxed{\frac{K_N^\star}{K_\infty^\star}\to1
  \quad\Longleftrightarrow\quad \frac{N\Delta}{LS}\to\infty.}
-$
+$$
 The same statements hold on the extreme pair. A periodic trace sampling estimate proves sufficiency on equal grids. Empty longitudinal intervals allow nonnegative gap perturbations with zero additional work at every sample. They give strict loss whenever the number of points per layer length stays bounded. The next two sections give the finite-ratio coefficient by a matrix limit and derive the dense expansion.
 
 ### 8.19 The count and stiffness transition at fixed clearance
@@ -687,50 +687,76 @@ Every finite point-check set raises the continuous optimum strictly. The lower p
 ### 8.35 Sharp cost for edge contact intervals
 
 Fix positive clearance and then a sufficiently small positive load increment under the strict onset and odd stability screens of [the joint theorem](../docs/SHARP_CONTACT_SAMPLING.md). Keep the load fixed as both counts grow. Normalize pressure by $Q_{\mu_*}(u,v)=\sum_i\int p_i C_i v\,dx$ on the physical edges, with $C_i$ the edge gap and $M$ the maximum mean-square exposure of the same field. At a tip a distance $z$ inside contact, $p_i\sim A z^{-1/2}$. The fixed-load density and a convergent inversion with a tail bound follow from [P18–P20](../docs/CONTACT_PATCH.md). Set
-$
+$$
  B_i=\sum_{\text{tips of edge }i}A^2,\qquad
  C_Z=\frac{2\zeta(3)L^3}{(2\pi)^3 D_s M}
  \left[\frac{2}{(1-\nu)(3+\nu)}+\frac14\right]
  \left(\sum_i B_i^{1/4}\right)^4 .
-$
+$$
 The two terms in brackets represent the terminating sheet and the continuing sheet. For row masses $b_j$, [U18–U23](../docs/SHARP_CONTACT_SAMPLING.md) give
-$
+$$
  K_{N,m}^{\rm check}-K=
  \frac{\zeta(3)L^2(\sum_j\sqrt{b_j})^4}{16\pi^3D_r N^3}
  +C_Z\frac{\log m}{m^3}+o(N^{-3}+m^{-3}\log m).
-$
+$$
 With unrestricted stiffness measures only the check term remains. Optimal check fractions are proportional to $B_i^{1/4}$ when their cost has positive leading share. The logarithm comes from integrating the squared pressure down to the grid scale. Distinct transverse locations decouple at high longitudinal frequencies. The proof uses arbitrary positions in the lower bound and positive nodal pressure rules inside the actual contact intervals in the upper bound.
 
 ### 8.36 When the contact patch shrinks as counts increase
 
 The fixed-load law of §8.35 has a nonuniform logarithm. Keep clearance fixed on the same symmetric branch and let $d=\sigma-\sigma_0\downarrow0$ as $m,N\to\infty$. Let $W$ be the width of one pressure interval, $P$ its reaction mass and $A_F$ the sum of the two trace compliances after removing the inverse cube of physical frequency. Put
-$
+$$
  r=mW/L,\qquad
  \mathcal F(r)=
  \begin{cases}1+\log(1/r),&r\le1,\\
  (1+\log r)/r,&r\ge1 .
  \end{cases}
-$
+$$
 With $X=C_N(d)/N^3$ the physical row term in §8.35 and $Y=A_F P^2(L/m)^2\mathcal F(r)/M$, [U24–U28](../docs/SHARP_CONTACT_SAMPLING.md) give
-$
+$$
  (1-o(1))X+cY\le K_{N,m}^{\rm check}-K\le(1+o(1))X+CY
-$
+$$
 for fixed positive comparison constants. For $r\to\infty$ the excess equals
-$
+$$
  X+C_Z(d)m^{-3}\log r+o(X+Y).
-$
+$$
 The necessary and sufficient condition for preserving the leading physical coefficient is therefore
-$
+$$
  \frac{N^3}{m^2}\mathcal F(mW/L)\to0.
-$
-For example if $d\log m\to0$ this requires $m\sqrt{d/\sigma_0}/N^{3/2}\to\infty$. A count comparable to $L/W$ lies in the transition region. There the check cost alone is of order $d^2/m^2$ in fixed units. The sharp multiplier at bounded $r$ remains undetermined.
+$$
+For example if $d\log m\to0$ this requires $m\sqrt{d/\sigma_0}/N^{3/2}\to\infty$. A count comparable to $L/W$ lies in the transition region. There the check cost alone is of order $d^2/m^2$ in fixed units. Section 8.37 identifies the multiplier at every fixed positive limiting ratio.
 
 The mechanism can also be read directly in the continuous edge displacement. At longitudinal distance $z$ outside a tip, as $z,d\downarrow0$ jointly, put $x=1+2z/W$. Then [U26a](../docs/SHARP_CONTACT_SAMPLING.md) gives
-$
+$$
  g\sim\frac{A_F P W^2}{16\pi}
  \left[(2x^2+1)\operatorname{arcosh}x-3x\sqrt{x^2-1}\right].
-$
+$$
 The bracket produces a $z^{5/2}$ opening law close to the tip and a quadratic times a logarithm on scales large compared with $W$. The proof uses the full two-sheet pressure solution, retaining both relative affine degrees of freedom.
+
+### 8.37 Sharp transition coefficient and optimal staggering
+
+For $r=mW/L\to r_0\in(0,\infty)$ in §8.36, [U29–U39](../docs/FINITE_PITCH_CONTACT.md) give
+$$
+ K_{N,m}^{\rm check}-K
+ =X+\frac{\kappa P^2}{M}(L/m)^2\mathcal C(r_0)
+ +o\left(X+\frac{\kappa P^2}{M}(L/m)^2\right),
+ \qquad \kappa=A_F/\pi.
+$$
+The coefficient has a one-dimensional formula with converging bounds. On either edge the normalized rule has mass one and mean at the translated patch center. Its cost is $r_0^2/16$ plus its pair energy for the kernel $x^2(\log(4|x|/r_0)-3/2)/2$. The two edges see a common phase. For a range of ratios one obtains the elementary optimum
+$$
+ \mathcal C(r_0)=r_0^2/8+\tfrac32(\log(8/r_0)-3/2),
+ \qquad 0<r_0\le8\exp(-7/2).
+$$
+Equal pitch $2L/m$ with a half-pitch offset after aligning the two contact centers attains this limit, with integer rounding as needed. This is an arrangement of checks. Physical connectors stay strictly inside. U39 also covers $r\to0$ when $\log(1/r)=o(\log m)$.
+
+### 8.38 Contact coverage and the all-target price
+
+At every fixed strictly attainable target under A1, the least checked price converges to $K$ precisely when every point of the translated reaction support is approached uniformly by checks, allowing unrestricted springs or an increasing count tending to infinity. For the best $m$ checks and budget $K$, let $s_{N,m}(K)$ be the greatest attainable sampled critical stress as a supremum. With $G=1$ the leading price excess is
+$$
+ K_{N,m}^{\rm check}-K\sim K'(\sigma)\,[\sigma-s_{N,m}(K)] .
+$$
+[U40–U42](../docs/ALL_TARGET_DISCRETENESS.md) prove the conversion using the limiting checked cone even when the spring support changes. [G35–G38](../docs/GENERAL_SPECTRAL_CONTROL.md) reduce a finite checked design to a spectral matrix test at arbitrary loads. The general assembly assumptions alone admit different count exponents as the dimension of the unstable space changes.
+
+For the separate question of a positive area band, [A32–A34](../docs/AREA_FORMATION.md) give a transverse conservation law. It allows the residual test in §8.24 to be evaluated using derivatives through order two and an integrated constant. The sign for either reference geometry is still undetermined.
 
 ## 9. Discussion and conclusions
 

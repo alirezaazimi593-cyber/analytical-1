@@ -601,3 +601,37 @@ for j in range(1,50):
     assert (tau-1)/tau==F(1,j+1)
 print("U26a series, U25 normalization and U28 ratio passed")
 ~~~
+
+## Staggering, transverse transport and finite positive-block reduction
+
+Python 3 with rational arithmetic. The checks cover the tangent rearrangement and sampled rational inequalities, the simultaneous midpoint factor, the algebra eliminating the third derivative, and a rank-one instance of the trace minimization. They do not establish any limiting argument.
+
+~~~python
+from fractions import Fraction as F
+from itertools import product
+def D(z): return z*z-3+2/z
+for i in range(1,30):
+    z=F(i,7)
+    assert D(z)==(z-1)**2*(1+2/z)
+    v=F(i,30)
+    assert v*(2-v)+(v+1)*(1-v)==1+2*v-2*v*v
+    assert F(3,2)-(1+2*v-2*v*v)==2*(v-F(1,2))**2
+    for j in range(1,2*i+1):
+        x,y=z,F(j,7)
+        if x>=F(1,2):
+            c=F(2)
+            left=(8*x*x+y*y)*(c+1-1/x)
+            tangent=9*c+(16*c+9)*(1-1/x)+2*c*(1-1/y)
+            assert left-tangent==c*(8*D(x)+D(y))+(8*x*x+y*y-9)*(1-1/x)
+            assert left>=tangent
+for U,T,V,J,Q in product([F(-2,3),F(0),F(7,5)],repeat=5):
+    A2=2*U+2*Q
+    H=3*U+2*T-V-A2
+    assert 6*U+8*Q-4*J-2*V==10*U+8*T-6*V-4*J-4*H
+# Positive block condensation, L = 1/2 + 1/3
+for v in [F(-3,2),F(0),F(5,3)]:
+    y=F(7,5)
+    a,b=F(3,5)*y,F(2,5)*y
+    assert 2*(a+v)**2+3*(b-v)**2==y*y/F(5,6)+5*v*v
+print("U37-U39, A32-A34 and G37 identities passed")
+~~~

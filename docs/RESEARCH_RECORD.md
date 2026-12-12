@@ -103,3 +103,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Simultaneous onset and count limits
 
 [Manuscript §8.36](../manuscripts/optimal-connector-placement.md) and [U24–U28](SHARP_CONTACT_SAMPLING.md) introduce the pitch ratio, prove a uniform comparison, identify the leading coefficient at diverging pitch ratio and derive the closed longitudinal opening profile. The finite-ratio sharp multiplier is open. Rational regression identities appear in [Benchmarks](BENCHMARKS.md).
+
+## Finite-pitch transition, all-load coverage and transverse transport
+
+[Manuscript §§8.37–8.38](../manuscripts/optimal-connector-placement.md) connect the new [cell coefficient](FINITE_PITCH_CONTACT.md), [all-target price conversion](ALL_TARGET_DISCRETENESS.md), [spectral criterion](GENERAL_SPECTRAL_CONTROL.md) and [second-order residual](AREA_FORMATION.md). Existing single-dollar lines surrounding display blocks were restored to double-dollar delimiters. See [audit](AUDIT.md) for unresolved scope.

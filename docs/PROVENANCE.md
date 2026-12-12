@@ -146,3 +146,7 @@ Base b9df6020c94496b725dd9a6aa8834f175193637c. [P18–P20](CONTACT_PATCH.md) der
 ## Moving-load count law
 
 Base 88f76878e34af9d99cae9e1bf5c38d04afb3a45f. [U24–U28](SHARP_CONTACT_SAMPLING.md) use manuscript (3)–(6), Five steps, P18, U7, U9 and U18–U23. U26a integrates the arcsine logarithmic potential difference twice. The independent power series arithmetic in [Benchmarks](BENCHMARKS.md) checks its primitive. No calibration or numerical branch tracking.
+
+## Finite-pitch and spectral coverage derivations
+
+Base e8f0069121835af5440096ad67ea3e85746b20b2. [Finite pitch](FINITE_PITCH_CONTACT.md) uses P18, U24–U28, the free and continuing trace lifts and a new logarithmic moment cancellation. [U40–U42](ALL_TARGET_DISCRETENESS.md) use A1, A29 and U6. [General spectral coverage](GENERAL_SPECTRAL_CONTROL.md) uses dual separation and positive-block minimization. [A32–A34](AREA_FORMATION.md) follow from compact transverse transport of the full relative gap. The rational checks in [Benchmarks](BENCHMARKS.md) are local algebra checks. No numerical C17 evaluation, FE study or independent validation was used.

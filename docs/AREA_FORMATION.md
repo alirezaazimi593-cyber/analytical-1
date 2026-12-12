@@ -220,3 +220,43 @@ $$
  \frac{L}{\ell}\frac{C_2}{C_{3,\partial}}\longrightarrow0 .
 $$
 Thus the two formal terms $C_2/N^2$ and $C_{3,\partial}/N^3$ can balance only at $N\ell/L\to\infty$ if $C_2>0$ along the sequence. This ratio is a comparison of coefficients. It does not prove that the two terms add in a mixed design, a uniform finite-count expansion, or the sign of C17 for either reference geometry.
+
+## 10. A conserved transverse quantity and a second-derivative band test
+
+Use the symmetric supporting mixture of §1 and $D,\lambda$ of A24. In the whole open physical overlap define
+$$
+ A=[g_y^2],\quad U=[g_{yy}^2],\quad T=[g_{xy}^2],\quad
+ V=[g_{xx}^2-\lambda g_x^2],\quad J=[g_{xx}g_{yy}].
+$$
+Extend $\beta$ by zero outside the permitted strip. Then, in distributions,
+$$
+ \boxed{\mathcal H=3U+2T-V-A'',\qquad
+ \mathcal H'=\frac{\psi'}{DL}\,d\beta.}\tag{A32}
+$$
+Thus there is a single constant $H_{\rm in}$ throughout the open permitted interval, across every row and area band. The two exterior parts of the overlap have the same constant $H_{\rm out}$ by reflection. With $b_\partial$ as in U14,
+$$
+ H_{\rm in}-H_{\rm out}=\frac{b_\partial\psi'(e)}{2DL}.
+$$
+In particular the directional price in U14 uses the numerator $\tau+2DL\alpha(H_{\rm out}-H_{\rm in})$. Either constant can be recovered without slope traces at the cuts. For any smooth compactly supported weight $w$ of integral one in the corresponding open region,
+$$
+ H=\int (3U+2T-V)w\,dy-\int A w''\,dy .\tag{A33}
+$$
+
+**Proof by transverse transport.** Choose a smooth real $\eta$ supported strictly inside the physical overlap. Keep the mean displacement unchanged and replace the relative gap by $g(x,y+\delta\eta(y))$. Realize the difference by opposite half changes of the actual sheets and extend by zero off the overlap. For small signed $\delta$ the map is an increasing diffeomorphism preserving nonpenetration. The two identical plates decouple in mean and relative coordinates there. In the bending variation the integrated Hessian determinant is unchanged by a compact displacement change, by periodic integration by parts and $H^2$ density. The relative part per $DL$ therefore has integrand $U+2T+V$. After change of variables the Jacobian contributes $-\eta'$ times the integrand, the two transverse derivatives contribute $4U\eta'+2[g_{yy}g_y]\eta''$, and the mixed terms give $4T\eta'$. This differentiation uses only $H^2$ regularity since all field derivatives are evaluated in the new variable. Spring work contributes $\int\psi'\eta\,d\beta$ by interior first-derivative regularity. The unnormalized form is minimized at zero, so
+$$
+ 0=\int (3U+2T-V)\eta'+A'\eta''\,dy+
+ \frac1{DL}\int\psi'\eta\,d\beta .
+$$
+This is A32. Interior support consists of maxima, so $\psi'=0$ there, even for a nonisolated support. Taking the jumps at the two permitted cuts and using symmetry proves the remaining assertions. No trace of a point slope is used as a port.
+
+Since $A''=2U+2[g_y g_{yyy}]$ distributionally, A32 eliminates the third derivative in A15. Also $[g_xg_{xyy}]=-J$. Consequently inside the permitted strip
+$$
+ \boxed{ R=\frac{DL}{2M}(10U+8T-6V-4J-4H_{\rm in}). }\tag{A34}
+$$
+The product identity follows by truncating longitudinal frequencies as in §1, or by interpreting the third-order pairing as a distribution. The second-derivative pairings are continuous by the summable $O((1+|n|)^{-2})$ product bounds of T3 on compact interior sets. Their Fourier truncation tail through $n_0$ is $O(1/n_0)$ for bounded trace constants. This verifies equality with the continuous representative of A15.
+
+Thus A18 is equivalent to finding two distinct interior exposure maxima on an interval where
+$$
+ \min_{[a,b]}\left(\tfrac52 U+2T-\tfrac32 V-J\right)>H_{\rm in}.
+$$
+In particular the reverse weak inequality throughout the interior excludes every positive band. On a positive band $f$ equals A34, while atoms still enter through the original jump conditions. This reformulation uses second derivatives and one integrated scalar. It neither assumes nor proves that either reference geometry satisfies the exclusion inequality. It provides an independent check on C17 computations and the clearance sensitivity.

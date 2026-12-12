@@ -312,3 +312,52 @@ The constants are uniform for large $N,m$ at fixed inputs. Consequently to keep 
 For fixed edge contact intervals with nonzero inverse square-root tip coefficients and a coercive carrier complement, [U18–U23](SHARP_CONTACT_SAMPLING.md) close this gap. The check term is $C_Z m^{-3}\log m$ and adds to the row term. The more general bounds above still cover other contact sets.
 
 [U24–U28](SHARP_CONTACT_SAMPLING.md) also justify the row coefficient as the target decreases to onset under the symmetric branch hypotheses. The proof rescales the transverse mass by the stress increment before proving its concentration. It controls the low harmonics separately as their inverse grows.
+
+## 13. All-target conversion from sampled stress loss to stiffness loss
+
+Use $G[u]=1$ throughout this section. Assume [the strict A1 screen](ALL_LOAD_PLACEMENT.md), in particular for the two reference geometries there. Fix any $\sigma_0<\sigma<I(e)$. Allow a finite spring count $N\to\infty$ or unrestricted springs, and $m\to\infty$ arbitrary checks. Define the **direct** value
+$$
+ s_{N,m}(k)=\sup_{\mu(\mathcal P)=k,\ \#\operatorname{supp}\mu\le N,\ |Z|\le m}
+ \inf_{G[v]=1,\ Cv|_Z\ge0}(B+S_\mu)[v].
+$$
+All sites may move with $k$. Put $K=K(\sigma)$, $M=1/K'(\sigma)>0$ and $\epsilon_{N,m}=\sigma-s_{N,m}(K)$. Then for every joint count path
+$$
+ \boxed{K_{N,m}^{\rm check}(\sigma)-K
+       \sim \epsilon_{N,m}/M.}\tag{U40}
+$$
+This gives a leading coefficient conversion at the single continuous budget for arbitrary contact sets. It does not posit a power law for the remaining direct stress deficit. The same statement holds if every count pair uses a prescribed sequence of check sets for which the inverse prices converge to $K$ and have positive excess.
+
+**Proof of uniform slope.** Consider any sequence of individual designs of mass tending to $K$ with sampled critical stresses tending to $\sigma$. Take subsequences with weak limiting spring measure and Hausdorff limiting closed check set $Z_0$ in the physical overlap (empty sets may be treated separately). Continuous cone tests give feasibility of the limit at $\sigma$, so U6 identifies $\mu_*$. Moreover $Q_{\mu_*}$ is nonnegative on the entire cone checked at $Z_0$. Indeed any fixed field nonnegative there can be repaired on the moving sets by a constant relative opening tending to zero. The same conclusion for $G=0$ follows from nonnegative bending and springs.
+
+If the limiting spring support is confined to the midline, there must be limiting checks on both sides of it. To see this take the even continuous critical field of A29. On the limiting checked cone it is still a zero. Its polarized first variation is nonnegative towards the cone. This functional factors through the gap restricted to $Z_0$, since fields with zero restrictions have either sign. The resulting positive functional on the range has norm bounded by its value on unit opening, which also gives a positive extension to continuous functions by norm-preserving extension. Its representing measure has mass $\int g\,d\mu_*>0$ by positive work and nonnegativity. The empty check case is thus impossible. The measure is supported on the zero gap by stationarity. It equals the full-contact reaction because smooth gaps are realizable densely on the whole overlap. The even field and symmetric design give reflection symmetry with a half-period shift. If all reaction were on the midline, testing the relative affine and constant motions gives force balance but alone would not exclude this case. For a midpoint-only **spring** design it is excluded as follows. The reaction is then on a line where the spring exposure is positive. On the midline its modes consist only of the mean and the even higher harmonics. Test stationarity with precisely those harmonics of the full field, retaining the mean. If both measures are on that line, this gives
+$$
+ (B-\sigma G)[u_{\rm even\ harmonics}]+S_{\mu_*}[u]=0
+$$
+because the test gap there equals the whole gap. The first term is nonnegative by the free spectral gap under A1, the second strictly positive. Thus in the midpoint-only spring case both sides are checked. For any spring support with at least two transverse levels no such check assertion is needed.
+
+Consequently sampled near-minimizers with $G=1$ and bounded work have bounded full norm after common gauges. The nonaffine part is bounded by bending. With two limiting spring levels use the positive limiting affine Gram matrix. At a single limiting level symmetry places it at the midpoint. A diverging affine part divided by its norm would limit to a nonzero tilt vanishing there, excluded by checks strictly on both sides. This argument also applies after any proportional budget perturbation tending to zero.
+
+For the limiting sampled cone every normalized critical field has the same spring work $KM$. Indeed the odd sector is strictly positive off invisible affine tilts by A1. On the complement of the even carrier pair the full quadratic is nonnegative and its kernel consists only of invisible relative affines by the free gap and the odd estimate. A critical field must have nonzero carrier projection. Match it by a positive multiple of a translate of the even continuous critical field, which is feasible on every checked set. The midpoint of these two zeros is feasible. The parallelogram identity makes the difference have nonpositive quadratic work. It must therefore be an invisible affine. Normalization fixes the scale and gives the assertion. This uses convexity of the sampled cone, without assuming any symmetry of its check locations.
+
+Now weak limits of normalized near-minimizers are normalized by compactness of $G$, feasible by uniform trace convergence, and critical by lower semicontinuity. Their spring works converge to $KM$. Proportional changes $k\mapsto k+\delta$ with $\delta\to0$ change the individual sampled stress by
+$$
+ (M+o(1))\delta .\tag{U41}
+$$
+Indeed the stresses still tend to $\sigma$ by the elementary relative comparison of nonnegative forms. Test each budget with normalized near-minimizers of the other within $o(|\delta|)$, whose work per unit mass tends to $M$. The same subsequence argument covers nonattainment.
+
+Finally U15–U17 give convergence and strictly positive excess. Direct optimization at $K$ has positive deficit as well, since a zero deficit would allow arbitrarily close feasible prices by U41, contradicting U15. Scaling near inverse optima down to $K$ yields $\epsilon_{N,m}\le(M+o(1))(K_{N,m}^{\rm check}-K)$. Scaling direct near optima up by $(1+\eta)\epsilon_{N,m}/M$ gives feasibility for every fixed $\eta>0$ eventually. This proves U40. [G35–G37](GENERAL_SPECTRAL_CONTROL.md) give a finite spectral test for each finite checked direct design, including repeated modes and poles.
+
+For a different issue, [U29–U39](FINITE_PITCH_CONTACT.md) compute the simultaneous finite-pitch coefficient on the symmetric onset branch. U40 alone does not imply uniformity as $\sigma$ moves to an endpoint.
+
+### 13.1. Exactly which sets of checks suffice in the limit?
+
+Let $\mathcal S$ be the closed union of supports of the full physical reaction of the even critical field and all its translates. It has the product form $\mathbb T_L\times Y_c$ with $Y_c$ the compact transverse reaction projection. Use arbitrary prescribed check sets $Z_j$ on the closed overlap and unrestricted springs or $N_j\to\infty$. Then
+$$
+ \boxed{K_{N_j,Z_j}^{\rm check}\to K\quad\Longleftrightarrow\quad
+ \sup_{x\in\mathcal S}\operatorname{dist}(x,Z_j)\to0.}\tag{U42}
+$$
+Only the directed distance occurs. A fixed closed check set supports the exact continuous spring price iff it contains $\mathcal S$.
+
+Necessity follows by the limiting checked cone argument above applied to every translated critical field. Its reaction is unique on continuous gap tests and supported on every Hausdorff limit. Compactness upgrades this inclusion to the directed condition. Conversely on any limiting set containing $\mathcal S$, match an arbitrary nonzero even carrier by a scaled translate $u$ and write the field as $u+v$. The complementary form on $v$ is nonnegative by A1. Its linear pairing with $u$ is nonnegative by the reaction identity since the field is checked on the support. With zero projection only the complementary form remains. Thus $\mu_*$ works on every such limiting cone, and normalized zeros have positive spring work $KM$ as in the proof above. Increase its mass by any fixed positive fraction and approximate the resulting measure weakly by permitted positive atoms within the growing count. If sampled feasibility failed on a subsequence, normalized violating fields would have bounded bending and spring work. The affine compactness argument above applies because each limiting set contains $\mathcal S$, which meets both sides in the midpoint-only case. A weak limit would have nonpositive increased form at unit normalization, contradicting the strictly positive work at zeros. Let the fraction tend to zero. This proves U42. The fixed-set assertion follows by the same necessity argument and the direct sufficiency at $\mu_*$. With coverage, $K_{N_j,Z_j}^{\rm check}-K$ and the associated direct stress loss obey U40 whenever the former is positive.
+
+In particular the entire overlap needs asymptotically dense checks exactly when the reaction projection fills the transverse interval. On an edge-only branch arbitrary checks far from both edges cannot replace missing coverage of either active edge. This criterion concerns convergence of prices, not the sharp rate of that convergence.
