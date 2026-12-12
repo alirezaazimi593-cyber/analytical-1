@@ -279,3 +279,7 @@ New results: exact global exposure-mixture criterion, single-orbit loss test, cl
 ## Subsequent ceiling asymptotics
 
 [Fixed-clearance ceiling](FIXED_CLEARANCE_CEILING.md) proves the common-ceiling statement without a width screen by integrating the clamped gap determinant. It also gives the positive fixed-clearance shape factor and sharp continuous budgets. [Discrete ceiling limit](FIXED_CLEARANCE_COUNT.md) supplies the discrete recovery criterion. These results do not locate the first finite-load placement transition.
+
+## Fixed-target count law beyond the band certificate
+
+[Fixed-target count law](ALL_TARGET_DISCRETENESS.md) and [Contact trace and support](CONTACT_TRACE_REGULARITY.md) replace the need for a contact-free row neighborhood and a strict transverse exposure slope in the discrete asymptotics at fixed target. The original explicit sufficient ranges above remain valid. On the free strip a continuous optimum consisting of exactly two reflected rows has the same coefficient even if contact reaches them. Under restriction to the two extreme rows the conclusion holds with the restricted budget throughout the attainable open interval.

@@ -1,0 +1,234 @@
+# Discreteness at every fixed attainable target
+
+The unrestricted scalar design has a unique optimal stiffness measure. Its transverse distribution determines the leading count law. This extends [manuscript (7)](../manuscripts/optimal-connector-placement.md) beyond the onset interval. The proof does not require a positive gap on the connector rows, strict transverse exposure, an odd-sector estimate or a simple critical mode.
+
+## 1. Scope and result
+
+Use the complete periodic two-sheet model of manuscript §2. Fix $0<e<o/2$, $0<o<b$, $0<\nu<1/2$, period $L$, $D=D_r=D_s/2$ and prescribed uniform stress
+$$
+ \sigma_0<\sigma<I(e).
+$$
+Both inequalities are strict. $I$ is the [common rigid ceiling](FIXED_CLEARANCE_CEILING.md). Work on the product of the periodic $H^2$ spaces of the full sheets modulo common affine motions. Retain all relative affine motions. Write $g=Cu$, $\mathcal K=\{g\ge0\}$ on the whole overlap, $Q=B-\sigma G$, $Q_\mu=Q+\int g^2\,d\mu$ with no half factor. The manufactured points are in $\mathbb T_L\times P$, $P=[e,o-e]$. The cone models initially touching frictionless plates without initial pressure. Use either the entire permitted interval or a fixed finite reflection-invariant set of permitted transverse levels including the extreme pair. Compare discrete and continuous budgets **within the same class**. Write $K=K_\infty^\star$ in this note.
+
+There is just one minimizing measure, even among measures with arbitrary longitudinal dependence. It has the form
+$$
+ d\mu_*=\frac{dx}{L}\,d\beta(y),\qquad
+ \beta=\sum_i b_i\delta_{y_i}+f(y)\,dy,\qquad
+ f\ge0,\quad f\in L^\infty,\quad \sum_i\sqrt{b_i}<\infty. \tag{U1}
+$$
+Only distinct positive atoms are listed. The measure is reflection symmetric, $K=\beta(P)$, and there is no singular continuous part. For the finite permitted set the density vanishes. The following alternatives are exhaustive for the stated model:
+$$
+ \boxed{\begin{aligned}
+ f=0\ {\rm a.e.}:\quad
+ &\lim_{N\to\infty}N^3(K_N^\star-K)
+ =\frac{H_I L^2}{D}\left(\sum_i\sqrt{b_i}\right)^4,
+ \qquad H_I=\frac{\zeta(3)}{16\pi^3},\\
+ \int f>0:\quad &K_N^\star-K=\Theta(N^{-2}).
+ \end{aligned}} \tag{U2}
+$$
+The second line is a rate, not an exact two-dimensional quadrature constant. These are implications of the actual optimal support. They do not assert that both types occur in a particular geometry. The ratio to the equal-pair coefficient in the first line is $(\sum_i\sqrt{b_i/K})^4/4$. If the continuous optimum is exactly two reflected rows, **wherever they are located**, the original coefficient $4H_I L^2K^2/D$ holds. For $r$ equal rows the multiplier of $H_I L^2 K^2/D$ is $r^2$. In particular when the two extreme rows alone are allowed, the law with their own continuous budget holds at every fixed target in the interval, even with contact at a row. In the free problem one must check the continuous support. Counting local maxima of the gap is insufficient.
+
+For atomic designs attaining the coefficient the normalized counting measures of transverse sites converge weakly to
+$$
+ \sum_i \frac{\sqrt{b_i}}{\sum_j\sqrt{b_j}}\delta_{y_i}. \tag{U3}
+$$
+This allows longitudinal grid phases to vary. Units check: $L^2 b_i^2/D$ is stiffness. Every limit here fixes the stress and clearance first. The [moving-target limit](FINITE_RATIO_CAPACITY.md) is separate.
+
+## 2. Existence, complementary exposure and uniqueness
+
+Existence follows from weak compactness of bounded positive measures on the compact permitted set and continuity of the work for each field. Feasibility follows from the extreme rows and strict target inequality. Positive budget is necessary by a free trial with an added relative opening. Average an optimizer over translations and signed sheet reflection to obtain a symmetric product optimizer $\mu_*$. The following compactness observation covers a possible single interior observation. For masses bounded below away from zero, bounded $B+\int g^2d\mu$ on the cone bounds $H^2$ modulo common gauges uniformly. Subtract the two affine approximations. The relative affine gap is bounded below on $[0,o]$ by a fixed negative constant and bounded above at some permitted point. Its distance from both physical edges is at least $e$, so both coefficients are bounded. This is cone coercivity; a midpoint observation alone need not be coercive on the whole linear space.
+
+The first stress at the optimum is exactly $\sigma$ by compactness at $G=1$ and scaling down the budget if the inequality were strict. The normalized critical set $\mathcal U$ is compact in $H^2$ by convergence of energy along minimizing subsequences. Every member has strictly positive work. Otherwise the gap vanishes on the support and the mean gap $\bar g$ cannot be identically zero since compatibility would give a stress at least $\sigma_C>\sigma$. It cannot be affine since it is nonnegative and has a zero at an interior level. With $P_0$ the longitudinal mean and $r$ the unit relative opening, $u+\tau[(\max\bar g)r-P_0u]$ is feasible for $\tau\ge0$, leaves $G$ unchanged, lowers $B$ to first order by $2\tau B[P_0u]>0$ and costs only quadratic spring work. This contradicts criticality.
+
+There is a probability mixture on $\mathcal U$, including uniform translations and reflection, such that
+$$
+ \psi(y)=\mathbb E[g_u(x,y)^2]\le M,\qquad
+ \psi=M\text{ on }\operatorname{supp}\beta,\qquad
+ M=K^{-1}\mathbb E\int g_u^2d\mu_*>0 . \tag{U4}
+$$
+Indeed at fixed mass the first stress cannot be improved. The right derivative towards any probability distribution of that mass is the minimum of the work differences over $\mathcal U$, by compactness of minimizers as in [F1–F2](FINITE_LOAD_PLACEMENT.md). Apply bilinear minimax to probability mixtures of the two compact sets. Their common inequality is U4, with equality by averaging on $\mu_*$. The bound applies at allowed levels only.
+
+Let $\mu$ be any feasible competitor of excess $\delta=\mu(\mathcal P)-K$. Then
+$$
+ 0\le\mathbb E Q_\mu[u]=M\delta-\int(M-\psi)d\mu\le M\delta . \tag{U5}
+$$
+For a real periodic $H^2$ function $q$ supported in the open overlap, write $V_u(q)$ for opposite half-changes giving gap $g_u q$, extended by zero at the edges. The two signs of a small perturbation preserve contact, including all points where $g_u=0$. Hence $Q_{\mu_*}(u,V_u(q))=0$ by stationarity. For $\|q\|_{H^2}\le1$, the product bound and compactness uniformly bound $|Q_\mu[V_u(q)]|$ for bounded masses. The two inequalities at perturbation size $\sqrt\delta$ (or a limiting size at zero) imply
+$$
+ \left|\int q\,\psi\,d(\mu-\mu_*)\right|\le C\sqrt\delta\|q\|_{H^2}.
+$$
+Throughout, $Q_\mu(u,v)$ denotes the symmetric bilinear form. Using U5, and a smooth cutoff one on the permitted strip, we obtain
+$$
+ \left|\int q\,d(\mu-\mu_*)\right|\le C(\sqrt\delta+\delta)\|q\|_{H^2}. \tag{U6}
+$$
+In particular at $\delta=0$ all smooth tests agree. This proves full uniqueness and weak convergence of near-optimal measures. This argument uses only the fixed cone and positive interior clearance.
+
+The [trace and support proof](CONTACT_TRACE_REGULARITY.md) derives U1 from U4. It also supplies two estimates used for the upper bound: uniform $O((1+|m|)^{-5})$ Fourier coefficients of the **squared** gap on $P$, and a fourth derivative formula for the phase average with bounded-variation regular part. The estimates include contact at a connector.
+
+## 3. A projected interpolation lemma
+
+Let $n$ arbitrary points have coordinates $(x_j,y_j)$ in the overlap. There is a real periodic function $q$ on the entire cylinder with
+$$
+ \begin{gathered}
+ \langle q(\cdot,y)\rangle_x=0,\quad q(x_j,y_j)=1,\quad
+ \|q\|_\infty\le8,\quad \|\nabla q\|_\infty\le C n/L,\\
+ \int_{\mathbb T_L\times\mathbb R}|D^2q|^2\le \frac{n^3}{H_I L^2}. \tag{U7}
+ \end{gathered}
+$$
+The construction is useful when moving an observation to a nominal row would cost too much energy. Introduce $\theta=2\pi x/L$, $z=2\pi y/L$. For each real $t$ project to the angles $\theta_j+t z_j$ modulo $2\pi$. By [Z3 and its construction](DENSE_CEILING_CORRECTION.md), on a circle scaled to period $n$ there is a real zero-mean interpolant $p_t$ of these angles with values one, sup norm at most eight and angular derivative bounded by $C n$. Its coefficients in angle satisfy
+$$
+ \sum_{k\ne0}|k|^3|\widehat p_t(k)|^2\le n^3/(2\zeta(3)).
+$$
+Multiplicity may be retained in the finite Blaschke product, so the coefficients are measurable in $t$. Take
+$$
+ h(t)=\frac{2}{\pi(1+t^2)^2},\qquad
+ q(x,y)=\int_{\mathbb R} h(t)p_t(\theta+tz)\,dt .
+$$
+The first moment of $h$ is finite and its integral is one. Every projected phase agrees at its original physical point. For $k\ne0$ the coefficient in $\theta$ is the Fourier integral of $h(t)\widehat p_t(k)$ at frequency $kz$. Plancherel on $z$ gives the squared physical Hessian norm
+$$
+ \frac{16\pi^4}{L^2}\int (1+t^2)^2 h(t)^2
+       \sum_{k\ne0}|k|^3|\widehat p_t(k)|^2\,dt
+ \le\frac{16\pi^3 n^3}{L^2\zeta(3)} .
+$$
+The factor $1/|k|$ comes from the change of Fourier variable in $z$. In particular there is **no** penalty involving the transverse spread of the sites. The angular weight is the equality weight for Cauchy–Schwarz with the plate symbol. This proves U7.
+
+## 4. Sharp lower bound for every atom
+
+It suffices to consider a sequence with $\delta=O(N^{-3})$. Choose finitely many atoms and disjoint fixed narrow bands about them in the open overlap. In each band select the sites in its inner half, with count $n_i$. They have mass at least $b_i-o(1)$ by U6, choosing band boundaries null for $\beta$. Apply U7 to those sites and multiply by a smooth cutoff equal to one on the inner half, zero off the band. The result $q_i$ keeps its zero mean at each height. Its Hessian bound increases by $O_{\rm band}(n_i^{5/2}+1)$ by the derivative bound and the product rule. Annular sites are charged an error at most eight times their mass. As bands shrink after the count limit those masses tend to zero.
+
+For fixed nonnegative $s_i$ perturb each translated trial by
+$$
+ u-N^{-3}\sum_i s_i V_u(q_i) .
+$$
+The perturbation preserves the whole cone for large $N$. In the averaged linear term the continuous spring pairing vanishes by zero mean. The discrete pairing on each band is at least $M b_i-o_{\rm band}(1)-o_N(1)$ by U4–U6 and U7. For the quadratic term integrate the compact relative determinant to zero. The leading energy is $D\int \psi |D^2q_i|^2$; all remaining terms are $O_{\rm band}(N^{5/2}+1)$ by the uniform energy norms and the first derivative bound. Spring quadratics are bounded and distinct bands have no cross work. On the whole band $\psi\le M+o_{\rm band}(1)$ by continuity, also on the unpermitted side of an extreme cut.
+
+Pass to a subsequence of normalized counting measures on $P$ (total mass at most one), choosing band boundaries null for that limit as well. Write $\alpha_i$ for its mass at $y_i$. Use U5 and take the count limit followed by shrinking the bands. After division by $M$,
+$$
+ \liminf N^3\delta\ge\sum_i\left(2s_i b_i-
+ \frac{D}{H_I L^2}\alpha_i^3 s_i^2\right).
+$$
+Optimizing the finitely many $s_i$, then exhausting the atoms, gives $(H_I L^2/D)\sum_i b_i^2/\alpha_i^3$ with infinity for a missing atom. Hölder's inequality and $\sum\alpha_i\le1$ give the first lower bound of U2 and the equality condition U3. It requires no quadratic or linear decay of exposure away from an atom.
+
+## 5. Lower bound for a density
+
+If $\int f>0$, restrict to a measurable subregion of positive area on which the density of $\mu_*$ relative to area exceeds a positive constant. On the periodic overlap take squares of side $h\asymp N^{-1/2}$ with a sufficiently small fixed prefactor. There are at least $2N$ disjoint squares in a fixed interior neighborhood whose middle halves meet the subregion in area at least a fixed fraction of $h^2$. For example take a compact positive-area subset of density points with uniformly small missing fraction in all sufficiently small surrounding disks; a grid square containing such a point has the property by comparison with the disk of twice its diameter. At least $N$ such squares contain no site in their interiors. Sum $N$ nonnegative smooth bumps supported in these squares, equal to one on their middle halves. Its integral against $\mu_*-\mu$ is bounded below by a fixed positive constant while its $H^2$ norm is at most $C\sqrt N/h=O(N)$. Apply U6 to obtain $\delta\ge c_0 N^{-2}$ for bounded excess. This proof works with a measurable density set, without any assumed open patch.
+
+## 6. Sufficient stability estimate on the full cone
+
+Use the finite-dimensional free subspace $E$ spanned by all affine-free free modes with eigenvalue at most $\sigma$, including equality. On its $G$-orthogonal complement $F$ include all relative affine motions. The free form is coercive there after removing the affine part, by the gap to the next distinct free level. This follows from compactness of $G$ relative to the affine-free bending norm. Let $Z$ be the relative affine kernel of the observations on $\operatorname{supp}\beta$. If there are at least two levels it is zero. For just one level it consists of tilts vanishing there. On $F/Z$, $H=Q_{\mu_*}|_F$ is coercive by affine control at the observed levels. All designs constructed below use only levels in the support and their work differences vanish on $Z$.
+
+For $a\in E$, $|a|=1$ in any fixed Euclidean coordinates, minimize $Q_{\mu_*}$ over admissible $u_a=a+v_a$, $v_a\in F$. A sufficiently large relative opening is strictly feasible. Coercivity modulo $Z$ bounds minimizing sequences in the quotient, and the cone bounds the remaining tilt by the affine argument of §2. Thus a minimizer exists, unique modulo $Z$, and its value $\Phi(a)$ is nonnegative. All these minimizers form a compact family: shifting $a$ can be compensated by a constant opening of order the shift, giving continuity of values, then strong convergence along subsequences by coercivity on $F/Z$ and bounded finite-dimensional tilts. At $\Phi=0$ the work $S_{\mu_*}[u_a]$ is strictly positive by §2 ($G[u_a]>0$); hence uniformly positive on a neighborhood of the zero set. The first variation at fixed projection gives $Q_{\mu_*}(u_a,v)\ge0$ whenever $u_a+v$ is admissible with $v\in F$.
+
+For a positive design with work difference $T=S_N-S_{\mu_*}$ tending to zero in form norm, completing squares on $F/Z$ gives
+$$
+ (Q+S_N)[u_a+v]\ge
+ \Phi(a)+T[u_a]-(1+o(1))\|T(u_a,\cdot)\|_{H^{-1}}^2 . \tag{U8}
+$$
+The dual norm refers to the inverse of $H$ on the quotient. The convergence follows from weak measure convergence with bounded masses by compactness of the displacement traces. Projection zero is stable directly on $F$; positive homogeneity covers all nonzero projections. Thus a uniform negative remainder of size $r_N\to0$ on the right can be paid for by increasing all purchased weights by a common relative $O(r_N)$ with a sufficiently large fixed constant. Indeed on the neighborhood of the zero set the work is bounded below, the norm change in the linear functional is $O(r_N)$, and off the neighborhood $\Phi$ has a positive margin. If the residual norm is $O(\sqrt{r_N})$ these extra squared-norm terms are $o(r_N)$. More generally a residual tending to zero suffices for this last observation.
+
+### 6.1. Leading term on any fixed finite set of rows
+
+On level $i$ use a uniform longitudinal grid of $n_i$ sites with total mass $b_i$, arbitrary phase. For a fixed finite set $J$ with each $n_i$ proportional to $N$, let $T_J$ denote only its quadrature error. Uniformly on the minimizing family,
+$$
+ T_J[u_a]=O_J(N^{-5}),\qquad
+ \|T_J(u_a,\cdot)\|_{H^{-1}}^2=
+ \frac{H_I L^2}{D}\sum_{i\in J}
+ \frac{b_i^2}{n_i^3}\psi_{u_a}(y_i)+o_J(N^{-3}). \tag{U9}
+$$
+The first assertion is T5 in the [trace proof](CONTACT_TRACE_REGULARITY.md). For the second use the Fourier calculation of manuscript (13) with the following details. At longitudinal index $m$, the row observation matrix of the inverse form has leading diagonal $L^2/(32\pi^3 D|m|^3)$ and off-diagonal $o(|m|^{-3})$ for distinct fixed rows. The on-line value follows from the whole-line kernel $1/(4D |2\pi m/L|^3)$ divided by $L$. For a direct justification rescale around each fixed interior row by $|2\pi m/L|$. The bounded-energy maximizing fields for twice the value load minus the mode form have locally weakly convergent $H^2$ subsequences, since the prestress term is relatively $O(|m|^{-2})$. Separate the neighborhoods, drop the nonnegative spring work, and use lower semicontinuity. Conversely compactly supported approximations to the independent full-line responses have vanishing rescaled spring work by bounded total mass and the trace bound. Polarization gives the asserted matrix limit. Low blocks on $F/Z$ are bounded.
+
+The residual at index $m$ uses the sum of gap coefficients at $j=m+\ell n_i$, $\ell\ne0$, times phases and $b_i$. Fixed low $j$ give the two signs of $\zeta(3)$ in the high aliases; distinct retained $j$ have disjoint residues within one row. The tail up to $|j|<n_i/2$ costs $O(n_i^{-3})$ times the squared coefficient tail. For $|j|\ge n_i/2$ the sum of absolute coefficients per residue is $O(n_i^{-3})$ by T3, hence the cost is $O(n_i^{-6})$ by summability of the inverse blocks. Cauchy–Schwarz controls cross terms, with the high-frequency cross-row matrix tending to zero relative to the diagonal. This proves U9 even with additional dense or atomic spring work in $H$.
+
+## 7. Simultaneous quadrature estimates for the remaining rows
+
+We record the quantitative construction to address accumulation of rows. Implicit constants may depend on the fixed model and $K$. For counting estimates choose fixed units of stiffness (equivalently divide masses by $K$ in all thresholds).
+
+**Transverse rule.** Keep every atom larger than a threshold $b_0$ separately. For the remaining mass $M_0$ cut $P$ into intervals of length at most $C/m$ and residual mass $p_j\le 2 b_0$ each. Insert the kept atoms as partition boundaries so none is in an open interval. This uses $O(m+M_0/b_0+\#\mathrm{kept}+1)$ intervals: subdivide first for width and boundaries, then successively at cumulative masses $b_0$ allowing a final atom of size at most $b_0$. Assign boundary masses only once. Replace each nonempty interval measure by at most five positive nodes in its closed support matching polynomials through degree four, by the convex hull of the four nonconstant moments. Keep longitudinal density uniform for this step. The resulting mass difference $\eta_y$ satisfies
+$$
+ \|\eta_y\|_{(H^2)'}^2\le C m^{-3}\sum_j p_j^2,\qquad
+ \left|\int\psi_{u_a}\,d\eta_y\right|
+ \le C\left[m^{-4}\max_j p_j+
+              m^{-3}(\max_j p_j) M_0\right]. \tag{U10}
+$$
+In the first norm interpret $\eta_y$ on the periodic strip with uniform longitudinal measure. Subtract the affine Taylor polynomial of the longitudinal average on each interval; the sup error is bounded by its length to the power $3/2$ times the local second derivative norm. Sum by Cauchy–Schwarz. For the second inequality apply T6, subtracting a fourth-degree polynomial with fourth derivative a constant representative of the BV density on the interval, matching derivatives through order three at its left from inside. The sup error is bounded by $C(l_j^4\operatorname{Var}_j F_{u_a}+l_j^3\beta(\mathrm{int}\,j))$ with length $l_j$. Boundary jumps do not enter the open-interval integral. Sum after multiplying by $2p_j$. Degenerate point intervals need no quadrature.
+
+**Longitudinal rule.** On any collection of rows of masses $a_j$ and integer counts $r_j\ge1$ there exist grid phases for which the bare measure difference $\eta_x$ satisfies
+$$
+ \|\eta_x\|_{(H^2)'}^2\le C\sum_j a_j^2 r_j^{-3},\qquad
+ \left|\int g_{u_a}^2\,d\eta_x\right|\le C\sum_j a_j r_j^{-5}. \tag{U11}
+$$
+Indeed average the squared first norm over independent uniform phases. Cross terms vanish by zero mean in the dual Hilbert space, and each diagonal bound follows from the $H^{3/2}$ row trace and the two signs of the inverse-cube alias sum. Fix one realizing choice. The second bound holds for all phases by T5. No random design is needed. For either rule the norm of its bilinear work on $(u_a,v)$ is bounded by $C\|\eta\|_{(H^2)'}\|v\|_{F/Z}$, by the two-dimensional $H^2$ product bound on the overlap, boundedness of $u_a$ and a bounded representative of $v$. Both observations annihilate $Z$. This supplies uniform estimates for U8, without any count-dependent row-separation constant.
+
+## 8. Attainment of the rates and coefficient
+
+**Density present.** Choose $m=\lfloor\eta\sqrt N\rfloor$ for sufficiently small fixed $\eta>0$, and $b_0=K/m$. There are at most $m$ kept atoms. Allocate half the count allowance to these proportionally to square roots (round down), and use $m$ sites at each residual quadrature node. This fits the count by §7. If the kept set is empty skip that allocation. Otherwise the least kept count is at least a constant times $N/m$ since $\sum_{\rm kept}\sqrt{b_i}\le\sqrt{mK}$. Thus the first sum in U11 for the kept rows is $O((mK)^2/N^3)=O(N^{-2})$ and the second is $O(N^{-5/2})$. For the residual nodes $\sum a_j^2\le C K^2/m$. U10 and U11 give squared norms and absolute diagonal errors $O(N^{-2})$. Apply U8 and pay a relative $O(N^{-2})$ increase. Together with §5 this proves the second line of U2.
+
+**Purely atomic.** Put $A=\sum\sqrt{b_i}<\infty$. If the list is finite, use all rows as $J$ in U9, allocate according to U3 and increase row masses by $(H_I L^2/D)b_i^2/n_i^3$. This cancels U9 in U8. The added work's grid error and squared-norm effects are $o(N^{-3})$; a further relative $o(N^{-3})$ pays the remainder as in §6.
+
+For an infinite list, fix a small count reserve $0<\rho<1/2$, $m=\lfloor\eta\sqrt N\rfloor$ with $\eta$ sufficiently small depending on $\rho$, and threshold $b_0=\tau K/N$ with fixed $0<\tau<1$. Then
+$$
+ \#\mathrm{kept}=o(\sqrt N),\qquad M_0=o(N^{-1/2}).
+$$
+Indeed $\sqrt{b_0}\#\mathrm{kept}\to0$ by dominated convergence against the summable square roots, and $M_0\le\sqrt{b_0}\sum_{b_i\le b_0}\sqrt{b_i}$. Assign each kept atom
+$$
+ n_i=\left\lfloor(1-\rho)N\sqrt{b_i}/A\right\rfloor.
+$$
+The rounding is uniformly negligible. Each residual quadrature node receives $m$ sites. For fixed $\eta,\tau$ the interval count is $O(m)+o(\sqrt N)$, with absolute leading constant from the width partition, so the reserve suffices.
+
+Use U9 on a fixed initial set $J$ of atoms (all eventually kept), and apply U11 to the other kept rows. Their squared residual norm is at most $C N^{-3}\sum_{i\notin J}\sqrt{b_i}$ and their absolute diagonal error at most $C_\tau N^{-3}\sum_{i\notin J}\sqrt{b_i}$ since $N^2 b_i^2\ge\tau^2 K^2$. For the residual quadrature nodes U10 and U11 give $o_{\eta,\tau}(N^{-3})$ for both squared norms: use $\sum p_j^2\le2 b_0 M_0$. Their longitudinal diagonal error is $O(m^{-5}M_0)=o_{\eta,\tau}(N^{-3})$. The transverse diagonal error is at most $C\eta^{-4}\tau N^{-3}+o_{\eta,\tau}(N^{-3})$.
+
+Pay the U9 row increments on $J$ only. The leading squared norm of this initial error is bounded by $C N^{-3}$ in the limsup with $C$ independent of $J$ by the explicit coefficient and the bounded exposures. The cross term with the other errors is thus bounded after multiplication by $N^3$ by $C(\sum_{i\notin J}\sqrt{b_i})^{1/2}+o(1)$. U8 pays all remaining errors by common scaling. First take the count limsup, then exhaust $J$, then let $\tau\downarrow0$ at fixed $\eta,\rho$. The resulting upper coefficient is at most
+$$
+ \frac{H_I L^2}{D}\frac{A^4}{(1-\rho)^3}.
+$$
+Finally send $\rho\downarrow0$. This proves the exact first line of U2, including infinitely many accumulating rows. There is no assumption of an optimal finite truncation or of uniform constants in a growing fixed-row inverse matrix.
+
+## 9. Closed-limit evaluation without an assumed list of optimal rows
+
+The coefficient in U2 is explicit in the unique continuous stiffness. There is also an evaluation using only finite linear inequalities, polynomial integration and ordered limits. Use a countable dense sequence of smooth real trigonometric and transverse polynomial cone trials. For instance approximate both sheets in $H^2$ by Fourier-polynomials with rational coefficients, and include all positive rational relative constant lifts for which nonpenetration holds. This is dense by uniform displacement convergence and arbitrarily small positive lifts. For each trial the test on the closed overlap is polynomial on the unit circle and a real interval. Ignore $G=0$ trials. Its phase-averaged exposure $p_j(y)=\langle g_j^2\rangle_x$ is a polynomial in $y$.
+
+On a transverse grid of mesh tending to zero, minimize total nonnegative mass subject to the first $n$ constraints
+$$
+ \int p_j\,d\beta_n\ge -Q[u_j]\qquad(1\le j\le n).
+$$
+For a finite allowed set use the actual levels. For an interval refine sufficiently that moving to the nearest grid point changes each of the first $n$ exposures by at most $\eta_n$, with $\eta_n\downarrow0$ (use the maximum polynomial derivative). Allow a slack $B_0\eta_n$ on each right-hand side, where $B_0$ is any finite upper budget bound. Alternatively use a growing bound $B_0=n$ in fixed units and $\eta_n=n^{-3}$, skipping any infeasible initial problems. Nearest-node transport of the optimum is eventually feasible for the relaxed tests. Every subsequential weak limit satisfies all constraints and hence the whole cone by density. Uniqueness implies $\beta_n\to\beta$ weakly and masses converge to $K$. Each finite LP can be evaluated by finite face enumeration. No finite LP feasibility test alone certifies stability on the whole field space.
+
+For $h>0$ define $W_h(y,z)=(1-|y-z|/h)_+$. Then the generalized square-root sum is
+$$
+ \mathcal A=\lim_{h\downarrow0}\lim_{\eta\downarrow0}\lim_{n\to\infty}
+ \int_P\frac{d\beta_n(y)}
+ {\sqrt{\eta+\int_P W_h(y,z)\,d\beta_n(z)}} . \tag{U12}
+$$
+At fixed $h,\eta>0$ the map is continuous by uniform convergence of the kernel averages. Monotone convergence then gives $\int\beta(\{y\})^{-1/2}d\beta(y)$ with positive mass at non-atoms interpreted as infinity. By U1 this is finite exactly in the pure row case, when it equals $\sum\sqrt{b_i}$. Equivalently the inverse-cube coefficient in U2 is valid as an extended-real limit at every fixed target. An infinite coefficient here means the slower inverse-square rate. The order of limits in U12 matters. Taking square roots directly on an arbitrary numerical grid can count a split atom twice.
+
+## 10. Dependence on the load and clearance
+
+For this section use the unrestricted interval and write $K(e,\sigma)$, $\beta_{e,\sigma}$ for the continuous optimum. For any two clearances $e_1<e_2$ with both targets attainable at the same stress, uniqueness gives the exact test
+$$
+ K(e_1,\sigma)=K(e_2,\sigma)
+ \quad\Longleftrightarrow\quad
+ \operatorname{supp}\beta_{e_1,\sigma}\subset[e_2,o-e_2]. \tag{U13}
+$$
+Necessity follows because the tighter optimizer is also an optimizer on the larger interval. In the equality case the complete measures and hence the atomic coefficient, when finite, agree. Losing any part of the support makes the cost strictly greater, even if the first derivative is zero.
+
+Here is a local derivative formula allowing mode ties. Let $\mathfrak D$ contain all mixtures satisfying U4 with $G=1$, and write $b_\partial=\beta(\{e\})+\beta(\{o-e\})$. For a directional increment $(\alpha,\tau)$ of clearance and target,
+$$
+ \boxed{\lim_{h\downarrow0}
+ \frac{K(e+h\alpha,\sigma+h\tau)-K(e,\sigma)}h
+ =\max_{(\psi,M)\in\mathfrak D}
+ \frac{\tau-\alpha b_\partial\psi'(e)}{M}.} \tag{U14}
+$$
+The derivative at the left cut is taken in increasing $y$. It is nonpositive if the cut is active. If neither endpoint has mass the derivative in clearance is zero. If the critical exposure is unique, $K_\sigma=1/M$ and $K_e=-b_\partial\psi'(e)/M$. The factor $b_\partial$ is the sum at both ends, not the mass at one end.
+
+For proof, at nearby parameters transport old designs by $T_h(y)=y+h\alpha V(y)$, $V(y)=(o-2y)/(o-2e)$, which maps the old interval onto the new one. First, the optimal measures vary weakly continuously. A design strictly feasible at a slightly higher stress exists by the ceiling inequality and uniform extreme rows. Mixing an arbitrarily small fraction of that design into the optimum gives a strict margin for normalized fields. This margin survives small transports and parameter changes by the cone compactness argument of §2 (otherwise take normalized violating fields with bounded energy). This gives upper semicontinuity of masses; weak limits give lower semicontinuity and uniqueness identifies the limit. Normalized critical fields for nearby optimizers then have strongly convergent subsequences by convergence of their energies and works. The interior estimates T1–T2 are uniform on this compact parameter range. They give convergence in $C^1$ on a slightly larger band along the same subsequences. Alternatively use T3 for the gap and its first derivatives. Thus the nearby mixtures have subsequential limits satisfying U4, with derivative convergence in the exposure and $M$ bounded away from zero. In U4 the inequality passes by interval transport and equality on the limiting support follows from equality of the integrated work.
+
+Test the new feasible optimizer pulled back by $T_h^{-1}$ against each old mixture, evaluating the actual work at the transported levels. With $K_h$ the new mass, this gives
+$$
+ 0\le -h\tau+M(K_h-K)+h\alpha\int V\psi'\,d\beta+o(h).
+$$
+For the reverse comparison test the old design against a new mixture and expand by the inverse transport. Along a converging subsequence of mixtures the resulting upper slope bound is the same expression with the limiting mixture. Every interior active level is a maximum with zero derivative, and reflection gives $\int V\psi'\,d\beta=b_\partial\psi'(e)$. This proves U14. In particular a vanishing clearance derivative is weaker than the finite-change support test U13.
+
+The functional $\mathcal A$ in U12 is lower semicontinuous under weak convergence, as a supremum of continuous regularized integrals. Thus merging or splitting nearly coincident rows need not preserve the leading discrete coefficient continuously. One cannot infer a uniform error across a support transition merely from continuity of the continuous optimum.
+
+## 11. Scope
+
+The two-row interval law holds without locating any transition. For the free strip, U1–U2 are a support-dependent theorem, not evidence that a diffuse branch, a third row or a particular transition stress occurs in either reference geometry. In the density case the sharp prefactor in front of $N^{-2}$ remains undetermined. In the row case U2 gives the exact coefficient with a convergent analytical rule for its continuous input. No uniform remainder as clearance vanishes, as levels merge, or as the target approaches the rigid ceiling is asserted.

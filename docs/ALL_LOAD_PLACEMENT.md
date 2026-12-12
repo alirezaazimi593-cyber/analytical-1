@@ -229,3 +229,7 @@ The new results separate the exact full-interval symmetry, design-variable elimi
 ## Fixed-clearance continuation
 
 [Fixed-clearance ceiling](FIXED_CLEARANCE_CEILING.md) strengthens the earlier inverse lower bound to an equivalent for both continuous designs, without the odd screen. It gives an independent proof of strict separation of the rigid and compatible ceilings and explains the role of the one-sided shape derivative. [Discrete ceiling limit](FIXED_CLEARANCE_COUNT.md) treats point counts approaching this ceiling.
+
+## Subsequent support theorem
+
+[Fixed-target count law](ALL_TARGET_DISCRETENESS.md) proves uniqueness of the full continuous measure and gives U12–U14 without the odd screen. [Contact trace and support](CONTACT_TRACE_REGULARITY.md) excludes singular continuous stiffness and bounds the sum of square roots of atomic masses. The earlier scalar minimax reduction remains useful under A1. The newer proof does not evaluate the first transition for the original two finite clearances.

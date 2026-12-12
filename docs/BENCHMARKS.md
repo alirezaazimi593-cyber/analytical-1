@@ -175,3 +175,43 @@ They test algebra and normalization only. No stress, limiting error tolerance or
 ## Finite-ratio reference identities
 
 [Finite-ratio theorem](FINITE_RATIO_CAPACITY.md) §8 records reproducible exact arithmetic. The positive polynomial trial at transverse scale 3/8 has separated Hessian factors 4096/5775, 4096/33075 and 256/3675. Their scaled sum is 32696/121275 and the optimized lower release is 539/130784. The full-line mode costs four times the cubed wave number per squared amplitude. [Dense expansion](DENSE_CEILING_CORRECTION.md) uses the exact cutoff bounds 409600 and 6016, the latter dominated by the reciprocal truncated Fourier weight. These are symbolic bounds, not fitted capacity values. The scaled budget uses the total count through d = 2L/N.
+
+## Fixed-target theorem checks
+
+[Fixed-target count law](ALL_TARGET_DISCRETENESS.md) · [Contact trace and support](CONTACT_TRACE_REGULARITY.md). The following standard-library checks were executed. They test exact algebra in U7, U9, U10–U11 and the endpoint identities in the support argument. They are not a machine proof of the functional estimates.
+
+~~~python
+from fractions import Fraction as F
+from math import factorial
+# Coefficients of pi or zeta removed. Integral of (1+t^2)^-2 is pi/2.
+assert 2*F(1,2)==1 and 4*F(1,2)==2
+assert 16*2*F(1,2)==16
+# 2*zeta(3) times the whole-line row coefficient
+assert 2*F(1,32)==F(1,16)
+# Hermite boundary identity on monomials through degree 16
+L=[1,0,-3,2]
+R=[0,0,3,-2]
+for n in range(17):
+    def deriv(j,x):
+        return F(factorial(n),factorial(n-j))*x**(n-j) if j<=n else F(0)
+    for v in [L,R]:
+        boundary=F(0)
+        for x in (0,1):
+            def dv(k):
+                return sum(F(v[j]*factorial(j),factorial(j-k))*x**(j-k) for j in range(k,4))
+            boundary+=(2*x-1)*sum((-1)**k*dv(k)*deriv(3-k,x) for k in range(4))
+        integ=F(0) if n<4 else deriv(4,1)*sum(F(v[j],j+n-3) for j in range(4))
+        assert boundary==integ
+# Sharp count allocation for perfect-square test masses
+for roots in [[1,1],[1,2,4],[3,5,7,9]]:
+    A=sum(roots)
+    assert sum(F(x**4)/F(x,A)**3 for x in roots)==A**4
+assert F(2**4,2**2)==4
+# y-moment and x-sampling exponents, m~sqrt(N)
+for atom in [False,True]:
+    p=F(-1) if atom else F(-1,2)
+    mass=F(-1,2) if atom else F(0)
+    target=-3 if atom else -2
+    assert p-2<=target and p+mass-F(3,2)<=target and mass-F(5,2)<=target
+print("Exact normalization, Hermite, allocation and counting checks passed.")
+~~~

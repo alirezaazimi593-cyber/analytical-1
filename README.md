@@ -115,3 +115,14 @@ $$
  +O\!\left(w^{-2/3}e^{-\pi w^{-1/3}/16}\right).
 $$
 The coefficient matches the near-onset theorem in an iterated high-target limit. No equality of the two placement classes for general finite ratio, elementary best pattern or uniform moving-clearance error is claimed.
+
+### Fixed targets throughout the attainable interval
+
+[Main proof and design sensitivities](docs/ALL_TARGET_DISCRETENESS.md) · [Regularity at contact and optimal support](docs/CONTACT_TRACE_REGULARITY.md) · [Manuscript §§8.21–8.23](manuscripts/optimal-connector-placement.md)
+
+At fixed positive clearance and any fixed stress strictly between free buckling and the rigid ceiling, the scalar optimum is unique. If its transverse distribution consists of rows with total stiffnesses $b_i$, including countably many rows, then
+$$
+ \lim_{N\to\infty}N^3(K_N^\star-K_\infty^\star)
+ =\frac{\zeta(3)L^2}{16\pi^3D_r}\left(\sum_i\sqrt{b_i}\right)^4.
+$$
+The square-root fractions give the limiting count allocation. A nonzero area density gives order $N^{-2}$ instead. The proof permits contact at a row and imposes no separation on competing points. The continuous support must still be determined for the target in question. U12 gives a convergent finite-LP evaluation rule and U14 treats load and clearance sensitivity at ties.

@@ -2,7 +2,7 @@
 
 ## Abstract
 
-How much stiffness and how many point connectors are needed to reach a prescribed first buckling stress? For two identical, axially compressed periodic Kirchhoff–Love plates with unilateral contact we distinguish three limits. Near free buckling at fixed positive clearance, two extreme permitted rows of density $\Lambda_\star$ each are continuously optimal. Restriction to $N$ points costs $16L^4\Lambda_\star^2 H_I/(D_r N^3)+o(N^{-3})$ in additional stiffness, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative rigidity. Near the rigid ceiling $I$ at the same fixed clearance, the optimal continuous budget is asymptotic to $3LD_r(-I'_+)^3/[2(I-\sigma_\star)^3]$, where the derivative is with respect to clearance. A cubic opening profile yields this coefficient even against arbitrary transverse stiffness distributions. Uniform areal stiffness instead requires a fourth power. The least feasible count grows inversely with the stress deficit. At finite scaled count we reduce the optimal deficit to a universal periodic problem. Its dense expansion recovers the same $H_I$ as near free buckling, with an exponentially small error in the limiting compliance. Finally, for two rows approaching the physical edges at fixed stress between the edge and compatibility ceilings, the minimum count is logarithmic in inverse clearance. The proofs keep the full plate fields, relative affine openings and nonpenetration throughout the overlap.
+For two overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much purchased opening stiffness is lost by limiting the number of connectors. At each fixed target strictly between free buckling and the rigid ceiling, the optimal continuous measure is unique. Its transverse distribution consists of rows and a bounded density. For a pure row design with total row stiffnesses $b_i$, the sharp excess for $N$ points is $H_I L^2(\sum_i\sqrt{b_i})^4/(D_rN^3)+o(N^{-3})$, where $H_I=\zeta(3)/(16\pi^3)$ and $D_r$ is the relative plate rigidity. The law allows accumulating rows, contact at the springs and arbitrary competing sites. A nonzero density instead implies order $N^{-2}$. Near free buckling two extreme permitted rows are optimal. Near the fixed-clearance rigid ceiling $I$, the continuous budget diverges as $3LD_r(-I'_+)^3/[2(I-\sigma_\star)^3]$, with derivative taken in clearance. A periodic limit relates the discrete deficit to the available stiffness and recovers $H_I$ in a subsequent dense limit. For two rows approaching the physical edges at fixed stress between the edge and compatibility ceilings the least feasible count grows logarithmically. The proofs retain the full plate fields and relative affine openings.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -17,6 +17,8 @@ The argument has three parts. First, a translated family of critical gaps identi
 A different design question arises if the allowed rows approach the physical edges. How many sites are necessary even if individual stiffness is unlimited? Sections 8.12–8.15 identify a logarithmic count threshold, the budget penalty below the critical log ratio and the compatible moment controlling its high-target limit. These are leading extreme-row laws. The unrestricted transverse design in this same clearance limit can use interior sites and has a different cost.
 
 Sections 8.16–8.20 return to fixed positive clearance and raise the target toward the rigid ceiling. The governing quantity is the loss in rigid stress per unit increase in clearance. It determines both the leading continuous budget and the length scale that a discrete layout must resolve.
+
+The general fixed-target result in §§8.21–8.23 treats contact at a connector without moving the connector to a nominal row. Averaging longitudinal interpolants over oblique projections gives a sharp perturbation through all actual sites. A fourth-order identity for the averaged squared gap limits the possible forms of the continuous distribution. Together these tools separate changes in the optimal support from changes in the local plate compliance.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -507,7 +509,43 @@ $$
  {4L^2(K_\infty^\star)^2}
  =\frac{\zeta(3)}{16\pi^3}.}
 $$
-The same limit holds for the restricted pair with its own continuous benchmark. Equation (7) gives this constant at fixed target near onset. Here the inner limit approaches the rigid ceiling at fixed scaled count, and only the outer limit makes the grid dense relative to the contact layer. Neither argument establishes a uniform remainder over all intervening stresses.
+The same limit holds for the restricted pair with its own continuous benchmark. Equation (7) gives this constant at fixed target near onset. Here the inner limit approaches the rigid ceiling at fixed scaled count, and only the outer limit makes the grid dense relative to the contact layer. Neither argument establishes a uniform remainder over all intervening stresses. The following result fixes an arbitrary intermediate target first.
+
+### 8.21 Discreteness at every fixed attainable target
+
+Return to fixed $e=\epsilon>0$ and $\sigma_0<\sigma_\star<I(e)$. No contact-free observation band, strict exposure or single-orbit hypothesis is imposed in the [fixed-target theorem](../docs/ALL_TARGET_DISCRETENESS.md). The continuous minimizing measure is unique, including among longitudinally nonuniform competitors. Write
+$$
+ d\mu_*=\frac{dx}{L}\,d\beta(y),\qquad
+ \beta=\sum_i b_i\delta_{y_i}+f(y)\,dy,\qquad
+ A=\sum_i\sqrt{b_i}<\infty .
+$$
+The masses $b_i$ are the total stiffnesses of distinct rows. There is no singular continuous part, and $f$ is bounded. For free transverse placement,
+$$
+ \boxed{
+ \begin{aligned}
+ f=0\ \text{a.e.}:\quad&
+ K_N^\star-K_\infty^\star
+ =\frac{H_I L^2 A^4}{D_r N^3}+o(N^{-3}),\\
+ \int f>0:\quad&
+ K_N^\star-K_\infty^\star=\Theta(N^{-2}).
+ \end{aligned}}
+$$
+In the row case the limiting count distribution gives fraction $\sqrt{b_i}/A$ to each row, understood by weak convergence when levels accumulate. The equal-pair coefficient of (7) follows for two reflected rows, even after an inward shift or contact at either row. If only the extreme pair is permitted, use its own continuous budget: its equal-pair coefficient is valid throughout the open attainable interval. A diffuse contribution would change the exponent. This criterion alone does not establish that a diffuse interval occurs in the reference examples.
+
+### 8.22 Why the coefficient survives contact
+
+For each continuous critical field with gap $g$, a relative perturbation $gq$ preserves the cone for either sign of a sufficiently small amplitude. At contact the perturbation vanishes. Averaging over the critical mixture of §8.7 gives both a measure-discrepancy bound and uniqueness. For $n$ sites in a band, project their dimensionless coordinates $(\theta,z)$ to $\theta+tz$ for each real $t$. Interpolate the projected points with zero longitudinal mean by the finite Blaschke construction and average with weight $2/[\pi(1+t^2)^2]$. The resulting physical function is one at every actual site, bounded by eight, and has squared Hessian integral at most $n^3/(H_I L^2)$. Thus bandwise testing recovers the sharp coefficient without a transverse transport estimate.
+
+For the matching construction, the [contact regularity proof](../docs/CONTACT_TRACE_REGULARITY.md) shows that Fourier coefficients of the squared gap on interior rows decay uniformly as $O((1+|j|)^{-5})$. The pressure source in a fourth derivative of the averaged exposure cancels through $g\,p=0$. The remaining regular part has bounded variation. On gaps between active levels, cubic Hermite testing then bounds the square roots of the row masses by a summable sequence. The recovery uses uniform grids on large atoms, positive moment quadrature on small residual masses and a complementary-energy estimate for all admissible fields. A positive density forces the slower lower rate by empty two-dimensional cells.
+
+### 8.23 Clearance sensitivity and changes of support
+
+Let $K(e,\sigma)$ denote the optimum for the entire permitted interval. Tightening $e_1$ to $e_2>e_1$ leaves the budget unchanged exactly when the old stiffness support lies in $[e_2,o-e_2]$. In this case the complete continuous measure stays the same. Write $b_\partial$ for the sum of the two endpoint masses and $(\psi,M)$ for the exposure of a normalized critical mixture and its maximum. With a unique such exposure, the two sensitivities are
+$$
+ \frac{\partial K}{\partial\sigma}=\frac1M,\qquad
+ \frac{\partial K}{\partial e}=-\frac{b_\partial\psi'(e)}{M}.
+$$
+At ties [equation U14](../docs/ALL_TARGET_DISCRETENESS.md) maximizes the directional expression over supporting mixtures. A zero derivative alone does not imply invariance over a finite change. The same supplement gives a nested finite linear-program rule for the continuous input and the square-root sum. No uniform count remainder across coalescing rows follows from these formulas.
 
 ## 9. Discussion and conclusions
 
@@ -515,7 +553,7 @@ In the fixed-clearance near-onset regime, an optimal continuous design concentra
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 
-Positive clearance, fixed prestress and a contact-free neighborhood of each optimal connector row are essential to the proof of (7). That law concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.20 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
+The original band proof of (7) uses contact-free rows. Sections 8.21–8.23 remove that restriction for the fixed-target count law and identify the dependence on the entire optimal distribution. The model concerns scalar opening transfer and a periodic elastic instability. Sections 8.12–8.15 give the leading extreme-row budget and sharp count threshold as clearance vanishes, and an iterated high-target limit. Sections 8.16–8.20 show why a target approaching the fixed-clearance ceiling requires a separate count law. A uniform expansion joining these limits, finite-footprint shear transfer, initial interface pressure and post-buckling strength require additional analysis. The stated remainder gives neither a prescribed finite-count tolerance nor a numerical onset threshold.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 
