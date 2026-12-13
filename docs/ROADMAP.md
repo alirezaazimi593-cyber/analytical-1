@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Paper 1 after the joint-limit and identical-strength results
+
+[Theorems 4 to 7 and design guide](COUNT_TRANSITIONS.md) supersede earlier open entries on the leading joint limit, existence of the fixed-count second-order excess for selectable strengths from six onward, and a sufficient geometry range for both count thresholds. The odd-count equal-strength slope is now determined for all odd counts from seven in the two examples. The exact-count condition is essential.
+
+Still open are the global layout for five identical springs, elementary minimization of the second-order coefficient including the six-site offset, the maximal geometry region and full coordinate classification across it, quantified persistence of optimal sites, finite-load changes and a numerical count cutoff for the uniform remainder. Independent mathematical review and a literature priority check remain necessary. Earlier dated or staged status entries below should be read as historical.
+
 ## Paper 1 after the fixed-count classification
 
 [Appendices E–G](../manuscripts/paper-1-review/article.md) and [F46–F49](FINITE_LOAD_PLACEMENT.md) supersede the previous open entries for the single-site coefficient and for unrestricted five-site placement with variable strengths. All fixed-count leading coefficients are now classified for the two reference geometries. The one-site and two-site locations persist at sufficiently small positive increments. The existence proof gives no quantitative endpoint. The positive-target construction supplies convergent values, a nested coordinate series and feasible cost approximations.

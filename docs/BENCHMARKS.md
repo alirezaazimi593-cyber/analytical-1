@@ -1,5 +1,11 @@
 # Numerical reference ledger
 
+## Count thresholds and prescribed identical strengths
+
+Run [count_thresholds.py](../verification/analytical_validation/count_thresholds.py) with ordinary Python 3 and assertions enabled. It checks the scalar bounds in H and K, computes a rational upper enclosure below 1512 for the denominator correction in F26 and verifies the stated finite comparisons. It uses the free-level bracket of article_bounds.py and the two upper bounds from the earlier variable-strength five-site certificates as inputs. It does not recompute those input proofs. The integers printed for the odd coefficient and the six odd counts are outward endpoints in units of one hundred-millionth. See the [tabulated results](COUNT_TRANSITIONS.md).
+
+For the 20 and 40 mm overlaps respectively, the relative odd-count coefficient in (K1) lies in (0.66665585, 0.66665586) and (0.66655075, 0.66655076). These are joint-limit coefficients, distinct from an error interval at a specified finite count.
+
 ## Fixed-count verification after F46
 
 For the two geometries in order, the directed one-site normalized values are [0.0000004069740452, 0.0000004069740453] and [0.0000062275300841, 0.0000062275300842]. The slopes in N/(mm MPa) are [114753024673.0573, 114753024673.0574] and [2670351692.5009, 2670351692.5010]. The growth of this slope makes extrapolation to a prescribed positive increment especially sensitive.

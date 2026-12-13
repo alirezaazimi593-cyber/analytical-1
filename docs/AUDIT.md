@@ -1,5 +1,14 @@
 # Mathematical claim ledger
 
+## Paper 1, Theorems 4 to 7
+
+See the [claim map and limits](COUNT_TRANSITIONS.md). Review the proofs in [Appendices H to K](../manuscripts/paper-1-review/article.md) with these distinctions in mind.
+
+- H uses the whole overlap. The endpoint interpolant in the exclusion tests has an explicit interior margin. The comparison with four sites is strict against any single level. The exact four-site global maximum in the two examples still uses F37.
+- I fixes the free projection, uses the full stable space and repairs both moving contact values. The lower test permits off-row competitors. The upper perturbation needs rank four of the first two moment map on one row. Averaging a fixed polygon alone would miss the trigonometric correction in (I3).
+- J scales the two affine coordinates separately as the stiffness vanishes. The lower bound keeps the diagonal force error and both signs of every shifted harmonic. A common shifted inverse-cube minorant replaces a fixed-frequency truncation. Neither the constant nor the count cutoff in (J1) is numerically certified.
+- K retains the odd carrier and the relative affine tilt. Small pressure mass still ties their leading amplitudes through feasibility of both reflected fields. Odd and even counts refer to mandatory identical sites. The rational tests verify scalar inequalities and examples, not the functional-analytic arguments or priority.
+
 ## Audit of the fixed-count classification and positive-load theorem
 
 This entry supersedes the earlier open status of the one-site value and variable-strength five-site problem. It supplements the [article](../manuscripts/paper-1-review/article.md) and [F46–F49](FINITE_LOAD_PLACEMENT.md).

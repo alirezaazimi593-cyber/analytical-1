@@ -1,5 +1,9 @@
 # Finite-load continuation and exact loss-of-optimality criterion for two-row placement
 
+## Extension of the fixed-count theory
+
+The [count transition guide](COUNT_TRANSITIONS.md) links to Theorems 4 to 7 in the review manuscript. They extend F29 and F37 to a sufficient region for the two thresholds, resolve the order and variational coefficient of the excess at fixed counts from six, and classify odd equal-strength slopes from seven in both references. Five identical springs in Section 24 remain separate. The two-parameter proof uses full unilateral contact throughout.
+
 **Correction to the fixed-count analysis.** Sections 17.1–17.3 below supersede the former endpoint-only F25 and the equalities formerly labelled F27, including summaries in earlier manuscripts. F28 has a replacement full-contact proof. Section 17.5 settles the limiting locations for one and two sites. Section 19.1 verifies the admissibility of the specific tests used in §§19–22. Section 25 gives finite-target enclosures. The main large-count theorem in the [journal article](../manuscripts/paper-1-review/article.md) uses the full cone independently.
 
 Source model: [scalar overlapping-plate manuscript at 95613f0](https://github.com/alirezaazimi593-cyber/analytical-1/blob/95613f0c97a99028d6182d2e20e58ed825c7685e/manuscripts/optimal-connector-placement.md). Retain its full unilateral cone, identical periodic Kirchhoff–Love plates, positive fixed clearance, fixed uniform prestress and scalar point-opening springs. No new kinematic or contact constraint is imposed. This continuation answers three different questions: when are the two extreme continuous rows globally optimal, when is their contact-free neighborhood guaranteed for the sharp discrete law, and when is any design incapable of attaining the target? The three thresholds need not coincide.

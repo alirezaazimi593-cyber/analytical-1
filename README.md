@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – how the connector count changes stiffness demand
+
+[Review manuscript](manuscripts/paper-1-review/article.md) · [Count thresholds and seven-site design](docs/COUNT_TRANSITIONS.md) · [Verification](verification/analytical_validation/count_thresholds.py)
+
+For overlapping plates near free buckling, the manuscript connects small counts to the uniform inverse-cube law. Requiring exactly an odd number of identical springs introduces an allocation cost of a different order. The stated geometry range and the distinction between fixed and selectable strengths are essential.
+
 Which buckling mechanisms can screws restrain, what critical load remains attainable with rigid screws, and how much stiffness is needed to approach it? This project treats all admissible plate fields through their elastic energy, geometric stiffness and relative displacement at the connections. The baseline uses prescribed prestress. A separate formulation couples pre-buckling equilibrium to the installed stiffness.
 
 **مقالهٔ محوری** قضیهٔ یکنواخت دو مکانیزم، خطای پیش‌بینی دو بار کمانش نزدیک به هم را از روی واکنش اتصال‌های صلب کران می‌زند. برای یک خانواده از مقاطع چهارقطعه‌ای با اتصال‌هایی به مساحت مثبت، جدایی این دو بار از بقیهٔ طیف با نامساوی هندسی قابل بررسی است. [قضیه و اثبات](docs/TWO_MECHANISMS.md) · [راهنمای فارسی](docs/SUMMARY_FA.md)

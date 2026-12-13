@@ -15,9 +15,7 @@
 
 \begin{abstract}
 
-We determine the extra normal stiffness required when a connection between overlapping plates is restricted to $N$ points per period. The plates are identical, carry prescribed longitudinal compression and can separate anywhere in the overlap. We allow arbitrary spring positions and positive stiffnesses within a strip of fixed positive edge clearance. Near an isolated free buckling mode, two inequalities on the transverse shape select a unique continuous optimum consisting of two uniform rows. At a fixed target stress in this range, the minimum excess over the continuous budget $K_\infty^\star$ is
-$\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)+o(N^{-3})$,
-where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment. In the fixed-count limit at free buckling, both examples select the middle line for one to three sites and the outermost permitted lines from four sites onwards. Six sites suffice to match the initial slope of the continuous budget. For one and two sites the optimal layouts persist at sufficiently small positive stress increments.
+How much additional normal stiffness is required when only a finite number of connections can be installed between two compressed plates? We treat identical overlapping plates with frictionless unilateral contact, prescribed prestress and a fixed positive clearance from the overlap edges. Two free-mode inequalities select a unique continuous optimum near buckling, with half the stiffness on each of two uniform rows. Six point springs first match its initial stiffness slope. In an explicit geometric range a middle row is optimal at three sites and is strictly suboptimal at four. With independently chosen strengths the excess at every fixed count $N\ge6$ starts at second order in the stress increment. Its large-count equivalent is $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)$, uniformly down to onset, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous budget. The proof bounds force errors for arbitrary positions and constructs matching grids. Requiring exactly $N$ identical springs preserves this law for even counts. At odd counts a relative tilt of the plates makes the unequal row populations observable, producing a relative excess of order $N^{-2}$ with an explicit joint-limit coefficient.
 
 \end{abstract}
 \textbf{Keywords} --- plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
@@ -38,7 +36,7 @@ A further comparison concerns the points used in a quadrature rule. Lower bounds
 
 The proof links three scales. Translation of the critical field selects the transverse locations. Local variations convert the stability constraint into a bound on the change in spring forces. At short wavelengths the relative compliance of the two sheets fixes the cost of that change.
 
-We fix the target increment before passing to the large-count limit. Section 8 compares this limit with calculations at specified pitches and gives separate bounds for larger stress increments.
+Sections 4 to 7 first establish the fixed-target law. Section 8 compares specified pitches and connects finite counts to the joint limit. Appendices H to K isolate the roles of geometry, relaxation and identical strengths.
 
 \section{Geometry, energies and inverse problem}
 
@@ -436,7 +434,7 @@ A convergent spectral expression for $LJ$ is $\sum_\ell |z(e_\ell)|^2/(1-\sigma_
  \quad(d\downarrow0). \tag{18}
 \]
 
-The inner limit here is at fixed positive $d$. Replacing it by an arbitrary joint limit would require uniform error estimates absent from this argument.
+Equation (18) takes the inner limit at fixed positive $d$. Appendix J supplies the additional estimates for a simultaneous limit and distinguishes the accuracy needed for the cubic correction.
 
 \subsection{Comparison with bilateral kinematics}
 
@@ -520,17 +518,34 @@ $d$ (MPa) & $o=20$, $\epsilon=5$ mm & $o=40$, $\epsilon=10$ mm\\\midrule
 
 At $d=0.014$ MPa the first geometry requires at least 1736 N/mm. The linear term in (6) alone would predict about 581 N/mm. This discrepancy concerns the baseline purchase, before any finite-count correction. The bounds do not resolve the ranking of the two geometries at this increment.
 
+\subsection{What changes when the count or the individual stiffness is prescribed?}
+
+Let $d=\sigma_\star-\sigma_0$ and $k_0=2L/\mathfrak b$. The stiffness excess follows three distinct laws. Appendices H to K give the proofs. The clearance and plate dimensions stay fixed throughout these limits.
+
+\textbf{Location and count.} In the range (H1), which includes both examples, the best single level is the middle line for three sites. Four equal springs on two antipodal pairs in quadrature beat every single-level layout. At six, regular triples on the two outermost lines first integrate all squared free openings exactly. Only the statement about six needs no extra shape bounds beyond Section 3. For a general count below six with positive maximum free work $J_N$, the excess starts at $(L/J_N-k_0)d$. For each fixed count of six or more with selectable strengths, the linear term vanishes but the quadratic term is strictly positive. Equation (I3) accounts for the first change of the design itself, including changes to phases and strengths.
+
+\textbf{A common limit.} Write $\mathcal E_N=K_N^\star-K_\infty^\star$. Theorems 5 and 6 connect the count expansion to the onset expansion:
+\[
+ \mathcal E_N=B_N d^2+o_N(d^2)\quad(N\ge6),\qquad
+ \lim_{N\to\infty}N^3B_N=
+ \lim_{\substack{N\to\infty\\ d\downarrow0}}\frac{N^3\mathcal E_N}{d^2}
+ =\frac{\zeta(3)L^2 k_0^2}{4\pi^3D_r}. \tag{19}
+\]
+The high harmonics of the continuous spring traces are proportional to the purchased budget. This extra small factor and a separate scaling of the affine opening make the count estimate uniform down to onset. The relative remainder in (J1) is $O(N^{-1})$. It is an upper bound on the error order, with geometry-dependent constants.
+
+\textbf{Identical springs.} Exactly $N$ identical springs give the same leading joint cost at even counts. An odd count leaves at least one site of imbalance between the two sides. The admissible tilt of the opening converts that imbalance into a larger loss. Equation (K1) gives the relative excess at odd counts as $C_0^2/(A E_0 N^2)$ to leading order, about $0.666656/N^2$ and $0.666551/N^2$ in the two examples. At seven identical springs (K2) gives normalized free work in $(1.10948795,1.10948796)$ and $(1.10887605,1.10887606)$, respectively. Six already achieve the larger continuous slopes in Appendix F. Seven identical springs require more total stiffness than six near onset. On the same optimal seven positions the loss can be removed to first order by giving each of the three springs in one row $4/3$ times the stiffness of each of the four in the other. Allowing independent stiffnesses removes the integer obstruction. These comparisons concern total normal stiffness at a specified stress.
+
 \section{Discussion and conclusions}
 
 The placement and count decisions have different mechanical origins. The critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
 
 For a prescribed target in the theorem's range, the design calculation begins with the continuous row problem (15). Once the budget is known, (7) gives the leading penalty for a total count and (14) distributes that penalty between rows. For a specified finite grid, (B1) provides a separate stability test. The benchmark shows why the leading term alone cannot certify a coarse design.
 
-Two restrictions matter in interpreting the result. First, the clearance stays positive as $N$ increases. Moving a row toward a free edge on the scale of the pitch changes the local compliance problem. Second, the target is fixed as the count increases. The theorem does not rank all layouts with a small prescribed number of screws as the target approaches free buckling. In particular, the equal count split is an asymptotic conclusion.
+Two restrictions matter in interpreting the result. First, the clearance stays positive as $N$ increases. Moving a row toward a free edge on the scale of the pitch changes the local compliance problem. Second, the equal count split describes a large-count optimum. At fixed small counts the available phase moments matter. If every spring must be identical, prescribing an odd count can make the excess larger than at the preceding even count.
 
 At fixed count two the order of limits changes the placement decision. Appendix E proves that the unique optimal limiting design in both examples places two equal springs on the middle line half a period apart. Its cost divided by $d$ tends to 46703.66745 and 16631.87943 N/(mm MPa), respectively. In contrast, a design restricted to the two outermost levels has a strictly larger leading cost by compactness. The proof tests the gap throughout the overlap. Checking only its two endpoints gives a different coefficient.
 
-Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. These count thresholds apply to the stated geometries and variable stiffnesses. For one and two sites Appendix G proves that the exact optimal locations persist over a nonzero stress interval. Its endpoint is unknown.
+Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. Appendix H extends the two thresholds to a geometric range, while the precise maximizing coordinates for four and five sites in Appendix F use the two reference shapes. For one and two sites Appendix G proves that the exact optimal locations persist over a nonzero stress interval. Its endpoint is unknown.
 
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force--displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
 
@@ -832,6 +847,321 @@ Indeed the two gaps through second order are $1\pm(\rho\tau z+s)+\rho P'(0)zs/B_
  W_{d,\rho}\le-c(z^2+\delta^2)-\tau |m|-B_0\eta/2 .
 \]
 Every distinct nearby layout fails at budget $K_c$, hence also at any smaller budget. This contradicts the proposed sequence and proves the theorem.
+
+\section{A geometric range for the count thresholds}
+
+\textbf{Theorem 4.} In the model of Section 2, a sufficient range, with independent variation subject to the displayed bounds, is
+\[
+ \frac14\le\nu<\frac12,\qquad
+ 0<\frac bL\le .16,\qquad
+ 0<\frac ob\le .30,\qquad
+ \frac oL\le .042,\qquad
+ .10\le\frac{\epsilon}{o}\le .48 . \tag{H1}
+\]
+For independently selectable positive strengths at onset, all optimal triples are centered. The first count at which a single transverse level is strictly suboptimal is four. The first count attaining the continuous slope is six. The conclusions about these two first counts also hold for identical springs. For the latter class only even counts from six on attain the slope. The four-site construction below proves strict improvement throughout (H1). The stronger identification of the global four-site optimum in Appendix F uses additional tests specific to those examples.
+
+\textbf{Shape estimates.} Use the normalization of Appendix E, put $r=\rho$, $z=qo/\sqrt2$, $\delta=z^2/6$ and let $S_c=S(0)$. The isolation test in Appendix A holds since $2(1-\nu)(\pi/b)^2>\nu^2q^2$. Here $z<.19$. The two positive hyperbolic terms of the mode imply that $P$ and $S$ are convex combinations, separately, of $\sinh(\xi v)/\sinh\xi$ and $\cosh(\xi v)/\cosh\xi$ with $\xi=r_\pm o/2\le z$. The common shift $(b-o)/2$ is positive. Thus
+\[
+ 1-\delta\le P(v)/v\le1,\qquad
+ .98<S_c\le S\le1,\qquad |P''|,|S''|\le z^2 .
+ \tag{H2}
+\]
+Use the continuous ratio at zero and $\sinh z/z\le(1-z^2/6)^{-1}$ by the series. Also $P/S$ is strictly increasing since the two sheet shapes in their ratio increase and decrease respectively on this overlap. The moment condition gives $\phi''(b/2)=\nu q^2\phi(b/2)$. Throughout $[0,b/2]$ the curvature lies between this value divided by $\cosh(qb/\sqrt2)$ and the value itself. Integrating twice from the symmetry plane and taking the difference at $b/2,b/2-o$ gives
+\[
+ .82\delta<\frac{\nu q^2o(b-o)}{4\cosh(qb/\sqrt2)}
+ \le\sqrt\chi\le\frac{\nu q^2o(b-o)}{2(2-.064)}<.034<.04\le r .
+ \tag{H3}
+\]
+Indeed $\cosh(qb/\sqrt2)<2$, $(b-o)/o\ge7/3$ and $o(b-o)\le b^2/4$. The upper curvature bound gives $\Delta_0/\phi(b/2)\le\nu q^2o(b-o)/2<.064$, so $\Sigma_0/\phi(b/2)>2-.064$. Thus (5) holds, including $S(r)^2>\chi(2+P(r)^2)$.
+
+\textbf{Feasible tests.} In units of $\Delta_0$ use a unit vector $a$, a vector $b'$ with $t=|b'|\le .82$, and phase direction $n=(\cos qx,\sin qx)$. The sampled opening and denominator are
+\[
+ H+vD+P(v)a\cdot n+S(v)b'\cdot n,\qquad
+ 1+\chi t^2,\qquad H\pm D=|a\pm b'|.
+\]
+These endpoint choices are feasible everywhere. In fact $1\le H\le\sqrt{1+t^2}$, $|D|\le t$, and $(H+vD)^2-|va+b'|^2=(1-v^2)(1-D^2)$. Dividing by the sum gives a margin of at least $.07(1-v^2)$ since the sum is at most $2(\sqrt{1+t^2}+t)$. Linear interpolation in (H2) costs at most $(1+t)z^2(1-v^2)/2$. If $b'=u a$, the affine part is $1+uv$.
+
+On a single level take $u=-v$ and average over opposite directions. The mean square is at most $(1-v^2)^2+v^2<1$ off center. At the center the value is at most one by $b'=0$. A regular triple achieves one since the true affine midpoint is at least $|a|$ even for general amplitudes, and $S_c^2/2>\chi$. More generally equality there requires and suffices that $\mathbb E n=0$ and $S_c^2\mathbb E(nn^T)\succeq\chi I$, by taking signed small parallel tests and then using the midpoint bound. Here $\mathbb E$ uses the purchased probability weights.
+
+\textbf{Excluding mixed triples.} Repeat a site with split weight if necessary. In a single closed half order $0\le v_1\le v_2\le v_3$ after reflection. Set $u=-P(v_2)/S(v_2)$ and choose $a$ perpendicular to $n_1$ with $a\cdot n_3\le0$. All gaps are at most one and the denominator exceeds one if $v_2>0$. If $v_2=0<v_3$, use $a=-n_3$, $u=0$. It remains to exclude heights $-x<0\le y\le w$, $w>0$.
+
+Suppose the minimum quotient is at least one. Put $c_i=a\cdot n_i$, $E_2=\mathbb E(Pc)^2$ (mean of the squares), $M=\mathbb E(Sn)$. Opposite tests at $b'=0$ give $2|\mathbb E(Pc)|\le E_2$. Average opposite $a$ with the same $b'$ of length $t=\sqrt{E_2}$ opposed to $M$. The affine slope changes sign. The averaged numerator is at most $1+2t^2-2t|M|+(\sqrt{E_2}+.8t)^2$. Consequently
+\[
+ 2|\mathbb E(Pc)|\le E_2,\qquad |M|\le2.62\sqrt{E_2}.
+ \tag{H4}
+\]
+For $E_2=0$ take $t\downarrow0$. At $y=0$, testing perpendicular to $n_1$ forces $c_3=0$ by the first inequality, then $M=0$ and all phases are collinear.
+
+For $y>0$ set $T=P(y)/S(y)$ and use $u=-T$. Choose $a$ with
+\[
+ c_1=k=\frac{xT}{P(x)+S(x)T},\qquad
+ c_3=k\cos\alpha-\sqrt{1-k^2}|\sin\alpha|,
+\]
+where $\alpha$ separates $n_1,n_3$. Here $k\le T/.99<.83$. The first gap is one and the second at most one. The third must exceed one, forcing $c_3>wT/(P(w)-S(w)T)\ge T$. Comparing with $k$ gives
+\[
+ .01>P(w)/w-P(x)/x>T(S(x)/x+S(w)/w).
+\]
+Hence $T<.01021w$, and $\sqrt{1-k^2}|\sin\alpha|<k-T$ gives $|\sin\alpha|<.019T$, $\cos\alpha>.999$. Reset $a\perp n_1$. Then $\sqrt{E_2}<.0082$ and $|M|<.022$. Denote the three weights by $w_i$. Projection onto $n_1$ and the reverse triangle inequality yield $.98(.999)(1-w_2)-w_2<.022$ and $.98w_2-(1-w_2)<.022$. Thus $.48<w_2<.52$, and projection also gives $n_1\cdot n_2<-.75$. Taking $a=n_1$, $b'=0$ bounds the gaps by $1,1-.75P(y),1+P(w)$, hence $w_2P(y)\le3w_3P(w)$.
+
+Return to $a\perp n_1$. If $E_2>0$, the two nonzero terms $w_iP(v_i)c_i$ have opposite signs and absolute ratio between $3/7$ and $7/3$ by (H4) and $E_2\le .8\mathbb E|Pc|$. Therefore
+\[
+ \begin{aligned}
+ E_2&\le w_2c_2^2 P(y)[P(y)+7P(w)]<.046w_2c_2^2,\\
+ |M|&\ge [.98-(7/3)P(y)/P(w)]w_2|c_2|>.95w_2|c_2|.
+ \end{aligned}
+\]
+This contradicts $.95^2(.48)>2.62^2(.046)$. Thus $E_2=0$ and $M=0$, again forcing collinearity.
+
+Write $n_i=\sigma_i n$, $\sigma_i=\pm1$. Stationarity at the perpendicular test, rotating $a$ and varying $u$ separately, gives $\mathbb E(\sigma P)=\mathbb E v=0$. Since $\mathbb E(\sigma S)=0$, the singleton sign occurs at the middle height by strict increase of $P/S$ and weighted averaging. Orient $n$ so $\sigma_2=-1$. Then $(1-w_2)/w_2\le1/.98$. For $X=v-\sigma P$, $\mathbb E X=0$ and $|X|\le .8\delta$ except at the singleton. The mean identity bounds its second moment by
+\[
+ \mathbb E X^2\le (.8\delta)^2(1-w_2)/w_2<\chi .
+\]
+Choosing $a\cdot n=-u$, $b'=ua$ now gives gaps $1+uX-u^2\sigma S$ whose mean square is $1+u^2\mathbb E X^2+O(u^3)$, below the denominator for small positive $u$. This excludes all mixed triples. At most two centered sites cannot have both zero mean and full rank. Thus the best one- and two-site designs cannot reach one. For two sites (E2) and its unique centered attaining pair extend to (H1) with $\tau=\min_{0\le u\le1}T(u)$, taking any minimizing $z_*$ in the proof. Indeed $\tau\in(.99,1]$ by (H2), $S(u)\ge u$ since $S'(1)\le z^2<1$, and the ellipse argument uses $4\chi<1$. For the competing layouts $B(v)=P(v)+\tau S(v)$ is strictly increasing and positive on $[-.8,.8]$ by (H2) and $P'\ge1-\delta$. Hence the same projection gives $B(-x)<B(y)$, $\tau y/B(y)<1$ for $0<y\le x\le .8$. No uniqueness of the scalar minimizer is needed.
+
+For one site (E3) also extends. Put $h_c=1-S_c$. The same curvature bound used in (H3), integrated on the two halves of the overlap about its midpoint, gives $h_c\ge\nu q^2o^2/[8\cosh(qb/\sqrt2)]\ge3\delta/16$. Also $1-\tau\le\delta$ and $z_*>0$ since $T(0)>1$. Repeat the interpolation proof of (E3) up to $t=10$, replacing $1/6$ by $1/22$ in the rationalization and $.005$ by $\delta<1/22$. Since $d_0\le z_*\delta/(1+z_*)$ and $d_1\ge z_*h_c/(1+z_*)$, one has $d_1>10\chi d_0$. For $t\ge10$ the bound from $H\ge t$ suffices since $10h_c/\sqrt{1+100\chi}>h_c+\delta$. The same reflected trials exclude all off-center positions.
+
+\textbf{Four and six.} Put $p=P(r),s=S(r)$. Place two equal antipodal pairs on the extreme levels with perpendicular axes and equal row budgets. For arbitrary amplitudes the affine mean square is at least $|a|^2+r^2|b'|^2$ by the endpoint bound. The oscillatory contribution is $[(pa_1+sb'_1)^2+(-pa_2+sb'_2)^2]/2$. The least generalized eigenvalue $R$ of either block solves
+\[
+ (1+p^2/2-R)(r^2+s^2/2-\chi R)=p^2s^2/4. \tag{H5}
+\]
+The smaller root exceeds one by positive definiteness at one, since $r^2>\chi$. Equality uses $a$ along the first axis, $b'=-psa/[2(r^2+s^2/2-\chi R)]$. This is feasible since $R\le 1+p^2/2$ and $r^2>\chi R$ in (H1) by the upper bound $\sqrt\chi<.034$ from (H3). Thus $|b'|\le r/.98<.82$.
+
+Finally the phase average of the base wave bounds the normalized value by $1+p^2/2$. Equality requires support on the extreme levels and constant phase work. This kills the first moment of the row difference and second moment of the sum. Stationarity under $b'=ua$ kills the mass difference, first moment of the sum and second moment of the difference, with respective factors $r+ps/2,s+rp,ps/2$. Conversely these conditions integrate every free squared opening exactly. Each row needs three sites since the weighted Gram matrix of $1,e^{iqx},e^{2iqx}$ must be the identity. Equality at three forces equal weights and cube-root phases by unitarity. This last argument only needs (5) and the spectral hypotheses, since infinitesimal parallel tests are feasible by strict interior slack and the positive inward slopes at the endpoints. It will be used in Appendix I.
+
+\textbf{A comparison at positive load.} If two design classes have free works bounded respectively below by $J_a$ and above by $J_b<J_a$, the first is strictly cheaper when $LC^2d<J_a-J_b$ in the norm of Appendix E. Indeed its upper cost is $Ld/(J_a-LC^2d)$ and the other costs at least $Ld/J_b$. This compares the quadrature pairs in (H5) with every single level using the gap $\Delta_0^2(R-1)$. It also compares regular triples on the two rows with every five-site design in Appendix F using $\Delta_0^2(A-R_5)$, $A=1+p^2/2$. The trace estimate (F26) of the placement supplement gives $LC^2<1512$ in the reference units through $d=.022$ MPa. Conservative inclusive endpoints for the two comparisons, respectively, are $5.8\,10^{-7},8.0\,10^{-7}$ MPa at 20 mm and $1.6\,10^{-6},2.2\,10^{-6}$ MPa at 40 mm. These bounds concern strict ordering, not persistence of every maximizing coordinate.
+
+\section{The exact second-order problem at fixed count}
+
+\textbf{Theorem 5.} Assume Sections 2 and 3, including (5), and independently variable strengths. Set $j_0=\mathfrak b/2$, $k_0=L/j_0$. Let $\mathcal M_N$ consist of probability measures on at most $N$ sites satisfying the equality conditions at the end of Appendix H. Write $\lambda_*$ for the equal uniform row probability. For every fixed $N\ge6$,
+\[
+ K_N^\star-K_\infty^\star=B_Nd^2+o_N(d^2),\qquad 0<B_N<\infty .
+ \tag{I1}
+\]
+For smaller counts the difference is $(L/J_N-k_0)d+O_N(d^2)$ when $J_N=\max_\lambda J(\lambda)>0$, using the free work of Appendix E. Its linear coefficient is strictly positive. A zero $J_N$ precludes any positive increment. Thus in particular both examples pass from linear to quadratic loss at six.
+
+\textbf{An explicit coefficient formula.} Use the full stable space $F_s$ after removing the affine kernel and all four free carrier coordinates. Equip it with the energy $H_s=B-\sigma_0G$, without division by $L$. For a phase $\theta$ let $g_\theta^0=\Delta_0+F(y)\cos(qx-\theta)$. Its two zeros $P_\pm^\theta$ are the translates of those in Section 8.2, indexed by $v=\pm1$. Define
+\[
+ \begin{aligned}
+ D_\theta f&=Cf-\tfrac{1-v}2 Cf(P_-^\theta)-\tfrac{1+v}2 Cf(P_+^\theta),\\
+ Z_{\lambda,\theta}f&=\int g_\theta^0 D_\theta f\,d\lambda,\qquad
+ W_\lambda(\theta)=\|Z_{\lambda,\theta}\|_{H_s^{-1}}^2 .
+ \end{aligned} \tag{I2}
+\]
+Let $\mathcal P_2^0$ be the real zero-mean trigonometric polynomials of degree at most two. Then
+\[
+ \boxed{
+ B_N=\frac{k_0^2}{j_0}
+ \left[\min_{\lambda\in\mathcal M_N,\ h\in\mathcal P_2^0}
+  \max_\theta\{W_\lambda(\theta)-h(\theta)\}-W_*\right],
+ \qquad W_*=\frac{J}{4L}.
+ } \tag{I3}
+\]
+Here $J$ without a design argument denotes (17). In fact $Z_{\lambda_*,0}=z_{\rm ext}/(2L)$ by (C1), and $W_{\lambda_*}$ is constant. Formula (I3) is a finite design and phase extremum with explicit spectral kernels. It does not assert that the optimizing coordinates have elementary expressions.
+
+One may compute (I2) by (C3) with the load $g_\theta^0\lambda$ minus its two affine resultant weights at the moving zeros. The weights are $\int g_\theta^0(1\pm v)/2\,d\lambda=\Delta_0/2$ by the moments. Use force moments, dividing the density inverse by $L$, and remove both sheets' fundamental poles. The zero harmonic is equilibrated. Equivalently sum $|Z_{\lambda,\theta}e_i|^2$ over any $H_s$-orthonormal stable basis. Beyond spatial harmonic $M$ satisfying (C5), each sheet's force variation is bounded by $2\Delta_0$, giving uniform error at most $16\Delta_0^2/(LcD_sq^3 M^2)$ by the same proof. A uniform kernel error perturbs the minimum of maxima by at most that error. For fixed $\lambda$ the inner minimum of maxima also equals the largest average of $W_\lambda$ on at most five phases with probability weights integrating the first two harmonics to zero. Indeed at a minimizing polynomial the convex hull of the four harmonic coordinates of its active phases contains zero, or strict separation yields a descent direction by compactness. In four dimensions any such convex combination reduces to five points by eliminating affine dependencies. Conversely any such average is a lower bound. Existence follows from compactness of $\mathcal M_N$, norm continuity of point evaluation on the stable dual, and boundedness of the polynomial coefficients on sublevels by the zero mean and the lower bound on $h$.
+
+\textbf{Necessity.} Finitely many sites and weights form a compact parameter space with collisions allowed. Take a sequence $d\downarrow0$ and feasible designs $\lambda_d$ of budgets $K=k_0d+c_dd^2$ with bounded $c_d$. Such near-minimizers exist by Appendix E and a pair of polygons. Extract $\lambda_d\to\lambda$, $c_d\to c$. Free testing gives $\lambda\in\mathcal M_N$. Put $U_d(\theta)=\int(g_\theta^0)^2d\lambda_d$. Its mean is at most $j_0$ and $U_d\ge Ld/K=j_0-O(d)$. Consequently $h_d=(U_d-\langle U_d\rangle)/(k_0d)$ is bounded in $\mathcal P_2^0$ by its Fourier integrals. Pass to a limit $h$.
+
+Test the carrier with added stable displacement $df$ and affine correction producing the gap $g_\theta^0+dD_\theta f$. A further constant $o(d)$ restores feasibility uniformly for bounded $f$ and all phases. Indeed possible negative minima approach the two base zeros, and $D_\theta f$ vanishes there with a common Hölder modulus. The target work is
+\[
+ -Ld+KU_d(\theta)+d^2\{H_s[f]+2k_0 Z_{\lambda,\theta}f\}+o(d^2).
+\]
+Minimize the braces by the negative Riesz representative times $k_0$. Dropping the nonpositive mean deficit now requires $cj_0\ge k_0^2\max_\theta(W_\lambda-h)$. This lower test allows the actual sites to move off the rows and the limiting sites to coalesce.
+
+\textbf{Realizability of the correction.} Fix $\lambda\in\mathcal M_N$. Within just one row vary positive masses at fixed row total and vary phases. The differential of the first two complex moments has real rank four. Otherwise a nonzero real combination of the four harmonics would take one constant value and have zero derivative at every positive site of the row. Subtracting that constant gives at least three double zeros, impossible for a nonzero trigonometric polynomial of degree two by multiplying by $e^{2iqx}$. The coefficients of both harmonics in $(g_\theta^0)^2$ are nonzero on this row. Thus an $O(d)$ perturbation of weights and phases realizes
+\[
+ U_d=j_0+k_0d h+O(d^2)
+\]
+for any prescribed $h$, with the same count. A linear path in local coordinates suffices. On any free field of bounded amplitudes and affine opening the change of work is $O(d)$, and after division by $d$ the first variation converges continuously in these coordinates.
+
+\textbf{Sufficiency on the entire cone.} Use this path and $K=k_0d+cd^2$ with $cj_0>k_0^2\max(W_\lambda-h)$. If negative tests existed along a sequence, normalize the free carrier to $G=L$. A zero carrier is stable. Write $f_d$ for the stable part. The free gap repair in Appendix E and $J(\lambda_d)\ge j_0-O(d)$ imply $\|f_d\|=O(d)$ by solving the quadratic bound for negative work. For the latter estimate, affine openings of free minimizing fields stay bounded since the strip is strictly interior, and the unperturbed work is at least $j_0$. The actual affine coefficients are bounded as well, since the purchased mean square is bounded, the carrier is bounded and the physical endpoint inequalities bound the negative parts of the affine endpoint values. Passing to a subsequence, the limiting free gap must minimize for $\lambda$. By exact integration of free squares and Section 3 it is $g_\theta^0$ for some $\theta$.
+
+For clarity, write the current carrier amplitude as the complex function $A(y)$, with gap oscillation $\Re(e^{iqx}A(y))$. Let $l$ interpolate $|A(0)|,|A(o)|$. The gap $g^b=l+\Re(e^{iqx}A(y))$ is feasible near the limiting orbit by strict interior slack and strict inward slopes of $l-|A|$ near both endpoints. At each endpoint choose the phase position $P_\pm^d$ minimizing the current oscillation. These converge to $P_\pm^\theta$. The actual affine opening at each end is at least $l-Cf_d(P_\pm^d)$ there. Interpolation gives a lower gap on both rows by adding to $g^b$ the expression $D_\theta f_d$ with the current points substituted. This lower gap is positive there for small $d$ by strict row slack. Hence squaring preserves the bound. The unperturbed work on $g^b$ is at least $j_0$, and the path variation on it is $k_0dh(\theta)+o(d)$. The stable cross term uses $Z_{\lambda,\theta}$ with $o(d)$ error by uniform continuity of stable unit traces. The resulting work divided by $d^2$ is bounded below by
+\[
+ cj_0+k_0^2 h(\theta)+H_s[f_d/d]+2k_0 Z_{\lambda,\theta}(f_d/d)+o(1)
+ \ \ge\ cj_0-k_0^2(W_\lambda(\theta)-h(\theta))+o(1).
+\]
+This contradicts negativity. Letting $c$ decrease to the bound and subtracting (17) proves the formula.
+
+\textbf{Strictness and six sites.} Translation averaging and polarization give
+\[
+ \langle W_\lambda\rangle-W_*=
+ \left\langle\|Z_{\lambda,\theta}-Z_{\lambda_*,\theta}\|_{H_s^{-1}}^2\right\rangle .
+ \tag{I4}
+\]
+Indeed translating back to phase zero averages the design to $\lambda_*$ and acts isometrically on $F_s$. Equality would annihilate every stable test. The mean in the original phase coordinates of the difference functional is $\Delta_0\int Cf\,d(\lambda-\lambda_*)$, as the endpoint terms cancel. High spatial harmonics $|m|\ge2$ admit arbitrary independent smooth row values, so all those moments of the row differences vanish. The other moments already agree. Fourier uniqueness contradicts atomicity. Compactness now gives strict positivity for fixed $N$.
+
+At six sites the rows are equilateral triples. Translation by one third of a period preserves the design, so averaging any competing $h$ over the three translations removes it without increasing the maximum. Up to reflection and translation only a relative angle $\alpha\in[0,\pi/3]$ remains. Thus the exact six-site coefficient is
+\[
+ B_6=\frac{k_0^2}{j_0}
+ \left[\min_{0\le\alpha\le\pi/3}
+ \max_{0\le\theta\le2\pi/3}W_{\lambda(\alpha)}(\theta)-W_*\right].
+ \tag{I5}
+\]
+Here $\lambda(\alpha)$ gives mass $1/6$ to phases $2\pi i/3$ on one row and $2\pi i/3+\alpha$ on the other, $i=0,1,2$. Unperturbed equal springs already realize this coefficient at the minimizing offset. An elementary minimizing angle is not assumed.
+
+\section{Uniform count law down to onset}
+
+\textbf{Theorem 6.} Fix the geometry and hypotheses of Theorem 1. There are $d_1>0$, a count $N_0$ and a finite constant $C$ independent of $d,N$ such that
+\[
+ \left|\frac{N^3(K_N^\star-K_\infty^\star)}
+ {32\zeta(3)\gamma b_*^2}-1\right|\le\frac C N
+ \qquad (0<d\le d_1,\ N\ge N_0).
+ \tag{J1}
+\]
+Here $b_*=K_\infty^\star/2$ and $\gamma$ is (9). The constants may depend on clearance. In particular
+\[
+ \lim_{\substack{d\downarrow0\\N\to\infty}}
+ \frac{N^3(K_N^\star-K_\infty^\star)}{d^2}
+ =\lim_{N\to\infty}N^3B_N
+ =\frac{\zeta(3)L^2 k_0^2}{4\pi^3D_r}.
+ \tag{J2}
+\]
+The joint limit concerns the leading coefficient. The cubic correction in (18) follows along joint paths with $N^{-1}=o(d)$ in fixed stress units. No condition on the path is needed in (J2).
+
+\textbf{Upper estimate.} Write $b'=b_*$ locally, so $b'\asymp d$. A difficulty at onset is the loss of stiffness on the two relative affine modes. In Section 7 give the complement $w=f+l$, stable plus relative affine, the norm
+\[
+ \|w\|_{b'}^2=\|f\|_{H_s}^2+b'(|l(y_1)|^2+|l(y_2)|^2).
+\]
+The continuous form $H$ is uniformly equivalent to this norm. Indeed the stable target energy controls $f$ and the row work controls the two affine values after subtracting its stable traces. Constants below are uniform after reducing $d_1$.
+
+Normalize the carrier by $G=L$. At fixed carrier, comparison with a bounded feasible affine opening gives bounded row traces in mean square and $f=O(\sqrt{b'})$ for the continuous constrained minimizer. The affine coefficients are bounded. Removing $f$ and repairing by a constant of order $\|f\|$ improves the estimate to $f=O(b')$ by minimality. At zero order the affine minimizer is unique. It interpolates the endpoint amplitudes when feasible, and in general minimizes a strictly convex two-row work over the closed feasible affine set. This minimum and its minimizer are continuous in the carrier by compactness and the constant repair argument. More explicitly, along any sequence tending to a carrier at $d=0$, the stable part vanishes and comparison with each feasible free opening gives the unique limiting affine minimizer. By Section 3 the limiting minimum row work minus $j_0$ vanishes only on the base orbit. Hence on a fixed closed neighborhood $U$ of that orbit there is a common open gap on fixed bands around the two rows, with $\sum_r\psi_r$ bounded below. Outside $U$ the margin $\Phi$ is at least $c b'$ for some $c>0$, by the same compactness argument and $Ld/(2b')\to j_0$.
+
+For carriers in $U$, the constant-opening test gives pressure mass $O(b')$. The scaled estimate of Lemma 2 therefore gives
+\[
+ |\widehat g_{a,r}(m)|\le C b'e^{-\beta|m|}\qquad (|m|\ge2).
+ \tag{J3}
+\]
+The finitely many noncarrier harmonics omitted from the large-frequency proof obey the estimate by the stable bound. The low carrier coefficients are bounded. For $n_r\asymp N$, quadrature of the square thus costs $O(b'^2 e^{-cN})$ in work, since the low polynomial square is integrated exactly for $n_r\ge3$. In the residual of Lemma 3 the affine test sees only the mean alias, of size $O(b'^2 e^{-cN})$ before scaling. Its scaled norm is $O(b'^{3/2}e^{-cN})$. The other low blocks are uniformly bounded on the stable space. The zero block couples stable and affine components, but all its scaled residuals are exponentially small with norm $O(b'^{3/2}e^{-cN})$.
+
+For precision, the compliance expansion of Section 7 is uniform for stress in this compact interval by the same scaled coercivity and cutoff proof. The paired aliases of $|j|<n_r/2$ have scalar error bounded by $C(1+j^2)n_r^{-5}$ after summing over the nonzero multiples. The matrix error is bounded by the sum of squared row components times $C|m|^{-5}$. Equation (J3) bounds the discarded tail including any alias into the zero block. Thus (13) has absolute error $O(b'^2N^{-5})$. In the scaled complement norm the grid form error is $O(N^{-3/2})$ by the product estimate of Section 7 applied to the traces multiplied by $\sqrt{b'}$. The affine-affine error vanishes for the uncorrected grid. The inverse changes by $O(N^{-3/2})$ in these norms.
+
+Purchase on each row
+\[
+ b_{r,N}=b'+2\zeta(3)\gamma b'^2 n_r^{-3}
+               +\gamma b'^2 N^{-4}. \tag{J4}
+\]
+This adds $O(b'N^{-3})$ to the scaled operator and $O(b'^{3/2}N^{-3})$ to the scaled residual. The original residual has norm $O(b'N^{-3/2})$ on $U$. The inverse and residual changes therefore affect its squared norm by $O(b'^2 N^{-9/2})$. The margin in (J4) dominates this and the quadrature error for large $N$. Outside $U$, even the general trace estimate bounds the work perturbation by $O(b'N^{-3/2})$ and the squared residual by $O(b'N^{-3})$, since the minimizing row traces are bounded in $H^{3/2}$ by the stable and affine estimates. The margin $c b'$ suffices. Section 7.3 proves feasibility. Rounding the equal split changes the sum of inverse cubes by $O(N^{-5})$. This gives the upper half of (J1).
+
+\textbf{Lower estimate.} By the upper bound restrict to feasible budgets with $\delta=K-2b'\le C b'^2 N^{-3}$. The bands, exposure slope, perturbation radius and positive lower bound on $\psi_*$ in Section 5 can all be chosen uniformly. So can (10). Indeed $D_\tau$ has bounded Lipschitz constant and vanishing mean uniformly, by the uniform first derivative bounds. The small-step test in Section 6.1 then puts the minimizing perturbation inside the common radius. In moving the forces to the rows use exponent $5/6$ in Section 6.2 and retain the mass factor. The root mean square movement in the dual norm is at most
+\[
+ C(K^{1/6}\delta^{5/6}+\delta)\le C N^{-1}\sqrt{\delta}.
+\]
+Here $\sum k_i\ell_i=O(\delta)$ and the second term follows by weighted Cauchy-Schwarz in (10). Thus the moved mean square error is at most $\psi_*\delta(1+C/N)$.
+
+There exists $A\ge1$ such that uniformly for every integer $m$,
+\[
+ R_m^V\succeq\frac{\gamma I}{(|m|+A)^3}.
+\]
+For large $m$ use the uniform $O(|m|^{-5})$ remainder of the clamped band symbol. For the finitely many remaining indices use continuity and positive definiteness. At phase harmonic $j$ of row $r$ let $P=P_{rj}(j)$, $G_j=b'\widehat g_r(j)$ and $a=A+|j|$. The diagonal and the shifted moments together contribute at least
+\[
+ \frac{\gamma}{a^3}|P-G_j|^2+
+  2\gamma |P|^2\sum_{k\ge1}(kN_r+a)^{-3}.
+\]
+For the second term integrate (11) with weight $u^2e^{-au}/2$ on $(0,\infty)$ for both signs. With no sites take $P=0$ and retain only the diagonal. Since $kN_r+a\le k(N_r+a)$, minimizing the resulting quadratic over complex $P$ gives a lower bound
+\[
+ \frac{2\gamma\zeta(3)|G_j|^2}{(N_r+a)^3+2\zeta(3)a^3}
+ \ \ge\ \frac{2\gamma\zeta(3)|G_j|^2}{(N_r+D a)^3},
+ \qquad D=1+(2\zeta(3))^{1/3}.
+\]
+This last bound holds for $N_r=0$ too. Sum in $j$ and use Jensen with probabilities $|\widehat g_r(j)|^2/\psi_*$. Their mean $|j|$ is uniformly bounded by $M_1$ by Section 5 or (J3). A second application of convexity across rows gives
+\[
+ \delta(1+C/N)\ge
+ 2\gamma\zeta(3)b'^2\sum_r [N_r+D(A+M_1)]^{-3}
+ \ge \frac{32\gamma\zeta(3)b'^2}{[N+2D(A+M_1)]^3}.
+ \tag{J5}
+\]
+This proves (J1). Substitute (6) to obtain the joint limit. Alternatively first take $d\downarrow0$ at each fixed $N\ge N_0$ using (I1), then send $N$ to infinity. Both give (J2). Together with strictness at the finitely many smaller counts this yields constants $0<c_1<c_2$ and a common small interval on which
+\[
+ c_1d^2/N^3\le K_N^\star-K_\infty^\star\le c_2d^2/N^3
+ \qquad(N\ge6).
+\]
+The constants and the onset of the asymptotic count range in (J1) are existence bounds. A specified coarse grid still requires a separate test such as (B1).
+
+\section{The cost of requiring identical springs}
+
+Here $K_N^{=}$ requires \textbf{exactly} $N$ equal positive strengths. Counts include multiplicities. With at most $N$ one could omit a site. Put $r=\rho$, $p=P(r)$, $s=S(r)$ and
+\[
+ A=1+p^2/2,\qquad B_0=r^2+s^2/2,\qquad
+ C_0=r+ps/2,\qquad E_0=B_0-\chi A>0.
+\]
+\textbf{Theorem 7.} Under Sections 2 and 3 including (5), along arbitrary joint paths $d\downarrow0$, $N\to\infty$,
+\[
+ \boxed{
+ K_N^{=}-K_\infty^\star\ \sim\
+ \begin{cases}
+  32\zeta(3)\gamma b_*^2/N^3,& N\ \text{even},\\
+  K_\infty^\star C_0^2/(A E_0 N^2),& N\ \text{odd}.
+ \end{cases}} \tag{K1}
+\]
+The even result follows from (J1) and the equal allocation in (J4). The odd result includes arbitrary placements, even away from the rows. Two regular grids with counts differing by one attain its leading coefficient. This inverse square arises from integer allocation on two lines. It needs no continuously distributed area of springs.
+
+\textbf{Exact odd counts at onset.} For every sufficiently large odd $N$ the exact normalized maximum free work for equal strengths is the smaller root
+\[
+ (A-R)(B_0-\chi R)=C_0^2/N^2.
+ \tag{K2}
+\]
+In (H1) this holds for every odd $N\ge11$. In both reference geometries it holds for \textbf{every odd $N\ge7$}. To see why transverse motion cannot improve the two rows, set
+\[
+ c(v)=v+P(v)S(v)/2,\quad m=\min_{[0,r]}P',\quad
+ M=\max_{[0,r]}c',\quad E=B_0-\chi R.
+\]
+The smaller root lies in $(0,A)$ by $C_0^2\le A B_0$ and $E_0>0$. It suffices that the parallel tests of Appendix H are feasible for $0\le t\le C_0/(NE)$ with $u=-t$ and that
+\[
+ N\ge7,\qquad NE_0>2M^2/m^2 . \tag{K3}
+\]
+For fixed geometry satisfying (5), $m>0$ by the positive hyperbolic sums and $M$ is finite. The tests are feasible in an interval about zero. Within (H1) we have $m>.99$, $M<1.53$ by $P'(1)\le1+z^2/2$ and $S'(1)\le z^2$. Use $E_0\ge r^2+.98^2/2-.04^2(1+.8^2/2)$, retaining $r^2=1/4$ in the examples. These estimates give (K3) and $C_0/(NE)<.26$ in the stated ranges.
+
+Assign each site to its closer row, breaking ties arbitrarily. Reflect so that the positive row has a majority. Put $h_i=r-|v_i|$, $h=\sum_i h_i$. Averaging the parallel tests over directions gives numerator $(1-tv_i)^2+(P(v_i)-t S(v_i))^2/2$ at site $i$. The sum of the linear coefficients is $-2\sum_i c(v_i)$ with $\sum_i c(v_i)\ge C_0-Mh$. Define $x=\min(h,C_0/M)$, so $0\le x\le r$. The total loss in the constant terms satisfies
+\[
+ D_0=\tfrac12\sum_i(p^2-P(v_i)^2)
+ \ \ge\ \tfrac12m^2\sum_i(2rh_i-h_i^2)
+ \ \ge\ \tfrac12m^2(2rx-x^2).
+\]
+For the last step reduce the $h_i$ to nonnegative numbers summing to $x$ and use the square of their sum. Choose $t=(C_0-Mx)/(NE)$, which vanishes if $h\ge C_0/M$. Since $v_i^2+S(v_i)^2/2\le B_0$, the summed mean work minus $NR(1+\chi t^2)$ is at most
+\[
+ \frac{C_0^2-(C_0-Mx)^2}{NE}-D_0
+ \le\left(\frac{M^2}{NE}-\frac{m^2}{2}\right)(2rx-x^2)\le0.
+\]
+Here $C_0\le Mr$. Any inward motion gives strict inequality, as does a count difference greater than one at the extreme levels. These bounds apply for arbitrary phases.
+
+Conversely take regular polygons of $(N\pm1)/2$ sites on the respective rows. For the least endpoint interpolant $H+Dv$, $HD=a\cdot b'$ and $D^2\le |b'|^2$ in the notation of Appendix H with general vectors. The affine square averaged with the actual row fractions is at least $|a|^2+r^2|b'|^2+2a\cdot b'/N$. Increasing the endpoint openings only increases this affine work. The first two moments of each row integrate the oscillations exactly, yielding the two equal blocks with diagonal $A,B_0$ and cross entry $C_0/N$. This proves attainability. In the stated ranges of (H1), equality also requires both row moments of orders one and two to vanish separately. Indeed at $t=C_0/(NE)$ every direction must give the minimum, and the derivative of work minus target times denominator with respect to $t$ must vanish identically. The first harmonic coefficients on the two rows are proportional to $(1\mp rt)(\pm p-st)$, and the second to $(\pm p-st)^2$. Each pair and its derivatives form an invertible two-by-two matrix, since $p>st$ and $p>rs t^2$ by $t\le1.5r/(NE_0)$ and (K3) with the preceding numerical bounds. Thus all four moments vanish. The same block calculation proves sufficiency. In particular $A-R=C_0^2/(E_0N^2)+O(N^{-4})$. The fixed-count expansion alone would not justify (K1).
+
+\textbf{A design consequence at seven sites.} In each reference geometry the rows must contain a regular triangle and a square, with arbitrary relative shift at this order. For four unit complex phases the first two power sums give zero first and second elementary symmetric functions. The third is the product times the conjugate first, also zero. Thus the four phases are the roots of $z^4+\text{constant}=0$. With independently adjustable strengths these same positions match the continuous slope by giving the triangle and square half the budget each. The stiffness per triangle site then exceeds that per square site by a factor of $4/3$. Relative to the best seven identical sites this saves a fraction $1-R/A$ in the limiting total stiffness, between $.0135$ and $.0137$ in both examples. Using six identical springs instead also matches the continuous slope. By the finite comparison in Appendix H with gap $\Delta_0^2(A-R)$, the six-site design and the independently weighted seven-site construction each cost strictly less than every seven-identical design through $d=2.1\,10^{-7}$ and $6.0\,10^{-7}$ MPa respectively for the 20 and 40 mm overlaps.
+
+\textbf{Odd lower bound in the full field.} Write $\eta=1/N$, $K_*=K_\infty^\star$. It suffices by the construction below to treat feasible costs $K=K_*[1+O(\eta^2)]$. Normalize the continuous critical field $u_*$ by the free projection of Section 8.2. Then $u_*-u_0=O(d)$ in the energy space including the affine coordinates, by the stable estimate and constant repair. Take an odd free field $h_0$ with gap $\Delta_0(v+S(v)\cos qx)$ and $G[h_0]=L\chi$. Define
+\[
+ h_d=h_0+v(u_*-u_0)
+\]
+by multiplying both sheet differences by the affine coordinate extended across the sheets, choosing fixed gauges. This field is odd under Section 3.3. Its gap is $v g_*+\Delta_0(S-vP)\cos qx$. The last coefficient vanishes at both ends and is bounded by a constant times distance to the nearer end. Uniform $C^1$ convergence and the strict inward derivatives at the base zeros imply $g_*\ge c\,\operatorname{dist}(y,\{0,o\})$ on the overlap. Indeed integrate from the nonnegative boundary values near those zeros and use compact slack elsewhere. Thus $u_*+u h_d$ is feasible for both signs of all sufficiently small $u$, uniformly in $d$.
+
+Average its translates. By (8) at $u=0$ the equal-weight mean distance to the assigned rows is $O(\eta^2)$. The phase-averaged cross trace is uniformly Lipschitz, with opposite row values tending to $\pm\Delta_0^2 C_0$. Orient as above, so its discrete mean is at least $\eta(\Delta_0^2 C_0+o(1))-O(\eta^2)$. The averaged unpurchased cross form vanishes by parity. The unpurchased quadratic term $Q[h_d]$ equals $-Ld\chi+O(d^2)$ by free orthogonality, while the mean squared trace tends to $\Delta_0^2 B_0$. At $u=0$ the work is at most $(K-K_*)\psi_*$. With $u=-\eta C_0/E_0$, divide the nonnegative averaged work by $K_*\Delta_0^2\eta^2$. Since $\psi_*/\Delta_0^2\to A$, this requires
+\[
+ \liminf\frac{K-K_*}{K_*\eta^2}\ge\frac{C_0^2}{A E_0}.
+\]
+\textbf{Odd upper bound.} Use the two polygons above with total cost $K_*(1+c\eta^2)$, $c>C_0^2/(A E_0)$. Let $M_\pm$ be the bilinear continuous row means of gap products, $M=(M_++M_-)/2$, $D=(M_+-M_-)/2$. Relative to $Q_*=Q+K_*M$ the purchased form changes by
+\[
+ K_*[\eta D+c\eta^2 M+c\eta^3 D+\mathcal R_N],
+ \qquad \|\mathcal R_N\|=O(\eta^{3/2}).
+\]
+The norm uses the ordinary energy space with affine coordinates. Section 7.2 gives the operator estimate and (J3) gives $\mathcal R_N[u_*]=o(\eta^2)$ uniformly. Under the involution $M$ is invariant and $D$ changes sign.
+
+If there were negative tests along a joint sequence, the even free carrier must be nonzero. Otherwise the even complement and entire odd sector are coercive with lower bound $c' d$ times the ordinary squared norm, absorbing the perturbation. For the odd sector this follows by separating the odd free wave and affine tilt, whose leading diagonal coefficients are positive by (5) and $r>0$, and absorbing stable cross terms by the free gap. The stable part keeps a fixed positive coefficient. Translate the field to align the even carrier and scale it to that of $u_*$. This merely changes grid origins in the uniform estimates. Write the test as $u_*+w+z$, with $w$ even and carrier-free, $z$ odd. Let $R_*(v)=Q_*(u_*,v)$. Its nonnegative pressure representation in Section 5 and feasibility of both $u_*+w\pm z$ imply
+\[
+ R_*(w)\ge \int |Cz|\,d\omega_*\ge0 .
+\]
+The unperturbed work is exactly $2R_*(w)+Q_*[w]+Q_*[z]$. With $X=\|w\|+\|z\|$, the perturbation is bounded in magnitude by $C d(\eta^2+\eta X+\eta X^2)$ since $D[u_*]=0$. Absorption yields $X=O(\eta)$, stable components $O(\sqrt d\,\eta)$, and $R_*(w)=O(d\eta^2)$.
+
+Pass to a subsequence. The gap of $z/\eta$ converges uniformly to $\Delta_0(l v+S(v)(a_1\cos qx+a_2\sin qx))$. The measure $\omega_*/d$ concentrates at the two base zeros with positive limiting masses by symmetry and the constant-opening test, since $K_*/d\to k_0$. Hence the preceding absolute-value estimate forces $l=a_1$. This step retains the coupling of the tilt to the carrier even though the contact pressure is small.
+
+Divide by $K_*\Delta_0^2\eta^2$. Discard the nonnegative even work and stable target work. The odd quadratic contributes in the limit at least $r^2l^2+(s^2/2-\chi A)|a|^2$. The skew term contributes $2rl+psa_1$, since $D(u_*,w)=0$. The extra purchase contributes $cA$ and the quadrature remainder vanishes by the estimates above. The lower limit is at least
+\[
+ cA+E_0 a_1^2+2C_0a_1+(s^2/2-\chi A)a_2^2
+ \ \ge\ cA-C_0^2/E_0>0 .
+\]
+This contradicts negativity and proves (K1). For any fixed sufficiently small positive $d$ the same estimates give two-sided order $K_*/N^2$ along odd counts. In the lower test the row cross value stays bounded away from zero, so a sufficiently small fixed multiple of $-\eta$ suffices. For the upper bound, coercivity absorbs the skew cross term at a cost bounded by a constant times $d\eta^2$, covered by choosing $c$ large. The explicit odd coefficient in (K1) uses $d\downarrow0$.
+
+\textbf{When sites may be omitted.} If one can choose any count up to $N$ with identical strengths within the chosen design, the free-strength optimum at $N$ is a lower bound. The largest even count at most $N$ gives a matching upper bound at leading order by (J1) and (J4). Thus the leading law is again the even one. For large odd $N$ the ratio of the exact-count excess to that at $N-1$ diverges along every joint path, although the ratio of the total costs tends to one.
 
 \begin{thebibliography}{99}
 
