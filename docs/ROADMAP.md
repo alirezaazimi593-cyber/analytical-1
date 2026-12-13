@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Elastic face slip in the two-plate problem
+
+[Section 8.7 and V1–V12](SLIP_AND_COUNT.md) resolve the small-increment placement, a conditional four-versus-six threshold and the point-normal large-count coefficient for distributed elastic slip. The fully averaged law has an upper bound. The exact leading rate for that model, positive-load persistence of the four-site configuration, competing modes when the spectral screen fails, and calibration on actual joints remain open. Priorities for a member study are matched tangent data, finite spacing and end constraints, prestate transfer and independent comparisons of load, slip and mode.
+
 ## [Extended two-row certificate](PAIR_RECHECK.md)
 
 The remaining sign windows start above 0.020858 and 0.015760 MPa respectively. The upper bounds on the ceiling increments are 0.021014 and 0.015981 MPa. A failed P1 test cannot certify a change in support.

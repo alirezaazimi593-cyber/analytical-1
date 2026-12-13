@@ -4,6 +4,12 @@
 
 This directory is a separate journal manuscript based on [the full review edition](https://github.com/alirezaazimi593-cyber/analytical-1/tree/eb06b5a28a0ec275002ca3521f74648c124fabc1/manuscripts/paper-1-review). The verification files cited here are those of revision `eb06b5a28a0ec275002ca3521f74648c124fabc1`. Both LaTeX documents are independent compilation units. The main text contains the fixed-target proof, two figures and Tables 1 to 4. The Supplement carries the detailed limits, Table 5, the finite-count results and the interval argument. Its Appendix F also contains an unnumbered coefficient table.
 
+## Elastic slip extension
+
+[Section 8.7](article.md#87-how-transfer-through-the-faces-changes-the-count) and the [derivation of V1–V12](../../docs/SLIP_AND_COUNT.md) treat eccentric face slip, a fixed averaging window, four-site cancellation, off-tuning sensitivity and the distinction between point and averaged opening. For the new results use the current checkout. The historical revision above supplies the scalar inputs only. The referenced free eigenvalue brackets are in [intervals.txt](../../verification/analytical_validation/paper1_checks/intervals.txt).
+
+From the repository root run `python3 verification/analytical_validation/slip_count_certificate.py`. The calculation checks both reference geometries, the sufficient inequalities on the whole ratio interval [0,2], and the two 5% tolerance intervals. The count threshold refers to the initial slope. The fixed-target asymptotics permit overlapping observations. The scalar load certificates and parity claims are unchanged.
+
 ## Reading and checking the results
 
 | Question | Main article | Proof or computational input | Scope |

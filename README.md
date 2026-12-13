@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – when face slip changes the minimum count
+
+[Journal manuscript, Section 8.7](manuscripts/paper-1-journal/article.md#87-how-transfer-through-the-faces-changes-the-count) · [Model, proofs and scope](docs/SLIP_AND_COUNT.md) · [Rational check](verification/analytical_validation/slip_count_certificate.py)
+
+With a fixed tangential-to-normal stiffness ratio, two aligned antipodal pairs can recover the continuous initial slope at a specific cancellation ratio. Outside this cancellation six sites are necessary under the stated screens. The two reference overlaps have disjoint 5% tolerance intervals for the aligned four-site prescription with point opening. These are theoretical comparisons for elastic incremental stiffness.
+
 ## Paper 1 – discrete row positions at small positive loads
 
 [Updated article](manuscripts/paper-1-review/article.md) · [Offset guide, coefficient intervals and reproduction](docs/SIX_OFFSET.md)
