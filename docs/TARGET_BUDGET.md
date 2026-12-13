@@ -1,6 +1,12 @@
 # Continuous target budget and the two-row test
 
-[Review manuscript, Section 8.8 and Appendices Q and R](../manuscripts/paper-1-review/article.md) · [TeX](../manuscripts/paper-1-review/article.tex) · [Arithmetic checks](../verification/analytical_validation/reciprocal_score.py)
+## Local transitions and finite evaluation
+
+The article now includes the support laws (S1)–(S3) and the sign estimates (T1)–(T2) below. Theorem 15 adds a quantitative comparison (S6) using the restricted exposure excess $H$. Under strict inward slopes the stiffness transferred to the interior is comparable to $H$ and the saving is comparable to $H^2$. Under the alternative hypotheses of (S9) the two rows move off the cuts and remain equally weighted. The regularity assumptions and order of limits in Appendix S are essential.
+
+For the smaller cone (T3), use $2M+2$ nonnegative angular entries per transverse node, synthesize densities with translates of the normalized squared Fejér kernel and impose the sum of discrete design norms. The recovery test uses two convolutions, giving the fourth power of the multiplier in the score loss. The $O(n^3)$ count covers scalar sign constraints and variables, excluding dense matrix storage. Use the corresponding error in (T5). The older error for (T2) cannot simply be substituted.
+
+[Review manuscript, Section 8.8 and Appendices Q–T](../manuscripts/paper-1-review/article.md) · [TeX](../manuscripts/paper-1-review/article.tex) · [Arithmetic checks](../verification/analytical_validation/reciprocal_score.py)
 
 ## What determines the leading excess?
 

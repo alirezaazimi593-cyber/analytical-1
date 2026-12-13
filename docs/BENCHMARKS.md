@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Scope of Section 8.8 and Appendices S–T
+
+The [article](../manuscripts/paper-1-review/article.md) uses the existing F36 and C26 data. The conservative coverage floors are 95.43% and 90.54% of the attainable increment. The gains over free stress at the certified endpoints are about 1.34% and 0.97%. No new benchmark solve, fitted coefficient, transition location or extension of these intervals is claimed.
+
 ## Interpreting the target ranges
 
 [Target guide](TARGET_BUDGET.md). The projected chord check reproduced the endpoint increments 0.020055 and 0.014470 MPa (9675 and 8911 accepted boxes). The rigid square check returned coverage floors 9543 and 9054 basis points. In the same order the ratios to the upper bounds on the ceiling increment round to 95.44% and 90.55%, and the increases over free stress round to 1.34% and 0.97%. Use 95.43% and 90.54% for conservative lower percentages. There is no new determination of the ceiling or the sign above the endpoints.

@@ -1,5 +1,9 @@
 # The stiffness cost of discrete connections in overlapping plates under unilateral contact
 
+## Changes of support at fixed stress
+
+Section 8.8 separates the share of the attainable increment from the gain over the free stress. Appendix S gives the count laws for selectable strengths and local estimates for the saving that results from allowing interior placement. Appendix T gives two finite conic problems with a one-sided error. These are analytical results. Neither terminal stress interval has been classified by these estimates.
+
 [Article](article.md) · [LaTeX](article.tex) · [Geometry and opening](figures/geometry.svg) · [Stiffness penalties](figures/cost.svg)
 
 ## Scope

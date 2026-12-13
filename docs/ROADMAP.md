@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Distinguishing a new row from a moving pair
+
+[Appendix S](../manuscripts/paper-1-review/article.md) treats strict inward slopes with interior ties and loss of slope with isolated strictly concave cut maxima. Both nondegenerate cases preserve the inverse cube locally. For a direct onset of positive area check for a maximizing level with both first and second derivatives zero. Such a level alone gives no positive mass certificate. The remaining reference signs, any degenerate transition and independent review remain open. Appendix T reduces the scalar positivity constraints for a certified approximation to cubic order. A validated solve still requires two-sided score bounds.
+
 ## Paper 1 at a prescribed target
 
 [Appendices Q and R](TARGET_BUDGET.md) give a signed inverse formula, a finite reciprocal error estimate and exposure-slope certificates. Universal extreme-pair optimality is disproved by the earlier positive-clearance example. Both reference terminal intervals still require a sign determination. The finite harmonic obstruction in Q is not a general impossibility proof for all closed forms. Independent review of the new estimates is outstanding.

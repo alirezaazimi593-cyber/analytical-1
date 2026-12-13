@@ -1,5 +1,11 @@
 # Mathematical claim ledger
 
+## Local placement and finite score bounds
+
+[Appendices S and T](../manuscripts/paper-1-review/article.md) use Q's one negative carrier and R's common normalization for the comparison of fields. S6 follows by testing the pair variational inequality and retaining the exposure deficit at the cuts. S8 requires a fixed collar and a two-sided admissible gap variation. S9 instead uses strict concavity at both cuts. No assertion of a transverse stress crossing follows. S1–S3 use the full-field supplements independently of this screen.
+
+T3 requires positive kernel synthesis and exact integration through degree $2M$. T4 uses a half-turn to select the positive carrier cone. T5 requires an upper as well as a lower score certificate. These proofs await independent review. No terminal sign or conic computation is recorded.
+
 ## Prescribed target and support of the optimal stiffness
 
 [Target guide](TARGET_BUDGET.md), based on the article at 82807229e5e18c962fc2cd593aa36eec47e16dd5. The Q–R results depend on the single negative direction after the two symmetries and the all-design screen. The dual quadratic form retains the fundamental pole. Only the inverse on the stable subspace has a fixed positive sign. Balance cancels the zero-block affine ambiguity. A strict reciprocal difference excludes the prescribed pair. Use the critical mixture of the unrestricted optimum for A18. Substituting the restricted trial in that test would give an unsupported conclusion.

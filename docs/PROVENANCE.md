@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Manuscript extensions from eeabf96cceb66de42ec1a8587e2a6bc7a124534d
+
+[Paper 1](../manuscripts/paper-1-review/article.md), Section 8.8 and Appendices S–T, incorporates [the target guide](TARGET_BUDGET.md), U1–U3, D1–D2 and A15–A18. The local estimates S4–S9 use the comparison in R, field continuity from A29 and trace regularity from T6 of the contact supplement. The smaller array in article T3 follows by exact equispaced integration after smoothing. Article T6 concerns reciprocal budgets. The earlier arithmetic checks do not validate the new transition proofs or solve the finite cones.
+
 ## Review of the prescribed-target results
 
 Source revision 82807229e5e18c962fc2cd593aa36eec47e16dd5. The [target guide](TARGET_BUDGET.md) combines Appendix Q (signed force normalization), R (pair comparison), U1–U3 (row measure and allocation), D1–D2 (area coefficient and counting measure), A15–A18 (formation), F36 and C26 (coverage). The quantitative area lower bound follows by integrating the positive residual on a single plateau. T1 and T2 use the autocorrelation of the triangular weights and the negative sign of stable contributions to the reciprocal. The conic construction is a derived representation. No optimization run is used to claim new coverage.
