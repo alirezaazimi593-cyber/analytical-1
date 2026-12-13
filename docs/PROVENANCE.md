@@ -205,3 +205,7 @@ Base 30684aa1aa38868ddea3bf81d304e51007c68e3d. F22 commit f10ece51eb448b5b628c04
 ## First paper after F37–F42
 
 The derivations use §§17–20 of [finite placement](FINITE_LOAD_PLACEMENT.md), including the fixed-prestress free cone, and the shape and stress enclosure used by the earlier rational F17 script. The integer trial lists were found by small linear programs on trial fields. They and the polynomial wing coefficients are reproducible witnesses, with their signs verified independently of the search algorithm by [rational checks](BENCHMARKS.md). D25–D26 use the D18 tree and T5. U65 uses the U33 norm and U38 redistribution. No fitted, experimental or FE data enter the bounds.
+
+## From 040eb5162031d60d5a7b511e25b6c968cb0eb43a
+
+A small constrained eigenvalue search suggested the F43 rational witness. The proof uses only the stated rational coordinates, directed shape evaluations and positive pivots, independently of search convergence. The upper bound uses F41. D27–D29 modify the D18 tree. U66 uses the U33 quadratic kernel and U65 ray estimates. See [benchmarks](BENCHMARKS.md) for the runs. No measurements or FE data were introduced.

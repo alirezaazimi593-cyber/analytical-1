@@ -718,3 +718,7 @@ The first two scripts use only the standard library and the same free-stress bra
 | Five-site cover for median at least zero and $k\ge.065$ | $<1.07151$ |
 
 For F42 the exact polynomial forms are negative at increments .021014 and .015981 MPa. With the F36 lower thresholds, integer floors for necessary stiffness are 18163 and 2256 N/mm. The third script reproduces U56, U57, U60, U63 and U65 with respective subdivision counts 2150, a direct tangent check, 379, 540 and 918. D25–D26 are analytical estimates. None of the certificates tests whether area occurs at a particular terminal load.
+
+## F43 and U66 replay
+
+Run the existing free_sites_certificate.py and pitch_margin_certificate.py in verification/analytical_validation with assertions enabled. Both were replayed through their new final blocks. F43 uses the earlier free-load bracket. The smallest directed lower pivots among the six in each example exceed .001506 and .001375 respectively. The F26 comparisons passed at 4e-8 and 1.2e-7 MPa. The pitch run passed U56 (2150 boxes), U57 (tangents), U60 (379), U63 (540), U65 (918) and U66 (371). The U66 no-loss check also encloses the feasible part of a 100 by 200 rectangle partition. D27–D29 are analytical estimates.

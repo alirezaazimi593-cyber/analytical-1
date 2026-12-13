@@ -747,3 +747,42 @@ $$
 The sufficient right-ray check is $L+.486q\le a+1-1.28u$. This gives the same affine majorant and the loss bound $48x^2(1-u)^2(L+.1856q^2)$.
 
 In the [U65 certificate](../verification/analytical_validation/pitch_margin_certificate.py), retain the mesh and outward rounding of §18. Use the lower $w$ in the new rational numerator, upper $w$ in both denominators and the positive part, and round $u/(1-u)$ down to thousandths. The integer table rounds the difference $P-q\,\mathrm{factor}$ up and the extra discount down on scale $10^{10}$. All 918 terminal boxes pass by strict absorption or absence of loss. U38 and U54 give the lower and matching upper bounds with the same equality condition. The certificate gives a sufficient endpoint only.
+
+## 20. A three-atom dual test with exact logarithmic energy
+
+Under the hypotheses of U65 the same staggered pattern attains
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32[\log(8/r)-3/2],
+ \qquad 0<r\le8e^{-31/20}.}\tag{U66}
+$$
+Use §§13, 17–19 with $.05\le c\le.4$. The short-gap tangent still passes at both ends of this interval. For the no-loss case $y<1<x$ use $24c(1+c)>1$. When $x<1<y$ retain the full $y^2$ term of §13. Writing $z=1/x$, the bound $z-1-\log z\ge(z-1)^2/(2z)$ gives the diagonal coefficient
+$$
+ A=8[1+z+c(1+2z)]+4/z+zy^2/2
+$$
+on $(x-1)^2$. The other coefficient is $c(1+2/y)$ and the adverse cross coefficient is $z(1+y)$. The rational check in the [certificate](../verification/analytical_validation/pitch_margin_certificate.py) proves $4Ac(1+2/y)>z^2(1+y)^2$ at $c=.05$ throughout $1\le z\le4/3,\ 1\le y\le2,\ zy\le2$. It uses widths $1/300$ and $1/200$ respectively, bounding each positive term separately by its smaller endpoint value and the right side from above. This suffices by monotonicity in $c$. For possible loss, $x<1.26,\ a>-.24,\ u<.41$ and the left cutoff $1.7$ still suffices.
+
+**A test in the same energy space as the rule.** Put $K(s)=s^2\log|s|$ with $K(0)=0$. For $A_0=.28$ use
+$$
+ \nu=\delta_{-A_0}-(1+A_0)\delta_0+A_0\delta_1,
+ \qquad \phi=K*\nu,\qquad F(j)=\phi(j)-K(A_0)-dj,
+ \quad d=K(1+A_0)-K(A_0).
+$$
+Both moments vanish and $F(0)=F(1)=0$. Since U33 has kernel $K/2$ modulo quadratics, its polarization against $\eta$ from §17 gives exactly
+$$
+ 2\langle\eta,\nu\rangle_*=\int F\,d\omega,\qquad
+ D_\nu=\|\nu\|_*^2=-(1+A_0)K(A_0)+A_0K(1+A_0).
+$$
+Thus nonnegativity of $\|\eta-(1-u)q\nu\|_*^2$ allows subtraction of $(1-u)qF$ from the deficit at a charge $(1-u)^2q^2D_\nu$. This construction also works for other anchor distances with the corresponding ray estimates.
+
+On the right $\phi(1+w)$ is nondecreasing since $K'$ is convex on the nonnegative axis and $1+w$ is the weighted average of $1+w+A_0$ and $w$ with weights $1,A_0$ normalized by $1+A_0$. Hence $F(1+w)\ge-dw$. On the left,
+$$
+ F(-w)=K(w-A_0)-(1+A_0)K(w)+A_0K(1+w)
+       -(1+w)K(A_0)+wK(1+A_0).
+$$
+For $0\le w\le A_0$ this is nonnegative by monotonic decrease of $K$ on $[0,A_0]$ and $K(w)\le0$. Beyond $A_0$ the derivative of $\phi(-w)$ with respect to $w$ is nonnegative by convexity of $K'$ applied at $w-A_0,w+1$ with weighted average $w$. Since $d>0$, nonnegativity persists.
+
+Use the U65 envelope with the final subtracted term in the brackets replaced by $q F(-w)/(w(1+w))$ for $w>0$, taking the product with the exterior $w$ to be zero at zero. Denote this envelope by $L$. With $L+dq\le a+1-1.28u$ the same affine majorization gives a loss bound
+$$
+ 48x^2(1-u)^2(L+D_\nu q^2).
+$$
+To verify it use the U65 grid. On each $w$ interval use the displayed identity to bound $F(-w)$ below, clamping the result at zero. For $K(w-A_0)$ take the absolute-distance interval. On the positive axis $K$ decreases through $.60$, increases from $.61$, and is everywhere at least $-1/(2e)>-.184$. Its maximum on a closed positive interval is at an endpoint. These bounds also justify the rounding directions in the charge and right-ray test. All 371 terminal boxes pass by no loss or strict absorption. U38 and U54 now give U66 and the previous equality condition. The last certified ratio need not be the transition point.

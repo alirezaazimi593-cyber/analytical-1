@@ -1130,11 +1130,34 @@ $
 $
 This extends the interval of proved optimality of the staggered pattern. The interval endpoint is a sufficient bound.
 
+### 8.69 Every optimal five-identical arrangement breaks row balance
+
+The free-height solution of §8.67 is optimal in its balanced class. Can this restriction be removed while preserving that answer? For both benchmarks the answer is negative. In coordinates $(2y/o-1,n)$ with $n=(\cos qx,\sin qx)$ consider
+$
+ (-.5,(0,\pm1)),\qquad (.096,(0,-1)),\qquad
+ (.326,(\pm\sqrt{1-.331^2},.331)).
+$
+Each site receives one fifth of the stiffness. For this three-level arrangement and the entire balanced equal-strength class, [F43](../docs/FINITE_LOAD_PLACEMENT.md) gives
+$
+ \max_{\rm balanced} J/\Delta_0^2<1.0185<1.022<J_{\rm three}/\Delta_0^2 .
+$
+The upper test uses the stationary height bracket from F41. For the lower test two positive definite matrices certify all admissible free amplitudes using the exact affine-opening identities. Thus every maximizing equal-strength quintuple has a nonzero first phase moment on at least one level. The exhibited layout saves more than $0.342\%$ of the leading cost of the best balanced equal-strength layout. F26 also certifies strict superiority for positive increments through $4\cdot10^{-8}$ and $1.2\cdot10^{-7}$ MPa respectively. Global optimal coordinates remain undetermined.
+
+### 8.70 End density and contact pitch
+
+For fixed-target recovery with the assumptions of [D27–D29](../docs/SHARP_AREA_DISCRETENESS.md), one can allocate the transverse quadrature error as a function of distance $z$ from a vanishing end. If the squared-gap Fourier coefficients decay uniformly as $O(|k|^{-p})$, $p\ge5$, it suffices that
+$
+ \rho(z)/z^{(3p-8)/2}\longrightarrow\infty.
+$
+In particular T5 permits every lower power bound with exponent below $7/2$. For exponential Fourier decay the weaker condition $z^{3/2}\log^+(1/\rho(z))\to0$ suffices. The integer and contact qualifications remain in force.
+
+For the separate pitch limit, [U66](../docs/FINITE_PITCH_CONTACT.md) uses a signed three-atom test with exact logarithmic energy. The staggered coefficient in §8.68 holds through $r=8e^{-31/20}$. This bound leaves the sharp endpoint undetermined.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
 
-At fixed count, §8.62 shows why the continuous rule can fail for two screws and why at least six are required to match its initial slope. Sections 8.63 and 8.65 strengthen the continuous guarantee by projection. Sections 8.66–8.67 give global leading designs at counts three and four and exhibit a five-identical design better than both the middle and extreme alternatives.
+At fixed count, §8.62 shows why the continuous rule can fail for two screws and why at least six are required to match its initial slope. Sections 8.63 and 8.65 strengthen the continuous guarantee by projection. Sections 8.66–8.69 give global leading designs at counts three and four and prove that optimal five-identical designs must break row balance.
 
 Sections 8.57–8.61 extend the reference exclusions and staggered interval, isolate the arithmetic cost of exact equal-strength counts and compute its coefficient under contact recovery and support hypotheses. Attachment matters because a rounded fraction of one spring can be transferred locally within a connected support.
 

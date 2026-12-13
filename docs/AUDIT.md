@@ -390,3 +390,7 @@ For F36 the normalizing constants must remain fixed as the new energy coordinate
 - F42 retains both harmonics in geometric work and gives a one-sided bound. C26 reuses the F36 sufficient thresholds without re-solving the contact equations.
 - D25–D26 require the original recovery assumptions. Wide leaves consume squared tensor energy proportional to their cubed width. U65 charges the derivative term in the dual norm and checks the adverse ray separately.
 - [Checks and commands](BENCHMARKS.md) document the local tests. A complete independent review of the underlying continuum and scalar theorems has not been performed.
+
+## Checks after F43, D29 and U66
+
+F43 compares against the whole balanced five-identical class using the location bracket of F41. Its lower proof keeps both phase components, including nonparallel amplitudes. The three-level witness is sufficient to disprove row balance as a general optimality principle. It is not certified globally optimal. D27 uses a count-dependent width threshold bounded below by the original threshold. The order of choices of tolerance, density factor, trim and count matters. U66 uses twice the polarized logarithmic form in the linear term and the full squared norm in the charge. Both exterior rays are checked. These local verifications do not audit all inherited inputs.

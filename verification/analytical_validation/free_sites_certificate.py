@@ -401,3 +401,39 @@ def five():
             bound='1.06513' if low else ('1.06643' if h<=395 else ('1.06601' if l>=755 else '1.07151'))
             assert val<F(bound)
 five()
+
+# F43: five identical strengths, three levels. All pivots are intervals.
+def pivots(M):
+    while M:
+        p=I(M[0][0])
+        print(float(p.low()),end=' ')
+        assert p.low()>0
+        M=[[v-I(row[0])*w/p for v,w in zip(row[1:],M[0][1:])] for row in M[1:]]
+
+def unbalanced(o):
+    def val(z):
+        return I(phi(z,False),phi(z,True))
+    u,v,j,r=map(F,['.326','.096','.331','.5'])
+    h,k,m,R=map(F,['.99234','.10964','-.05534','1.022'])
+    dl=val(75)-val(75-o)
+    sm=val(75)+val(75-o)
+    def shape(x):
+        y=75-o//2
+        a,b=val(y+x*o/2),val(y-x*o/2)
+        return (a-b)/dl,(a+b)/sm
+    P,S=shape(u)
+    T,U=shape(v)
+    p,s=shape(r)
+    W=[[1,u,j*P,j*S],[1,v,-T,-U],[1,-r,-p,s],[1,-r,p,-s]]
+    B=[[h-R,m],[m,k-R*(dl/sm)*(dl/sm)]]
+    Y=[[-h,-m,0,0],[-m,-k,0,0],[0,0,*B[0]],[0,0,*B[1]]]
+    for row,n in zip(W,[2,1,1,1]):
+        Y=[[a+F(n,5)*x*y for a,y in zip(line,row)] for x,line in zip(row,Y)]
+    X=[[a+F(2,5)*(1-j*j)*x*y for a,y in zip(line,[P,S])] for x,line in zip([P,S],B)]
+    print(o,end=' ')
+    pivots(X)
+    pivots(Y)
+    assert F('.0035')*dl.low()**2>1512*F('4e-8' if o==20 else '1.2e-7')
+    print("F43 passed")
+for o in [20,40]:
+    unbalanced(o)

@@ -230,3 +230,10 @@ The historical entries above record the assumptions and bounds at earlier stages
 2. [C26](AREA_CERTIFICATES.md) leaves $.020055<d<d_I<.021014$ and $.014470<d<d_I<.015981$ MPa. Neither a transition nor exclusion throughout the two terminal strips has been shown.
 3. [D25–D26](SHARP_AREA_DISCRETENESS.md) relax the density requirements. Arbitrary flat ends, infinitely many components, spare maxima in the sharp arithmetic formula, moving support and higher-order mixed terms still need analysis.
 4. [U65](FINITE_PITCH_CONTACT.md) reaches $8e^{-39/25}$. The sharp endpoint, general optimal cell patterns and finite-count remainders remain unresolved. Nonregular contact beyond the recovery hypotheses, independent verification of the inherited scalar and continuum results and physical validation are separate issues.
+
+## Current first paper scope after F43, D29 and U66
+
+- [F43](FINITE_LOAD_PLACEMENT.md) rules out every balanced equal-strength five-site design near onset. The remaining equal-strength optimum must be unbalanced. Exact coordinates, the F40 variable-strength median strip and general positive-load optima remain open.
+- [D27–D29](SHARP_AREA_DISCRETENESS.md) expand admissible density zeros. The borderline pure power, arbitrary flat ends, infinite components, spare maximizing levels and mixed higher-order terms are not settled in general.
+- [U66](FINITE_PITCH_CONTACT.md) reaches $8e^{-31/20}$. A sharp transition, the full family of optimal patterns and general finite-count remainders are still unproved.
+- The two C26 terminal load intervals and the independent review and validation issues above remain unchanged.

@@ -597,3 +597,49 @@ Here $2-p+2/\alpha<0$. These are precisely the two lower restrictions on $\delta
 For D26 take $J=\lceil A\log n\rceil$ with $A$ large enough that the uniform exponential tail beyond $J/2$ is $o(n^{-2})$. Each wide leaf ends at a distance $b$ from the vanishing end. Its farther half has density at least $c_0\exp(-2^\theta C_0 b^{-\theta})$ and length above $L/(2J)$. Since its mass is at most $C J/n$, all wide leaves lie inside a single interval of length $O((\log n)^{-1/\theta})$. Disjointness bounds $J^2\sum w^3$ by $O((\log n)^{2-3/\theta})=o(1)$. The bounded density rescalings in §10.2 preserve these estimates. The same successive trim limits and §11 recovery argument now apply.
 
 More generally the stopping proof applies for any $J$ as above if $J^2\sum_{\rm wide}w^3=o(1)$ and the sum of the absolute diagonal alias bounds over the leaves is $o(n^{-2})$. This is a sufficient test. For arbitrarily flat ends T5 alone does not establish either estimate by this argument.
+
+## 13. A distance-dependent row count
+
+The D25 exponent can be increased again. In the framework of §§10–12, keep the finite-component and mechanical assumptions and the uniform bound $C(1+|k|)^{-p}$ on the squared-gap Fourier coefficients, $p\ge5$. At any vanishing end it suffices that
+$$
+ \boxed{\lim_{z\downarrow0}\frac{\rho(z)}{z^{A}}=+\infty,
+ \qquad A=\frac{3p-8}{2}.}\tag{D27}
+$$
+Use a fixed length unit for $z$. Thus T5 permits every $\alpha<7/2$ in D14 and even $z^{7/2}$ times a factor diverging arbitrarily slowly. This condition is sufficient. A pure power at equality is not covered. The idea is to spend more of the available transverse error near the end, where a row of small physical width may contain very few screws.
+
+**Tree and energy.** Rescale lengths by $L$, absorbing fixed factors into constants. Fix $0<\varepsilon<1$, set
+$$
+ N_0=n^{1/(p-1)},\quad b_0=\varepsilon^2 N_0^{-2/3},
+ \quad a=3/4,\qquad
+ h(b)=1+\varepsilon b_0^{-1/2}\max(1,b/b_0)^{-a}.
+$$
+On a trim of length $\ell$ stop the §10.3 tree when the node of count $j$, width $w$ and farther endpoint $b$ satisfies $jw\le h(b)$. Singletons pass. All split nodes fail the old width test, so the disjoint minimal-node charging proof of D18 still applies. Thus the nonzero-mode squared tensor bound is unchanged. For the zero mode divide its squared bound by the common stiffness squared. By disjointness and monotonicity,
+$$
+ \sum_{\rm leaves} j^2w^3\le \sum w h(b)^2
+ \le \int_0^\ell h(z)^2\,dz\le 2\ell+6\varepsilon^2 .
+$$
+The last integral uses $2a>1$. These constants are independent of the mass lower bound near the end.
+
+**Diagonal terms.** Charge children to split parents. Root leaves with fixed trim give $o(1)$ in $n\sum j^{1-p}$. Group split parents into shells $B/2<b\le B$, $B=2^i b_0$, and count bins $H\le j<2H$ with dyadic $H$. In a bin the intervals have bounded overlap since count halves up to rounding on each descent (split counts are at least two). Their widths exceed $h(B)/(2H)$ and they lie in $[0,B]$. Hence their number is at most $C B H/h(B)$. Each child count is at least a third of the parent count. If every split parent in a shell has count at least $J_B$, summing over bins bounds its contribution by
+$$
+ Cn\,\frac{B}{h(B)} J_B^{2-p}.\tag{D28}
+$$
+This remains an upper bound when the lower cutoff is below one.
+
+For $B\le b_0$ take $J_B=h(B)/B$. The sum over these shells is at most
+$$
+ C n(b_0^{3/2}/\varepsilon)^{p-1}=C\varepsilon^{2(p-1)}.
+$$
+For $B>b_0$ first choose any $M>0$ and trim so that the rescaled density is at least $M z^A$ throughout. D27 allows this also after the bounded rescalings of §10.2, which are bounded away from zero. On the farther half of each parent $z\ge B/4$. Its mass is comparable to $j/n$ and at least $c M B^A w$. Thus take $J_B=c'\sqrt{n M B^A h(B)}$ in D28. With $t=B/b_0$ and $h(B)\ge\varepsilon b_0^{-1/2}t^{-a}$, the shell bound becomes
+$$
+ C\,\varepsilon^{-p/2} M^{-(p-2)/2}
+ n^{(4-p)/2} b_0^{1+p/4-A(p-2)/2}
+ t^{1+ap/2-A(p-2)/2}.
+$$
+The exponent of $t$ is negative for all $p\ge5$. Substitution of $b_0$ cancels the power of $n$ exactly by $A=(3p-8)/2$. Hence the outer sum is at most $C(\varepsilon,p)M^{-(p-2)/2}$ independently of $n,\ell$. First choose $\varepsilon$ small, then $M$ large, then a sufficiently short fixed trim. Take $n$ to infinity with these choices before taking the error tolerance to zero. This makes the scaled diagonal aliases and the scaled tensor norm on the trim arbitrarily small simultaneously. As in §10.3 the diagonal estimate uses absolute values, so the phases selected for the tensor norm work for all translated fields. The regular interior and integer corrections are unchanged. This proves D27 with the same qualifications on G and contact recovery as in §§10–11.
+
+**An exponential analogue.** With coefficient decay $C e^{-\gamma|k|}$ one can also replace the specific D26 density by
+$$
+ \boxed{z^{3/2}\log^+(1/\rho(z))\longrightarrow0.}\tag{D29}
+$$
+Indeed use the D26 count floor $J=\lceil C_1\log n\rceil$ for sufficiently large $C_1$. Given any $\delta>0$, near the end the density is at least $\exp(-\delta z^{-3/2})$ up to a fixed factor. The farther-half estimate in §12 confines wide leaves to $b\le C(\delta/\log n)^{2/3}$ for all sufficiently large $n$ with $C$ independent of $\delta$. Consequently their scaled squared zero-mode error is at most $C'\delta^2$. Let $\delta$ decrease after the count limit. For example D29 permits $\exp[-z^{-3/2}/\log(1/z)]$ near zero. No exponential decay of the squared gap follows from this density condition alone.

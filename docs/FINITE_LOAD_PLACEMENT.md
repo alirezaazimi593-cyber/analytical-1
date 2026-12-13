@@ -1219,3 +1219,59 @@ $$
  {tq^2\int(H_1^2+4H_2^2)}-\sigma_0 .}\tag{F42}
 $$
 In particular the second harmonic contributes to both work and geometric normalization. The [two-harmonic certificate](../verification/analytical_validation/rigid_square_certificate.py) specifies the first eight coefficients in §10.3 order, then $B_2,\ldots,B_5$, all divided by $10^{25}$. The two trial vectors were selected by a quadratic form calculation. Direct rational integration and the existing free-load enclosure prove strict upper increments $.021014,.015981$ MPa in reference order. No stationarity or optimality of the trial shapes is needed. F36 remains valid with its original constants. Only the ceiling bound and the subsequent A9 inference change.
+
+## 24. Five identical screws must break row balance
+
+Use the fixed positive clearances, unit weights $1/5$, normalization and free space of §§17 and 19 in both reference geometries. There is a strict separation
+$$
+ \boxed{\max_{\rm balanced}J/\Delta_0^2<1.0185
+ <1.022<J(\lambda_{\rm three})/\Delta_0^2.}\tag{F43}
+$$
+Here the first maximum is over five identical screws with zero first phase moment on each transverse level. In particular no global maximizer among five identical screws has row balance. This conclusion uses compactness in F25, with collisions permitted.
+
+**Upper bound.** F41 places the maximizing triangle at $.24<u<.29$ opposite the extreme pair. Test perpendicular to the pair with $t=-.08$. Since $.08 S(u)<P(u)$, §21 gives the upper bound
+$$
+ .4(1.04)^2+.6(1-.08u)^2+.3(u-.07976)^2.
+$$
+It is convex and has endpoint values $1.01752424128$ and $1.01838320128$. The discarded denominator is greater than one.
+
+**Construction.** With $n=(\cos qx,\sin qx)$ put $u=.326,\ v=.096,\ j=.331,\ r=.5$. The five sites of $\lambda_{\rm three}$ are
+
+| Transverse coordinate $2y/o-1$ | Phase vectors |
+|---|---|
+| $-r$ | $(0,\pm1)$ |
+| $v$ | $(0,-1)$ |
+| $u$ | $(\pm\sqrt{1-j^2},j)$ |
+
+The two signs in each two-site row denote separate screws. The design has no boundary screws. It breaks balance on two levels.
+
+**Lower certificate for the entire free cone.** Write $P_z=P(z),S_z=S(z)$ and
+$$
+ W=\begin{pmatrix}
+ 1&u&jP_u&jS_u\\
+ 1&v&-P_v&-S_v\\
+ 1&-r&-p&s\\
+ 1&-r&p&-s
+ \end{pmatrix},\quad
+ A=\begin{pmatrix} h&m\\m&k\end{pmatrix},\qquad
+ B=A-R\operatorname{diag}(1,\gamma).
+$$
+Use the exact decimals
+$(h,k,m,R)=(.99234,.10964,-.05534,1.022)$.
+Set
+$$
+ X=B+.4(1-j^2)(P_u,S_u)^T(P_u,S_u),\qquad
+ Y=W^T\operatorname{diag}(.4,.2,.2,.2)W+\operatorname{diag}(-A,B),
+$$
+where the last diagonal is by blocks. With $z_1=(a_1,b_1)^T$, $z_2=(H,D,a_2,b_2)^T$, the normalized mean squared gap minus $R(|a|^2+\gamma|b|^2)$ is exactly
+$$
+ z_1^T Xz_1+z_2^T Yz_2+(h-k)(|b|^2-D^2).
+$$
+Indeed summing the reflected pair at height $u$ eliminates just its odd cross term. The correction follows by $HD=a\cdot b$ and $H^2+D^2=|a|^2+|b|^2$. It is nonnegative since $h>k$ and $D^2\le|b|^2$. The [directed check](../verification/analytical_validation/free_sites_certificate.py) recursively takes scalar Schur complements without pivoting. All six pivots exceed $.0013$ for each geometry. Thus both matrices are positive definite. This argument includes nonparallel modes, either vanishing amplitude, affine tilts and every phase. By §17 increasing the endpoint openings cannot reduce the work.
+
+By F26 the constructed design costs strictly less than every balanced equal-strength layout for
+$$
+ 0<d\le4\cdot10^{-8}\ {\rm MPa}\quad(20,5),\qquad
+ 0<d\le1.2\cdot10^{-7}\ {\rm MPa}\quad(40,10),
+$$
+since $1512d<.0035\Delta_0^2$. In the onset limit the relative saving over the best balanced equal-strength design exceeds $1-1.0185/1.022>.00342$. This is a lower bound on achievable saving. No claim of optimality of the three specified levels is needed.
