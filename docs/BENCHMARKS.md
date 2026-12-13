@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## [Paper 1, Sections 8.8–8.9 and Appendix U](../manuscripts/paper-1-review/article.md)
+
+Table 1 now gives both geometries. Tables 3 and 4 use the 56-cell certificate. Table 5 reports joint Ritz refinements for eight targets. The old F36 endpoints appear as the start of the extension.
+
 ## [Extended two-row certificate](PAIR_RECHECK.md)
 
 For (20,5) and (40,10) the new inclusive increments are 0.020858 and 0.015760 MPa. The certified coverage floors are 99.25% and 98.61% of the attainable increment. The earlier floating-point comparison alone did not establish these claims.

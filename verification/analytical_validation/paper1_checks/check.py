@@ -8,9 +8,10 @@ def read(name): return (base/(name+'.txt')).read_text()
 table=(base.parents[2]/'manuscripts/paper-1-review/article.md').read_text().split('**Table 1.**')[1].split('\n\nAt 64')[0]
 data=re.findall(r'^N (\d+) Kgrid \[(.*?), (.*?)\] R \[(.*?), (.*?)\]',read('intervals'),re.M)
 assert len(data)==16
-for N,_,_,a,b in data[:8]:
-    assert any(row.startswith('| '+N+' |') and a+'–'+b in row for row in table.splitlines())
-print('Table 1: all eight intervals matched')
+for i,(N,_,_,a,b) in enumerate(data):
+    cells=next(row.split('|') for row in table.splitlines() if row.startswith('| '+N+' |'))
+    assert cells[3+i//8].strip()==a+'–'+b
+print('Table 1: all sixteen intervals matched')
 for block in read('refinement').split('===grid')[1:]:
     o=block.split('-')[0]
     rows=re.findall(r'^N (\d+) K (\S+) (\S+) .*? R (\S+) (\S+) ',block,re.M)
@@ -39,3 +40,43 @@ for l in read('scores').splitlines():
     high=min(map(float,l.split('costs ')[1].split(' balance')[0].split()))
     assert 0<low<high<math.inf
     print(*l.split()[:3],low,high,high/low-1)
+
+# Check the typeset numerical rows and the inputs of Tables 2 to 5.
+import sys
+sys.path.insert(0,str(base.parent))
+import pair_certificate as cert
+import json
+source=base.parents[2]/'manuscripts/paper-1-review'
+md=(source/'article.md').read_text()
+tex=(source/'article.tex').read_text()
+for i in range(1,6):
+    part=md.split('**Table '+str(i)+'.**')[0 if i==2 else 1]
+    if i==2:part=part.split('### 8.5')[-1]
+    else:part=part.split('\n\n',1)[1].split('\n\n')[0]
+    cells=[[a.strip() for a in l.strip('|').split('|')] for l in part.splitlines() if l.startswith('|')][2:]
+    assert len(cells)==[8,4,2,6,8][i-1]
+    texpart=tex.split(r'\begin{table}')[i].split(r'\end{table}')[0]
+    clean=lambda a:re.sub(r'\s+','',a.replace('–','--').replace(r'\%','%'))
+    for row in cells:
+        assert clean('&'.join(row)) in clean(texpart),row
+        if i==2:
+            for o,cost in zip((20,40),row[1:]):
+                log=next(l for l in read('regressions').splitlines() if l.startswith(f'{o} {o//4} {row[0][1:]} ['))
+                a,b=map(D,cost[1:-1].split(','))
+                vals=list(map(D,re.findall(r'\d+\.\d+',log)))
+                assert a<=vals[-4]<a+D('.01') and b-D('.01')<vals[-1]<=b
+        if i==3:
+            o=int(row[0].split(',')[0][1:])
+            ledger=[l.split() for l in (base.parent/'pair_certificate_results.txt').read_text().splitlines() if l.startswith(str(o)+' ')]
+            assert len(ledger)==int(row[5]) and int(ledger[0][1])==D(row[2])*10**6 and int(ledger[-1][2])==D(row[3])*10**6
+            assert all(a[2]==b[1] for a,b in zip(ledger,ledger[1:]))
+            assert D(row[3])*10000//D(row[4])==D(row[6][:-1])*100
+        if i==4:
+            w=next(w for w in json.loads((base.parent/('pair_'+row[0]+'.json')).read_text()) if w['micro']==D(row[1])*10**6)
+            _,hi,lo,*_=cert.endpoint(w)
+            a,b=map(int,row[2:])
+            assert a<lo<a+1 and b-1<hi<b
+        if i==5:
+            selected=sorted((int(r[2]),float(r[6])) for r in rows if r[0]==row[0] and D(r[1])==D(row[1]) and r[5]=='strip')
+            assert row[2:]==[f'{v:.9f}' if v<1 else f'{v:.2f}' for _,v in selected]
+print('All five tables match both sources. Six endpoint enclosures recomputed.')

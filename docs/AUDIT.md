@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## [Paper 1, Sections 8.8–8.9 and Appendix U](../manuscripts/paper-1-review/article.md)
+
+Theorem 17 controls continuous placement. Appendix U, equation (U.6), is the reflected trace estimate P1 from PAIR_RECHECK.md. Section 8.9 reports the earlier numerical diagnostics separately. A fixed finite grid remains a distinct design problem.
+
 ## [Extended two-row certificate](PAIR_RECHECK.md)
 
 P1 bounds the exact secant by projecting the trace error on the chord between reflected cuts. Its proof uses the free spectral gap, A1, signed force work and the pair variational inequality. The two previously unresolved probes pass. The last parts of both attainable ranges remain open.

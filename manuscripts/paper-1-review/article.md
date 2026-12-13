@@ -2,7 +2,7 @@
 
 ## Abstract
 
-How much additional normal stiffness is required when only a finite number of connections can be installed between two compressed plates? We treat identical overlapping plates with frictionless unilateral contact, prescribed prestress and a fixed positive clearance from the overlap edges. Two free-mode inequalities select a unique continuous optimum near buckling, with half the stiffness on each of two uniform rows. In the two reference geometries six point springs first match its initial stiffness slope. In an explicit geometric range a middle row is optimal at three sites and is strictly suboptimal at four. With independently chosen strengths the excess at every fixed count $N\ge6$ starts at second order in the stress increment. Its large-count equivalent is $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)$, uniformly down to onset, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous budget. The proof bounds force errors for arbitrary positions and constructs matching grids. Requiring exactly $N$ identical springs preserves this law for even counts. At odd counts a relative tilt of the plates makes the unequal row populations observable, producing a relative excess of order $N^{-2}$ with an explicit joint-limit coefficient. In two reference geometries the optimal rows of identical springs align at six and ten sites and stagger at eight. Eight require less total stiffness than ten sufficiently close to onset. Five identical sites require at least three transverse levels. At higher stress we bound the saving from moving the rows using the exposure of the restricted design. Near a loss of optimality with strict inward slopes, the saving is quadratic in the maximum exposure excess. Under nondegenerate interior curvature the support remains discrete and the inverse cube persists.
+We determine the additional normal stiffness required to replace continuous connections by point springs between two overlapping compressed plates. The plates have free longitudinal edges, frictionless unilateral contact, prescribed prestress and positive installation clearance. Two free-mode inequalities select a unique continuous optimum near buckling, with half the stiffness on each outermost permitted line. For independently chosen strengths the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, uniformly down to onset in the stated regime. Here $N$ counts both rows, $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous budget. A lower bound for arbitrary sites and a matching grid construction give the same coefficient. In two reference geometries six sites first recover the continuous initial slope. With identical springs an odd count introduces a relative penalty of order $N^{-2}$ through relative tilt. A computer-assisted bound on the exact opening establishes continuous two-row optimality through at least 99.25% and 98.61% of the attainable stress increments in the two geometries. Independent interval calculations for aligned grids show that the leading term can substantially underestimate the excess at coarse pitches.
 
 **Keywords** — plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
 
@@ -22,7 +22,9 @@ A further comparison concerns the points used in a quadrature rule. Lower bounds
 
 The proof links three scales. Translation of the critical field selects the transverse locations. Local variations convert the stability constraint into a bound on the change in spring forces. At short wavelengths the relative compliance of the two sheets fixes the cost of that change.
 
-Sections 4 to 7 first establish the fixed-target law. Section 8 compares specified pitches and connects finite counts to the joint limit. Appendices H to K isolate the roles of geometry, relaxation and identical strengths.
+The placement test at higher stress is sensitive to small changes in opening near an installed row. Equal costs on a sampled grid can obscure such a change. We bound the exposure error between the two rows, including the inward derivative at the cut, and propagate this bound over closed intervals of stress.
+
+Sections 4 to 7 establish the fixed-target law. Section 8 compares grid costs and continuous layouts. Appendices E to P address finite counts and the joint limit. Appendices Q to U treat prescribed stress, support transitions and the interval proof of Theorem 17.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -410,22 +412,22 @@ $$
  \qquad K_N^{\rm grid}=2L\Lambda_N^{\rm grid}
 $$
 
-using (B1). The exposure and gap checks in Section 5 of the linked continuum calculation put this target in the range of the test following Theorem 1. Table 1 reproduces intervals obtained for this particular grid. The calculation bounds the continuous and grid problems separately before forming the difference. The rounded budgets above are insufficient for reproducing the table by subtraction.
+using (B1). The exposure and gap checks in Section 5 of the linked continuum calculation put this target in the range of the test following Theorem 1. Table 1 also gives the results for $(o,\epsilon)=(40,10)$ mm, where $K_\infty^\star\approx 0.01480074744548$ N/mm and $A_{\rm th}\approx 0.00006869601975$ N/mm. Each column uses its own continuous budget. The calculation bounds the continuous and grid problems separately before forming the difference. The rounded budgets above are insufficient for reproducing the table by subtraction.
 
-**Table 1.** Excess stiffness of aligned grids relative to the leading term.
+**Table 1.** Aligned-grid excess divided by the leading term at $d=10^{-6}$ MPa. Column labels give overlap and clearance in mm.
 
-| Total sites $N$ | Pitch on each row (mm) | Enclosure of $R_N$ |
-|---:|---:|---:|
-| 8 | 250 | 11.904874341–11.904874342 |
-| 16 | 125 | 8.841207530–8.841207531 |
-| 32 | 62.5 | 5.700822951–5.700822957 |
-| 64 | 31.25 | 3.018066514–3.018066539 |
-| 128 | 15.625 | 1.577178758–1.577179006 |
-| 256 | 7.8125 | 1.091954058–1.091955177 |
-| 512 | 3.90625 | 1.002664330–1.002673270 |
-| 1024 | 1.953125 | 0.999758017–1.000035627 |
+| $N$ | Pitch (mm) | $(20,5)$ | $(40,10)$ |
+| ---: | ---: | ---: | ---: |
+| 8 | 250 | 11.904874341–11.904874342 | 9.248074778–9.248074779 |
+| 16 | 125 | 8.841207530–8.841207531 | 5.739350309–5.739350311 |
+| 32 | 62.5 | 5.700822951–5.700822957 | 3.017681313–3.017681332 |
+| 64 | 31.25 | 3.018066514–3.018066539 | 1.576234635–1.576234700 |
+| 128 | 15.625 | 1.577178758–1.577179006 | 1.092038396–1.092038912 |
+| 256 | 7.8125 | 1.091954058–1.091955177 | 1.002715319–1.002719436 |
+| 512 | 3.90625 | 1.002664330–1.002673270 | 1.000008407–1.000041332 |
+| 1024 | 1.95312 | 0.999758017–1.000035627 | 0.999852607–1.000116000 |
 
-At 64 sites the excess is still about three times its asymptotic estimate. At 512 sites the relative discrepancy in the excess is below $0.27\%$, but the excess itself is only about $4.05\times10^{-12}$ N/mm. The last interval contains one, so these data do not establish the sign of the remainder at 1024 sites. None of the entries establishes that the aligned grid minimizes the budget at that finite count.
+At 64 sites the excess is about 3.02 times the leading term for the first geometry and 1.58 times for the second. At 512 sites in the first geometry the relative discrepancy in the excess is below $0.27\%$, but the excess itself is only about $4.05\times10^{-12}$ N/mm. Both final intervals contain one, leaving the sign of the remainder at 1024 sites unresolved. None of the entries establishes that the aligned grid minimizes the budget at that finite count.
 
 The [independent finite-strip calculation](../../verification/analytical_validation/FINITE_STRIP.md) illustrates the resolution needed for this comparison. With 480 transverse elements, raising the longitudinal cutoff from 512 to 2048 changes the estimated $R_{1024}$ from about 0.784 to 0.972. Resolving the free mode accurately is only one part of the calculation. The high harmonics generated by individual springs determine the small budget difference.
 
@@ -477,24 +479,66 @@ With a common origin and pitch $L/l$ on each row, $l=N/2$, the optimal shift is 
 
 At five identical sites the two-line assumption already fails at first order. Appendix N excludes every arrangement on two levels, including arbitrary longitudinal phases. At three identical sites and at four sites with free strengths, Appendix P proves positive-load persistence of the middle triangle and the two quadrature pairs. The intervals of exact persistence are existence results. The much smaller explicit comparison intervals in Appendices H, K and N quantify particular strict inequalities.
 
-### 8.8 Beyond the small-increment interval
+### 8.8 How far do the two extreme rows remain optimal?
 
-At fixed stress the full strip can cost less than the extreme pair. Appendix Q represents the reciprocal budget using the full free Green inverse at the target, including its negative pole. Under the symmetry screen, Appendix T sharpens the error of the original list to $O(n^{-2})$ and gives two second-order cone formulations. The smaller uses $O(n^3)$ scalar variables and sign constraints. Here $n$ controls analytical resolution and is independent of the physical spring count $N$. A rate in $n$ alone gives no bound on execution time.
+At a prescribed stress, let $K_R$ denote the least cost of two equal uniform rows at $y=\epsilon,o-\epsilon$ and $K_P$ the minimum over the full permitted strip. A transverse level is an entire line parallel to the loading direction. In particular, a purchase on two levels can contain arbitrarily many springs. The optimum with just two point springs is a different problem, resolved near onset in Appendices E and G.
 
-For the two reference clearances, let $d_B$ denote the certified increment through which the extreme pair is optimal and $d_U$ an upper bound on $d_I=I(\epsilon)-\sigma_0$. The bounds F36 and C26 give the following values in MPa. Coverage refers to the fraction of the attainable increment. The stress gain uses the free stress $\sigma_0\simeq1.4938330221$ MPa as denominator.
+**Theorem 17 (certified range of the continuous optimum).** Use the sheet data in Section 8.4 and the two geometries in Table 3. For every $0<d=\sigma_\star-\sigma_0\le d_B$, one has $K_P=K_R$. An optimum places half the budget uniformly on each extreme permitted line. Every optimal measure is supported on these two levels. At each fixed stress in this range, (S1) therefore gives (7) for independently selectable strengths. This last implication uses the full-field fixed-target result of Appendix S. It requires no extrapolation of the near-onset separation hypothesis in Section 5.
 
-| $(o,\epsilon)$ mm | $d_B$ | $d_U$ | $100d_B/d_U$ | Coverage floor | $100d_B/\sigma_0$ |
-|---|---:|---:|---:|---:|---:|
-| (20,5) | 0.020055 | 0.021014 | 95.44% | 95.43% | 1.34% |
-| (40,10) | 0.014470 | 0.015981 | 90.55% | 90.54% | 0.97% |
+**Table 3.** Certified continuous placement. The increments are in MPa. Cells count closed intervals added beyond $d_0$.
 
-Since $d_I<d_U$, the true share $d_B/d_I$ exceeds $d_B/d_U$. The fourth column rounds to nearest and the fifth rounds down to give conservative lower percentages. Neither row establishes optimality throughout $d_B<d<d_I$. The example with $\epsilon=10^{-67}$ mm in Appendix R disproves universal placement at the cuts but does not predict a transition at either reference clearance.
+| $(o,\epsilon)$ mm | Levels (mm) | $d_0$ | $d_B$ | $d_U$ | Cells | Coverage |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| (20,5) | 5, 15 | 0.020055 | 0.020858 | 0.021014 | 26 | 99.25% |
+| (40,10) | 10, 30 | 0.014470 | 0.015760 | 0.015981 | 30 | 98.61% |
 
-Appendix S separates two ways in which the pair can lose optimality. With strict inward slopes, a separated nondegenerate tie can admit additional rows. With zero slope and negative curvature at the cuts alone, the pair can move inwards. Both cases preserve the inverse cube locally. A direct change to the inverse square through positive area mass requires a flatter maximum.
+Here $d_U$ is a strict upper bound on $d_I=I(\epsilon)-\sigma_0$ from the rigid trial in Appendix D. Coverage is $100d_B/d_U$ rounded down to two decimals and bounds the fraction of the attainable increment from below. In contrast, $100d_B/\sigma_0$ is only 1.40% and 1.06%, respectively, rounded to nearest. The free stress is approximately 1.493833022071262 MPa. The intervals $d_B<d<d_I$ remain unclassified. A strict loss at another clearance is known (Appendix R).
+
+**Proof.** The projected chord estimate F36 in the finite-load supplement covers the range through $d_0$. Appendix U proves a strict exposure deficit on the permitted interior for each additional closed stress interval in Table 3. Indeed, for any feasible measure $\mu$, averaging the target inequality over longitudinal translations of $u_R$ gives $0\le -K_R\psi_R(\epsilon)+\int\psi_R(y)\,d\mu$. This tests even those designs that vary along the loading direction. A design with any positive mass at interior levels fails the averaged test at the pair budget. This proves the claim, with the count coefficient following from $(2\sqrt{K_P/2})^4=4K_P^2$.
+
+**Table 4.** Enclosures of the continuous budget in N/mm from Appendix U, rounded outwards. The trial functions bound price even when their costs differ.
+
+| $o$ (mm) | $d$ (MPa) | Lower bound | Upper bound |
+| ---: | ---: | ---: | ---: |
+| 20 | 0.020055 | 39805 | 40143 |
+| 20 | 0.020800 | 825374 | 845234 |
+| 20 | 0.020858 | 4461744 | 4676013 |
+| 40 | 0.014470 | 4909 | 4938 |
+| 40 | 0.015650 | 135013 | 136777 |
+| 40 | 0.015760 | 1044977 | 1083063 |
+
+The distinct questions of location and price can be seen at $d=0.020800$ MPa for the 20 mm overlap. The endpoint trials in Table 4 allow a spread of about 2.4% in cost. The exact exposure is strictly below its cut value throughout the interior. The proof uses both endpoint traces of the error field. At the last certified targets, Table 4 also shows how rapidly the required stiffness grows for a small further increase in stress. Equality of two nearly coincident numerical minima would give no such conclusion.
+
+Appendix Q uses the signed free inverse, including its negative pole, to represent each reciprocal budget. Appendix T gives a one-sided error of order $n^{-2}$ and two conic formulations. The smaller has $O(n^3)$ scalar variables and sign constraints. The resolution index $n$ is independent of the spring count $N$. The present certificates require only feasible force trials.
+
+### 8.9 Verification of the field, price and count law
+
+**Free response.** An independent calculation propagated $(W,W',W'',W''')$ from the two free ends, imposing zero moment and effective shear there, continuity through the second derivative at an interior source and a right-minus-left jump of $1/D_s$ in the third derivative. End sources were evaluated by the interior limit. Before symmetrization, the four-point matrices at harmonics 1, 2, 5, 12 and 24 in each geometry agreed with the decaying-basis construction to relative Frobenius error below $10^{-48}$ at common inputs. This measures agreement of two high-precision evaluations. The free eigenvalue and material constants were shared. At the fundamental, adding the carrier outer product divided by $d$ removed the negative pole. At increments $10^{-5},10^{-8},10^{-11}$ MPa the corrected diagonal approached 7.11116403 and 3.97175482, respectively, at the first permitted level in single-sheet coordinates.
+
+**Continuous layout.** We assembled the two-sheet energy independently of the Green matrices using integrated Chebyshev polynomials and angular cosines orthonormal in angular probability. The symmetric slice retains the constant relative opening. After scaling the stable coordinates $z$ to unit energy and writing $a$ for the negative coordinate, the constraint $a\ge\sqrt{1+\|z\|^2}$ fixes at least one unit of negative free work. Minimizing the largest candidate row norm then estimates the reciprocal square root of the budget. The contact constraints were refined at violated samples. We compared the extreme pair, a pair shifted inward by one transverse step, the cuts with the midpoint, the cuts with a reflected interior pair, and all permitted levels on the grid. Additional levels could receive zero stiffness.
+
+**Table 5.** Strip budget estimates in N/mm under joint refinement. Columns show angular order and transverse polynomial degree. Entries are floating-point diagnostics.
+
+| $o$ (mm) | $d$ (MPa) | (6,12) | (12,20) | (18,28) | (24,32) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 20 | 0.000001 | 0.041580262 | 0.041581159 | 0.041581347 | 0.041581416 |
+| 20 | 0.010000 | 1410.20 | 1420.39 | 1421.14 | 1421.27 |
+| 20 | 0.020055 | 39248.65 | 39699.71 | 39790.74 | 39805.90 |
+| 20 | 0.020800 | 715089.01 | 793020.29 | 821596.37 | 825436.14 |
+| 40 | 0.000001 | 0.014800588 | 0.014800702 | 0.014800727 | 0.014800736 |
+| 40 | 0.010000 | 715.03 | 718.70 | 718.95 | 719.05 |
+| 40 | 0.014470 | 4858.02 | 4903.98 | 4908.83 | 4910.02 |
+| 40 | 0.015650 | 122668.00 | 133489.10 | 134716.28 | 135071.76 |
+
+Four pairs of angular order and polynomial degree, $(6,12),(12,20),(18,28),(24,32)$, gave 160 solves over the eight targets and five families. The finest design grid had 81 levels. Contact was sampled at 161 transverse points with angular refinement. Of the 160 solves, 81 met the requested solver tolerance and 79 returned reduced accuracy. The largest primal and dual residuals were $1.02\times10^{-6}$ and $1.01\times10^{-7}$ rounded up. A finer angular scan found a minimum scaled gap of approximately $-1.44\times10^{-5}$. The raw fields consequently cannot serve as admissible trials without further checks. The gap scan and solver residuals use the scaled coordinates of the computational supplement. Appendix U verifies a lifted polynomial on the entire overlap and recomputes its energy independently. Its force construction uses the Ritz pressure multipliers as candidate weights. Thus the two tests share inputs. Only positive force scores furnish upper costs. Filtering a fixed pressure more weakly can even produce a nonpositive score.
+
+At $d=10^{-6}$ MPa the finest unrounded strip estimates differ from the directed continuous budgets by relative amounts of $2.24\times10^{-6}$ and $8.03\times10^{-7}$, respectively. These errors exceed the relative grid excess at large counts, which is why Table 1 uses separate interval calculations. At the two targets 0.020800 and 0.015650 MPa, the finest pair and strip estimates differed by relative amounts of about $2.47\times10^{-7}$ and $8.12\times10^{-7}$. Moving each row inward by 0.125 and 0.250 mm, respectively, increased the estimated costs by 10.14% and 11.91%. These finite moves depend on the chosen mesh. Eight additional linear programs allowed 4050 independent purchases on a 50 by 81 grid. They tested only 50 translates of one repaired field. Since its squared gap has angular degree at most 48, exact phase averaging predicts a normalized minimum of one, reproduced to within $2.45\times10^{-15}$. This checks translation and normalization. Stability against all admissible fields still requires the argument in Appendix U.
+
+**Discrete excess.** At the common increment in Table 1, directed calculations enclosed each continuous and aligned-grid budget separately. Two floating-point refinements used 2000 and 3000 harmonics and 8192 and 16384 phase samples, respectively. Each of the 32 resulting budget brackets contained the corresponding directed grid interval. The two implementations share the analytical reduction. Separate tests evaluated (11) in 480 signed complex-moment cases, including equality on regular polygons. Symbolic integration of the whole-line kernel in (9) and the factors of two in (12)–(14) reproduced the coefficient in (7). Tests of the positive reconstruction in Appendix T also verified the two convolution multipliers and norm contraction for 49 orders. These calculations address normalization and the attaining family. The lower bound for arbitrary locations follows from Section 6.
 
 ## 9. Discussion and conclusions
 
-The placement and count decisions have different mechanical origins. The critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
+The placement and count decisions have different mechanical origins. Near onset the squared critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
 
 For a prescribed target in the theorem's range, the design calculation begins with the continuous row problem (15). Once the budget is known, (7) gives the leading penalty for a total count and (14) distributes that penalty between rows. For a specified finite grid, (B1) provides a separate stability test. The benchmark shows why the leading term alone cannot certify a coarse design.
 
@@ -504,13 +548,15 @@ At fixed count two the order of limits changes the placement decision. Appendix 
 
 Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. Appendix H extends the two thresholds to a geometric range, while the precise maximizing coordinates for four and five sites in Appendix F use the two reference shapes. Appendices G, M, O and P identify several exact positive-load optima near onset. Their persistence endpoints are unknown.
 
+Theorem 17 extends the continuous placement decision to $d=0.020858$ and $0.015760$ MPa, respectively. In these ranges a third charged level cannot improve the continuous budget. For a specified small number of springs, phase constraints can still favor a middle line. The placement sign remains open between each certified endpoint and the corresponding ceiling. Appendix S distinguishes the motion of a pair from the appearance of additional rows. Both can preserve the inverse cube.
+
 Two effects can produce an inverse square. At odd counts a constraint on identical strengths prevents an equal row split. With freely chosen strengths a positive area component of the continuous optimum changes the dimension of the sampling problem. A change in row locations or a strict price advantage over the extreme pair alone does not distinguish these mechanisms. At fixed target the normalized cost of requiring the pair can be bracketed directly by (T6).
 
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force–displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
 
 ## Data and code availability
 
-The [computational supplement](../../verification/analytical_validation/) contains the interval calculations, finite-strip comparison and input data. The two geometries use the same sheet and period. The [reproduction instructions](README.md) specify the counts, cutoffs and checks for Tables 1 and 2. No experimental data enter the estimates.
+The [computational supplement](../../verification/analytical_validation/) contains the interval calculations, finite-strip comparison and input data. The two geometries use the same sheet and period. The [reproduction instructions](README.md) specify the counts, cutoffs and checks for Tables 1 to 5. The [verification report](../../verification/analytical_validation/paper1_checks/README.md) contains the field and grid diagnostics. The [interval proof](../../docs/PAIR_RECHECK.md), [verifier](../../verification/analytical_validation/pair_certificate.py) and [cell bounds](../../verification/analytical_validation/pair_certificate_results.txt) document Theorem 17. No experimental data enter the estimates.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 
@@ -1401,7 +1447,7 @@ $$
  \tag{O3}
 $$
 
-In the units of Appendix L the intervals for $B_8^{=}$ are $(2089554.093,2089554.269)$ and $(208311.732,208311.755)$. Those for $B_{10}^{=}$ are $(2574281.571,2574281.712)$ and $(237678.064,237678.083)$. Thus, at sufficiently small positive increments, the optimal eight identical springs require strictly less total stiffness than the optimal ten identical springs in both examples.
+In Appendix L units, the intervals for $B_8^{=}$ are $(2089554.093,2089554.269)$ and $(208311.732,208311.755)$. Those for $B_{10}^{=}$ are $(2574281.571,2574281.712)$ and $(237678.064,237678.083)$. Thus, at sufficiently small positive increments, the optimal eight identical springs require strictly less total stiffness than the optimal ten identical springs in both examples.
 
 **Positive-load uniqueness.** We detail the changes to Appendix M. Use the rotations by $2\pi/l$, reflection through the near vertex at zero, and interchange of the sheets with translation by the optimal offset. These act transitively on the sites, since twice the offset is a polygon period or zero. They generate all $2l$ active phases $\theta=(\pi/2+j\pi)/l$. The derivative in relative rotation has opposite nonzero signs on reflected tests by (O1) or (O2) and phase stationarity. The compactness, transport, slope and averaging arguments through (M1) use only strict band slack, rotation exactness through degree two and transitivity. These conditions still hold. The two moment tests now have $2l$ zeros, and there are no mass changes. On each row the real phase displacements have zero discrete Fourier coefficients at one and two, hence also at their negatives. For $l=4,5$ these exhaust the nonconstant frequencies. Only rotation survives, so the reflected difference argument (M2) again gives a contradiction. This proves the asserted persistence.
 
@@ -1478,7 +1524,7 @@ $$
  \begin{aligned}
  &\left[H-\frac{(u^2+v_*^2)^2}{4H}\right]c^2\\
  &+\left[\frac H2-\frac{(B'-A'B/A)^2}
-  {8(r^2+s^2/2-\chi R_4)}\right](z_+^2+z_-^2).
+  {8(r^2+s^2/2-\chi R_4)}\right]\,(z_+^2+z_-^2).
  \end{aligned}\tag{P4}
 $$
 
@@ -1640,7 +1686,7 @@ In particular the test converges without reconstructing the pressure. Approximat
 
 **Relation to the count law.** For the general fixed-target result we use (U1) and (U2) of the all-target discreteness supplement. With only the extreme pair permitted, the reference cost is $K_R$ and the inverse cube with coefficient $\zeta(3)L^2K_R^2/(4\pi^3D_r)$ holds at every fixed strict target. For the full strip the same coefficient with $K_P$ follows whenever (R1) gives equality. More generally, if the optimal transverse masses are purely atomic with sizes $b_i$, the coefficient is $H_I L^2(\sum_i\sqrt{b_i})^4/D_r$. A positive diffuse mass gives order $N^{-2}$. A loss of optimality of the extreme pair alone does not identify the new support or the exponent.
 
-**Limits of an all-load claim.** The positive-clearance counterexample in the edge-clearance supplement satisfies the onset tests and the all-design screen. At $o=20$ mm, $\epsilon=10^{-67}$ mm and $\sigma=1.514995$ MPa it gives a strict attainable loss for the extreme pair. The clearance is a mathematical parameter, not a proposed installation distance. Thus the general onset hypotheses cannot imply extreme-pair optimality on the entire stress interval. For the two reference clearances the sufficient bounds (F36) and (C26) extend the pair result and hence (7) to $0<d\le0.020055$ and $0<d\le0.014470$ MPa, respectively. The unresolved intervals end at their actual ceilings, bounded above in increments by $0.021014$ and $0.015981$ MPa. Section 8.8 distinguishes the resulting coverage from the gain over free stress. The tests here have not been evaluated throughout these terminal intervals. In the distinct ceiling limit, (FZ2) gives $K_R/K_P\to1$ at fixed clearance. Such a ratio limit allows strict inequality at finite stresses.
+**Limits of an all-load claim.** The positive-clearance counterexample in the edge-clearance supplement satisfies the onset tests and the all-design screen. At $o=20$ mm, $\epsilon=10^{-67}$ mm and $\sigma=1.514995$ MPa it gives a strict attainable loss for the extreme pair. The clearance is a mathematical parameter, not a proposed installation distance. Thus the general onset hypotheses cannot imply extreme-pair optimality on the entire stress interval. For the two reference clearances, Theorem 17 extends F36 through $d=0.020858$ and $0.015760$ MPa, respectively. Table 3 gives the remaining windows and the coverage convention. In the distinct ceiling limit, (FZ2) gives $K_R/K_P\to1$ at fixed clearance. Such a ratio limit allows strict inequality at finite stresses.
 
 
 ## Appendix S. A change of support at a prescribed stress
@@ -1804,6 +1850,66 @@ $$
  =\frac{S_P}{S_R}-1\le U_P/L_R-1 . \tag{T6}
 $$
 Overlapping intervals alone cannot prove equality. Under (R2) the maximum secant at most $-T$ certifies the pair, a value above $T$ certifies loss, and the intervening range is inconclusive. A zero exact margin can prevent finite termination. Neither finite cone was solved here to extend the certified stress intervals.
+
+## Appendix U. An interval proof of continuous two-row optimality
+
+**Endpoint costs and interpolation in stress.** Let $K_R(d)$ be the cost of the uniform equal pair and let $Q=B-\sigma G$ in full-period units. Write $g=Cu$ and use the angular probability norm throughout. In the symmetric sector the pair energy is $Q[u]+K\|g(\epsilon)\|^2$. The budget is convex in $d$ since it is a supremum of affine lower constraints on $K$ on the fixed cone. Zero row traces impose separate feasibility constraints. Feasibility of two endpoints implies feasibility along their chord by linearity of the full energy.
+
+The odd-sector inequality (A1) of the all-load supplement holds throughout the ranges in Table 3. Its interval test uses an upper bound on the ceiling increment and gives positive margins exceeding 454 and 447, respectively, in the normalization of that supplement. The free form has a single negative direction after restricting to half-period interchange symmetry and even angular parity. Translation aligns the even-sector carrier, and angular reflection averaging leaves it unchanged and discards nonnegative complementary work. Half-period averaging preserves contact. The discarded interchange-odd work is nonnegative for $K\ge 2Ld/\mathfrak b$ by A1. This lower bound already follows by testing the symmetric free trial.
+
+A positive signed score $S$ in (Q3) supplies a feasible endpoint upper cost $1/S$ even before strict attainability has been established. For balanced signed work $s=a-p$, the free inverse of its gap functional has energy $-S$ on the affine quotient. In coordinates with energy $-x_0^2+\|x'\|^2$, two negative-energy vectors have absolute polarized product at least the product of their negative-energy square roots by Cauchy–Schwarz. A half turn of the force changes the carrier sign and preserves its constraints. Choose the sign making the work positive on the test field. Thus for any symmetric admissible $u$ of negative free energy,
+$$
+ \sqrt{S(-Q[u])}\le \langle a-p,Cu\rangle\le \|g(\epsilon)\|. \tag{U.1}
+$$
+The last step uses nonnegative pressure, nonpenetration and (Q1) on the pair. This proves the upper bound on the symmetric sector and hence on the full cone by the preceding screen. The finite score is strictly positive and continuous in stress locally, so each endpoint lies strictly below the ceiling. No assumed value of the ceiling enters the comparison.
+
+For an admissible symmetric polynomial trial $u$ put $h=\|g(\epsilon)\|>0$ and $k(d)=-Q[u]/h^2$. Use one fixed trial throughout a closed cell $[a,b]$, chosen from either endpoint. Let $U_a,U_b$ be the two force upper costs. Set
+$$
+ k_0=\min(k(a),k(b)),\qquad E=\max(U_a-k(a),U_b-k(b)). \tag{U.2}
+$$
+Then $0<k_0\le K_R$ and $0\le K_R-k(d)\le E$ throughout the cell whenever the checked lower bound is positive. This follows by convexity, with no assumption on monotonicity of the placement sign.
+
+**Trace error between the permitted cuts.** Here $t$ is a dimensionless coordinate and $E$ is a budget error.
+
+Scale the exact symmetric critical pair field $u_R$ to the same free carrier as the trial. The trial has nonzero carrier since $k_0>0$. Let $J$ be the angular half turn, $W=o-2\epsilon$, $t=(y-\epsilon)/W$ and $S_t=(1-t)I+tJ$. Define $v(t)=g(y)/h$, $w=(u_R-u)/h$, $z=Cw(\epsilon)$ and $s^2=Q[w]$. Stationarity in the cone at the critical field gives
+$$
+ s^2+k_0\|z\|^2\le E. \tag{U.3}
+$$
+Indeed, expanding the trial pair energy about the exact zero gives a nonnegative cross term along the segment to the trial. The carrier of $w$ vanishes, hence $Q[w]\ge\xi B[w]$ with $\xi=0.72$ by the stable level bounds checked in the verifier. Indeed the first stable level is bounded below by $4(1-\nu^2)D_s q^2/t_{\rm sheet}$, where $t_{\rm sheet}=1.5$ mm, since the complementary fundamental bound in Appendix A is larger. The affine component is retained.
+
+Since $Cw(o-\epsilon)=Jz$, the normalized exact trace is $v(t)+S_t z+r(t)$ with
+$$
+ \|r(t)\|\le c s t(1-t),\qquad
+ c^2=\frac{2W^3}{3D_sL(1-\nu^2)\xi}. \tag{U.4}
+$$
+Indeed the zero-endpoint inverse of the second derivative on the unit interval has squared kernel norm $t^2(1-t)^2/3$. Scaling back supplies $W^3$. Completing the square in the plate form controls the sheet transverse curvatures by $B/[D_s(1-\nu^2)]$. The two-sheet difference costs a factor two and angular probability a factor $1/L$. Unlike a bound on the entire trace, (U.4) vanishes at both cuts. This makes it possible to divide the exposure difference by distance without amplifying a constant error.
+
+On $0<t\le1/2$ define
+$$
+ F=\frac{\|v(t)\|^2-1}{t},\qquad
+ V=\|v(t)\|^2,\qquad
+ A=\left\|\frac{S_t v(t)-v(0)}{t}\right\|^2 . \tag{U.5}
+$$
+Since $S_0=I$ and $\|v(0)\|=1$, the quotients extend polynomially to zero. The exact exposure difference from the left row, divided by $h^2t$, is at most
+$$
+ F+2\sqrt{E\left(A/k_0+c^2(1-t)^2V\right)}
+   +E\left(c/\sqrt{k_0}+c^2 t(1-t)^2\right). \tag{U.6}
+$$
+To see this, expand the squares. Self-adjointness of $S_t$ gives the $A$ term and contraction lets us discard $\|S_t z\|^2-\|z\|^2$. Combine the two linear errors by weighted Cauchy–Schwarz. For the mixed error use $2s\|z\|\le E/\sqrt{k_0}$, and for the last square use $s^2\le E$. This proves (U.6). Strict negativity also controls the one-sided derivative. Reflection covers the other half. Translating the exact critical field and averaging its work against any competing purchase now proves the pair lower bound on its budget. Equality forces support on the maximizing levels.
+
+**Enclosing the sign.**
+
+The supplement specifies 58 endpoint trials by exact decimal coefficients and integer stress increments in units of $10^{-6}$ MPa. A Ritz calculation supplied the candidates. The verifier recomputes the inequalities with Arb ball arithmetic, independently of the optimizer residuals.
+
+On sheet one each row of coefficients uses $1,x$ and the twice integrated Chebyshev polynomials $T_0,\ldots,T_{30}$ with both integration constants zero at $x=0$, where $x=2y_{\rm local}/150-1$. Use the orthonormal angular basis $1,\sqrt2\cos(m\theta)$. Sheet two follows by negative reflection and half turn. The constant lift adds half to each opening contribution. Energy uses exact polynomial integration with ball coefficients. The free stress input has lower endpoint $1.493833022071262207528240241235$ MPa and width $10^{-30}$ MPa.
+
+The gap is polynomial in $y/o$ and $(1+\cos\theta)/2$. Tensor Bernstein coefficients, with recursive bisection by de Casteljau, must all be strictly positive on each accepted rectangle. The lift costs no free energy. No contact grid error or solver tolerance is used.
+
+The design force has angular density $g(\theta,\epsilon)/(2h)$ at the left cut and its half-turn translate at the right cut. The two norms sum to one before smoothing. Each pressure triple gives a transverse index in units $o/160$, phase in units $\pi/768$ and positive weight. Use equal reflected angular copies, rescale total mass to the design mean and average by half-period interchange. Apply the unit-mean squared Fejér kernel twice to both measures. This preserves positivity, balance and the (Q1) bound. Its multiplier is the normalized autocorrelation of the triangular sequence. The score therefore uses its fourth power and vanishes beyond mode $2(n-1)$ for these trials. The zero-mode kernel includes both sheets. For positive modes reflection and the two signs give the factor $4/L$ multiplying a single free-sheet kernel. Endpoint sources use the interior limit.
+
+The verifier removes the zero constant of each numerator algebraically before division by $t$. For a polynomial $p(x)=\sum_{j=0}^n a_jx^j$ rescaled to a unit interval, the Bernstein coefficient at index $i$ is $\sum_{j=0}^i a_j\binom{i}{j}/\binom{n}{j}$. Their maximum bounds $p$ from above by the partition of unity. The verifier bounds $F,A,V$ separately by Bernstein coefficients on 16 closed subintervals. The logged upper value is for the chosen endpoint trial. Every cell must pass the strict comparison with $-0.005$ before rounding. The bound uses both endpoint prices even when only one of the two trial fields passes. Equation (U.6) is called P1 in the separate verification note.
+
+To reproduce Table 4 at an endpoint $d$, use the field stored at that endpoint and round $k(d)$ down and $1/S$ up to whole N/mm. The 26 cells of the first geometry and 30 of the second required 1772 and 1382 accepted contact rectangles, respectively. The upper estimate in (U.6) on the final cell was approximately $-0.15936$ for the first geometry and $-0.01234$ for the second. Both runs, at 320 and 448 bits, gave identical printed bounds. The test applies to a closed interval even if the exact location of the worst secant varies with stress. Failure of this sufficient test beyond the reported range does not establish loss of optimality.
 
 ## References
 

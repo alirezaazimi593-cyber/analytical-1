@@ -4,9 +4,11 @@
 
 The tests address the periodic coincident-surface model, two identical free-edge sheets, full frictionless contact, fixed prestress, positive installation clearance and independently purchasable scalar stiffness. They give no evidence for a particular commercial fastener. Units are mm, N and MPa. The two geometries use overlap and clearance (20,5) and (40,10). The target increment is measured from free buckling.
 
+The floating-point results below refer to the initial investigation. [The subsequent interval proof](../../../docs/PAIR_RECHECK.md) resolves both terminal probes using lifted fields and fresh bounds. Paper 1 includes the proof in Appendix U and the results in Sections 8.8 and 8.9. The current table checker also requires python-flint 0.9.0.
+
 ## What is enclosed
 
-At increment 0.000001, both directed Fourier calculations check the positive row gap, exposure and admissible repair. They enclose the continuous cost and the aligned grid cost independently, using the assumptions and tail proof in [CERTIFIED](../CERTIFIED.md). Table 1 agrees in all eight printed intervals. The free stress bracket is [1.493833022071262207528240241235, 1.493833022071262207528240241236]. For the ratio of grid excess to the leading term the results include
+At increment 0.000001, both directed Fourier calculations check the positive row gap, exposure and admissible repair. They enclose the continuous cost and the aligned grid cost independently, using the assumptions and tail proof in [CERTIFIED](../CERTIFIED.md). Table 1 now includes both sets of eight printed intervals. The free stress bracket is [1.493833022071262207528240241235, 1.493833022071262207528240241236]. For the ratio of grid excess to the leading term the results include
 
 | Total N | (20,5) | (40,10) |
 |---:|---:|---:|
@@ -71,4 +73,4 @@ done
 python paper1_checks/check.py
 ```
 
-The final command checks the archived outputs. The regression log names the scripts run with default arguments, except cert20 and cert40 as above. The pytest warning concerned an external plugin deprecation. For the two floating-point runs use refined_contact.py with (M,P)=(2000,8192) and (3000,16384), setting M in its main block and P in Grid and Refined where present. Set (o,eps) in validate.py to the applicable pair in an isolated working directory. Solver details can vary by platform. None of the reported tests is an independent human referee report.
+The final command compares all five tables with both manuscript sources and recomputes the six endpoint brackets in Table 4. The regression log names the scripts run with default arguments, except cert20 and cert40 as above. The pytest warning concerned an external plugin deprecation. For the two floating-point runs use refined_contact.py with (M,P)=(2000,8192) and (3000,16384), setting M in its main block and P in Grid and Refined where present. Set (o,eps) in validate.py to the applicable pair in an isolated working directory. Solver details can vary by platform. None of the reported tests is an independent human referee report.
