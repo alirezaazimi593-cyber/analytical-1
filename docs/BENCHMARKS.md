@@ -1,5 +1,11 @@
 # Numerical reference ledger
 
+## Offset and persistence checks
+
+The [small-count table](SIX_OFFSET.md) gives the units, intervals and reproduction commands. In the order 20 and 40 mm, the lower bounds times one billion on the angular margin pairs are (3503544, 172315), (4099390, 251981) at six, (1519491, 95270), (1435080, 96173) at eight and (32101, 52826), (31981, 42673) at ten. The second spatial harmonic agrees by interval intersection in four response entries per geometry using the direct transfer exponential and reflected strip solutions.
+
+For Appendix N the one-against-four upper bound times one billion is below 1021838260. The large and small bisector bounds are below 1021114571 and 1021678993 in the same scaling. All are below 1.02185 before scaling. The existing three-level witness has free work above 1.022 in the same normalization.
+
 ## Count thresholds and prescribed identical strengths
 
 Run [count_thresholds.py](../verification/analytical_validation/count_thresholds.py) with ordinary Python 3 and assertions enabled. It checks the scalar bounds in H and K, computes a rational upper enclosure below 1512 for the denominator correction in F26 and verifies the stated finite comparisons. It uses the free-level bracket of article_bounds.py and the two upper bounds from the earlier variable-strength five-site certificates as inputs. It does not recompute those input proofs. The integers printed for the odd coefficient and the six odd counts are outward endpoints in units of one hundred-millionth. See the [tabulated results](COUNT_TRANSITIONS.md).

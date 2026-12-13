@@ -1,5 +1,9 @@
 # Finite-load continuation and exact loss-of-optimality criterion for two-row placement
 
+## Small positive loads and the exceptional five-identical problem
+
+See [Appendices L to P and the reproduction guide](SIX_OFFSET.md) for the new persistence results. Appendix N strengthens Section 24 by excluding every one- and two-level layout at five identical strengths. It uses the same three-level witness without assuming its global optimality. F46 for selectable strengths is a different optimization problem.
+
 ## Extension of the fixed-count theory
 
 The [count transition guide](COUNT_TRANSITIONS.md) links to Theorems 4 to 7 in the review manuscript. They extend F29 and F37 to a sufficient region for the two thresholds, resolve the order and variational coefficient of the excess at fixed counts from six, and classify odd equal-strength slopes from seven in both references. Five identical springs in Section 24 remain separate. The two-parameter proof uses full unilateral contact throughout.

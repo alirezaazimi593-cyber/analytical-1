@@ -1,5 +1,15 @@
 # Mathematical claim ledger
 
+## Paper 1, Theorems 8 to 12
+
+[Offset guide and reproducible enclosures](SIX_OFFSET.md). These are manuscript proofs awaiting independent mathematical review.
+
+- L and O use the force-moment normalization, including the factor of two for the signed harmonics and the far-edge sign. The angular tests control entire intervals. The isolated root enclosure remains an input. The transfer comparison checks only the second spatial harmonic.
+- M uses the critical field at the proposed design. In the normalized work the free square vanishes from the reflected difference after a three-rotation average. Only the stable correction detects the final relative rotation. The transport contribution vanishes by two-sided admissibility at the frozen optimal sites. A proof that differentiated the H2 field twice at a spring would require unjustified regularity.
+- N uses unrestricted phase projections. It excludes all two-level layouts and does not assert the witness maximizes the five-identical free work.
+- O uses equal masses in proving polygon rigidity for four and five sites per row. The comparison between eight and ten is for prescribed counts with equal strengths, and the percentages refer to excess only.
+- P handles three identical sites and four independently weighted sites separately. The parameter varying the endpoint amplitudes is lifted by a free field, with only the stable part multiplied by a variable affine factor. The exact symmetry averages have zero tangential first variations. This is necessary since convergence of Hessians alone would not imply persistence.
+
 ## Paper 1, Theorems 4 to 7
 
 See the [claim map and limits](COUNT_TRANSITIONS.md). Review the proofs in [Appendices H to K](../manuscripts/paper-1-review/article.md) with these distinctions in mind.

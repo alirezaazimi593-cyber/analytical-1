@@ -1,4 +1,4 @@
-"""Rational scalar checks for Appendices H-K. Python 3, no external packages.
+"""Rational scalar checks for Appendices H-K and P. Python 3, no external packages.
 The spectrum bracket is the input from article_bounds.py. The first routines
 replicate free_sites_certificate.py to keep this check independently runnable.
 This does not check the functional-analytic arguments.
@@ -114,6 +114,20 @@ def reference():
         assert 0<pl<ph and 0<sloc<shoc and El>0
         R4lo=F('1.04145')
         assert Al>R4lo and (Al-R4lo)*(Bl-xh*R4lo)>(ph*shoc)**2/4
+        # Appendix P.  The smaller root is below Ah.
+        low=pl*sloc/(2*Bh)
+        high=ph*shoc/(2*El)
+        assert F('.4983')<pl<ph<F('.4996')
+        assert F('.9983')<sloc<shoc<F('.9996')
+        assert F('.332')<low<high<F('.335') and xh<F('.00014')
+        umin,umax=pl-high*shoc,ph-low*sloc
+        vmin,vmax=pl+low*sloc,ph+high*shoc
+        assert umin>0 and vmin>umax and (vmax**2-umin**2)/2<F('.36')
+        assert (1-r*low)*umax<F('.15')
+        assert r*umin+sloc*(1-r*high)>F('.8') and (1+r*low)*vmin>F('.95')
+        assert (1-r*low)**2+umax**2<(1+r*low)**2
+        assert Bh<F('.76') and F('.36')/2<(F('.8')*F('.95')/F('.15'))**2/(8*F('.76'))
+        print(o,"P4 signs and free tilt enclosure passed")
         assert 1512*F(d4)<dl*dl*(R4lo-1)
         # F34 and the five-site certificate supply the R5 upper inputs.
         assert 1512*F(d6)<dl*dl*(Al-F(R5hi))

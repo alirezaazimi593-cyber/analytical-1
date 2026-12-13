@@ -2,6 +2,8 @@
 
 [Article, Section 8.6 and Appendices H to K](../manuscripts/paper-1-review/article.md) · [TeX](../manuscripts/paper-1-review/article.tex) · [Rational checks](../verification/analytical_validation/count_thresholds.py) · [Previous placement proofs](FINITE_LOAD_PLACEMENT.md)
 
+For the positive-load optima at three, four, six, eight and ten sites and the exclusion of two levels at five identical sites, see the [offset and persistence guide](SIX_OFFSET.md).
+
 ## What is fixed?
 
 The plates are identical and periodic with full frictionless unilateral contact. They carry a specified common prestress. All placement statements below are at onset unless a positive stress interval is given. A phase is $2\pi x/L$. The two levels are $\epsilon$ and $o-\epsilon$, strictly inside the physical overlap.
@@ -53,7 +55,7 @@ In the notation of Appendix K define $X=2C_0^2/[N^2(E_0+\sqrt{E_0^2+4\chi C_0^2/
 
 ## Scope and unresolved questions
 
-- In the two references five identical springs remain the exceptional unsolved onset layout. Section 24 of the placement supplement rules out every row-balanced maximizer. The variable-strength result cannot be applied to identical strengths.
-- Equation (I3) is a variational coefficient with explicit spectral terms and a truncation bound. Equation (I5) still requires phase optimization. The count law has a uniform error order, without a calibrated count cutoff.
-- The proof of persistence for one and two sites in Appendix G does not give a numerical endpoint. Positive-load comparisons in H and K prove a strict ranking over small intervals. They do not establish persistence of the optimal coordinates at every load.
+- In the two references five identical springs remain the exceptional unsolved onset layout. Appendix N also rules out every layout on at most two levels. The variable-strength result cannot be applied to identical strengths.
+- Equation (I3) is a variational coefficient with explicit spectral terms and a truncation bound. Appendix L solves (I5) by alignment in both references. The count law has a uniform error order, without a calibrated count cutoff.
+- Appendices G, M, O and P prove persistence in the specified classes without numerical endpoints. Positive-load comparisons in H, K and N prove a strict ranking over small intervals. They do not establish persistence of the optimal coordinates at every load.
 - This model prices incremental normal stiffness. The small stress intervals are mathematical guarantees for the model and are not fastening rules for fabricated members.

@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – discrete row positions at small positive loads
+
+[Updated article](manuscripts/paper-1-review/article.md) · [Offset guide, coefficient intervals and reproduction](docs/SIX_OFFSET.md)
+
+The new small-count results resolve the six-site relative rotation in both references. With identical springs the optimal eight-site squares are staggered while the ten-site pentagons align. At five identical sites at least three transverse levels are required near onset.
+
 ## Paper 1 – how the connector count changes stiffness demand
 
 [Review manuscript](manuscripts/paper-1-review/article.md) · [Count thresholds and seven-site design](docs/COUNT_TRANSITIONS.md) · [Verification](verification/analytical_validation/count_thresholds.py)

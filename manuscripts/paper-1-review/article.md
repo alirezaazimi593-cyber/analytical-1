@@ -2,7 +2,7 @@
 
 ## Abstract
 
-How much additional normal stiffness is required when only a finite number of connections can be installed between two compressed plates? We treat identical overlapping plates with frictionless unilateral contact, prescribed prestress and a fixed positive clearance from the overlap edges. Two free-mode inequalities select a unique continuous optimum near buckling, with half the stiffness on each of two uniform rows. Six point springs first match its initial stiffness slope. In an explicit geometric range a middle row is optimal at three sites and is strictly suboptimal at four. With independently chosen strengths the excess at every fixed count $N\ge6$ starts at second order in the stress increment. Its large-count equivalent is $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)$, uniformly down to onset, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous budget. The proof bounds force errors for arbitrary positions and constructs matching grids. Requiring exactly $N$ identical springs preserves this law for even counts. At odd counts a relative tilt of the plates makes the unequal row populations observable, producing a relative excess of order $N^{-2}$ with an explicit joint-limit coefficient.
+How much additional normal stiffness is required when only a finite number of connections can be installed between two compressed plates? We treat identical overlapping plates with frictionless unilateral contact, prescribed prestress and a fixed positive clearance from the overlap edges. Two free-mode inequalities select a unique continuous optimum near buckling, with half the stiffness on each of two uniform rows. Six point springs first match its initial stiffness slope. In an explicit geometric range a middle row is optimal at three sites and is strictly suboptimal at four. With independently chosen strengths the excess at every fixed count $N\ge6$ starts at second order in the stress increment. Its large-count equivalent is $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)$, uniformly down to onset, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous budget. The proof bounds force errors for arbitrary positions and constructs matching grids. Requiring exactly $N$ identical springs preserves this law for even counts. At odd counts a relative tilt of the plates makes the unequal row populations observable, producing a relative excess of order $N^{-2}$ with an explicit joint-limit coefficient. In two reference geometries the optimal rows of identical springs align at six and ten sites and stagger at eight. Eight require less total stiffness than ten sufficiently close to onset. Five identical sites require at least three transverse levels.
 
 **Keywords** — plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
 
@@ -469,6 +469,14 @@ The high harmonics of the continuous spring traces are proportional to the purch
 
 **Identical springs.** Exactly $N$ identical springs give the same leading joint cost at even counts. An odd count leaves at least one site of imbalance between the two sides. The admissible tilt of the opening converts that imbalance into a larger loss. Equation (K1) gives the relative excess at odd counts as $C_0^2/(A E_0 N^2)$ to leading order, about $0.666656/N^2$ and $0.666551/N^2$ in the two examples. At seven identical springs (K2) gives normalized free work in $(1.10948795,1.10948796)$ and $(1.10887605,1.10887606)$, respectively. Six already achieve the larger continuous slopes in Appendix F. Seven identical springs require more total stiffness than six near onset. On the same optimal seven positions the loss can be removed to first order by giving each of the three springs in one row $4/3$ times the stiffness of each of the four in the other. Allowing independent stiffnesses removes the integer obstruction. These comparisons concern total normal stiffness at a specified stress.
 
+### 8.7 Why adding two identical springs can cost more
+
+At six, eight and ten identical sites, exactness of the first two Fourier moments forces regular polygons on each row. At first order the rows can slide past one another. The second-order force at a point has a compliance contribution from the opposite row and another from the contact reactions. Their relative signs change with the number of sites per row. Appendices L to O resolve the resulting competition and prove that the minimizing layouts persist over a positive interval of stress increments in the two examples.
+
+With a common origin and pitch $L/l$ on each row, $l=N/2$, the optimal shift is zero at six, $L/8$ at eight, and zero at ten. The second-order excess coefficients in the 20 mm example are approximately $14.886$, $2.090$ and $2.574$ million $\mathrm{N}/(\mathrm{mm}\,\mathrm{MPa}^2)$, respectively. In the 40 mm example they are $1.527$, $0.208$ and $0.238$ million in the same units. Thus eight identical sites require less total stiffness than ten sufficiently close to onset. The two costs have the same first derivative there. This comparison concerns exactly the specified number of equal springs. With free strengths and an upper count constraint the optimum cannot increase when more sites become available.
+
+At five identical sites the two-line assumption already fails at first order. Appendix N excludes every arrangement on two levels, including arbitrary longitudinal phases. At three identical sites and at four sites with free strengths, Appendix P proves positive-load persistence of the middle triangle and the two quadrature pairs. The intervals of exact persistence are existence results. The much smaller explicit comparison intervals in Appendices H, K and N quantify particular strict inequalities.
+
 ## 9. Discussion and conclusions
 
 The placement and count decisions have different mechanical origins. The critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
@@ -479,7 +487,7 @@ Two restrictions matter in interpreting the result. First, the clearance stays p
 
 At fixed count two the order of limits changes the placement decision. Appendix E proves that the unique optimal limiting design in both examples places two equal springs on the middle line half a period apart. Its cost divided by $d$ tends to 46703.66745 and 16631.87943 N/(mm MPa), respectively. In contrast, a design restricted to the two outermost levels has a strictly larger leading cost by compactness. The proof tests the gap throughout the overlap. Checking only its two endpoints gives a different coefficient.
 
-Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. Appendix H extends the two thresholds to a geometric range, while the precise maximizing coordinates for four and five sites in Appendix F use the two reference shapes. For one and two sites Appendix G proves that the exact optimal locations persist over a nonzero stress interval. Its endpoint is unknown.
+Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. Appendix H extends the two thresholds to a geometric range, while the precise maximizing coordinates for four and five sites in Appendix F use the two reference shapes. Appendices G, M, O and P identify several exact positive-load optima near onset. Their persistence endpoints are unknown.
 
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force–displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
 
@@ -960,7 +968,7 @@ $$
  \tag{I5}
 $$
 
-Here $\lambda(\alpha)$ gives mass $1/6$ to phases $2\pi i/3$ on one row and $2\pi i/3+\alpha$ on the other, $i=0,1,2$. Unperturbed equal springs already realize this coefficient at the minimizing offset. An elementary minimizing angle is not assumed.
+Here $\lambda(\alpha)$ gives mass $1/6$ to phases $2\pi i/3$ on one row and $2\pi i/3+\alpha$ on the other, $i=0,1,2$. Unperturbed equal springs already realize this coefficient at the minimizing offset. Appendix L resolves this angle in both examples.
 
 ## Appendix J. Uniform count law down to onset
 
@@ -1170,6 +1178,294 @@ $$
 This contradicts negativity and proves (K1). For any fixed sufficiently small positive $d$ the same estimates give two-sided order $K_*/N^2$ along odd counts. In the lower test the row cross value stays bounded away from zero, so a sufficiently small fixed multiple of $-\eta$ suffices. For the upper bound, coercivity absorbs the skew cross term at a cost bounded by a constant times $d\eta^2$, covered by choosing $c$ large. The explicit odd coefficient in (K1) uses $d\downarrow0$.
 
 **When sites may be omitted.** If one can choose any count up to $N$ with identical strengths within the chosen design, the free-strength optimum at $N$ is a lower bound. The largest even count at most $N$ gives a matching upper bound at leading order by (J1) and (J4). Thus the leading law is again the even one. For large odd $N$ the ratio of the exact-count excess to that at $N-1$ diverges along every joint path, although the ratio of the total costs tends to one.
+
+## Appendix L. Resolving the six-site angle
+
+**Theorem 8.** In both reference geometries (I5) is minimized only by aligned row triangles, modulo symmetry. Their worst carrier phases relative to a common vertex are $\theta=\pi/6+j\pi/3$, $j=0,\ldots,5$. The coefficient is given by (L4) below with no remaining optimization. The same assertions hold at any geometry of Theorem 5 satisfying (L3).
+
+Let $R_m(y,z)$ denote the real symmetric relative compliance at stress $\sigma_0$ for a longitudinal force moment of order $m\ge2$. Add the two sheet inverses (C3) and divide by $L$. Write $e=\epsilon$, $f=o-e$, $p=\Delta_\epsilon/\Delta_0$ and $c_0=1$, $c_{\pm1}=-p/2$. Define, summing over $j=-1,0,1$ with $m=3n+j$,
+
+$$
+ \begin{aligned}
+ U_n&=\sum_j c_j^2 R_m(e,e),\\
+ V_n&=\sum_j (-1)^j c_j^2 R_m(e,f),\\
+ D_n&=\sum_j c_j [R_m(e,0)+(-1)^m R_m(e,o)] .
+ \end{aligned}\tag{L1}
+$$
+
+For row origins $0,\alpha$ put $x=3(\theta-\alpha/2)$ and $y=3\alpha/2$. By (I2),
+
+$$
+ \begin{aligned}
+ \frac{W_{\lambda(\alpha)}(\theta)-W_*}{\Delta_0^2}
+ &=\sum_{n\ge1}\{U_n+V_n\cos(2ny)-2D_n T_n(x,y)\},\\
+ T_n(x,y)&=
+ \begin{cases}
+ \cos(nx)\cos(ny),&n\ \text{even},\\
+ -\sin(nx)\sin(ny),&n\ \text{odd}.
+ \end{cases}
+ \end{aligned}\tag{L2}
+$$
+
+Indeed the two triangles integrate the moments at $m=0,1$ exactly. At every positive index $m\ge2$ their additional force in units of $\Delta_0$ is
+$c_j e^{-ij\theta}(\delta_e+(-1)^j e^{-3in\alpha}\delta_f)/2$.
+The common contact correction is $-e^{-im\theta}(\delta_0+(-1)^m\delta_o)/2$. Square the sum, subtract the contact square and include the negative frequency. Reflection about $o/2$ interchanges the row kernels. This gives (L2), including the alternating sign of the far contact. All nonlocal kernels have exponential tails by Section 7.1, while $U_n=O(n^{-3})$.
+
+A sufficient pair of strict tests is
+
+$$
+ \begin{aligned}
+ P_*&=-D_1-\sum_{n\ge1} n|V_n|-\sum_{n\ge2} n|D_n|>0,\\
+ Q_*^{\rm ang}&=D_2-\sum_{k\ge2} k^2|D_{2k}|>0 .
+ \end{aligned}\tag{L3}
+$$
+
+At $y=0$ the decrease from $x=-\pi/2$ to any $x$ is at least $2Q_*^{\rm ang}(1-\cos(2x+\pi))$ by $1-\cos(ku)\le k^2(1-\cos u)$. Now keep $x=-\pi/2$ as $y$ ranges over $[0,\pi/2]$. The $n=1$ contact term increases by $-2D_1\sin y$. For every $n$, $\sin^2(ny)\le n\sin y$, and for even $n$, $1-\cos(ny)\le n\sin y$. For odd $n$ use $|\sin(ny)|\le n\sin y$. The increase of the full expression is therefore at least $2P_*\sin y$. Thus the minimum of the maximum is strict at alignment. In particular the one-sided derivatives of the two reflected active tests in the relative angle have opposite nonzero signs. The phase derivative vanishes at either active phase, so this holds also if the physical phase is held fixed. Substitution yields
+
+$$
+ \boxed{B_6=\frac{k_0^2\Delta_0^2}{j_0}
+ \left[\sum_{n\ge1}(U_n+V_n)-2\sum_{k\ge1}(-1)^k D_{2k}\right].}
+ \tag{L4}
+$$
+
+**Enclosures.** In order of increasing overlap the directed lower bounds on $10^9(P_*,Q_*^{\rm ang})$ are $(3503544,172315)$ and $(4099390,251981)$. With length in mm, force in N and stress in MPa, the respective $B_6$ enclosures are $(14885877.152,14885877.387)$ and $(1526732.252,1526732.282)$ in $\mathrm{N}/(\mathrm{mm}\,\mathrm{MPa}^2)$. They concern the excess, with the continuous second-order term already subtracted. Equation (L4) gives the coefficient as an absolutely convergent spectral series.
+
+**Reproducing the bounds.** The script six_offset.py evaluates 500 groups in (L1) by directed integer intervals. For clarity the following gives the inversion and the omitted-tail proof. Use physical distances in a sheet of width $b$. Put $k=mq$, $h=\eta/m$, $a=\sqrt{1-h}$, $c=\sqrt{1+h}$. In units $1/(4hD_s Lk^3)$ the whole-line response to a source at $z$ is
+$e^{-ak|x-z|}/a-e^{-ck|x-z|}/c$, with $x$ here a transverse coordinate. This follows by factoring the fourth-order operator. Add homogeneous decays from both ends. For $\xi=a,c$ set $M_\xi=\xi^2-\nu$, $S_\xi=\xi(\xi^2-2+\nu)$, $E_\xi(t)=e^{-\xi kt}$. In the sum and difference of the two end systems, $\sigma=\pm1$, put
+$l=(E_a(z)+\sigma E_a(b-z))/a$, $w=-(E_c(z)+\sigma E_c(b-z))/c$. The coefficient pair solves
+
+$$
+ \begin{pmatrix}
+ M_a(1+\sigma E_a(b))&M_c(1+\sigma E_c(b))\\
+ S_a(1-\sigma E_a(b))&S_c(1-\sigma E_c(b))
+ \end{pmatrix}
+ \binom{u_a}{u_c}=
+ \binom{-M_a l-M_c w}{S_a l+S_c w}.
+$$
+
+These are the moment and shear conditions (3), with opposite signs of the shear for incident and reflected waves. Add $\sum_{\sigma,\xi}u_\xi [E_\xi(x)+\sigma E_\xi(b-x)]/2$ to the whole-line response. Use endpoint limits and add the sheet with coordinates $o-x,o-z$. For $m\ge1502$, $.9/m<h<1/m$, $.99<a<c<1.01$. The determinant without end exponentials is $aM_c^2-cM_a^2=h[2(1-\nu)(a+c)-2((1-\nu)^2+h^2)/(a+c)]>2h$. The perturbation is below $10e^{-.99kb}<h$, using $b=150$ and $q=2\pi/1000$. Thus each inverse entry is at most $2/h$. All reflected evaluations have the observing row at least 5 mm from either end, and every nonlocal direct evaluation has separation at least 5 mm. With $|l|,|w|\le3$, $|M_\xi|,|S_\xi|<1$ and $D_s Lq^3>10$, each of $U_n,V_n,D_n$, after removing only the direct diagonal of $U_n$, is bounded in absolute value by $10^5 e^{-.09 n}/n$ for $n>500$. Indeed the homogeneous coefficients are each bounded by $24/h$ and $.99(5q)m>.09n$. Multiplying by $n^2$ gives a tail bounded by its first majorant divided by $.08$ since the successive ratio is below $.92$.
+
+The remaining two-sheet direct diagonal is $(1/a-1/c)/(2hD_s Lk^3)$, within factors $.998,1.002$ of $1/(2D_s Lk^3)$ by the mean value theorem. Integrating $(3t+j)^{-3}$ from 501 and 500 bounds its tail from below and above before applying these factors. The verifier brackets negative exponentials by Taylor degrees 23 and 24 after halving to argument at most $1/8$, then squares the intervals. It uses the same free-level enclosure as Appendix H. At $m=2$ a separate scaled transfer calculation via (C3) cross-checks all four response entries in each geometry. The transfer exponential uses 100 Taylor terms beyond the identity and a norm-series tail bound.
+
+## Appendix M. Persistence of the aligned triangles
+
+**Theorem 9.** Under the assumptions of Theorem 8 there exists $d_6>0$ such that for every $0<d<d_6$ the unique optimal design with at most six sites consists of aligned equilateral triples on the outermost permitted rows, with all six strengths equal. Here and below uniqueness is up to common translation, reflection and relabelling. This is a positive-load statement. Its proof gives no numerical value of $d_6$.
+
+**Localization and active phases.** Denote the aligned probability by $\lambda_0$ and its exact critical budget by $K_c(d)$. The necessity and sufficiency proofs of Appendix I applied to this fixed design use $h=0$ and give
+$K_c=k_0d+(k_0^2/j_0)\max_\theta W_{\lambda_0}(\theta)d^2+o(d^2)$.
+Any sequence of competitors feasible at this budget as $d\downarrow0$ must converge, along subsequences and modulo symmetries, to $\lambda_0$. Indeed the free tests force the limiting moments, and the necessity argument of Appendix I bounds the limiting cost below by the maximum of $W_\lambda$ after averaging the polynomial correction over three shifts. Theorem 8 then forces alignment. This also excludes lost sites and collisions.
+
+At $K_c$ choose a zero field $u_d=U_d+f_d$ as in Appendix G with free projection normalized by $G=L$ and $f_d$ stable. Write $g_d=Cu_d$. Along a subsequence $CU_d\to g_\theta^0$ smoothly, $\|f_d\|=O(d)$. Equality in the lower estimate for the work in the sufficiency proof of Appendix I requires
+$W_{\lambda_0}(\theta)=\max W_{\lambda_0}$ and $f_d/d\to-k_0 H_s^{-1}Z_{\lambda_0,\theta}$ strongly by completion of squares. In particular $\theta$ is one of the six phases in Theorem 8. The gap convergence for $Cf_d/d$ also holds in $C^1$. The reaction measure has mass $O(d)$ by the constant-opening test, the six forces have total variation $O(d)$, and Section 5.1 gives a uniformly summable $O(|m|^{-2})$ first-derivative tail after division by $d$. Fixed harmonics converge by the one-dimensional embedding. Thus all phase translates by multiples of $2\pi/3$, their longitudinal reflections and their transverse sheet interchanges give a finite family of critical tests. The interchange here reflects $y$ and exchanges the sheets with reversed signs, without the half-period translation. Its effect on the limiting phase is a shift by $\pi$. The limiting phases of the family contain all six angles of Theorem 8.
+
+**Nearby designs and tests.** Label the nearby sites by their reference vertices. Let $x$ collect the six changes of probability mass and six phase displacements, each group summing to zero after fixing the origin. Let $Y$ collect the six nonnegative inward distances. For one member of the critical family transport $f_d$ by the local maps of Appendix G with identity translation, freezing its values at the displaced sites. Write $u_X=U_d+f_d\circ A_X$ for this test, where $X=(x,Y)$. The same map acts on both sheets in disjoint patches around the six sites. The map is the identity outside the patches. Each test is feasible by the fixed strictly open bands. The maps can be chosen equivariantly under the finite group by using translates and reflections of one radial cutoff in local coordinates.
+
+In addition to this test use $u_X+t h_X$, where
+
+$$
+ h_X=h_{\theta}+v(u_X-u_\theta^0),\qquad
+ Ch_{\theta}=\Delta_0(v+S(v)\cos(qx_{\rm long}-\theta)).
+$$
+
+Here $x_{\rm long}$ denotes the longitudinal coordinate, $u_\theta^0$ is the base free field and $h_\theta$ is the free parallel variation in Appendix K. In the definition of $h_X$ use for $\theta$ the actual phase of the symmetric free carrier of that test at $d$, converging to its limiting phase. This carrier is nonzero for small $d$. The construction in Appendix K works uniformly for both signs of small $t$. Near the endpoints the maps are the identity, the gaps converge in $C^1$ with strict inward slopes near the base zeros, and elsewhere there is uniform slack. In particular $Cu_X$ bounds a fixed positive multiple of distance to the nearer end, and $Ch_X-v Cu_X$ vanishes at both ends with bounded slope.
+
+Write $F_i(X,t)$ for the work of test $i$ under the proposed design at $K_c$, divided by $K_c$. At $X=0$ both $F_i$ and its $t$ derivative vanish at $t=0$ by criticality and two-sided admissibility.
+
+We record the quantitative estimates needed for this family. With the actual carrier phase just specified, $U_d-u_\theta^0=O(\sqrt d)$ in smooth norms up to the common gauges. Indeed after adding a constant $O(d)$ to restore feasibility of $U_d$, the resulting free row work exceeds $j_0$ by at most $O(d)$, by zero target work and the stable bound. The strict amplitude inequality of Section 3 controls the squared antisymmetric amplitude. The repaired endpoint openings exceed their amplitude bounds by $O(d)$ because the affine row work is strictly increasing with each endpoint near the base orbit and the lower estimate already holds at the amplitude bounds. Normalization controls the remaining magnitude. Consequently $Q[h_X]=O(d)$ uniformly. The free part $h_\theta$ has target work $O(d)$ and pairs with any field by $-dG$, while the remainder is $O(\sqrt d)$ in energy norm. This proves a uniform bound on the quadratic coefficient of $F_i$ in $t$.
+
+At $t=0$ subtract the free spring work of $U_d$ from $F_i(X,0)$. The remainder has first and second $X$ derivatives $O(d)$. This follows exactly as in Appendix G by changing variables in the transported stable energy and pairing $U_d$ by $-dG$. The transported values at the springs are constant in $X$. Also the first $X$ derivatives of $\partial_t F_i(X,0)$ converge uniformly near zero to those of the free spring cross work $2\int g_\theta^0 Ch_\theta\,d\lambda_X$ at the limiting phase. Indeed in $Q(u_X,h_X)$ the terms involving $U_d$ or $h_\theta$ pair by $-dG$, with transported factors of size $O(d)$ in the variable terms. The remaining terms pair the transported stable field with $v(U_d-u_\theta^0)$ or $v(f_d\circ A_X)$. After change of variables their derivatives are $O(d^{3/2})$ before division. This argument avoids differentiating the point loads twice.
+
+**Control of all coordinates except relative rotation.** Suppose distinct feasible competitors at $K_c$ exist along a sequence with $d\downarrow0$. Average $F_i(X,0)$ over the full group. Its first derivative in $x$ vanishes at zero by transitivity on the sites and reflection through a vertex. At $Y=0$ the free spring part of this average is independent of $x$ exactly. Three rotations integrate the squared free wave at each site, and interchange equalizes the two row means. Inward derivatives of the average are strictly negative near zero by the strict slopes of $\Delta_0^2+F^2/2$. Hence for constants independent of the sequence,
+
+$$
+ 0\le \operatorname{avg}_i F_i(X,0)\le -c|Y|+C d |x|^2 .
+ \tag{M1}
+$$
+
+Each term is nonnegative. It follows that $|Y|\le C d|x|^2$, $F_i(X,0)\le C d|x|^2$ and $|\partial_t F_i(X,0)|\le C\sqrt d\,|x|$ by testing the two signs at $|t|=\sqrt d\,|x|$. Thus $x\ne0$. Take a subsequential unit limit of $x/|x|$. The first variations in this direction of both the free square and the free cross work must vanish at all six limiting phases. Both are polynomials of degree at most two in phase, hence vanish identically.
+
+For the two rows let the signed first variations of their measures act on the harmonics of orders zero, one and two. The free square kills the first moment of their difference and the second of their sum. The parallel cross work kills the mass difference, the first moment of the sum and the second of the difference, with nonzero factors $r+ps/2,s+rp,ps/2$. The total mass variation is zero. Thus each row has zero variations of all these moments. At an equal triangle these equations leave only rotation. Indeed if $a_j$ are mass changes and $b_j$ are phase changes times the reference mass, the complex moments give $\sum(a_j+i b_j)\omega^j=\sum(a_j+2i b_j)\omega^{2j}=0$ with $\omega=e^{2\pi i/3}$. Conjugating the second and subtracting gives constant $b_j$ and then constant $a_j=0$. The only possible unit direction is therefore a nonzero relative rotation.
+
+**Resolving the last direction.** Subtract the three-rotation average of $F_i(X,0)$ for the longitudinally reflected field from that for the original field. Call this difference $T_d(X)$. The two free contributions cancel identically, even for changed row masses, since the longitudinal reflection preserves each row mean. Hence $T_d(0)=0$ and its first and second derivatives are $O(d)$. By (M1), $T_d(X)=O(d |x|^2)$. Taylor expansion divided by $d|x|$ requires the directional derivative of $T_d/d$ in the limiting relative rotation direction to tend to zero.
+
+In this derivative the transport of the field contributes zero. With the design frozen at the reference sites, the transported work is differentiable by the change of variables and the $C^1$ gap. It is nonnegative on both sides of zero and vanishes there. Subtraction therefore leaves precisely the derivative of the spring evaluation on the original fixed field. Along a relative rotation with unit change of $\alpha$, its free square has derivative zero since each triangle integrates that square exactly. The stable square contributes $O(d^2)$ after normalization by $K_c$. The cross term divided by $d$ converges by the $C^1$ limit to
+
+$$
+ -2k_0\,\partial_\alpha
+  \left.\int g_\theta^0 C(H_s^{-1}Z_{\lambda_0,\theta})\,d\lambda(\alpha)
+  \right|_{\alpha=0}
+ =-k_0\,\partial_\alpha W_{\lambda(\alpha)}(\theta)\big|_{\alpha=0}.
+ \tag{M2}
+$$
+
+Here the Riesz field on the left is held fixed. For the identity, the endpoint weights in (I2) are constant along triangle rotations and the squared dual norm of the change in $Z$ is $o(|\alpha|)$ by any trace Hölder exponent above $1/2$. A common rotation makes no contribution at an active phase by phase stationarity. Translation by $2\pi/3$ leaves (M2) invariant. Reflection reverses its sign and (L3) bounds its magnitude away from zero. The derivative of the difference thus cannot vanish in the limiting direction. This contradiction proves local exclusion and, by localization, global uniqueness. Feasibility at any smaller budget would also imply feasibility at $K_c$, completing the argument.
+
+## Appendix N. Five identical sites require at least three levels
+
+**Theorem 10.** In both reference examples, prescribe exactly five equal positive strengths. At onset every maximizing design has at least two sites strictly on each side of the middle line. Reflect so that the signed median is nonnegative. The three nonnegative heights in $v=2y/o-1$ have range greater than $.00002$. In particular no arrangement on one or two transverse levels is optimal, even with arbitrary longitudinal phases. The exclusion of two levels persists through $d=2\,10^{-9}$ and $5.9\,10^{-9}$ MPa for the 20 and 40 mm overlaps respectively. These small intervals certify a ranking, not the full range of its validity.
+
+Use Appendix H with the sharper reference bounds $.995\le P(v)/v\le1$ and $.997\le S(v)\le1$. Write $P_0=.995$, $S_0=.997$. In each trial below the parallel parameter is $-t$. The numerator at a site with projection $c$ onto the chosen phase direction is
+
+$$
+ [1-tv+(P(v)-t S(v))c]^2. \tag{N1}
+$$
+
+We discard the normalization $1+\chi t^2\ge1$ for upper bounds. All $|t|\le.502$ so the tests are feasible on the entire overlap. It suffices to bound a convex average of tests. Section 24 of the placement supplement gives a competing design with normalized minimum above $1.022$. We show a uniform upper bound $1.02185$ for all the excluded one- and two-level cases.
+
+**At most one site in a strict half.** If all sites are nonnegative, average directions with $t=.2$. The result is bounded by $(1-.2v)^2+(v^2+.04)/2\le1.02$ by convexity on $[0,.5]$. Otherwise take the negative site's direction as axis. With probability $w=.1387$ use this axis and $a=.073$ for $t$. With the remaining probability use either perpendicular direction equally and $b=.140$ for $t$. With $c$ the site projection onto the axis, the mean is
+
+$$
+ w[1-av+(P-aS)c]^2+(1-w)[(1-bv)^2+(P-bS)^2(1-c^2)] .
+$$
+
+Substitute $P=\kappa v$. Separate convexity gives a bound using endpoints of the height half-interval and of $[P_0,1]$, $[S_0,1]$ for $\kappa,S$. Take $c=1$ on the negative site. For each other site maximize the quadratic on $[-1,1]$ by checking the endpoints and any concave vertex. The weighted total is below $1.021839$ by the rational calculation in five_equal.py. Reflection treats the other half. This includes repeated sites and sites at zero.
+
+**Two negative sites and a common nonnegative height.** The negative heights may be different. Choose a unit bisector giving both negative sites the same projection $k\in[0,1]$, allowing a normal for opposite directions. Suppose the other three heights all equal $u\in[0,.5]$. Set $k_c=.028$.
+
+When $k\ge k_c$, use the bisector and $t=P(u)/S(u)$. The positive oscillations vanish. On a negative site of height $-a$ the gap is at most $1+at-k_c(P_0a+S_0t)$. At the endpoints $a=0,.5$ this gives the uniform upper bound on the total
+
+$$
+ \frac25\max\{1,1+u/(2S_0)-k_c(P_0/2+S_0P_0u)\}^2+
+ \frac35(1-P_0 u^2)^2 . \tag{N2}
+$$
+
+When $k<k_c$, test both signs of the axis with a common $0\le t\le1/2$. On the negative sites let $X_i=1+a_i t$, $Y_i=P(a_i)+S(a_i)t$. Put $X=1+t/2$, $Y=.5+t$, $U=1-ut$, $V=P(u)-S(u)t$. For projections $c_j$ of the three other directions let $\mu$ and $q_2$ be their mean and mean square. They satisfy $q_2\le 2/3+|\mu|$. Indeed for $|3\mu|\le1$, maximize the sum of squares on the section of the cube at fixed sum. At a vertex two coordinates are endpoints, giving at most $2+9\mu^2$. For larger mean use $q_2\le1$.
+
+The better sign costs at most the sign average minus $2|D|$, where
+$D=-(k/5)\sum_i X_iY_i+(3/5)\mu UV$.
+The part $(3/5)|\mu|V^2$ from the moment bound is at most $|V|[|D|+(2/5)kXY]/U$. Since $|V|\le.5$, $U\ge.75$, the term in $|D|$ is absorbed. Thus an upper bound is
+
+$$
+ \frac25(X^2+k_c^2Y^2)+\frac35U^2+\frac25V^2+
+ \frac25 k_cXY|V|/U . \tag{N3}
+$$
+
+The finite arithmetic is specified here for independent verification. On each interval $[l,h]=[i,i+1]/10000$, $0\le i<5000$, use $h$ in the positive linear term of (N2) and $l$ in its negative terms. For (N3) choose $t=\max(0,(z-.2)/(.6z^2+.5))$ at $z=(l+h)/2$. This same trial covers the whole interval. Use $1-lt$ in the numerator, $1-ht$ in the denominator, and bound $|V|$ by $\max(|P_0l-t|,|h-S_0t|)$. The respective upper bounds over all intervals are $1.021115$ and $1.021679$.
+
+**Separation and positive load.** Move the three nonnegative sites to their smallest height and use the preceding trial there. On the physical strip the derivative of (N1) with respect to $v$ has magnitude below nine by (H2), $P'\le1+.19^2/2$, $|S'|\le.19^2$ and $|t|\le.502$. Undoing a height spread of at most $.00002$ adds at most $(3/5)9(.00002)$ to $1.02185$, still below $1.022$. This proves the asserted strict separation. For a design restricted to two levels, the gap in free work is at least $.00015\Delta_0^2$. Appendix H and the trace constant of (F26) give the stated positive-load comparisons. The proof does not require balance or fixed pair spacing.
+
+**Scope.** The conclusion is a restriction on the full optimizing set. The particular three-level design of (F43) is a witness. Its global optimality has not been established.
+
+## Appendix O. Eight and ten identical springs
+
+**Theorem 11.** For the two reference geometries and exactly eight identical springs the unique optimum for sufficiently small positive $d$ consists of two squares on the extreme levels, staggered by $L/8$. For ten identical springs the unique optimum in that regime consists of two aligned pentagons. The cost excess is $B_N^{=}d^2+o(d^2)$ with coefficients given below. These statements allow common translation, reflection and relabelling. At strict first order the relative origin is arbitrary.
+
+Write $l=N/2=4,5$. Equality in the first-order test requires $l$ phases of equal weights in each row, with vanishing first two moments. The first two elementary symmetric polynomials therefore vanish. The polynomial of degree $l$ with those unit roots has coefficients paired by conjugation times the root product, so its last two nonconstant coefficients also vanish. This leaves precisely a regular polygon. The necessary test in Appendix I applies to equal strengths, and averaging over the $l$ rotations kills $h$. Its fixed-design sufficiency test with $h=0$ gives the converse. Thus we only need the minimum over relative rotations of the maximum of $W_\lambda$.
+
+Use (L1) with $m=l n+j$, $x=l(\theta-\alpha/2)$ and $y=l\alpha/2$. In (L2) the even case now means $l n$ even and the odd case $l n$ odd. This follows from the sign of the far contact. Unoccupied frequencies contribute zero after subtracting the continuous square. Write $Q_*^{\rm ang}$ as in (L3) for each new sequence.
+
+**Squares.** At $y=\pi/2$ the odd terms of the contact sum vanish. Positivity of $Q_*^{\rm ang}$ gives exactly $x=0,\pi$ modulo $2\pi$ as maxima, by the same cosine inequality as in Appendix L. Test $x=\pi$ for $y<\pi/2$. Since $V_1>0$, the increase from the staggered maximum is bounded below by
+
+$$
+ 2\cos y\left[D_1-\sum_{n\ge2}n(|D_n|+|V_n|)\right].
+ \tag{O1}
+$$
+
+Use $|\sin(nu)|\le n\sin u$ with $u=\pi/2-y$ and $1-\cos(nu)\le n\sin u$ for even $n$. The bracket is strictly positive.
+
+**Pentagons.** At $y=0$ the maxima are exactly $x=\pm\pi/2$ modulo $2\pi$ by the angular bound. At $x=-\pi/2$ put $t=\sin y$. The increase from the aligned maximum divided by $2t$ for $t>0$ is bounded below by
+
+$$
+ \sum_{n=1}^5
+ \frac{V_n[(-1)^n T_{2n}(t)-1]/2+
+ D_n[T_n(0)-T_n(t)]}{t}
+ -\sum_{n>5}n(|V_n|+|D_n|),
+ \tag{O2}
+$$
+
+where $T_n$ here denotes the Chebyshev polynomial $\cos(n\arccos t)$. This follows by writing $T_n(\sin y)=\cos(n\pi/2-ny)$. Each numerator has zero constant term. The polynomial after division has degree at most nine. On each of 16 equal subintervals of $[0,1]$ substitute $t=(j+z)/16$ and take the smallest Bernstein coefficient in $z$. For power coefficients $a_k$ these coefficients are $\sum_{k=0}^h a_k\binom hk/\binom9k$ at indices $h=0,\ldots,9$, by binomial expansion. The Bernstein basis is nonnegative and sums to one. This certifies strict positivity throughout.
+
+**Enclosures and exact coefficients.** In the order 20 and 40 mm the lower bounds for the bracket in (O1), multiplied by $10^9$, are $1519491,1435080$. Those for (O2) are $32101,31981$. The corresponding lower bounds on $10^9 Q_*^{\rm ang}$ are $95270,96173$ for squares and $52826,42673$ for pentagons. The verifier of Appendix L uses respectively 375 and 300 groups with tail majorant $10^5 e^{-.03 l n}/n$ with $l$ sites per row. Thus the first omitted spatial index is at least 1502 in each case. Put $\varepsilon_4=-1$ and $\varepsilon_5=1$. Then
+
+$$
+ B_{2l}^{=}=\frac{k_0^2\Delta_0^2}{j_0}
+ \left[\sum_{n\ge1}(U_n+\varepsilon_l^n V_n)
+       -2\sum_{k\ge1}(-1)^kD_{2k}\right].
+ \tag{O3}
+$$
+
+In the units of Appendix L the intervals for $B_8^{=}$ are $(2089554.093,2089554.269)$ and $(208311.732,208311.755)$. Those for $B_{10}^{=}$ are $(2574281.571,2574281.712)$ and $(237678.064,237678.083)$. Thus, at sufficiently small positive increments, the optimal eight identical springs require strictly less total stiffness than the optimal ten identical springs in both examples.
+
+**Positive-load uniqueness.** We detail the changes to Appendix M. Use the rotations by $2\pi/l$, reflection through the near vertex at zero, and interchange of the sheets with translation by the optimal offset. These act transitively on the sites, since twice the offset is a polygon period or zero. They generate all $2l$ active phases $\theta=(\pi/2+j\pi)/l$. The derivative in relative rotation has opposite nonzero signs on reflected tests by (O1) or (O2) and phase stationarity. The compactness, transport, slope and averaging arguments through (M1) use only strict band slack, rotation exactness through degree two and transitivity. These conditions still hold. The two moment tests now have $2l$ zeros, and there are no mass changes. On each row the real phase displacements have zero discrete Fourier coefficients at one and two, hence also at their negatives. For $l=4,5$ these exhaust the nonconstant frequencies. Only rotation survives, so the reflected difference argument (M2) again gives a contradiction. This proves the asserted persistence.
+
+## Appendix P. Positive-load persistence at three and four sites
+
+**Theorem 12.** In both reference examples, for sufficiently small positive $d$, the unique optimum for three identical springs is a regular middle triangle. The unique optimum for at most four independently weighted springs is the four equal springs on the two outermost levels, with antipodal pairs in quadrature. As usual common translations, reflections and permutations are immaterial. No numerical endpoint of either persistence interval is asserted.
+
+**A smooth family of admissible variations.** We give details since a direct Hessian of the point-load displacement would require regularity not available here. Use Appendix G to localize competitors at the exact critical budget of the proposed probability. The free optimizers are unique in the respective classes by Appendix H and the unrestricted four-site proof (F37). A zero field $u_d=U_d+f_d$ has stable part $O(d)$ in energy and gap $Cf_d=O(d)$ in $C^1$ by the measure estimate of Appendix M. Its free limit at three sites has normalized gap $1+P(v)\cos(qx-\theta)$ in units of $\Delta_0$, by the strict middle triangle bound. At four sites the limits, after rescaling the carrier, have gaps
+
+$$
+ 1+t v+(P(v)+t S(v))\cos(qx-\theta),
+ \qquad
+ (\theta,t)=(0,-x_4),(\pi,-x_4),(\pi/2,x_4),(3\pi/2,x_4).
+ \tag{P1}
+$$
+
+Here the positive row has phases $0,\pi$ and the negative row $\pi/2,3\pi/2$. Indeed equality in (H5) requires $b'=x_4(-a_1,a_2)$ and $D^2=|b'|^2$ for the least endpoint interpolant. The latter forces parallel amplitudes by $HD=a\cdot b'$, hence one of the two axes. Use unit $|a|$ in both cases. All these free gaps have strict slack in bands around the sites and strict inward slopes near their two zeros by Appendix H. The symmetry group generates the full set in (P1).
+
+Transport the stable field as in Appendix G with a small translation of phase $\beta$ outside the site patches, freezing the transported stable values at the proposed sites. Translate the free field by the same $\beta$ everywhere. Denote the resulting field by $u_{X,\beta}$, where $X$ lists the site and mass changes. In (P1) or the three-site test, write $t_0$ for the limiting value of $t$. To vary $t$, prescribe the endpoint gaps of a free field $h_d^{\rm free}$ to be the actual free gaps of $U_d$ at $v=\pm1$ multiplied respectively by $b_\pm=\pm1/(1\pm t_0)$. This defines a bounded free field modulo common gauges, since the two endpoint harmonic amplitudes determine the two carrier vectors and the endpoint means determine the affine part. Its limit differentiates the displayed gap with respect to $t$. Add to the translated $h_d^{\rm free}$ the transported stable field multiplied by the affine interpolant $b(v)$ of $b_\pm$. Denote the result by $h_{X,\beta}$. Its gap minus $b(v)Cu_{X,\beta}$ vanishes at both endpoints and has uniformly bounded transverse derivative there. As in Appendix M, $u_{X,\beta}+\tau h_{X,\beta}$ is feasible for both signs of small $\tau$, uniformly in the other small parameters.
+
+Normalize target work by the reference budget times $\Delta_0^2$. In the parameters $(X,\beta,\tau)$ this trial work converges in $C^2$ to the corresponding normalized free work minus $R(1+\chi(t_0+\tau)^2)$, where $R=1$ or $R_4$. Indeed every stable factor is the transported $O(d)$ field times a smooth bounded multiplier. The change of variables in Appendix G puts derivatives on smooth coefficients. The free-stable cross term pairs by $-dG$ and stable-stable terms are $O(d^2)$ before normalization. At the origin each exact test gives zero with zero first derivatives in $\beta,\tau$. Thus no rate of convergence of the free amplitudes is required.
+
+**Three identical sites.** Suppose distinct feasible competitors approach the reference along $d\downarrow0$. Write their coordinates as phase changes $z_j$ of zero sum and heights $v_j$, and normalize by the Euclidean length of this joint change. Denote the resulting subsequential unit direction by $(z,v)$. For unmodified critical tests the limiting linear forms are proportional to $\sum v_j\cos(2\pi j/3-\theta)$. Their average over rotations is zero. Feasibility makes each nonnegative, so $v_j=m$ is constant. Use all symmetry images and allow $\tau$ to be a separate linear function of the displacement for each image. The exact average has no first variation by symmetry, including transverse interchange. Its limiting quadratic term along the unit direction is the average of
+
+$$
+ \frac{P'(0)^2 m^2}{2}
+ +2\tau\left[\left(1+\frac{P'(0)S_c}{2}\right)m
+      -\frac{S_c}{3}\sum_j z_j\sin(2\pi j/3-\theta)\right]
+ +(S_c^2/2-\chi)\tau^2 .
+ \tag{P2}
+$$
+
+Here $\tau$ in the quadratic term denotes the variation per unit length. The mixed term independent of $\tau$ between $m$ and phase changes cancels on averaging the three rotations. Minimize each square separately. The phase sums have average zero and cannot all vanish unless $z=0$. Also $(1+P'(0)S_c/2)^2>(S_c^2/2-\chi)P'(0)^2/2$ by (H2). The average is strictly negative, contradicting feasibility by uniform Taylor expansion.
+
+**Four sites.** Work first with proposed sites on the extreme levels. For an inward displacement, the average of the unmodified tests has strictly negative derivative in each inward direction at the limiting layout. Indeed the mean square at a positive vertex, averaged over (P1), is
+$1+v^2x_4^2+(P(v)-x_4 S(v))^2/2$.
+Its derivative at $r=1/2$ is positive by the bounds below. The other side follows by reflection. Symmetry cancels all tangential and mass derivatives of the exact average at the reference. Thus the sum of the inward distances is $O(|X_{\parallel}|^2)$ for any feasible competitor, where $X_{\parallel}$ consists of phase and mass changes. A pure inward change is already excluded. When taking quadratic upper estimates with trial parameters of order $|X_{\parallel}|$ we may drop the nonpositive inward contribution to the average.
+
+Pass to a unit direction of $X_{\parallel}$ as above. Write the changes of total row masses as $m,-m$, their within-row changes as $\pm w_+,\pm w_-$ in addition to half those totals, and the phase changes as $c_+\pm z_+,c_-\pm z_-$, with $c_++c_-=0$. Use the vertex order of (P1). For a test pointing along the positive pair, define
+
+$$
+ \begin{aligned}
+ A(t)&=(1+rt)(p+st),\qquad B(t)=(1-rt)(p-st),\\
+ u&=p-sx_4,\qquad v_*=p+sx_4,\qquad
+ H=(v_*^2-u^2)/2 .
+ \end{aligned}
+$$
+
+Evaluate $A,B$ and their derivatives at $t=-x_4$. The limiting first variation on the two opposite tests, with the first vertex in each pair at the smaller phase, is
+
+$$
+ m[(1-rx_4)^2+u^2-(1+rx_4)^2]\ \pm\ (4A w_+ + B z_-).
+$$
+
+The first bracket is negative. Every limiting first variation vanishes by feasibility and zero group mean. Hence $m=0$ and $4A w_+=-B z_-$. Exchanging rows gives the corresponding relation between $w_-$ and $z_+$, with the sign determined by vertex ordering.
+
+Here are the quadratic terms averaged over the two signs pointing along the positive pair. The unvaried test contributes
+$[-u^2(c_+^2+z_+^2)+v_*^2(c_-^2+z_-^2)]/2$.
+This follows by sign averaging the squared cosine, whose first angular derivative is zero at all four sites. Choose a common angle variation $\beta$ increasing the carrier phase, and opposite $t$ variations for the two signs. Their additional contribution is
+
+$$
+ \begin{aligned}
+ &H\beta^2+(u^2 c_+-v_*^2 c_-)\beta\\
+ &\quad +(r^2+s^2/2-\chi R_4)\tau^2+
+       (B'-A'B/A)z_-\tau .
+ \end{aligned}\tag{P3}
+$$
+
+Indeed the last coefficient differentiates the signed first variation before substituting $4Aw_+=-Bz_-$. The unsigned cross derivative of carrier angle and $t$ vanishes at the axes, since the two unperturbed pairs are antipodal. The other two tests give the exchanged formula with the same minimized squares.
+
+Put $c=c_+=-c_-$. Minimizing the two quadratics and then averaging all tests yields
+
+$$
+ \begin{aligned}
+ &\left[H-\frac{(u^2+v_*^2)^2}{4H}\right]c^2\\
+ &+\left[\frac H2-\frac{(B'-A'B/A)^2}
+  {8(r^2+s^2/2-\chi R_4)}\right](z_+^2+z_-^2).
+ \end{aligned}\tag{P4}
+$$
+
+The first bracket equals $-u^2v_*^2/H$. The second is strictly negative by $.4983<p<.4996$, $.9983<s<.9996$, $.332<x_4<.335$ and $0<\chi<.00014$ in both references. For example $0<H<.36$, $A<.15$, $A'>.8$, $B>.95$, $B'<0$, and the positive quadratic coefficient of $\tau$ is below $.76$. These bounds follow from (H5) and the reference enclosures. The chosen test variations can be taken linear in the actual phase changes with the limiting minimizing coefficients. The exact first variations of the full group average still cancel since the derivatives in the two test parameters vanish at the origin. Thus (P4) contradicts feasibility unless $c=z_+=z_-=0$, which also forces all mass variations to vanish. This contradicts the unit direction and proves the result.
 
 ## References
 

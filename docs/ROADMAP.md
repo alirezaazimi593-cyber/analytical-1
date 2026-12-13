@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Paper 1 after the small-count offset analysis
+
+[Appendices L to P](SIX_OFFSET.md) supersede the six-site phase question and the earlier restriction of the persistence results to one and two sites. For independent strengths the aligned six-site triangles and the four-site quadrature pairs persist locally at positive load. For identical springs the middle triangle, staggered squares and aligned pentagons do as well. At five identical sites all two-level designs are excluded. The precise optimizer and optimal value there remain open. No claim is made about arbitrary strengths at three, eight or ten sites at positive load.
+
+Outstanding tasks include a quantitative lower endpoint for each persistence interval, classification of changes farther from onset, unrestricted second-order coefficients at other counts, the maximal geometry domain, effective uniform count cutoffs and external review. These priorities supersede historical lists below.
+
 ## Paper 1 after the joint-limit and identical-strength results
 
 [Theorems 4 to 7 and design guide](COUNT_TRANSITIONS.md) supersede earlier open entries on the leading joint limit, existence of the fixed-count second-order excess for selectable strengths from six onward, and a sufficient geometry range for both count thresholds. The odd-count equal-strength slope is now determined for all odd counts from seven in the two examples. The exact-count condition is essential.
