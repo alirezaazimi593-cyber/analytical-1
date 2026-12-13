@@ -4,11 +4,11 @@
 
 ## Scope
 
-Theorem 1 concerns a fixed target close to free buckling and a positive edge clearance. The number of sites counts both rows together. The continuous optimum, an attaining sequence of discrete grids and the optimum at a prescribed small count are three different design problems. Theorem 2 in Appendix E determines the unique limiting two-site optimum in both reference geometries. It uses fixed count and decreasing target increment. The [proof audit](../../docs/AUDIT.md) separates the two limit procedures.
+Theorem 1 concerns a fixed target close to free buckling and a positive edge clearance. The number of sites counts both rows together. The continuous optimum, an attaining sequence of discrete grids and the optimum at a prescribed small count are three different design problems. Theorem 2 in Appendix E determines the unique limiting two-site optimum in both reference geometries. Appendix E also gives the exact one-site coefficient. Appendix F classifies the leading cost at every fixed count for independently selectable stiffnesses in the two examples. Theorem 3 establishes exact persistence of the one-site and two-site designs for sufficiently small positive increments, without a numerical threshold. The [proof audit](../../docs/AUDIT.md) separates the two limit procedures.
 
 ## Reproducing the calculations
 
-Run the commands below from the repository root with Python 3 and mpmath 1.3.0. Keep assertions enabled. The stress increments are in MPa. Stiffness is summed over one period in N/mm.
+Run the commands below from the repository root with Python 3 and mpmath 1.3.0 and SymPy 1.14. Keep assertions enabled. The stress increments are in MPa. Stiffness is summed over one period in N/mm.
 
 ```sh
 cd verification/analytical_validation
@@ -21,12 +21,13 @@ python3 whole_overlap.py
 python3 balanced_rows_certificate.py
 python3 free_sites_certificate.py
 python3 projected_chord_certificate.py
+python3 five_global.py
 ```
 
 - Table 1 and Figure 2B use the first run at a stress increment of 0.000001 MPa. Each plotted point is the midpoint of a grid enclosure. The second run changes the overlap and clearance while preserving the period and sheet properties.
 - Table 2 uses the rigid trial quotients from the third run. The fourth run evaluates (D1) and (D2). Round the lower endpoint down and the upper endpoint up to two decimals. The width measures the separation of two analytical bounds.
 - The fourth and fifth runs check the shape inequalities and trace estimate for the [two-site comparison](../../docs/FINITE_LOAD_PLACEMENT.md#173-strict-comparison-at-positive-loads-in-the-original-geometries). The endpoint defect is evaluated one millimetre inside the overlap. The free gap must remain nonnegative over the entire overlap.
-- The sixth run encloses the root, tilt and coefficient in Appendix E and reads the integer witnesses from the same directory. The remaining runs check the balanced and unrestricted tests and the projected slope estimate of the [supplement](../../docs/FINITE_LOAD_PLACEMENT.md). No finite-target quantifier elimination is required to reproduce Appendix E.
+- The sixth run encloses the root, tilt and coefficient in Appendix E and reads the integer witnesses from the same directory. The remaining runs check the balanced and unrestricted tests and the projected slope estimate of the [supplement](../../docs/FINITE_LOAD_PLACEMENT.md). The final command requires [five_witnesses.json](../../verification/analytical_validation/five_witnesses.json) next to the verifier. It checks the remaining 56 leaves of the five-site upper bound. The balanced-row calculation checks the strict branch gaps and the two quadratic identities in Appendix G. No optimization software is required to replay the certificates.
 - The [finite-strip comparison](../../verification/analytical_validation/) is a separate discretization check. Its estimates do not enter the interval bounds.
 
 ## Typesetting

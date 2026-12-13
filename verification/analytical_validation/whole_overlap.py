@@ -56,3 +56,12 @@ for o in (20,40):
     value=1/(1+gamma*tau**2)
     print(o,"x",c.dec(x,14),"tau",c.dec(tau,14),"V2",c.dec(value,14),
           "slope",c.dec(c.L/(c.D0**2*value),9))
+
+    assert tau>P(0,1)
+    assert c.rat('.7')<x<c.rat('.8')
+    d0=(x-P(x))/(1+x)
+    aa=(S(x)+x)/(1+x)-S(0)
+    assert aa>2*gamma*d0>0
+    assert 2*(1-S(0))/c.iv.sqrt(1+4*gamma)>(1-S(0)*tau)/c.iv.sqrt(1+gamma*tau**2)
+    j1=value*(1-S(0)*tau)**2
+    print(o,'V1',c.dec(j1,16),'slope1',c.dec(c.L/(c.D0**2*j1),4))

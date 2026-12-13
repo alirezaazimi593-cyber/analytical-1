@@ -17,7 +17,7 @@
 
 We determine the extra normal stiffness required when a connection between overlapping plates is restricted to $N$ points per period. The plates are identical, carry prescribed longitudinal compression and can separate anywhere in the overlap. We allow arbitrary spring positions and positive stiffnesses within a strip of fixed positive edge clearance. Near an isolated free buckling mode, two inequalities on the transverse shape select a unique continuous optimum consisting of two uniform rows. At a fixed target stress in this range, the minimum excess over the continuous budget $K_\infty^\star$ is
 $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)+o(N^{-3})$,
-where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment. With only two sites and stress tending to free buckling, both examples instead select equal springs half a period apart on the middle line.
+where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment. In the fixed-count limit at free buckling, both examples select the middle line for one to three sites and the outermost permitted lines from four sites onwards. Six sites suffice to match the initial slope of the continuous budget. For one and two sites the optimal layouts persist at sufficiently small positive stress increments.
 
 \end{abstract}
 \textbf{Keywords} --- plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
@@ -530,6 +530,8 @@ Two restrictions matter in interpreting the result. First, the clearance stays p
 
 At fixed count two the order of limits changes the placement decision. Appendix E proves that the unique optimal limiting design in both examples places two equal springs on the middle line half a period apart. Its cost divided by $d$ tends to 46703.66745 and 16631.87943 N/(mm MPa), respectively. In contrast, a design restricted to the two outermost levels has a strictly larger leading cost by compactness. The proof tests the gap throughout the overlap. Checking only its two endpoints gives a different coefficient.
 
+Appendix F gives the fixed-count coefficients. In these examples the transition from a middle line to two outer lines occurs between three and four sites at onset. The fifth site changes the optimal stiffness split. The sixth removes the remaining first-order deficit. These count thresholds apply to the stated geometries and variable stiffnesses. For one and two sites Appendix G proves that the exact optimal locations persist over a nonzero stress interval. Its endpoint is unknown.
+
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force--displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
 
 \section*{Data and code availability}
@@ -739,7 +741,97 @@ For any unit $e$ take $a=e$, $b=\tau e$, $D=\tau$. This field is feasible. At $v
 
 \textbf{All competing layouts.} Keep this trial and write $B(v)=P(v)+\tau S(v)>0$ on the permitted strip. If both sites are in one closed half, reflect to make their heights nonpositive and take $e$ with both phase projections nonpositive. Both gaps are at most one and any off-center site gives strict inequality. For mixed heights reflect and reorder to write them as $-x,y$ with $0<y\le x\le1/2$. Put $c=\tau y/B(y)<1$. Choose $e\cdot n_2=-c$ and the sign of the perpendicular component so $e\cdot n_1\le-c(n_1\cdot n_2)\le c$. Since $B(-x)<B(y)$, the first gap is strictly below one and the second equals one. Thus no off-center design ties the middle pair.
 
-At the center, two directions which are not opposite admit a common strictly negative projection. For opposite directions of weights $w,1-w$, the mean square is $1+2(2w-1)s+s^2$ with $s=\tau S(0)e\cdot n_1$. Small signed $s$ improve the test unless $w=1/2$. This also excludes a single site. Compactness and continuity of $J$ now give the sequence assertion. The theorem concerns the limiting layout. It does not assert that its positions remain exactly stationary under every finite change of stress.
+At the center, two directions which are not opposite admit a common strictly negative projection. For opposite directions of weights $w,1-w$, the mean square is $1+2(2w-1)s+s^2$ with $s=\tau S(0)e\cdot n_1$. Small signed $s$ improve the test unless $w=1/2$. This also excludes a single site. Compactness and continuity of $J$ now give the sequence assertion. Appendix G addresses persistence at positive stress increments.
+
+\textbf{One site.} With the notation of (E1), $S_c=S(0)$, the maximum of $J$ for a single site is
+\[
+ J_1=\frac{\Delta_0^2(1-S_c\tau)^2}{1+\chi\tau^2}. \tag{E3}
+\]
+Only the middle line attains it. To prove the lower bound there, scale $|a|=1$, set $t=|b|$ locally, and reflect to make $a\cdot b\ge0$. The endpoint conditions give $H\ge\max(1,t)$. We need a lower bound on $(H-S_ct)/\sqrt{1+\chi t^2}$. For $t\le\tau$ the bound from $H\ge1$ decreases to the required value. For $t\ge2$ the bound from $H\ge t$ increases from a strictly larger value, and its limit covers $a=0$.
+
+For $\tau\le t\le2$ put $z=z_*$ and $c=a\cdot b/t$. Interpolation of the actual constraints at $1,-z$ gives
+\[
+ (1+z)H\ge z|a+b|+|S(z)b-P(z)a|.
+\]
+Projection along $b$ gives $|S(z)b-P(z)a|\ge S(z)t-P(z)c$. Furthermore $|a+b|\ge t+c+(1-c^2)/6$ by rationalizing the square root. Since $z-P(z)\le.005z$, the sum is at least $z(1+t)+S(z)t-P(z)$. Hence $H-S_ct\ge d_0+d_1t$ with
+\[
+ d_0=\frac{z-P(z)}{1+z},\qquad d_1=\frac{z+S(z)}{1+z}-S_c .
+\]
+The interval tests give $d_1>2\chi d_0>0$ and $2(1-S_c)/\sqrt{1+4\chi}>(1-S_c\tau)/\sqrt{1+\chi\tau^2}$. The normalized affine lower bound is therefore increasing up to $t=2$, and at $\tau$ it is exact by (E1). The trial above with $e$ opposite the site direction attains (E3). At a noncentral site the same trial and its transverse reflection give mean gap $1-\tau S(v)<1-\tau S_c$. At least one of the two nonnegative gaps is strictly smaller, proving strict loss.
+
+\section{Fixed-count coefficients for the reference plates}
+
+In the notation of Appendix E define $p=P(1/2)$ and $V_N=\max J/\Delta_0^2$ over probability layouts on at most $N$ sites. The free test and stable correction give
+\[
+ K_N^\star=\frac{Ld}{\Delta_0^2 V_N}+O(d^2)\qquad(d\downarrow0,\ N\ \text{fixed}). \tag{F1}
+\]
+The following classification uses independently selectable stiffnesses. The complete proofs, including the finite inequalities for five sites, are in \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/docs/FINITE_LOAD_PLACEMENT.md}{Sections 17, 19, 21, 22 and 26 of the supplement}.
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+ Count & $V_N$ & Overlap 20 mm & Overlap 40 mm  \\
+\midrule
+ 1 & $(1-S_c\tau)^2/(1+\chi\tau^2)$ & 0.0000004070 & 0.0000062275  \\
+ 2 & $1/(1+\chi\tau^2)$ & 0.99995365 & 0.99986869  \\
+ 3 & $1$ & 1 & 1  \\
+ 4 & $R_4$ & 1.04161543 & 1.04146623  \\
+ 5 & $R_5$ & 1.06727954 & 1.06699370  \\
+ 6 or more & $1+p^2/2$ & 1.12479097 & 1.12416816  \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The one-site penalty is large because a free field can almost close at the spring while preserving the gap constraint. A second site half a period away prevents that cancellation. Three equally spaced middle sites attain the third value. Four sites use equal antipodal pairs on the outermost permitted lines with phase axes in quadrature. The two algebraic branches $R_4,R_5$ are given by (F33) and (F34) of the supplement.
+
+At five sites the negative row in the reflected coordinates carries an equal antipodal pair on axis two with total mass $1-w$. The positive row carries three directions $(1,0),(-k,\pm\sqrt{1-k^2})$ with conditional weights $k/(1+k),1/[2(1+k)],1/[2(1+k)]$, where $k=c/w$ in (F34). This is one attaining triangle. The row fractions $w$ are approximately 0.41922 and 0.41945. The proof first excludes layouts outside a narrow range of the median height and phase bisector. In the remaining range it bounds a positive combination of trial squares at every admissible site using convex hulls in the phase and height variables. The finite certificate uses integer arithmetic for the trial comparisons. Equality requires balanced rows with the second moments in Section 26.3. Five identical springs cannot realize these row fractions.
+
+For six or more sites, place half the stiffness on each outermost line and use a regular polygon of at least three phases on each. Their first and second moments vanish. They integrate every free squared gap exactly as the continuous rows do because a free gap has only the constant and fundamental harmonics. The phase average of the translated critical wave supplies the matching upper bound. Matching this first derivative of cost does not eliminate the excess at fixed positive stress.
+
+\section{Persistence of the one-site and two-site layouts}
+
+\textbf{Theorem 3.} In each reference geometry there exists $d_c>0$ such that for every $0<d<d_c$ the unique optimal one-site location is on the middle line. For the same range the unique optimal two-site layout consists of two equal springs on that line separated by half a period. Uniqueness allows translation and permutation. The assertion concerns exact positions and fractions at positive load. It gives no numerical lower bound for $d_c$.
+
+\textbf{A critical test at the proposed design.} In each case let $K_c$ be the minimum budget for the stated layout and $\lambda_c$ its probability. By Appendix E, $K_c=Ld/J_c+O(d^2)$ where $J_c$ is its free value. There is a field with zero target work at this budget. Indeed the minimum at $G=1$ is attained and continuous in positive budget. Bending bounds the field modulo affine modes. Contact bounds the relative affine opening below at the two endpoints after the bounded remainder is removed, and a purchased interior value bounds it above at the middle. Compactness in $C^0$ and $H^1$ gives attainment and lower semicontinuity. A fixed test gives upper semicontinuity. Minimality then gives equality at the target.
+
+Split a zero field as $U_d+f_d$ where $U_d$ contains the free fundamental and affine parts. Fix the affine decomposition by a bounded linear projection on the zero harmonic. The stable part $f_d$ is orthogonal to the fundamental in $G$. The carrier is nonzero by the gap, so normalize $G[U_d]=L$. If $X^2=Q[f_d]$, the estimate of Appendix E implies
+\[
+ 0\ge -Ld+X^2+K_c(J_c-2C\sqrt{J_c}X).
+\]
+Thus $X=O(d)$, $\|f_d\|_{H^2}=O(d)$ and the affine coefficients stay bounded by the same contact and site argument. Every limit of $U_d$ minimizes the free problem at the proposed design. Likewise any competing feasible layout of cost at most $K_c$ has $J\ge Ld/K_c$ and must approach the same design family by Appendix E.
+
+It suffices to exclude a sequence of distinct competing layouts with $d\downarrow0$. Pass to a convergent subsequence of the smooth fields. For two sites at phases $0,\pi$, equality in the ellipse estimate forces $A=1$, $b$ parallel to $a$, $|b|=\tau$ in the scale $H=1$, and the endpoint constraints fix $D$. The phase projection vanishes at both sites. After reflection the limiting gap divided by $g_b=\Delta_0/\sqrt{1+\chi\tau^2}$ is
+\[
+ 1+\tau v+[P(v)+\tau S(v)]\sin\theta,\qquad \theta=qx .
+\]
+For one site at zero the corresponding expression replaces $\sin\theta$ by $-\cos\theta$. Indeed equality in (E3) forces $t=\tau$, $c=1$ by the strict projection estimate for $c<1$, and the constant and tilt follow from endpoint equality. Both limits have a strictly positive gap on a fixed band around zero at all phases because $1-\tau S_c>0$.
+
+\textbf{Transport of the stable part.} Write $T$ for a small longitudinal translation of the argument and $X_i$ for the nearby proposed sites, with reference sites $X_i^0$. Use the trial
+\[
+ U_d\circ T+ f_d\circ A,\qquad A(X_i)=X_i^0 .
+\]
+Here $A$ agrees with $T$ outside the open band. In local phase and transverse coordinates take $A=T+\sum_i\zeta_i(X_i^0-TX_i)$, using smooth disjoint cutoffs supported inside the band and equal to one around the reference sites. For sufficiently small parameter changes this is a diffeomorphism on both sheets, identical on the overlap. Outside the band contact is preserved by translation, inside by strict positivity and the small uniform norm of $f_d$. At zero parameters both maps are the identity.
+
+Divide target work by $K_c g_b^2$. As a function of positions, fractions and translation, its difference from the reference value zero converges in $C^2$ on a small parameter neighborhood to the difference of the corresponding normalized free spring squares. To see this, the smooth part alone has translation-invariant $Q$. The cross term is $-2dG(U_d\circ T,f_d\circ A)$ by the free eigen-equation. Changing variables by $A$ in this integral and in $Q[f_d\circ A]$ puts all parameter derivatives on smooth bounded coefficients and on the smooth fundamental. The remaining factors contain derivatives of the fixed stable field of order at most two. Both contributions are $O(d^2)$ including two parameter derivatives, while $K_c$ is of order $d$. The stable values in the spring terms are frozen at the reference points. This argument uses no point slopes of a plate field.
+
+\textbf{One site.} Take $T$ to be the identity. The limiting squared gap has derivative $2(1-\tau S_c)(\tau-P'(0))>0$ at zero by the interval tests. Reflection supplies the opposite derivative. Hence one trial gives negative work at every sufficiently close nonzero height, uniformly along the sequence.
+
+\textbf{Two sites.} Use translation and interchange to write the two phases as $-\eta/2,\pi+\eta/2$ with $\eta\ge0$. Use heights $m+z,m-z$ in the $v$ coordinate and fractions $(1+\delta)/2,(1-\delta)/2$. Put $B_0=\tau S_c$ and $D_1=\tau+P'(0)/B_0$. For each $\rho=\pm1$ reflect the reference field transversely if necessary so the limit has $v$ replaced by $\rho v$. Take $T$ to add $s/B_0$ to phase, where
+\[
+ s=-\delta-\rho D_1 z.
+\]
+Average the resulting normalized work with the test for $(-z,-\delta)$ pulled back by $\theta\mapsto\pi-\theta$. This reflection exchanges the sites at the given $\eta$. The average $W_{d,\rho}$ is even under simultaneous reversal of $z,\delta$ and zero at the origin. Both tests must have nonnegative work for a feasible design at budget $K_c$.
+
+The limiting derivatives in $m,\eta$ at the origin are $2\rho\tau,-B_0$. For $m=\eta=0$ the limiting quadratic term is
+\[
+ \tau^2z^2+s^2+2\rho D_1 zs+2\delta(s+\rho\tau z)
+ =(\tau^2-D_1^2)z^2-\delta^2+2\rho(\tau-D_1)z\delta .
+\]
+Indeed the two gaps through second order are $1\pm(\rho\tau z+s)+\rho P'(0)zs/B_0$. The quadratic form is strictly negative definite for either sign, since $D_1>\tau$ and its determinant is $2\tau(D_1-\tau)>0$. Evenness cancels the linear terms in $z,\delta$ exactly at every $d$. Uniform $C^2$ convergence therefore gives $W_{d,\rho}(0,z,\delta,0)\le-c(z^2+\delta^2)$ for some $c>0$, with arguments ordered as $m,z,\delta,\eta$. In a sufficiently small common neighborhood choose $\rho$ opposite the sign of $m$. Integration of the first derivatives in $m$ and $\eta$ then gives
+\[
+ W_{d,\rho}\le-c(z^2+\delta^2)-\tau |m|-B_0\eta/2 .
+\]
+Every distinct nearby layout fails at budget $K_c$, hence also at any smaller budget. This contradicts the proposed sequence and proves the theorem.
 
 \begin{thebibliography}{99}
 

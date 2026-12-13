@@ -1,5 +1,16 @@
 # Mathematical claim ledger
 
+## Audit of the fixed-count classification and positive-load theorem
+
+This entry supersedes the earlier open status of the one-site value and variable-strength five-site problem. It supplements the [article](../manuscripts/paper-1-review/article.md) and [F46–F49](FINITE_LOAD_PLACEMENT.md).
+
+- For (E3), normalizing $|a|=1$ leaves the pure sum mode as a separate limit. The estimate at the negative interior contact must use the actual affine opening. Projecting only on $b$ would lose $(z-P)(1-c)$. The positive norm remainder at the opposite endpoint covers this loss. The two strict scalar tests and $\tau>P'(0)$ are in whole_overlap.py.
+- For five sites, first apply the old strict tests outside the median box. In the residual box each terminal trial satisfies the vector norm condition from §19.1 before any integer rounding. The positive trial weights need not sum to one because the denominator is homogeneous in them. The lower bound on that denominator drops only the nonnegative sum-mode work. The height boxes use curvature bounds on the whole half interval, and the tangents enclose each entire arc. Independent vertex products enlarge the test domain. The shared zero-height bound is essential. For equality the derivative in orientation must be used for both signs. The two-by-two moment determinant is checked symbolically. A unique triangle is not inferred from its covariance.
+- In Appendix G the coercive correction has norm $O(d)$ by completing the square with $K_c J_c=Ld+O(d^2)$. After translation of the smooth part, changing variables leaves the stable derivatives in fixed coordinates. For a mixed derivative of parameters the transformed Hessian of the displacement contains at most second derivatives of the fixed field. The reflected test has the same reference energy. Averaging cancels the odd terms in height difference and weight imbalance exactly for each $d$. Without this cancellation an error tending to zero in the first derivative could exceed the quadratic loss for very small changes. The sign of the phase derivative is for the parameterization in Appendix G. The proof uses compactness and supplies no explicit $d_c$.
+- The coordinate series F49 has inner membership limits. Its outer dyadic tail is not a computable coordinate error certificate after a fixed number of inner steps. The feasible upper-bracket construction instead guarantees cost accuracy. No high-dimensional elimination was run. The constrained equal-strength five-site problem and a global finite-load phase diagram remain open.
+
+These are mathematical and arithmetic checks within the project. They do not constitute external peer review.
+
 ## Proof audit of Theorem 1 and Appendix E
 
 Scope is the [article](../manuscripts/paper-1-review/article.md), starting from the fixed-load model at 46b7952. This is an internal rederivation. No external referee opinion or formal proof verification is claimed.

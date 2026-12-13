@@ -1,5 +1,18 @@
 # Numerical reference ledger
 
+## Fixed-count verification after F46
+
+For the two geometries in order, the directed one-site normalized values are [0.0000004069740452, 0.0000004069740453] and [0.0000062275300841, 0.0000062275300842]. The slopes in N/(mm MPa) are [114753024673.0573, 114753024673.0574] and [2670351692.5009, 2670351692.5010]. The growth of this slope makes extrapolation to a prescribed positive increment especially sensitive.
+
+| Overlap in mm | Fifth semicircle | Leaves | Largest vertex ratio, rounded for display | Strict comparison |
+|---:|---|---:|---:|---:|
+| 20 | lower | 22 | 1.0672298971 | 1.06727 |
+| 20 | upper | 6 | 1.0669734763 | 1.06727 |
+| 40 | lower | 22 | 1.0669320823 | 1.06698 |
+| 40 | upper | 6 | 1.0666914988 | 1.06698 |
+
+The rational comparisons are against the last column. The global five-site values are approximately 1.067279536238 and 1.066993701331. The interval test in balanced_rows_certificate.py compares the actual root boxes directly against the last column. The [reproduction commands](../manuscripts/paper-1-review/README.md) include the integer verifier. F47 excludes the residual median box through 1.3e-10 and 5.4e-10 MPa. These sufficient bounds apply only to that box.
+
 ## Two-site limit with interior contact
 
 The [directed check](../verification/analytical_validation/whole_overlap.py) gives the following outward enclosures. The value is the maximum of J divided by the squared free edge difference. Slope means total stiffness divided by the stress increment in the limit, in N/(mm MPa).

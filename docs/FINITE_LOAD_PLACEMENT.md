@@ -784,7 +784,7 @@ $$
 $$
 All are positive. This gives the remaining conditions. Conversely these moments integrate every free squared gap exactly as the equal continuous rows, so manuscript §3 gives equality under (5).
 
-Each row needs at least three sites. The Gram matrix of $1,e^{iqx},e^{2iqx}$ is the identity. With just three sites the weighted evaluation matrix is unitary, forcing equal weights by the row norms and cube-root spacing by row orthogonality. Hence six sites suffice and are minimal, with independent origins. All $N\ge6$ with freely chosen strengths can use regular polygons of at least three sites per row and half the mass per row. With identical positive strengths exactly the even $N\ge6$ can attain this slope. Compactness gives a strict deficit at every excluded fixed count. Thus for three through five sites (F25) gives a finite reduction and (F29) proves a strict cost penalty, leaving the maximizing configurations undetermined. Matching a slope does not prove exact finite-load optimality.
+Each row needs at least three sites. The Gram matrix of $1,e^{iqx},e^{2iqx}$ is the identity. With just three sites the weighted evaluation matrix is unitary, forcing equal weights by the row norms and cube-root spacing by row orthogonality. Hence six sites suffice and are minimal, with independent origins. All $N\ge6$ with freely chosen strengths can use regular polygons of at least three sites per row and half the mass per row. With identical positive strengths exactly the even $N\ge6$ can attain this slope. Compactness gives a strict deficit at every excluded fixed count. Sections 21 and 26 determine the maximizing configurations for counts three through five. Matching a slope does not prove exact finite-load optimality.
 
 ### 17.5 Global one-site and two-site placement at onset
 
@@ -804,7 +804,7 @@ since $B'>.98$, $B(y)\le1.5$ and either $y\ge x/2$ or $x-y>x/2$. Nonnegative gap
 
 Average the trial with its transverse reflection for the same $e$. Each resulting square is $(1+\tau S(v)e\cdot n)^2+(\tau v+P(v)e\cdot n)^2$, within $O(X^2)$ of the center test. Taking $e$ opposite the direction sum gives $|n_1+n_2|=O(\delta)$, since both projections are $-|n_1+n_2|/2$. Replacing $n_2$ by $-n_1$ now costs $O(\delta)$. In the last quadratic of the proof take $s=1-2w$, available near equal weights. Thus $|2w-1|=O(\sqrt\delta)$. For an exact optimum at positive $d$, or any feasible purchase within $O(d^2)$ of (E2), the free test gives $\delta=O(d)$. Heights and weights therefore deviate by $O(\sqrt d)$ and the angular separation by $O(d)$ in fixed units.
 
-**One site.** The middle line uniquely maximizes the one-site coefficient up to translation. Take a minimizing free field for a middle site in the notation of §19.1, rotating the phase to give $H-S(0)|b|$ there. Necessarily $b\ne0$ since $b=0$ gives a normalized square at least one while even the admissible trial $a=0$, $H=|b|=1$, $D=0$ gives $(1-S(0))^2/\gamma<1$ by the directed bounds. At any nonzero $v$ average the two gaps of this field and its transverse reflection, retaining the same phase. The average $H-S(v)|b|$ is strictly smaller, and both gaps are nonnegative. The smaller gap proves strict loss at that height. F27 gives positivity and §19.6 gives an absolutely convergent coefficient, without the former spurious elementary equality.
+**One site.** The middle line uniquely maximizes the one-site coefficient up to translation. Take a minimizing free field for a middle site in the notation of §19.1, rotating the phase to give $H-S(0)|b|$ there. Necessarily $b\ne0$ since $b=0$ gives a normalized square at least one while even the admissible trial $a=0$, $H=|b|=1$, $D=0$ gives $(1-S(0))^2/\gamma<1$ by the directed bounds. At any nonzero $v$ average the two gaps of this field and its transverse reflection, retaining the same phase. The average $H-S(v)|b|$ is strictly smaller, and both gaps are nonnegative. The smaller gap proves strict loss at that height. [Equation (E3)](../manuscripts/paper-1-review/article.md) gives the exact coefficient with the same scalar root as the two-site problem.
 
 ## 18. A stronger continuous-row test by projection on a rigid field
 
@@ -1181,7 +1181,7 @@ $$
 $$
 The check at $|c|=0,1$ uses the upper bound obtained by replacing $|c|$ by one **in the terms containing $d_t k$ or $\mu k$**, leaving an affine function of $c^2$. Equivalently use $1+d_tk$ and $2\mu k(1+d_tk)x$ throughout those terms.
 
-For convexity along $v$ the absolute product of each gap and its second derivative is at most $2.1(.02+.35\cdot.01)$. If $|c|\ge.5$, each axial derivative has modulus at least $.5(.98-.14\cdot.01)-.14$ and the axial weight is above $.83$. Otherwise the perpendicular pair contributes at least $.15(3/4)(.98-.35\cdot.01)^2$ to the mean square derivative. Both lower bounds suffice. This completes the interpolation. F34 supplies the matching lower design. In particular, any improvement over the two extreme rows in the unrestricted leading stiffness cost is less than $1-1.06699/1.07151<.00422$ in relative terms.
+For convexity along $v$ the absolute product of each gap and its second derivative is at most $2.1(.02+.35\cdot.01)$. If $|c|\ge.5$, each axial derivative has modulus at least $.5(.98-.14\cdot.01)-.14$ and the axial weight is above $.83$. Otherwise the perpendicular pair contributes at least $.15(3/4)(.98-.35\cdot.01)^2$ to the mean square derivative. Both lower bounds suffice. This completes the interpolation. F34 supplies the matching lower design. Section 26 closes the residual interval of F40 using nonparallel tests on both pairs.
 
 ### 22.2 Five identical connectors
 
@@ -1349,3 +1349,108 @@ $$
  0\le K_N^\star-l_j\le2^{-j}. \tag{F45}
 $$
 For the entire set of optimizers retain at stage $j$ the layouts satisfying $r_{M,h}(\lambda,u_j)\ge\sigma_\star$, with the dyadic refinement above and $U<1$. These compact semialgebraic sets are nested by inclusion of the trial spaces and decreasing budgets. Every optimizer belongs to each, and F44 and continuity put every point of the intersection in the optimizer set. Hence the sets converge in Hausdorff distance by compactness. No rate for this last distance is claimed. If finite feasibility is unknown, F45 gives no stopping rule for proving infeasibility. This result supplies an exact limiting construction, not a finite symbolic classification of the optimal coordinates.
+
+## 26. Complete onset classification with variable strengths
+
+Use the two reference geometries, full nonpenetration and positive clearance. The budget counts both rows. Define $V_N=\max J/\Delta_0^2$ with at most $N$ sites and arbitrary strengths. In the notation of §§17 and 19, with $\tau$ from [Appendix E](../manuscripts/paper-1-review/article.md),
+$$
+ \boxed{ V_N=
+ \begin{cases}
+ (1-S_c\tau)^2/(1+\gamma\tau^2)&N=1,\\
+ 1/(1+\gamma\tau^2)&N=2,\\
+ 1&N=3,\\
+ R_4&N=4,\\
+ R_5&N=5,\\
+ 1+p^2/2&N\ge6 .
+ \end{cases} }\tag{F46}
+$$
+Consequently $K_N^\star=Ld/(\Delta_0^2 V_N)+O(d^2)$ for each fixed count. This expansion does not exchange the limits in Theorem 1. Equations (E2)–(E3) give the first two cases, §21 gives counts three and four, and F29 covers six and above. The missing upper bound for five is proved below. Here $R_5$ is the isolated branch certified in F34, with $R_5>1.06727$ and $R_5>1.06698$ respectively.
+
+### 26.1 Reducing the five-site maximum
+
+The primal design is the pair and triangle of §19.3. It remains to exclude all improvements and identify ties. F37 excludes fewer than five effective sites. Use the reflection and ordering of §22.1. The strict one-half and single-minority tests exclude those cases. The FIVE certificates exclude $k\ge.065$ except possibly $k\in[.395,.755]$ with median in $[0,.045]$. For $0<k\le.065$ the two extreme comparisons in F39 are strict by the negative quadratic bounds in §21.4 and §22.1. The zero-height bound is strict, and interpolation excludes all interior ties. For $k=0$ the same interpolation requires both negative sites at $-r$ and the remaining three at $r$. The negative phases are antipodal.
+
+For the remaining box use coordinates with negative bisector along axis one. The negative directions are $(k,\pm\sqrt{1-k^2})$. Reflect the longitudinal phase if necessary to put the fourth direction in the upper semicircle. The fifth may be in either semicircle. The third has unrestricted phase. We allow arbitrary heights independently within each pair's half interval. Any such enlargement is in the adverse direction for an upper bound.
+
+### 26.2 A finite certificate on the remaining box
+
+The [integer witnesses](../verification/analytical_validation/five_witnesses.json) and [verifier](../verification/analytical_validation/five_global.py) specify a short finite inequality proof. The search used linear programming to suggest trial combinations. The proof requires only integer arithmetic once the directed shape bounds are supplied.
+
+Each terminal list contains rows $(a_1,a_2,b_1,b_2,w)$, with integer vectors $a,b$ and positive weights $w$. Overall scaling is immaterial. For each row choose the affine opening with endpoints $A=\lfloor|a+b|\rfloor+1$ and $B=\lfloor|a-b|\rfloor+1$. Since $25|b|^2\le9|a|^2$, the full-overlap lemma of §19.1 applies after scaling. Rounding each endpoint upwards preserves feasibility. For the six-vector $X=(1,v,Pn_1,Pn_2,Sn_1,Sn_2)$ use the convex quadratic
+$$
+ Q(X)=\frac{\sum w[(A+B,A-B,2a_1,2a_2,2b_1,2b_2)\cdot X]^2}
+ {4\sum w|a|^2}.
+$$
+For any stiffness distribution in the box, if $Q$ is strictly below $R_5$ at every site then the weighted sum of the trial works is strictly below $R_5$ times the sum of their normalizations. The omitted $\gamma|b|^2$ only helps. At least one feasible trial therefore gives a strict upper bound on $J/\Delta_0^2$, regardless of site masses.
+
+**Phase hull.** Use $n=(2t,\pm(1-t^2))/(1+t^2)$ for $-1\le t\le1$. Parameters are stored in units $1/256$. The three intervals start at $[52,117],[-256,256],[-256,256]$, the first shared by both negative phases. Its first coordinate covers the required $k$ range. A node $[i,L,R]$ splits interval $i$ (zero based) at its integer midpoint and checks both closed children. At a leaf each arc is enclosed by its endpoints and the intersection of their tangents. For endpoints $t,u$ the intersection is $(t+u,\pm(1-tu))/(1+tu)$ by the two tangent equations. The denominator is positive on every leaf. The arc lies in this triangle by the two supporting lines and the chord. For the full circle take the convex hull of the consecutive tangent intersections at spacing $16/256$ on both semicircles. Every point of the circle is enclosed since its supporting polygon has these vertices.
+
+**Height hull.** Use millionths for $P,S,v$. At $v=.5$, the two upper integer pairs for $(P,S)$ are $(499582,999572)$ and $(498334,998336)$ with the lower endpoints one unit smaller. Denote the appropriate upper pair by $(p_+,s_+)$. At zero use $P=0$ and $997000\le S\le1000000$. For the entire half interval take the convex hull of those two end boxes and a middle box at $v=.25$ with ranges
+$$
+ P\in p_+/2+[-2501,2501],\qquad
+ S\in(s_++1000000)/2+[-2200,700].
+$$
+Indeed at $u=2v$ the linear interpolation error is at most $\|f''\|_\infty u(1-u)/8$. In the quadratic Bernstein weights $(1-u)^2,2u(1-u),u^2$ the middle control value thus differs from the average endpoints by at most $\|f''\|_\infty/16$. Section 19.1 gives 2500 and 625 millionths respectively. Reflect $v,P$ on the negative half. The upper and lower bounds for the median use $0\le v\le.045$, $.995v\le P\le v$, $.997\le S\le1$. This is the hull of the zero box and the box at $.045$.
+
+**Verification.** The map to $X$ is separately affine in the height data and in the direction. Products of convex weights therefore suffice. The zero box, shared by all sites, uses the unrestricted circle hull. The two remaining median endpoint bounds also use that hull. For the other vertices use the indicated arc triangles. The verifier clears denominators and checks all vertices. No angular mesh or transverse collocation assumption enters the inequalities.
+
+| Overlap (mm) | Fifth semicircle | Leaves | Strict upper bound |
+|---:|---|---:|---:|
+| 20 | lower | 22 | 1.06727 |
+| 20 | upper | 6 | 1.06727 |
+| 40 | lower | 22 | 1.06698 |
+| 40 | upper | 6 | 1.06698 |
+
+This excludes the remaining box. In particular the inequality in F40 is sharpened to equality with the lower design.
+
+### 26.3 All equality cases for five sites
+
+Use axis two along the negative antipodal pair. Let $m_\pm$ be the two unnormalized first phase moments (real two-vectors), $W$ the positive mass and $C$ the positive unnormalized second moment on axis one. In the limiting $k=0$ combination of §22.1 both signs of both axial tests have positive weights. Each must be tight. For the parallel trial $b=ta$, $|a|=1$, the odd part under $a\mapsto-a$ is proportional to
+$$
+ a\cdot[(1+rt)(p+st)m_+ +(1-rt)(-p+st)m_-].
+$$
+At each tight axis both this scalar and its angular derivative vanish, since each signed test is a minimum. Thus the vector in brackets vanishes at $t=-x,y$. The coefficient determinant has absolute value $2(s+rp)(x+y)(p+rsxy)>0$. Both rows must therefore balance.
+
+The even angular derivative at axis one forces the off-diagonal positive moment to vanish because $(p-sx)^2>0$ and the negative pair contributes no cross term. At axis one the work minus $R_5$ times normalization is the polynomial
+$$
+ 1+Cp^2-R_5+2[r(2W-1)+psC]t+(r^2+s^2C-\gamma R_5)t^2 .
+$$
+It has a double root at $-x$. Hence $C=[R_5-1+(r^2-\gamma R_5)x^2]/(p^2-s^2x^2)=c$ and $W=w$ by F34. Conversely the lower proof of §19.3 uses exactly these moments. Thus all maximizers consist, up to symmetries, of an equal antipodal pair of total mass $1-w$ and a balanced positive triple of total mass $w$ with conditional covariance $\operatorname{diag}(c/w,1-c/w)$. This characterization does not impose a unique phase triangle. In particular $w\ne3/5$ rules out five identical springs at the unrestricted optimum. Compactness gives a strict gap for that separate constrained problem.
+
+### 26.4 A certified decision at positive load
+
+The distinction between a limiting layout and an exact optimizer can also be quantified without solving the contact equations. Set $J_N=\Delta_0^2 V_N$ and use $C$ of F26. For $4C^2d<J_N$ the explicit first-order layout costs at most $Ld/(J_N-4C^2d)$ and every layout costs at least $Ld/J_N$. Thus the relative excess of using this layout at its own minimum budget is at most $4C^2d/(J_N-4C^2d)$. Any optimal layout must have $J\ge J_N-4C^2d$. In particular for $1\le n<6$,
+$$
+ 0<d<\frac{J_{n+1}-J_n}{4C^2}\quad\Longrightarrow\quad
+ K_{n+1}^\star<K_n^\star. \tag{F47}
+$$
+Stay within the load interval of F26. The first difference is positive by (E3), the second by $\gamma\tau^2>0$, and the remaining differences by the branch bounds. In the indicated interval an optimum at count $n+1$ must use every site with positive strength.
+
+The same test with the excluded median-box bound $B_o$ in §26.2 and $J_5-\Delta_0^2 B_o$ in the numerator excludes that box at small **positive** load. Taking $C^2<378$ as in §17 excludes the residual box through $1.3\cdot10^{-10}$ and $5.4\cdot10^{-10}$ MPa respectively. These are deliberately conservative. For one and two sites [Appendix G](../manuscripts/paper-1-review/article.md) proves exact persistence of the optimal coordinates and fractions throughout some positive interval. That proof is qualitative and these five-site cutoffs do not apply to it.
+
+## 27. Coordinate series and the feasibility threshold at positive load
+
+Use the normalization and compact design space of §25. Restrict the statement to $\sigma_0<\sigma_\star<\sigma_{\rm next}$. Normalize each height and weight to $[0,1]$, and each phase vector component by $z=(1+n_i)/2$ to get a closed subset of a unit cube. Keep all labels. One can fix the first phase by translation. This choice also works for a zero weight. The following formulas give coordinates for a global solution even in the presence of ties. They are nested limits, not elementary coordinate formulas.
+
+**Feasibility.** With $K_0>0$ fixed in stiffness units define $A_j=R_N(2^j K_0)$, using the envelope of §25. Its entries are determined by F44. Then
+$$
+ \sigma_{N,\mathrm{cap}}=A_0+\sum_{j\ge0}(A_{j+1}-A_j),\qquad
+ K_N^\star<\infty\ \Longleftrightarrow\ \sigma_\star<\sigma_{N,\mathrm{cap}}. \tag{F48}
+$$
+The series converges absolutely by monotonicity and the common-wave bound. Strict feasibility below the supremum is immediate. Attainment at equality would force a plateau of the maximizing fixed layout, excluded by §25. Indeed in the benchmarks even the cap is below the next level by the common-wave test.
+
+Equivalently this cap is the supremum over fixed layouts of the minimum of $B$ at $G=1$ with zero gap at each positive-weight site. The two suprema over layouts and budgets commute. For a fixed layout, take minimizers as the budget increases. Their purchased mean square is bounded by $R/K$, and the compactness argument in §25 applies uniformly for $K\ge K_0$. The limit is invisible and weak lower semicontinuity gives one inequality. Testing any invisible field gives the reverse. No interchange of a maximum and a minimum is required.
+
+**Coordinates.** At finite feasibility let $D_j$ be the nested closed outer sets of §25.2, starting after $U<1$. For a closed dyadic cube $B$ in the design coordinates set
+$$
+ I_j(B)=\mathbf1_{\{D_j\cap B\ne\varnothing\}},\qquad
+ I(B)=I_1(B)-\sum_{j\ge1}(I_j(B)-I_{j+1}(B)).
+$$
+The individual bits use only finite polynomial tests. At most one summand is nonzero, and by compactness $I(B)=1$ exactly for boxes containing an optimizer. Starting with the unit cube, order the closed dyadic children of the current box and take the first with $I=1$. If $e_m$ is its vector of lower/upper half bits at step $m$, an optimal normalized coordinate vector is
+$$
+ Z^\star=\sum_{m\ge1}2^{-m}e_m,\qquad
+ \left\|Z^\star-\sum_{m=1}^q2^{-m}e_m\right\|_\infty\le2^{-q}. \tag{F49}
+$$
+Every selected box contains an optimizer. Closedness and vanishing diameter prove the formula. Allowing all successful child choices recovers all maximizers. Map the phase back by the polar angle modulo $2\pi$, then multiply by $L/(2\pi)$. Undo the affine height rescaling and multiply each weight by F45. Membership in a surviving box has no general finite stopping test here. The outer tail bound assumes exact inner bits.
+
+For a finite alternative choose any algebraic point of $D_j$. Its actual stress at the upper bracket budget is at least $\sigma_\star-E(u_j)$ by F44. One can even generate **feasible** layouts converging in cost without deciding membership. Choose strict upper brackets with $R_N(u_j)>\sigma_\star$. Increase the resolution until $\max_\lambda r_{M,h}(\lambda,u_j)-E(u_j)>\sigma_\star$. This terminates by F44 and strictness. A maximizing layout of the restricted problem is feasible on the entire original cone at $u_j$, with budget error at most $2^{-j}$ in the units of F45. Each cluster point is an optimizer. For an isolated unique optimizer modulo symmetries one may instead cover $D_j$ by dyadic boxes and stop at the required diameter in the quotient. In the presence of multiple optima the feasible sequence need not select a unique limit. These constructions give no general finite test for a target exactly at the cap.

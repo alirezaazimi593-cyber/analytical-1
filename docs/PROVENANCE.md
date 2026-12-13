@@ -1,5 +1,11 @@
 # Evidence and provenance
 
+## From the residual five-site box to all fixed counts
+
+Base e7abfcf074c9a7f2cc4e4dc6279fa18f6d2050d7. Equations (E3) and the persistence theorem use the same isolated mode as (E1). The interior point is reused to constrain a single-site carrier. The positive-load argument transports the stable part by a local change of variables. [F46](FINITE_LOAD_PLACEMENT.md) combines F29, F33, F34 and F37 with the remaining five-site test.
+
+Small linear programs with phase and amplitude trial lists suggested the [integer witnesses](../verification/analytical_validation/five_witnesses.json). They are supplied as part of the proof. The optimization output is not used as a bound. The [standalone verifier](../verification/analytical_validation/five_global.py) uses the shape functions of certified_contact.py, integer square roots, explicit arcs and exact fractions. It is independent of the search and its tolerances. The other required shape and branch checks are listed in the article directory. The positive-load series in §27 uses only §25 and compactness. No finite-element validation or experimental data were added.
+
 ## Full contact and the two-site limit
 
 Base 46b79525a700ff6e4fe031858e083d7459f29491. The [whole-overlap calculation](../verification/analytical_validation/whole_overlap.py) calls the isolated fundamental and shape normalization in certified_contact.py. It differentiates the two hyperbolic sums in the scaled coordinate, encloses the scalar root by 90 dyadic sign tests and reads the exact integer witness arrays of free_sites_certificate.py. The [proof ledger](AUDIT.md) records the independent checks of the two bounds in the sense of mathematical rederivation within this project. F44–F45 use Fourier truncation, cubic interpolation of the retained coefficients and a constant feasibility lift. No finite-element run or global numerical search is used.

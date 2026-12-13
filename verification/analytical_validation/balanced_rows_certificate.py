@@ -76,6 +76,11 @@ for o in (20,40):
                         ['.42','.31','.13','.33','.84','1.067'],[p,s,g])
     assert 0<k<w<1 and 0<x<1 and 0<y<1 and 0<l<1 and 0<x4<1
     assert I('1.04')<r4<r5 and r5<I('1.07')
+    # F46: strict separation from the median-box certificates.
+    limit5=I('1.06727' if o==20 else '1.06698')
+    assert r5>limit5 and w<I('.6') and p>s*x
+    assert 1+p*p/2>r5
+    assert (r5-limit5)*delta**2>1512*I('1.3e-10' if o==20 else '5.4e-10')
     assert shapeS(I(0))**2/2>g
     assert h*h>g*r5
     # Same half, phase-averaged trial, endpoint checks.
@@ -108,3 +113,20 @@ m1=(2*bound/s0+I('5.1')*gap/p0)/2
 m2=(4*bound/(p0*s0)+6*gap/p0**2)/2
 assert mass>2*m1 and mass>m1+m2
 print("F35 minimum margins",iv.nstr(mass-2*m1,10),iv.nstr(mass-m1-m2,10))
+
+# Appendix G: second variation of the two-site test and F46 equality cases.
+tau,grad,zz,imb,shift,rr,pp,ss,xx,yy=sp.symbols(
+    'tau grad z imbalance shift r p s x y')
+for sign in (-1,1):
+    a=sign*tau*zz+shift
+    cross=sign*grad*zz*shift
+    # grad=P'(0)/B0. Extract total degree two after a common dilation.
+    u=sp.symbols('u')
+    test=sum((1+i*u*imb)*(1+i*u*a+u**2*cross)**2/2 for i in (-1,1))
+    D1=tau+grad
+    q2=sp.expand(test).coeff(u,2).subs(shift,-imb-sign*D1*zz)
+    assert sp.expand(q2-((tau**2-D1**2)*zz**2-imb**2-2*sign*grad*zz*imb))==0
+    assert sp.expand(D1**2-tau**2-grad**2-2*tau*grad)==0
+rot=sp.Matrix([[(1+rr*i)*(pp+ss*i),(1-rr*i)*(-pp+ss*i)] for i in (-xx,yy)])
+assert sp.expand(rot.det()-2*(ss+rr*pp)*(xx+yy)*(pp+rr*ss*xx*yy))==0
+print("F46 determinant and Appendix G variations passed")

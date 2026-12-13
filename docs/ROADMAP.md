@@ -1,8 +1,10 @@
 # Research roadmap and publication plan
 
-## Fixed-count questions after the full-overlap test
+## Paper 1 after the fixed-count classification
 
-[Appendix E](../manuscripts/paper-1-review/article.md) settles global two-site placement at onset for both examples. [Sections 17.5 and 19.1](FINITE_LOAD_PLACEMENT.md) give the one-site location, rates of approach and the interior checks for §§19–22. Section 25 constructs the positive-target value and optimizer set by convergence. A symbolic classification of the exact finite-load positions, the one-site elementary value and the unrestricted five-site extrema remain distinct research questions. Earlier entries below are historical.
+[Appendices E–G](../manuscripts/paper-1-review/article.md) and [F46–F49](FINITE_LOAD_PLACEMENT.md) supersede the previous open entries for the single-site coefficient and for unrestricted five-site placement with variable strengths. All fixed-count leading coefficients are now classified for the two reference geometries. The one-site and two-site locations persist at sufficiently small positive increments. The existence proof gives no quantitative endpoint. The positive-target construction supplies convergent values, a nested coordinate series and feasible cost approximations.
+
+The remaining tasks include a numerical or analytic lower bound on the persistence interval, classification of changes in finite-load optima, and the separate problem of five identical springs. The five-site optimum with selectable stiffnesses has unequal weights. Equal-strength restrictions cannot be dropped in that separate problem. External mathematical review is outstanding. The entries below record earlier stages.
 
 ## Analytical priorities after stages 55–58
 - Recover exact Paper 1 source package and earlier stages, not guessed transcripts. Fix original G_high using explicit one-sided limits; audit G_low, switch, pole treatment, both edges and orientation. Use independent boundary-force solve; rerun small reference checks.
