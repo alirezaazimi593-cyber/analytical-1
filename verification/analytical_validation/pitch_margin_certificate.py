@@ -229,3 +229,80 @@ verify(F('.08'),F(2,5),F('.75'),F('1.24'),F(0),F('.4'),0)
 print("U63 passed on",leaves,"closed rational boxes.")
 
 
+
+# U65. Gaussian with first derivative and sharper chord deficit.
+for c in (F('.06'),F(2,5)):
+    assert R(c)+9*c-(16*c+9)/3+2*c/3<0
+assert F('.28')*exp_low(F('1.28'))>1
+assert logs(F('.75'))[0]>F('-.29')
+assert logs(F('1.26'))[0]>F('.23')
+# Upper bounds on P in w boxes, plus w. P decreases beyond .28.
+W=[]
+for i in range(0,340):
+    a,h=F(i,200),F(i+1,200)
+    p=(min(F('.28'),up(-h*logs(h)[0]/(1+h))) if i<55 else
+       F('.28') if i<=56 else min(F('.28'),up(-a*logs(a)[0]/(1+a))))
+    W.append((p,h))
+assert -logs(F('.275'))[1]>F('1.275')
+def D(y):
+    return y*y-3+2/y
+assert 1-F('1.4')/exp_low(F(1))>F('.484')
+assert exp_low(F(1))+F(2,factorial(18))<F('2.719') and 1-F('1.4')/F('2.719')<F('.486')
+def coef(v):
+    return (1+v/2+v*v/6)/(1+v+v*v/2+v**3/6)
+grid=[(p,z,down((F('.484')+max(F(0),z-F('.005'))*coef(z*z)+F('.4')*max(0,1-z*z))/(1+z)))
+      for p,z in W]
+Q=10**10
+lines=[]
+for i in range(0,61,2):
+    q=F(i,100)
+    lines.append((q,[(int(200*z),-int(-Q*(p-q*fac)//1),int(Q*(z-F('.005'))/(2+z))) for p,z,fac in grid]))
+@lru_cache(None)
+def refined(t,cap,v):
+    m=int(Q*t)
+    res=[]
+    for q,line in lines:
+        a=F(max(0,max(z*(p-m-(v*w)//1000) for z,p,w in line)),200*Q)
+        if a+F('.486')*q<=cap:
+            res.append(a+F('.1856')*q*q)
+    return min(res,default=None)
+leaves=0
+def verify(c,C,x,X,u,U,n):
+    global leaves
+    a=c+logs(x)[0]
+    # P <= .28, hence no loss at all here
+    if a+F('1.28')*u>=F('.28'):
+        leaves+=1
+        return
+    Y=4*X*U
+    dx=max(0,1-X,x-1)
+    xterm=8*(c*(1+2/X)+1+1/X)*dx**2
+    cross=min(1/X-1,(1-Y**2)*(1/x-1),(1-Y**2)*(1/X-1))
+    xx=max(x,min(F(1),X))
+    s=xterm+c*D(min(F(1),Y))+cross+8*x*x*max(0,logs(xx)[0]-1+1/xx)
+    price=R(c)+48*X*X*max(0,C+logs(X)[1])*U*(1-U)
+    if s>price:
+        leaves+=1
+        return
+    lower=F(((a+u)*1000/(1-u))//1,1000)
+    cap=F(((a+1-F('1.28')*U)*100)//1,100)
+    best=refined(lower,cap,int(1000*u/(1-u)))
+    if best is not None and s>48*X*X*(1-u)**2*best:
+        leaves+=1
+        return
+    assert n<47,(c,C,x,X,u,U,s,price)
+    if C-c>=X-x and C-c>=U-u:
+        v=(c+C)/2
+        verify(c,v,x,X,u,U,n+1)
+        verify(v,C,x,X,u,U,n+1)
+    elif X-x>=U-u:
+        v=(x+X)/2
+        verify(c,C,x,v,u,U,n+1)
+        verify(c,C,v,X,u,U,n+1)
+    else:
+        v=(u+U)/2
+        verify(c,C,x,X,u,v,n+1)
+        verify(c,C,x,X,v,U,n+1)
+verify(F('.06'),F(2,5),F('.75'),F('1.26'),F(0),F('.41'),0)
+print("U65 passed on",leaves,"closed rational boxes.")
+assert leaves==918

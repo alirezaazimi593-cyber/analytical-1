@@ -201,3 +201,7 @@ Base 30684aa1aa38868ddea3bf81d304e51007c68e3d. F22 commit f10ece51eb448b5b628c04
 ## Balanced rows and joint projection from e7cc0482a644c58c0e758f2041042e0ed7655427
 
 [F32–F35](FINITE_LOAD_PLACEMENT.md) use the F25 free cone, F26 trace remainder and a rank test from F29. The four- and five-site algebraic branches use the benchmark shape bracket. F36 combines the F19 segment functionals and the F30 ceiling field. [Benchmarks](BENCHMARKS.md) record the directed checks. No experimental inputs or parameter fit were used.
+
+## First paper after F37–F42
+
+The derivations use §§17–20 of [finite placement](FINITE_LOAD_PLACEMENT.md), including the fixed-prestress free cone, and the shape and stress enclosure used by the earlier rational F17 script. The integer trial lists were found by small linear programs on trial fields. They and the polynomial wing coefficients are reproducible witnesses, with their signs verified independently of the search algorithm by [rational checks](BENCHMARKS.md). D25–D26 use the D18 tree and T5. U65 uses the U33 norm and U38 redistribution. No fitted, experimental or FE data enter the bounds.

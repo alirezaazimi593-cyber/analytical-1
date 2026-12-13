@@ -135,3 +135,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Balanced small counts and improved continuous bounds
 
 [Manuscript §§8.64–8.65](../manuscripts/optimal-connector-placement.md) distinguish freely chosen strengths, identical strengths and unrestricted first moments. F36 and C25 narrow the remaining continuous load intervals.
+
+## Unrestricted low counts and end recovery
+
+[Paper 1 §§8.66–8.68](../manuscripts/optimal-connector-placement.md) remove row balance for counts three and four, bound the remaining five-site advantage, and solve the balanced five-identical problem with free heights. A squared opening improves the rigid enclosure. D25–D26 and U65 extend the alias and staggered regimes. [Roadmap](ROADMAP.md) retains the unresolved cases.

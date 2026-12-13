@@ -221,3 +221,12 @@ These are the current limitations, not a claim of complete first-paper proof. Se
 [Section 19](FINITE_LOAD_PLACEMENT.md) resolves the three-, four- and five-site initial slopes under row balance and gives an explicit unrestricted gap, an algebraic series and a separate comparison for five identical screws. The exact unrestricted maximizing patterns, equal-strength classification and optimal coordinates at positive loads remain open. No high-dimensional elimination was executed.
 
 [C25](AREA_CERTIFICATES.md) leaves $0.020055<d<d_I<0.021055$ and $0.014470<d<d_I<0.016048$ MPa. The terminal intervals, the D and U questions above, the external proof check and physical validation remain unresolved.
+
+## Current first paper scope after F42, C26, D26 and U65
+
+The historical entries above record the assumptions and bounds at earlier stages.
+
+1. [F37–F41](FINITE_LOAD_PLACEMENT.md) settle unrestricted onset designs through count four. For five variable strengths, a strict improvement over F34 requires a median within $.0225o$ of midwidth and $.395<k<.755$ after reflection. The leading saving is below $0.422\%$. The interior unbalanced case for five identical strengths and general optimal coordinates at fixed positive increments remain open.
+2. [C26](AREA_CERTIFICATES.md) leaves $.020055<d<d_I<.021014$ and $.014470<d<d_I<.015981$ MPa. Neither a transition nor exclusion throughout the two terminal strips has been shown.
+3. [D25–D26](SHARP_AREA_DISCRETENESS.md) relax the density requirements. Arbitrary flat ends, infinitely many components, spare maxima in the sharp arithmetic formula, moving support and higher-order mixed terms still need analysis.
+4. [U65](FINITE_PITCH_CONTACT.md) reaches $8e^{-39/25}$. The sharp endpoint, general optimal cell patterns and finite-count remainders remain unresolved. Nonregular contact beyond the recovery hypotheses, independent verification of the inherited scalar and continuum results and physical validation are separate issues.

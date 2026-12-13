@@ -1010,3 +1010,212 @@ In the [joint certificate](../verification/analytical_validation/projected_chord
 | 40,10 | 0.014470 | 8911 | 704 | 22802 | 2169 |
 
 This extension starts at the two F31 endpoints and proves strict continuous extreme-pair optimality through the new thresholds. The sufficient test gives no converse above them.
+
+## 21. Global three- and four-site optima without row balance
+
+Use the two geometries, normalization, frictionless cone, affine freedoms and limits of §§17 and 19. All the statements here concern the coefficient at fixed count as $d\downarrow0$. Write $\mathcal V_N=\max J/\Delta_0^2$ over arbitrary probabilities on at most $N$ sites. Then
+$$
+ \boxed{\mathcal V_3=1,\qquad \mathcal V_4=R_4.}\tag{F37}
+$$
+Both values are attained with identical connectors. The respective layouts are a regular triangle in phase on the middle line and two extreme antipodal pairs in quadrature. Every maximizing triple is centered, and the regular triangle is unique for three identical connectors up to translation and permutation. The second is unique even allowing variable weights, up to the elementary symmetries.
+
+Here and below $n$ denotes the unit longitudinal phase vector. Rotate or reflect all phases freely. Reflection of the transverse coordinate is also allowed (replace $a$ by $-a$ in §19.1). We use
+$$
+ .995|v|\le |P(v)|\le |v|,\qquad .997\le S(v)\le1 .
+$$
+Indeed $P$ is odd, convex on the positive half with $P(1)=1$, and $S$ is even increasing there with $S(1)=1$. The bounds at zero on $P',S$ are checked in the [rational certificate](../verification/analytical_validation/free_sites_certificate.py) using the positive series of §19.4. In particular $P/S$ is increasing. The weaker constants .98 and .99 often suffice.
+
+### 21.1 Three sites
+
+The lower bound is §19.1. We can assume positive weights by the two-site result. In one closed half order $0\le v_1\le v_2\le v_3$. Take $b=-Ta$, $T=P(v_2)/S(v_2)$, $|a|=1$, $a\perp n_1$ and $a\cdot n_3\le0$. All gaps are at most one. The denominator gives strict improvement over the trial value one if $T>0$. If $v_2=0<v_3$ simply take $b=0,a=-n_3$. At the center equality requires $\mathbb E n=0$ by differentiating the parallel trial at zero for each $a$. For equal weights this forces the regular triangle.
+
+Otherwise order after reflection as $-x<0\le y\le z$, $z>0$. Suppose the quotient minimum is at least one. For any unit $a$, put $c_i=a\cdot n_i$ and $E=\mathbb E(Pc)^2$ (expectation of the square). Then
+$$
+ 2|\mathbb E(Pc)|\le E,\qquad |\mathbb E(Sn)|\le(21/8)\sqrt E .
+$$
+The first test uses $\pm a,b=0$. For the second average the tests with opposite $a$ and the same $b$ opposing $\mathbb E(Sn)$, $|b|=t$. Here $H$ stays fixed and $D$ changes sign. The mean numerator is at most
+$1+2t^2-2t|\mathbb E(Sn)|+(\sqrt E+t/2)^2$
+by $H\ge1$, §19.1 and the triangle inequality. Use $t=\sqrt E$ or pass to zero. If $y=0$, taking $a\perp n_1$ with either sign in the first bound forces $a\cdot n_3=0$. Now $E=0$ and all directions must be collinear by the second bound.
+
+For $y>0$ put $T=P(y)/S(y)$ and prescribe
+$$
+ a\cdot n_1=k=\frac{xT}{P(x)+S(x)T}\le T/.98<.53,\qquad
+ a\cdot n_3=k\cos\alpha-\sqrt{1-k^2}|\sin\alpha|,
+$$
+where $\alpha$ separates $n_1,n_3$. With $b=-Ta$ the first gap is one, the second at most one. The last must exceed one because the denominator exceeds one. Thus $P(z)-S(z)T>0$ and $a\cdot n_3>zT/(P(z)-S(z)T)\ge T$. Comparison with $k$ yields
+$$
+ .02\ge P(z)/z-P(x)/x>T(S(x)/x+S(z)/z).
+$$
+Consequently $T<.021z<.011$, $\cos\alpha>.999$ and $|\sin\alpha|<.022T$ by the formula for the projection.
+
+Now **reset** $a\perp n_1$. We have $\sqrt E<.012$, hence $|\mathbb E(Sn)|<.032$. Write $w_i$ for site weights. Projection on $n_1$ gives $.989(1-w_2)-w_2<.032$, and the reverse triangle inequality gives $.99w_2-(1-w_2)<.032$. Thus $.46<w_2<.53$ and $n_1\cdot n_2<-.75$. Testing separately with $a=n_1,b=0$ bounds the three gaps by $1,1-.75P(y),1+P(z)$ respectively. Squaring gives $w_2P(y)\le2w_3P(z)$.
+
+If $E>0$, the two terms $w_i P(v_i)c_i$ for $i=2,3$ have opposite signs and absolute ratio in $[3/5,5/3]$ by $2|\mathbb E(Pc)|\le E\le\mathbb E|Pc|/2$. Therefore
+$$
+ \begin{aligned}
+ E &\le w_2 c_2^2 P(y)[P(y)+(50/9)P(z)]<.031 w_2 c_2^2,\\
+ |\mathbb E(Sn)|&\ge [.99-(5/3)P(y)/P(z)]w_2|c_2|>.95 w_2|c_2|.
+ \end{aligned}
+$$
+These contradict the second moment test since $.95^2(.46)>(21/8)^2(.031)$. Hence $E=0$. In every remaining mixed case the perpendicular test gives exactly one and the three vectors are collinear with $\mathbb E(Sn)=0$. Write $n_i=\sigma_i n$ with $\sigma_i=\pm1$. Stationarity at the perpendicular test, varying the angle and then using $b=t a$ with perpendicular $a$, implies
+$\mathbb E(\sigma P)=\mathbb E v=0$.
+Since $\mathbb E(\sigma S)=0$, the singleton sign must have $P/S$ equal to the positive weighted average of the other two ratios. Strict monotonicity forces the singleton to be the middle index and excludes tied heights in this mixed case. Orient $n$ so that only $\sigma_2=-1$. Then $w_2>.49$ and
+$
+ 2 w_2P(y)=\mathbb E P\le .005\,\mathbb E|v|\le.0025 ,
+$
+so $y<.0026$. For small $t>0$ take unit $a$ with $a\cdot n=-t$ and $b=ta$. The gaps are $1+t(v-\sigma P)-t^2\sigma S$ with mean one. Their mean square is
+$1+t^2\mathbb E(v-\sigma P)^2+O(t^3)$.
+But $|v-\sigma P|\le.0052$ on all three sites, and $.0052^2<.00004<\gamma$ in both examples. This contradicts the hypothesized minimum. Thus all optimizers lie on the middle line and are characterized exactly by $\mathbb E n=0$ and $S_c^2 Q\succeq\gamma I$ as in §19.1.
+
+### 21.2 Four sites meeting the middle strip
+
+The following upper tests average **fields**. A positive combination of gap squares less than a target times the corresponding combination of normalizations at every site implies that some tested field beats the target for any distribution of stiffness.
+
+For a two-against-two split let $h=\min|v_i|$. If $h\le.15$, reflect to place a nearest site at $-h$, the other negative-side site at phase zero, and the phase of the nearest in $[0,\pi]$. The two remaining sites have $v\in[h,.5]$. Zeros may be assigned either way. For only one site on the negative side set $h=0$ and use just the phase-zero and positive-side tests below, allowing three positive-side sites. The same-half case follows directly by the direction average in §19.1.
+
+Here is a finite rational proof of a strict bound $1.04145<R_4$. The list NEAR in the certificate gives one witness for each of three successive $h$ intervals with endpoints $0,.08,.13,.15$ and four successive phase sectors of width $\pi/4$. Each row is $(a_x,a_y,b_x,b_y,\text{weight})$ in units of $10^{-8}$. Divide the weighted sum of squares by the sum of weighted $|a|^2$, discarding the positive $\gamma$ term. Round both $|a\pm b|$ up as specified in the code. This increases nonnegative gaps. For a box $[l,u]$ of $h$, test
+
+* $v\in[-.5,-l]$ at phase zero,
+* $v\in[-u,-l]$ in the indicated sector,
+* $v\in[l,.5]$ on the full circle.
+
+Substitute $P=v\kappa$ with $\kappa\in[.995,1]$, $S\in[.997,1]$. Separate convexity of the sum of squares reduces all three scalar intervals to their endpoints. As a function of $n=(X,Y)$ the result is
+$A+2BX+2CY+DX^2+2EXY+FY^2$.
+The absolute second angular derivative is at most
+$2|B|+2|C|+2|D-F|+4|E|$.
+Within each octant use rays $(80,i)$ for $0\le i\le80$ with the indicated coordinate swaps and signs. Angular step is at most $1/80$ by the derivative of arctangent. Add the derivative bound divided by $8(80)^2$ by linear interpolation. The only square root in an endpoint evaluation multiplies a signed linear term and is rounded outwards. The largest certified bound is below $1.03991$. Thus this calculation covers entire arcs and boxes. Linear programming served only to find trial lists, and no optimizer output is assumed correct.
+
+### 21.3 Separated pairs and cancellation of the row weights
+
+Now both pairs have $|v|\in[.15,r]$. For either pair reflect to make it negative. Choose a unit bisector $e$ with $n_i\cdot e=k\in[0,1]$ at both sites (a normal for antipodes). Put $c=n\cdot e$. Let $g$ be affine with $g(.15)=.076,\ g(r)=.3195$. We construct a probability on parallel trials and a positive or zero multiplier $m$ such that the mean squared gap minus $R_4$ times the mean denominator is bounded by
+$$
+ \begin{cases}
+ +m g(|v|)&\text{on the chosen pair},\\
+ -m g(|v|)&\text{on the other pair}.
+ \end{cases}\tag{F38}
+$$
+For $k\ge.065$ the inequalities are strict. Indeed FAR lists intervals in thousandths, $m$ in units of $10^{-8}$ and trials $(u,1000t,\text{mass})$ normalized by their total mass. Use $a=u e$ for $u=\pm1$, or equal opposite perpendicular directions for $u=0$, always $b=ta$. With $X=1+vt,Y=P+St$ the average for one row of the list is
+$$
+ X^2+2uXYc+Y^2[u^2c^2+(1-u^2)(1-c^2)] .
+$$
+Apply the same separate convexity bound including the affine correction, and maximize the quadratic exactly on the specified $k$ interval or on $[-1,1]$ for the other pair. Even dropping the $\gamma$ term the corrected maximum is below $1.04108$ across all ten boxes.
+
+### 21.4 Closing the antipodal limit
+
+For $0\le k\le.065$ put $x=x_4,\mu=.42$, and choose
+$$
+ d_t=\frac{\mu(1-rx)(p-sx)}{s(1-rx)+r(p-sx)},\qquad
+ a=u e,\quad t=-x-u d_t k,\quad
+ \Pr(u=\pm1)=(1\pm\mu k)/2 .
+$$
+To check the test put $A=1-vx,B=P-Sx$. The averaged square is exactly
+$$
+ \begin{aligned}
+ Q(v,c)&=X^2+Y^2+2\mu kXY,\\
+ X&=A-d_t kSc,\qquad Y=Bc-vd_t k .
+ \end{aligned}\tag{F39}
+$$
+The mean denominator grows from $1+\gamma x^2$ by $\gamma k^2(d_t^2+2\mu x d_t)$. At $v=r$ the linear coefficient vanishes by construction. The difference from $A^2+B^2c^2$ divided by $k^2$ for $k>0$ is
+$$
+ d_t^2(r^2+s^2c^2)-2\mu d_t(rA+sBc^2)+2\mu r d_t^2 s k c .
+$$
+It is strictly negative by replacing the last $c$ by one and checking $c^2=0,1$. At $v=-r,c=k$ the difference from $A^2$ divided by $k^2$ is
+$$
+ B^2+2[\mu AB-d_t(sA-rB)]+d_t^2 r^2+2\mu d_t rA
+ +k^2(d_t^2s^2-2\mu d_t sB-2\mu r d_t^2s).
+$$
+This too is strictly negative. The interval checks in function `tilted` use the root boxes verified separately by rational central differences (the equations are at most quadratic in each variable) and the contraction test of §19.4.
+
+Take $m=((1+rx)^2-R_4(1+\gamma x^2))/.3195$. At $k=0$ the extreme-site bounds follow from F33, since the two limiting worst squares sum to $2R_4(1+\gamma x^2)$. At $|v|=.15$ F38 holds strictly by the same script. For positive $v$ check just $c=\pm1$ by convexity in $c$. For negative $v$ take $c=k$. Along each resulting segment the individual squares are strictly convex in $v$. Indeed the absolute first derivative of each gap is greater than $.25$ by $|t|\in(.325,.34)$ and §19.4, while the gap times the absolute second derivative is at most $2.1(.02+.34\cdot.01)<.25^2$. This proves F38 on the whole interval.
+
+Now apply F38 in both orientations. If a multiplier is zero that test already gives a strict bound. Otherwise weight each test by the other multiplier. The two right sides cancel separately at **each** site, regardless of the purchased masses. Equality requires both $k=0$, all sites extreme and $|c|=1$ across pairs. Hence the axes are perpendicular. F38 in both orientations then forces equal row masses. Both signs of each trial have to be tight, so their difference forces equal masses within the opposite pair since $p-sx>0$. Attainment was proved in §19.2. By compactness in F25–F26, every sequence optimal to first order approaches this orbit.
+
+## 22. What a fifth site can change
+
+### 22.1 Variable weights and arbitrary phases
+
+Order the sites by signed $v$ and reflect to put the median $v_{(3)}\ge0$. In the two-against-three case the negative pair defines $k$ as before. For both examples
+$$
+ \boxed{\begin{aligned}
+ R_5\le\mathcal V_5&<1.07151,\\
+ \max_{|v_{(3)}|\ge.045}J/\Delta_0^2&=R_5,\\
+ J/\Delta_0^2>R_5\quad&\Longrightarrow\quad
+ 0\le v_{(3)}<.045,\qquad .395<k<.755 .
+ \end{aligned}}\tag{F40}
+$$
+The last line uses the reflected ordering. A zero can be assigned to either closed half. In particular the optimum on the two extreme rows is now exact with unrestricted phases and masses. The small median condition means a site within $.0225o$ of the midline. A bound on the median does not fix the other four heights.
+
+To prove this, use the one-half bound of §19.1, or the single minority site bound of §21.2 if applicable. For $k\ge.065$ use the list FIVE with the same trials as FAR, without multipliers. Negative sites range over $[-.5,0]$ at $c=k$. Positive sites range over $[l,.5]$ at arbitrary $c$, where $1000l$ is the first list entry. The same endpoint and quadratic calculation gives
+
+| $l$ | Range of $k$ | Strict upper bound |
+|---:|:---|---:|
+| .045 | [.065,1] | 1.06513 |
+| 0 | [.065,.395] | 1.06643 |
+| 0 | [.755,1] | 1.06601 |
+| 0 | [.395,.755] | 1.07151 |
+
+For $k\le.065$ use F39 with $x=x_5,\mu=.30$ and weight $\lambda$ from F34. Use the remaining weight for opposite perpendicular trials at $t=y_5$. At $v=r$ the F39 contribution can only decrease from its $k=0$ value at the same $c$, and the perpendicular term is unchanged. At $v=-r,c=k$ the first contribution is at most its value at $k=c=0$ and the perpendicular oscillation is multiplied by $1-k^2$. These are exactly the two inequalities checked in §21.4 with the new parameters. Thus §19.3 gives the target at both extreme levels. At zero bound the combined square by
+$$
+ \lambda[(1+d_t k|c|)^2+x^2c^2+2\mu k(1+d_t k|c|)x|c|]
+ +(1-\lambda)[1+y^2(1-c^2)] .
+$$
+The check at $|c|=0,1$ uses the upper bound obtained by replacing $|c|$ by one **in the terms containing $d_t k$ or $\mu k$**, leaving an affine function of $c^2$. Equivalently use $1+d_tk$ and $2\mu k(1+d_tk)x$ throughout those terms.
+
+For convexity along $v$ the absolute product of each gap and its second derivative is at most $2.1(.02+.35\cdot.01)$. If $|c|\ge.5$, each axial derivative has modulus at least $.5(.98-.14\cdot.01)-.14$ and the axial weight is above $.83$. Otherwise the perpendicular pair contributes at least $.15(3/4)(.98-.35\cdot.01)^2$ to the mean square derivative. Both lower bounds suffice. This completes the interpolation. F34 supplies the matching lower design. In particular, any improvement over the two extreme rows in the unrestricted leading stiffness cost is less than $1-1.06699/1.07151<.00422$ in relative terms.
+
+### 22.2 Five identical connectors
+
+**Extreme levels without phase restrictions.** Reflect to put at most two sites on the negative extreme. For two sites use their bisector, for one use its own direction, and for none choose any axis. Use F39 with $x=.4,\mu=.5$ over the full $0\le k\le1$. The two polynomial signs of §21.4 still hold (branch 6 in the script). Thus a negative site costs at most $1.2^2$ and a positive site at most $.8^2+(p-.4s)^2$. The weighted trial yields
+$$
+ J/\Delta_0^2\le .96+.6(p-.4s)^2<.967.
+$$
+This covers every split and every longitudinal phase. The sharper .964 comparison in §19.4 remains valid in its balanced subclass.
+
+**Exact optimum with row balance and free heights.** One level gives at most one. Otherwise the two equal screws are antipodal and the three form a regular phase triangle. Reflect to put the triangle at $u\ge0$. If the pair is also nonnegative, test perpendicular to it with $t=-u$. The pair costs at most one, and the triangle costs $(1-u^2)^2+(P(u)-uS(u))^2/2\le1$. Put the pair at $-a$ in the remaining case. Define
+$$
+ \begin{aligned}
+ C&=.6u-.4a+.3P(u)S(u),\\
+ E&=.6u^2+.4a^2+.3S(u)^2-\gamma R,\\
+ F(u,R;a)&=(1+.3P(u)^2-R)E-C^2.
+ \end{aligned}
+$$
+The exact answer is the unique root in the stated box
+$$
+ \boxed{ F(u,R;r)=F_u(u,R;r)=0,\quad .24<u<.29,
+ \qquad 1.0174<R<1.026 . }\tag{F41}
+$$
+Use $a=r$. Relative phase between the two rows is arbitrary. These are transcendental equations in one height and the value.
+
+Here are details justifying global selection of the root. For $u\le.24$ use the perpendicular trial at $t=0$. For larger $u$, $C>0$. At $a=r$, $0<C/E<1$ on the given $R$ interval. The perpendicular test $t=-C/E$ gives work minus target $F/E$. Keeping this same negative $t$ and decreasing $a$ only decreases the pair term $(1-at)^2$. Hence it suffices to bound the maximum of $F$ at $a=r$.
+
+Write $D_0=1+.3P^2-R$. On $.24\le u\le.5$ one has $P'\le1.01$ by convexity, $P(.5)\le.5$ and $|P''|\le.02$ (bound the end slope by the mean plus $.01$). Use $0\le S'\le.01$. Then
+$$
+ F_{uu}=D_0''E+2D_0'E'+D_0E''-2(C')^2-2CC''<0
+$$
+by $D_0''\le.619$, $E\le.55$, $D_0'\le.303$, $E'\le.606$, $D_0\le.075$, $E''\le1.207$, $C'>.89$, $C''\ge0$. Direct substitution of the same bounds in $F_u=D_0'E+D_0E'-2CC'$ gives positive sign at $.24$ and negative at $.29$ throughout the box. The maximum is strictly decreasing in $R$ since $F_R=-E-\gamma D_0<0$. At $1.0174$ the value at $.26$ is positive using $P(.26)\ge.995(.26)$, $C\le.034$, $E>.438$. At $1.026$ the maximum is negative since its location is below $.29$. This proves existence and uniqueness.
+
+For attainability, the mean gap square is bounded below as in §19.3 using $D^2\le |b|^2$ and $HD=a_{\rm field}\cdot b$ (here $a_{\rm field}$ is the vector of §19.1). After adding the triangle and pair oscillations, the perpendicular block has entries $D_0,C,E$ and is positive semidefinite by F41. The parallel block adds $.4(-p,s)^T(-p,s)$, also positive semidefinite. Thus the perpendicular upper trial is exact. In fact the fixed explicit choice $u=.26,a=r$ already beats $1.0174$ by the same block argument. This refutes absolute optimality of the middle line for five identical screws. For $o=20,40$ respectively it costs strictly less than every all-middle or all-extreme five-identical layout through $0<d\le 2\cdot10^{-7},6\cdot10^{-7}$ MPa by F26 and $1512d<.0174\Delta_0^2$. The proof does not classify arbitrary unbalanced interior layouts.
+
+## 23. A squared opening at the rigid ceiling
+
+Use the same $V,W$ and coordinates as in §10.3. Let $Z=V$ in the overlap, continued into the wing as
+$C_2(e^2+2ez)+\sum_{j=2}^5 B_j z^j$.
+Take $\alpha=3/4,\ \beta_2=1/4$ and use the sheet fields
+$$
+ \pm\alpha V+W\cos(qx)\pm\beta_2 Z\cos(2qx)
+$$
+in the same reflected convention. The gap is
+$2V[\alpha+\operatorname{sign}(v)\cos(qx)+\beta_2\cos(2qx)]
+=V(1+\operatorname{sign}(v)\cos(qx))^2$ wherever $V>0$ and zero elsewhere in the overlap. The sign-changing fundamental therefore respects unilateral contact for every phase. The whole permitted strip is invisible. Values and slopes match at joins, as required in $H^2$.
+
+For $H_1=W,H_2=\beta_2 Z$, set
+$$
+ \mathcal B_n(H)=\int [(H'')^2+2(nq)^2((1-\nu)(H')^2-\nu HH'')+(nq)^4H^2].
+$$
+Fourier orthogonality on the full period gives
+$$
+ \boxed{d_I\le
+ \frac{D_s[16 C_2^2 e\alpha^2+\mathcal B_1(H_1)+\mathcal B_2(H_2)]}
+ {tq^2\int(H_1^2+4H_2^2)}-\sigma_0 .}\tag{F42}
+$$
+In particular the second harmonic contributes to both work and geometric normalization. The [two-harmonic certificate](../verification/analytical_validation/rigid_square_certificate.py) specifies the first eight coefficients in §10.3 order, then $B_2,\ldots,B_5$, all divided by $10^{25}$. The two trial vectors were selected by a quadratic form calculation. Direct rational integration and the existing free-load enclosure prove strict upper increments $.021014,.015981$ MPa in reference order. No stationarity or optimality of the trial shapes is needed. F36 remains valid with its original constants. Only the ceiling bound and the subsequent A9 inference change.

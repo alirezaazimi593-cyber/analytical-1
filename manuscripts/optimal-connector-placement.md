@@ -1090,11 +1090,51 @@ Without any moment constraint, [F35](../docs/FINITE_LOAD_PLACEMENT.md) gives $J<
 | 20,5 | 0.020055 | $0.020055<d<d_I<0.021055$ | $>17452$ |
 | 40,10 | 0.014470 | $0.014470<d<d_I<0.016048$ | $>2169$ |
 
+### 8.66 Global placement at counts three and four
+
+At fixed count take $d\downarrow0$ in the two reference geometries. Let $\mathcal V_N=\max J/\Delta_0^2$ with no row constraints, as in [F37–F39](../docs/FINITE_LOAD_PLACEMENT.md). Then
+$
+ K_N^\star(d)=\frac{Ld}{\Delta_0^2\mathcal V_N}+O(d^2),
+ \qquad \mathcal V_3=1,\quad \mathcal V_4=R_4 .
+$
+The same coefficients hold for identical screws. Every optimal triple is centered. Its phase distribution must have zero first moment and $S_c^2\mathbb E(nn^T)\succeq\gamma I$, which also suffice. With equal strengths the longitudinal spacing is $L/3$. The four-site optimum is unique up to symmetry. Each permitted extreme carries half the mass in an equally weighted pair spaced $L/2$ apart, with relative shift $L/4$. The smaller root in F33 gives $R_4$.
+
+The proof uses signed variations of the free carrier and a family of positive combinations of admissible tests. For triples even collinear phases are ruled out off center by an order-two variation of the denominator. For four sites each separated pair yields a pointwise inequality with an opposite signed correction on the other pair. The corrections cancel before summing against the design weights. A finite rational certificate covers the remaining configurations including sites close to the center. These are asymptotic placements. Higher modes can affect positions at a prescribed positive increment.
+
+### 8.67 The fifth site and the strength constraint
+
+Use $v=2y/o-1$. With freely purchased strengths, [F40](../docs/FINITE_LOAD_PLACEMENT.md) proves
+$
+ R_5\le \mathcal V_5<1.07151,\qquad
+ \max_{|\operatorname{median}v_i|\ge.045}J/\Delta_0^2=R_5.
+$
+Here $R_5$ is the algebraic branch of F34. This includes arbitrary phases on the two extreme levels. Any strict improvement requires a site within $.0225o$ of the center and the angular restriction in F40. The remaining possible relative saving in leading cost compared with the F34 layout is less than $0.422\%$.
+
+For five identical screws every all-extreme layout gives less than $.967$ in this normalization. Every all-middle layout gives at most one. An explicit improvement puts an antipodal pair at $v=-1/2$ and a regular phase triangle at $v=.26$, giving more than $1.0174$ independently of relative phase. The exact optimum among row-balanced equal-strength layouts is the unique stationary determinant root [F41](../docs/FINITE_LOAD_PLACEMENT.md), with triangle height $.24<v<.29$. Thus the distinction between equal and adjustable strengths persists even with both row positions free.
+
+### 8.68 A smaller ceiling and wider recovery intervals
+
+The [F42 trial](../docs/FINITE_LOAD_PLACEMENT.md) has a gap proportional to $(1\pm\cos qx)^2$ outside the rigid strip. Its second longitudinal harmonic lowers the upper bound while maintaining nonpenetration. Together with §8.65 this gives the following necessary conditions for positive area by [C26](../docs/AREA_CERTIFICATES.md).
+
+| Geometry in mm | Remaining increment in MPa | Necessary stiffness in N/mm | Certified continuous pair coverage |
+|---|---|---:|---:|
+| 20,5 | $.020055<d<d_I<.021014$ | $>18163$ | $>95.43\%$ |
+| 40,10 | $.014470<d<d_I<.015981$ | $>2256$ | $>90.54\%$ |
+
+For a finite collection of bands under the recovery hypotheses, [D25–D26](../docs/SHARP_AREA_DISCRETENESS.md) allow polynomial density zeros up to $\alpha<(3+\sqrt7)/2$ using T5. With exponential longitudinal decay of the squared-gap coefficients they also allow a lower density $c_0\exp(-C_0z^{-\theta})$ for $0<\theta<3/2$. The construction stops refining thinly populated rows before their longitudinal count becomes too small.
+
+In the distinct finite-pitch limit of [U65](../docs/FINITE_PITCH_CONTACT.md), retaining the logarithm of the farther anchor in the deficit and using a Gaussian and its derivative gives
+$
+ \mathcal C(r)=r^2/8+\tfrac32[\log(8/r)-3/2],
+ \qquad 0<r\le8e^{-39/25}.
+$
+This extends the interval of proved optimality of the staggered pattern. The interval endpoint is a sufficient bound.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
 
-At fixed count, §8.62 shows why the continuous rule can fail for two screws and why at least six are required to match its initial slope. Sections 8.63 and 8.65 strengthen the continuous guarantee by projection. Section 8.64 shows how imposing equal strengths can reverse the comparison between the middle and extreme rows at five balanced sites.
+At fixed count, §8.62 shows why the continuous rule can fail for two screws and why at least six are required to match its initial slope. Sections 8.63 and 8.65 strengthen the continuous guarantee by projection. Sections 8.66–8.67 give global leading designs at counts three and four and exhibit a five-identical design better than both the middle and extreme alternatives.
 
 Sections 8.57–8.61 extend the reference exclusions and staggered interval, isolate the arithmetic cost of exact equal-strength counts and compute its coefficient under contact recovery and support hypotheses. Attachment matters because a rounded fraction of one spring can be transferred locally within a connected support.
 

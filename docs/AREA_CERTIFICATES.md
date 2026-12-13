@@ -300,3 +300,14 @@ $$
  \end{array}}\tag{C25}
 $$
 Here $d$ is in MPa and $K$ in N/mm. For C17 at $k_0=1$ N/mm the bounds become $17452^2/17453^3$ and $2169^2/2170^3$. Dividing the proven increments by the strict upper increments gives continuous extreme-pair coverage above 95.25% and 90.16% respectively. These are sufficient coverage fractions and leave the terminal signs open.
+
+### 9.11. A two-harmonic upper ceiling
+
+Using [F42 and F36](FINITE_LOAD_PLACEMENT.md), positive area requires
+$$
+ \boxed{\begin{array}{lll}
+ (20,5):&0.020055<d<d_I<0.021014,&K>18163,\\
+ (40,10):&0.014470<d<d_I<0.015981,&K>2256 .
+ \end{array}}\tag{C26}
+$$
+The increments are in MPa and stiffnesses in N/mm. These follow from A9 with the same $2L/\mathfrak b$ normalization as C25, substituting the smaller upper increments. In C17 at $k_0=1$ N/mm use $18163^2/18164^3$ and $2256^2/2257^3$. The continuous extreme-pair guarantees cover more than 95.43% and 90.54% by division. The guaranteed lower endpoints are unchanged. The trial supplies no sign of the area residual in the terminal intervals.

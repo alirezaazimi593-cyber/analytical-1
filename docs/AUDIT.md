@@ -382,3 +382,11 @@ F30 uses a one-sided variation in the cone, then a Hilbert projection outside th
 Row balance in F32–F34 is imposed independently at every occupied height. Averaging a layout over translations can increase the site count. No such averaging argument establishes this restriction for an unrestricted optimum. F35 instead uses two feasible signs of a small tilt and rank after assigning each original site to one extreme. The algebraic series is a convergence result only.
 
 For F36 the normalizing constants must remain fixed as the new energy coordinate is subdivided. The certificate fixes each transverse interval first and uses its three constant upper norms. Only the nonfundamental gap curvature is unchanged by the two projections. Interval checks and replay of previous thresholds do not supply independent peer review.
+
+## First paper audit after F42
+
+- F37 uses centered first variations and the small but strictly positive geometric factor in the collinear case. The F38 multipliers cancel per site. Dropping the denominator correction is allowed only in the direction of an upper bound. Witness generation used finite linear programs, while the proof checks integer witnesses and bounds the gaps between adjacent angular rays.
+- F40 bounds a median, not every site. F41 assumes a zero first moment on each row. The equal-strength comparison against the two extremes needs no such assumption. The new root check uses the inherited free-load enclosure and hence is not an independent proof of that input.
+- F42 retains both harmonics in geometric work and gives a one-sided bound. C26 reuses the F36 sufficient thresholds without re-solving the contact equations.
+- D25–D26 require the original recovery assumptions. Wide leaves consume squared tensor energy proportional to their cubed width. U65 charges the derivative term in the dual norm and checks the adverse ray separately.
+- [Checks and commands](BENCHMARKS.md) document the local tests. A complete independent review of the underlying continuum and scalar theorems has not been performed.

@@ -553,3 +553,47 @@ $$
 For the lower tests only radial approximation is needed. For the upper estimate the first variation may be discarded after using it to put the weak limit in the critical cone. Both projections still see the two signed multiplicative tests of §11.2. Agreement follows, for instance, if at a lower minimizing distribution the projection on the full cone is radial in closure. In the curve case X20 the curvature form gives a sharper result than these brackets.
 
 The strict support hypothesis remains necessary for the **argument** identifying labels. A neutral unused level could carry a bounded number of complete springs with no first-order exposure loss. D15–D19 still apply without assuming away such levels. The distinction prevents interpreting D20 as an unconditional formula for an arbitrary unilateral optimizer.
+
+## 12. Stopping transverse refinement before longitudinal aliasing dominates
+
+In §§10–11 retain the finite-component, regular interior, fixed-load and mechanical hypotheses. The following replaces **only** the one-sided lower density condition. Write $p\ge5$ for the uniform squared-gap Fourier decay exponent there. Then the polynomial range of D14 can be enlarged to
+$$
+ \boxed{0\le\alpha<
+ \alpha_p=\frac{3p-9+\sqrt{(3p-9)^2-8}}4 .}\tag{D25}
+$$
+For T5 this is $(3+\sqrt7)/2$. With uniform exponential squared-gap Fourier decay an alternative is
+$$
+ \boxed{\rho(z)\ge c_0\exp(-C_0 z^{-\theta}),\qquad 0<\theta<3/2.}\tag{D26}
+$$
+Unlike the general interval-mass formulation in §10.4, D26 uses distance to the designated end. Neither bound assumes monotone density. These extensions leave the constants and the hypotheses on recovery, arithmetic labels and scalar input G unchanged.
+
+**Proof.** In each trimmed end of §10.3 stop splitting as soon as either $jw\le L$ or $j\le J$, with integer $J\to\infty$, $J=o(\sqrt n)$. Keep the same centroids and independent longitudinal phases. For fixed trim and sufficiently large $n$ the root counts exceed $J$. Every leaf has at least $J/2$ sites and every split still fails the width test, so D18 and the nonzero-mode estimate hold unchanged. Call leaves with $jw>L$ wide. Their additional squared zero-mode tensor cost divided by $k^2$ is bounded by a fixed multiple of
+$$
+ J^2\sum_{\rm wide}w^3
+$$
+by integrating the squared second-primitive bound of §10.3 on each disjoint interval. Here $k\asymp1/n$ is the common spring strength. It suffices that this expression tend to zero. Bounding all the widths by $L/j$ would discard this extra freedom.
+
+For D25 it suffices to handle $\alpha\ge p-3$. Choose $J=\lceil n^\delta\rceil$ with
+$$
+ \max\left\{\frac1{p-1},\frac{\alpha-1}{\alpha(p-2)-2}\right\}
+ <\delta<\frac3{5+2\alpha}.
+$$
+Indeed the second lower bound dominates the first when $\alpha\ge p-3$, and the resulting strict condition is $2\alpha^2+(9-3p)\alpha+1<0$. Set $W=(J/n)^{1/(1+\alpha)}$. Each wide interval has mass at most $C J/n$, hence width at most $C W$ by integration of the lower density. Those meeting $[0,W]$ contribute $O(W^3)$ to the cube sum by disjointness. For a remaining interval with left coordinate $z\ge W$, $w\le C(J/n)z^{-\alpha}$ and $z+w\le C'z$. Consequently
+$$
+ \sum_{\rm wide} w^3
+ \le C W^3+C(J/n)^2\int_W^\infty t^{-2\alpha}\,dt
+ \le C' W^3 .
+$$
+The upper restriction on $\delta$ is exactly what gives $J^2W^3=o(1)$.
+
+To estimate the diagonal aliases count leaves by their split parents of dyadic count $H$ up to $2H$. The width and disjointness argument of §10.3 gives at most $C(1+H(H^2/n)^{1/\alpha})$ such parents, and at most $C_\ell H$ above $\sqrt n$. The child and parent counts are comparable. Summing the geometric bounds from $H\gtrsim J$ gives
+$$
+ n\sum_{\rm leaves}j^{1-p}
+ \le C_\ell n\left[J^{1-p}+n^{-1/\alpha}J^{2-p+2/\alpha}
+             +n^{(2-p)/2}\right]=o(1).
+$$
+Here $2-p+2/\alpha<0$. These are precisely the two lower restrictions on $\delta$ and $p>4$. Thus the diagonal error remains $o(n^{-2})$.
+
+For D26 take $J=\lceil A\log n\rceil$ with $A$ large enough that the uniform exponential tail beyond $J/2$ is $o(n^{-2})$. Each wide leaf ends at a distance $b$ from the vanishing end. Its farther half has density at least $c_0\exp(-2^\theta C_0 b^{-\theta})$ and length above $L/(2J)$. Since its mass is at most $C J/n$, all wide leaves lie inside a single interval of length $O((\log n)^{-1/\theta})$. Disjointness bounds $J^2\sum w^3$ by $O((\log n)^{2-3/\theta})=o(1)$. The bounded density rescalings in §10.2 preserve these estimates. The same successive trim limits and §11 recovery argument now apply.
+
+More generally the stopping proof applies for any $J$ as above if $J^2\sum_{\rm wide}w^3=o(1)$ and the sum of the absolute diagonal alias bounds over the leaves is $o(n^{-2})$. This is a sufficient test. For arbitrarily flat ends T5 alone does not establish either estimate by this argument.

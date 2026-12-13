@@ -255,3 +255,7 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 ## Small balanced layouts and continuous placement
 
 [Sections 8.64–8.65](manuscripts/optimal-connector-placement.md) determine initial slopes for three to five sites when each occupied row has zero first Fourier moment. At five identical sites the regular middle pentagon beats the balanced extreme split near onset. [F35–F36](docs/FINITE_LOAD_PLACEMENT.md) give an unrestricted small-count deficit and extend continuous row optimality through 0.020055 and 0.014470 MPa. See [the roadmap](docs/ROADMAP.md) for scope.
+
+## First paper updates
+
+[Sections 8.66–8.68](manuscripts/optimal-connector-placement.md) and [F37–F42](docs/FINITE_LOAD_PLACEMENT.md) solve the unrestricted three- and four-site leading problems. Five identical screws in a shifted triangle and an extreme pair beat both all-middle and all-extreme layouts. The five-site optimum with variable strengths is exact outside a central median strip. See [C26](docs/AREA_CERTIFICATES.md), [D25–D26](docs/SHARP_AREA_DISCRETENESS.md), [U65](docs/FINITE_PITCH_CONTACT.md) and the [current scope](docs/ROADMAP.md) for the continuous, equal-count and pitch results.

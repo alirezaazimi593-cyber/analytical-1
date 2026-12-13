@@ -217,3 +217,7 @@ The fixed-cone energy tests are separate from the history-dependent residual of 
 ## 18. Recovering the installation density by a local change of design domain
 
 The fifth-order price of a narrow installation exclusion is proportional to the square of the local transverse density, with the explicit cell constant in [A35](AREA_FORMATION.md). The associated area coefficient can therefore be written using only optimal costs. Contact remains continuous throughout the exclusion. This differs from removing contact checks, where the reaction data in U49 govern the leading loss. [C21](AREA_CERTIFICATES.md) narrows the load interval in which the area test is needed in the two reference geometries. The [hard contact history](GENERAL_SPECTRAL_CONTROL.md) uses a separate equilibrium law and does not inherit the conservative cost formula without another derivation.
+
+## Fixed-count and continuous limits
+
+[F37–F41](FINITE_LOAD_PLACEMENT.md) concern fixed count followed by onset, with full freedom in the relative affine field. [C26](AREA_CERTIFICATES.md) uses a rigid-strip upper trial and the earlier continuous lower coverage. [D25–D26](SHARP_AREA_DISCRETENESS.md) concern fixed-target recovery as the count grows, while [U65](FINITE_PITCH_CONTACT.md) uses a joint pitch and contact-width limit. These statements have different orders of limits.

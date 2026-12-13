@@ -711,3 +711,39 @@ $$
 Only admissible $q$ are used. The argument also permits bypassing U64 when the nonnegative-price bound $B$ of §13 already suffices.
 
 The [rational verifier](../verification/analytical_validation/pitch_margin_certificate.py) uses $q=0,.02,\ldots,.60$. Its last recursion starts at $[.08,.40]\times[.75,1.24]\times[0,.4]$. For the right-ray condition the right side is rounded down to a hundredth. On $w$ boxes of width $.005$ bound $P$ above at the right endpoint through $.275$, by $.28$ through $.285$, and at the left endpoint afterwards. These monotonicities follow from the sign of $-1-w-\log w$. Bound the fraction multiplying $q$ below by using $.632$ and the lower $w$ in the numerator, and the upper $w$ in $C(w^2)$ and in the denominator. The bound on $t$ and the margin lower bound are the same as for U60. If no $q$ is certified admissible, subdivide. All 540 terminal boxes are resolved with strict absorption or no loss. The midpoint summation, density constraint and matching upper grid from U38 and U54 now prove U63. The certificate does not imply failure for any larger particular ratio.
+
+## 19. Retaining the other anchor's logarithm
+
+With the hypotheses and equality interpretation of U63, the explicit interval increases to
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2),
+ \qquad 0<r\le8\exp(-39/25).}\tag{U65}
+$$
+We prove the required extension on $.06\le c\le.4$. Keep §§13 and 18 notation. The same convex endpoint test handles $x<.75$. For $y<1<x$ use $24c(1+c)>1$. For $x<1<y$ put $z=1/x$. Since $y\le2x$,
+$D(y)=(1+2/y)(y-1)^2\ge(1+z)(y-1)^2$.
+The adverse cross coefficient is at most $2+z$. Also $z-1-\log z\ge(z-1)^2/(2z)$ by integration. Thus the last term of $S$ supplies at least $3(x-1)^2$ on $1\le z\le4/3$. The two diagonal coefficients have product at least
+$$
+ c(1+z)[8(1+z+c(1+2z))+3]>(1+z/2)^2 .
+$$
+Indeed after division by $(1+z)^2$ the left side is at least $.06[8(1+.09)+9/7]$ and the right side at most $9/16$. This handles every no-loss case off $(1,1)$.
+
+For a possible loss, $x<1.26$, $a>-.23$, $u<.41$ by §13, and the left ray needs only $0\le w\le1.7$. Use
+$$
+ h=2/5,\qquad b=1-(1+h)e^{-1},\qquad F(j)=1-bj-(1+hj)e^{-j^2}.
+$$
+Both anchors vanish. The squared Fourier modulus of the non-affine part gains a factor $1+h^2\xi^2/4$ over §18. The ratio of the fifth and third absolute moments of $e^{-\xi^2/2}$ is four by integration by parts. Thus the quadratic charge in U64 becomes at most $.1856q^2$. The right ray still satisfies $F(1+w)\ge-bw$ by differentiation, with $.484<b<.486$.
+
+On the left the exact deficit divided by $w(1+w)$ is
+$$
+ (1-u)P(w)-a-u(1+1/w)\log(1+w).
+$$
+Since $\log(1+w)\ge2w/(2+w)$, the last factor multiplying $-u$ is at least $1+w/(2+w)$. Also
+$F(-w)\ge w[b+wC(w^2)+h(1-w^2)_+]$ by §18. Consequently replace the left envelope in U64 by
+$$
+ L=\max_{0\le w\le1.7} w\left[P(w)-t-
+ \frac{u}{1-u}\frac{w}{2+w}
+ -q\frac{b+wC(w^2)+h(1-w^2)_+}{1+w}\right]_+ .
+$$
+The sufficient right-ray check is $L+.486q\le a+1-1.28u$. This gives the same affine majorant and the loss bound $48x^2(1-u)^2(L+.1856q^2)$.
+
+In the [U65 certificate](../verification/analytical_validation/pitch_margin_certificate.py), retain the mesh and outward rounding of §18. Use the lower $w$ in the new rational numerator, upper $w$ in both denominators and the positive part, and round $u/(1-u)$ down to thousandths. The integer table rounds the difference $P-q\,\mathrm{factor}$ up and the extra discount down on scale $10^{10}$. All 918 terminal boxes pass by strict absorption or absence of loss. U38 and U54 give the lower and matching upper bounds with the same equality condition. The certificate gives a sufficient endpoint only.

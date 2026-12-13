@@ -697,3 +697,24 @@ These are local checks using the inherited free-root bracket. No full regression
 Run with Python 3, mpmath and SymPy with assertions enabled. [Balanced rows](../verification/analytical_validation/balanced_rows_certificate.py) verifies the two algebraic branches with interval boxes of radius $10^{-18}$, the axial tests, the equal-count comparison and F35. The two strict Gram margins exceed 0.2824 and 0.0651 respectively. The [sparse check](../verification/analytical_validation/sparse_onset_certificate.py) reproduced $C^2<378$.
 
 [Projected chord](../verification/analytical_validation/projected_chord_certificate.py) reproduced F31 and verified F36 over ten closed load subdivisions with 32 fixed segment intervals each. The terminal totals were 9675 and 8911, including 1074 and 704 infeasible boxes. The retained product margins times $10^{14}$ exceeded 2251 and 22802, respectively. The A9 floors were 17452 and 2169 N/mm. These are sufficient inequalities. No FE calculations or full regression were run.
+
+## F37–F42, C26, D25–D26 and U65
+
+Run with Python 3 and assertions enabled from the repository root.
+
+```sh
+python verification/analytical_validation/free_sites_certificate.py
+python verification/analytical_validation/rigid_square_certificate.py
+python verification/analytical_validation/pitch_margin_certificate.py
+```
+
+The first two scripts use only the standard library and the same free-stress bracket as F17. The first checks the algebraic roots by contraction in radius $10^{-15}$ boxes, the tilted squares and the full angular and height covers. It gives the following strict outward bounds.
+
+| Quantity | Bound |
+|---|---:|
+| Near four-site cover, 12 boxes | $<1.03991$ |
+| Corrected four-site cover, 10 boxes | $<1.04108$ |
+| Five-site cover for median at least .045 and $k\ge.065$ | $<1.06513$ |
+| Five-site cover for median at least zero and $k\ge.065$ | $<1.07151$ |
+
+For F42 the exact polynomial forms are negative at increments .021014 and .015981 MPa. With the F36 lower thresholds, integer floors for necessary stiffness are 18163 and 2256 N/mm. The third script reproduces U56, U57, U60, U63 and U65 with respective subdivision counts 2150, a direct tangent check, 379, 540 and 918. D25–D26 are analytical estimates. None of the certificates tests whether area occurs at a particular terminal load.
