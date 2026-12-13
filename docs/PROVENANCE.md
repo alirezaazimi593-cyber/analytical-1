@@ -193,3 +193,7 @@ Base 30684aa1aa38868ddea3bf81d304e51007c68e3d. F22 commit f10ece51eb448b5b628c04
 ## First-paper continuation from a6d295b6fd222f9f7806d5c555f922325a197fc4
 
 [D20–D24](SHARP_AREA_DISCRETENESS.md) use the X17–X20 second-order contact arguments and the U5–U9, D3, D8 and D14 constructions. [F24](FINITE_LOAD_PLACEMENT.md) retains F23 assumptions and uses clipped harmonic stationary points. [U63–U64](FINITE_PITCH_CONTACT.md) test the signed pressure difference using an asymmetric Gaussian and its affine correction. [Benchmarks](BENCHMARKS.md) distinguish arithmetic examples from verified interval inequalities. No external data, branch survey, physical calibration or full-regression run was used.
+
+## Fixed-count tests and rigid projection from 4da7562dd51193ba759d476e831ce543565b2be5
+
+[F25–F29](FINITE_LOAD_PLACEMENT.md) use manuscript (3)–(5), the signed free variation in the finite-pitch proof and the stable trace estimates in the same supplement. F30–F31 use the normalized A8 field, F19 transfer and F24 endpoints. [Benchmarks](BENCHMARKS.md) record both new directed checks and the F24 replay. No fitted quantities or external physical data enter.

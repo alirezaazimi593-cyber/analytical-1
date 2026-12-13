@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. For identical strengths and regular contact, a constrained complementary energy determines the additional cost of rounding mass fractions on separated components when all exposure maxima belong to the support. For freely chosen strengths the limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. Under the external Gaussian minorant G of §8.56, the sharp evaluation gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. Under the same input, in a positive band asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law. We derive a finite-ratio coefficient and an explicit optimal staggering range. At fixed target under a strict spectral screen, coverage of the translated reaction support characterizes convergence of sampled prices.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. In both reference geometries near onset, two equal screws half a period apart on the midline outperform every two-screw design on the extreme permitted rows. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. For identical strengths and regular contact, a constrained complementary energy determines the additional cost of rounding mass fractions on separated components when all exposure maxima belong to the support. For freely chosen strengths the limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. Under the external Gaussian minorant G of §8.56, the sharp evaluation gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. Under the same input, in a positive band asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law. We derive a finite-ratio coefficient and an explicit optimal staggering range. At fixed target under a strict spectral screen, coverage of the translated reaction support characterizes convergence of sampled prices.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -1038,9 +1038,39 @@ $$
 $$
 This extends the staggered **check** arrangement of §8.58. The purchased springs remain on the permitted interior strip.
 
+### 8.62 Why two screws and two continuous rows give different answers
+
+Fix the number of screws before sending $d=\sigma-\sigma_0$ to zero. For a probability $\lambda$ of installed stiffness write $J$ for the least mean squared gap against $\lambda$ on the feasible free space at $G=L$. With $K_\lambda$ the required total stiffness, [F25–F29](../docs/FINITE_LOAD_PLACEMENT.md) give
+$$
+ Ld/J\le K_\lambda\le Ld/(J-4C^2d)
+$$
+for a positive denominator and the explicit stable trace constant there. Write $m^2=(\Delta_0^{-2}+\Sigma_0^{-2})^{-1}$ and $S_c=\Sigma(o/2)/\Sigma_0$. In both references the largest possible $J$ at one and two sites is respectively $m^2(1-S_c)^2$ and $m^2$. The latter requires equal stiffness at $y=o/2$ with longitudinal separation $L/2$.
+
+In fact any two sites confined to the extreme permitted rows satisfy $J\le0.79^2m^2$. The free tests have gaps
+$$
+ m\left[1\pm(2y/o-1)+
+ (\Sigma/\Sigma_0\pm F/\Delta_0)\cos(qx-\theta)\right].
+$$
+They allow a choice of phase unfavorable to both sites simultaneously. The middle pair cancels the oscillating cross term and its mean opening is at least $m$. The full stable remainder then proves strict savings at every positive increment through $0.0000053$ and $0.0000149$ MPa respectively. This is a finite-load counterexample to applying the continuous design rule directly to two screws.
+
+To attain the continuous leading coefficient $2L/\mathfrak b$ at fixed count one must place half the mass on each extreme row and annihilate its first two nonconstant Fourier moments separately. These conditions also suffice. Six screws are minimal, three equally spaced on each row with independent origins. This concerns the slope at onset. The large-count equivalent in §4 holds with the target fixed.
+
+### 8.63 Continuous placement after removing the rigid projection
+
+For the extreme continuous pair, adding a positive multiple of a strip-invisible ceiling field to the critical field gives stable cross work at least $Ld$. Projecting out that field in the stable norm therefore leaves squared norm per length at most $d(j-h)$ in the notation of [F30–F31](../docs/FINITE_LOAD_PLACEMENT.md). The removed nonfundamental gap has zero transverse curvature on the permitted strip. The chord estimate thus uses $\min(1-v^2,j)-h$ in place of $1-v^2-h$. The resulting [C24 bounds](../docs/AREA_CERTIFICATES.md) supersede the placement intervals in §8.61.
+
+| $(o,e)$ mm | Unique continuous extreme pair through $d$ MPa | Unresolved range below the ceiling | Necessary $K$ for positive area in N/mm |
+|---|---:|---|---:|
+| $(20,5)$ | 0.019945 | $0.019945<d<d_I<0.021055$ | $>15637$ |
+| $(40,10)$ | 0.014330 | $0.014330<d<d_I<0.016048$ | $>1973$ |
+
+An exposure excess would rule out the extreme pair. Additional discrete rows could account for such a loss, so a positive density would still require a separate test.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
+
+At fixed count, §8.62 shows why the continuous rule can fail for two screws and why at least six are required to match its initial slope. Section 8.63 strengthens the continuous guarantee by projection.
 
 Sections 8.57–8.61 extend the reference exclusions and staggered interval, isolate the arithmetic cost of exact equal-strength counts and compute its coefficient under contact recovery and support hypotheses. Attachment matters because a rounded fraction of one spring can be transferred locally within a connected support.
 

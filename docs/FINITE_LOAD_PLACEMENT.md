@@ -693,3 +693,152 @@ The [interval script](../verification/analytical_validation/positivity_joint_cer
 | 40,10 | 0.014138 | 22619 | 0 | 3457 | 1751 |
 
 Together with the earlier intervals this gives unique extreme-pair optimality, strict inward slopes and the two-row cubic coefficient from onset through the indicated targets. The physical contact constraints remain on the full overlap. This result does not imply an actual change of support immediately above either bound.
+
+## 17. Fixed counts at onset and a counterexample for two screws
+
+Keep the full cone, common gauges and normalization of manuscript §§2–3, including (5). Here $d=\sigma-\sigma_0\downarrow0$ at **fixed** count. Use total stiffness $K$ and a probability $\lambda$ on the permitted cylinder, so the purchased work is $K\int g^2\,d\lambda$. Assume the isolated fundamental and, for the explicit estimates, the positive trace margins below. All hold in both benchmarks. Put
+$$
+ v=2y/o-1,\quad P=F/\Delta_0,\quad S=\Sigma/\Sigma_0,\quad
+ U_\pm=S\pm P,\qquad
+ m^2=(\Delta_0^{-2}+\Sigma_0^{-2})^{-1}.
+$$
+Here $\Sigma$ is the sum of the same shapes whose difference is $F$. Write $S_c=S(o/2)$.
+
+### 17.1 Exact reduction and a uniform finite-load remainder
+
+For $G=L$ the free gaps are $h(v)+\Re[e^{iqx}(AF+B\Sigma)]$ with $|A|^2+|B|^2=1$ and real affine $h$. Set $z_\pm=B\Sigma_0\pm A\Delta_0$. The **whole** free cone is specified by $h(\pm1)\ge|z_\pm|$. Indeed $P$ increases from $-1$ to $1$, and $|P|\le|v|$ by convexity on $[0,1]$ in the $v$ coordinate (each term in the shape difference is a positive multiple of a hyperbolic sine). Also $S\le1$. To see $S>|P|$ inside, use the monotonicity of $\phi(s+b-o)/\phi(s)$ from strict log convexity of the positive exponential sum (4). The absolute difference divided by the sum is therefore largest at the endpoints. Hence $0\le U_\pm\le1\pm v$. The amplitude is $(U_+z_++U_-z_-)/2$, proving sufficiency. This endpoint reduction applies only on the free space.
+
+For each design define $J(\lambda)$ by the following compact formula. Set $z_\pm=r_\pm e^{i\theta_\pm}$ with $r_\pm\ge0$ and impose
+$$
+ |z_+-z_-|^2/(4\Delta_0^2)+|z_++z_-|^2/(4\Sigma_0^2)=1.
+$$
+Then
+$$
+ J(\lambda)=\min \int\left[\sum_{\pm}
+ \frac{r_\pm}{2}(1\pm v+U_\pm\cos(qx+\theta_\pm))\right]^2d\lambda .
+ \tag{F25}
+$$
+The minimum uses the least endpoint openings since increasing either only raises a nonnegative gap. This also proves weak continuity in $\lambda$ by uniformity over a compact parameter set. For finite sites (F25) is algebraic given their shape values. In particular a proposed lower bound can be checked by eliminating two unit circles and two nonnegative radii. For fixed phases it suffices to check the difference of the work matrix and the proposed bound times the normalization matrix on the positive quadrant. For entries $a,b,b,c$ the exact test is $a,c\ge0$, $b+\sqrt{ac}\ge0$, by completing a square.
+
+Let $K_\lambda$ be the minimum for this fixed probability. For $0<d\le d_U<\Gamma$ and $J>4C^2d$,
+$$
+ \frac{Ld}{J}\le K_\lambda(d)\le\frac{Ld}{J-4C^2d}.
+ \tag{F26}
+$$
+Use $d_U=0.022$ MPa in both examples. With the constants of §§2–3 evaluated at $\sigma_0+d_U$, take
+$$
+ C^2=2\left[\frac{b^3}{3D_s}+2A_1^2+
+ \frac{1/c_0(2)+1/(3c_1)}{2D_s q^3}\right].
+$$
+Here $c_0(2)>0$, $2qb\ge1$. In fact on the two-sheet stable complement $f$ put $X^2=(B[f]-\sigma G[f])/L$. Remove the constant and linear Taylor terms at one transverse end of each zero harmonic into the retained affine field. Double integration gives squared trace constant $b^3/(3D_s)$ there. Sum the squared Fourier trace constants for both signs and both sheets by Cauchy–Schwarz, using $\sum_{n\ge2}n^{-3}\le1/4$ by the first term and integral tail. Thus $\|Cf\|_\infty\le C X$ where $Cf$ denotes the gap of $f$.
+
+The lower bound follows by a free test. For sufficiency scale the carrier to $G_{\rm carrier}=L$ (zero carrier already has nonnegative target work). By orthogonality the elastic minus target work divided by $L$ is $X^2-d$. Removing $f$ and adding the constant $CX$ gives a feasible free field with gap differing by at most $2CX$. Thus the full work divided by $L$ is bounded below by
+$$
+ -d+X^2+(K/L)(\sqrt J-2CX)_+^2
+ \ge -d+\frac{KJ}{L+4C^2K}.
+$$
+This proves (F26) uniformly, including coincident sites. A zero $J$ makes the target impossible. For at most $N$ sites maximize $J$ on the compact simplex of weights and positions, allowing collisions. The same bounds hold with that maximum. They also hold for prescribed equal weights with the corresponding maximum.
+
+### 17.2 Exact one- and two-site optima to leading order
+
+Assume also $o\le b/2$ and $S_c>\rho$ for the two-site claim. For one and two sites respectively the maximal $J$ values are
+$$
+ \boxed{J_1=m^2(1-S_c)^2,\qquad J_2=m^2.}\tag{F27}
+$$
+One site is centered transversely. Two have equal stiffness, both at $y=o/2$, separated by $L/2$ modulo $L$. These are the only maximizing probabilities up to translation.
+
+Indeed $h(0)\ge (|z_+|+|z_-|)/2\ge m$ in the $v$ coordinate, since this average dominates both $|A|\Delta_0$ and $|B|\Sigma_0$. The middle gap is at least $(1-S_c)h(0)$, and opposite longitudinal samples there have mean square at least $h(0)^2$. For matching upper tests use either one-sided wave
+$$
+ g_\pm=m[1\pm v+U_\pm\cos(qx-\theta)] .
+$$
+These have $G=L$, by the definition of $m$, and are globally admissible. At a single site choose cosine $-1$ and minimize over signs. The result divided by $m$ is $1-S-|v-P|\le1-S_c$, strictly smaller off center.
+
+For two sites on the same closed half choose the sign giving $1-|v|$ and a phase making both cosines nonpositive. If either site is off center the resulting weighted square is strictly below $m^2$ for positive weights. If both are centered, strict improvement holds unless antipodal. For antipodal unequal weights the normalized square is $1+2(2w-1)S_c t+S_c^2t^2$ with $t$ any cosine and $w$ the first weight, so again the minimum is strictly smaller.
+
+For opposite sides reflect and relabel so $v_1=-a$, $v_2=b'$ with $a\ge b'>0$. Use the plus wave. For the two-site result assume $o\le b/2$ and $S_c>\rho$, as in both benchmarks. Indeed
+$$
+ U_+=(1/\Sigma_0+1/\Delta_0)\phi_1-(1/\Delta_0-1/\Sigma_0)\phi_2
+$$
+is strictly increasing because the first shape increases and the second decreases on this overlap. Thus $U_+(-a)<U_+(b')$ and $U_+(b')\ge S_c>b'$, writing the arguments in $v$ coordinates. Choose
+$$
+ b'/U_+(b')<t<\min(1,a/U_+(-a)).
+$$
+Choose the second cosine $-t$. Of its two phases one gives the first cosine at most $t$, since their average is $-t\cos(q(x_1-x_2))$. Both gaps are strictly below $m$. Vanishing weights reduce to one site. By compactness and (F26), any asymptotically optimal sequence at count two approaches the indicated orbit. This does not assert exact centering at positive $d$.
+
+### 17.3 Strict comparison at positive loads in the original geometries
+
+Let $K_{2,E}$ restrict at most two sites to the union of the extreme permitted rows and let $K_{2,c}$ use the equal antipodal middle pair. For either benchmark,
+$$
+ \boxed{\frac{K_{2,c}}{K_{2,E}}\le
+ \frac{0.79^2}{1-4C^2d/m^2}<1
+ \quad(0<d<(1-0.79^2)m^2/(4C^2)).}\tag{F28}
+$$
+The quotient is zero if the restricted target is impossible. Indeed for opposite edges $a=b'=1/2$, $U_+(-a)<0.55$ and $U_+(b')>1.4$. Use $t=0.51$ above. The two normalized gaps are at most $0.5+0.51(0.55)$ and $1.5-0.51(1.4)$, both below $0.79$. On the same edge the bound is $0.5$. Apply the free lower test on the edges and (F26) at the center. These bounds are independent of the two edge weights and phases. In particular the limiting saving relative to the restricted minimum is at least $37.59\%$ in the sense of a lower limit.
+
+The [directed check](../verification/analytical_validation/sparse_onset_certificate.py) gives the following conservative inclusive intervals. The ranges are sufficient and small.
+
+| $(o,e)$ mm | $m^2$ approximately | Strict comparison through $d$ MPa |
+|---|---:|---:|
+| 20,5 | 0.02141159 | 0.0000053 |
+| 40,10 | 0.06012549 | 0.0000149 |
+
+### 17.4 Exactly when finite sites match the relaxed slope
+
+Put $\beta=\mathfrak b$. For any probability on the cylinder,
+$$
+ J=\beta/2\quad\Longleftrightarrow\quad
+ \lambda=\tfrac12\sum_{j=1}^2\lambda_j(dx)\delta_{y_j},
+ \qquad \int e^{inqx}d\lambda_j=0\quad(n=1,2;\ j=1,2),
+ \tag{F29}
+$$
+where each $\lambda_j$ is a probability. Always $J\le\beta/2$. Indeed phase averaging the feasible wave $\Delta_0+F\cos(qx-\theta)$ gives $\Delta_0^2+\int F^2d\lambda/2$. Equality requires support on the two extreme levels and constant work in phase, hence zero first moment of the row difference and zero second moment of the row sum.
+
+For completeness apply the signed variation used in [the finite-pitch argument](FINITE_PITCH_CONTACT.md) directly to (F25). Add $s[v\Sigma_0+\Sigma\cos(qx-\theta)]$ to that wave for either sign of small $s$. Endpoint openings still equal the moduli, so §17.1 proves feasibility. Geometric work is $L(1+s^2)$. The purchased cross term must vanish identically by stationarity of the quotient. Denote the unnormalized row measures by $\mu_1,\mu_2$ in increasing height. The constant, first and second cosine terms integrate respectively against their difference (far minus near), sum and difference with factors
+$$
+ \rho\Delta_0\Sigma_0+\Delta_\epsilon\Sigma_\epsilon/2,\quad
+ \Delta_0\Sigma_\epsilon+\rho\Delta_\epsilon\Sigma_0,\quad
+ \Delta_\epsilon\Sigma_\epsilon/2 .
+$$
+All are positive. This gives the remaining conditions. Conversely these moments integrate every free squared gap exactly as the equal continuous rows, so manuscript §3 gives equality under (5).
+
+Each row needs at least three sites. The Gram matrix of $1,e^{iqx},e^{2iqx}$ is the identity. With just three sites the weighted evaluation matrix is unitary, forcing equal weights by the row norms and cube-root spacing by row orthogonality. Hence six sites suffice and are minimal, with independent origins. All $N\ge6$ with freely chosen strengths can use regular polygons of at least three sites per row and half the mass per row. With identical positive strengths exactly the even $N\ge6$ can attain this slope. Compactness gives a strict deficit at every excluded fixed count. Thus for three through five sites (F25) gives a finite reduction and (F29) proves a strict cost penalty, leaving the maximizing configurations undetermined. Matching a slope does not prove exact finite-load optimality.
+
+## 18. A stronger continuous-row test by projection on a rigid field
+
+Return to uniform longitudinal stiffness and the hypotheses of F24. Let $u=u_0+f+a r_0$ be the critical extreme-pair field in the normalization of F14, with $r_0$ the constant relative opening. Choose a strip-invisible ceiling minimizer $u_I=u_0+f_I+a_Ir_0$ with the **same carrier phase and amplitude**, as in [A8–A9](ALL_LOAD_PLACEMENT.md). Write $(\cdot,\cdot)_d=(B-\sigma G)/L$ on the stable complement. In the notation of §14,
+$$
+ \|f\|_d^2=X^2+Y^2=d(1-h),\qquad
+ \|f_I\|_d^2=d_I+(d_I-d)G[f_I]/L
+ \le d_U\frac{\Gamma-d}{\Gamma-d_U}.
+$$
+The last step uses the spectral gap at the ceiling and $d<d_I\le d_U<\Gamma$. Test the installed quadratic form on $u+t u_I$ for $t\ge0$. Its constant term vanishes and its linear spring term vanishes as well. The right derivative gives $(f,f_I)_d\ge d$. With $j=(1-d/d_U)/(1-d/\Gamma)$ and $\alpha=(f,f_I)_d/\|f_I\|_d^2$, orthogonal projection therefore gives
+$$
+ \boxed{0\le\|f-\alpha f_I\|_d^2\le d(j-h),\qquad h\le j.}\tag{F30}
+$$
+No feasibility of the subtracted field is used. In particular $h\le j$ is a consequence of the cone **addition** test.
+
+The essential gain concerns the chord of the nonfundamental gap $v_{\rm rem}$ in §9.2. On $P$ the nonfundamental part of the gap of $f_I$ is constant, because the total gap there is zero and $u_0$ contributes only a constant and the fundamental. Thus its transverse second derivative vanishes there. Apply §9.2 to the nonfundamental projection of $f-\alpha f_I$, whose squared stable norm is at most the right side of F30 by Fourier orthogonality. Also retain the original estimate using $Y^2$. With $v=X/\sqrt d$ and $s_*=\min(1-v^2,j)$,
+$$
+ \|\partial_{yy}v_{\rm rem}\|_{L^2(P;L_x^2)}^2
+ \le\frac{2d}{D_s a_h}(s_*-h).
+$$
+The segment bounds for the fundamental still use the original $X$.
+
+Let $p=F/R_b$ as in §14, $\ell=p^2/2$. Positivity and F14 require $p\le h\le s_*$. Discard the coordinate if $p>s_*$. The rationalized denominator is at most $R_b(h+\sqrt{h^2-\ell})$. Hence a sufficient test is positivity of both left factors for all feasible $v,z$ and
+$$
+ \boxed{
+ (B_z-A_z\sqrt d\,v)(B_{-z}-A_{-z}\sqrt d\,v)>
+ C_f\sqrt d\,\frac{\sqrt{s_*-H}}2(H+\sqrt{H^2-\ell}),\qquad
+ H=\max\left(p,\frac{4s_*-\sqrt{4s_*^2-3\ell}}3\right).
+ }\tag{F31}
+$$
+Indeed for $p<h<s_*$ the logarithmic derivative of the variable factor is $1/\sqrt{h^2-\ell}-1/[2(s_*-h)]$. Its zero gives the smaller quadratic root, with endpoint cases obtained by continuity. This proves the maximum formula, including collapsed intervals. The strict test also gives strict inward slopes by the chord limit. The projected bound discards the entire $h>j$ branch and charges only the remaining energy for bending the nonfundamental gap inside the permitted strip.
+
+For interval verification take upper $s_*$ and lower $p$ before maximizing. This enlarges the admissible interval and increases the objective at each old point. The implementation retains the redundant lower bound $p^2/j$ from F22, which is at most $p$ whenever feasible. The left factors use upper $v,d$ and the right prefactor uses upper $d$. The [certificate](../verification/analytical_validation/projected_chord_certificate.py) uses the directed F19 transfer bounds and closed subdivisions starting at the F24 endpoints.
+
+| $(o,e)$ mm | Through $d$ MPa | Terminal boxes including excluded | Excluded | Margin floor times $10^{14}$ | A9 floor N/mm |
+|---|---:|---:|---:|---:|---:|
+| 20,5 | 0.019945 | 3341 | 96 | 3151 | 15637 |
+| 40,10 | 0.014330 | 3067 | 64 | 40904 | 1973 |
+
+Each extension uses 32 closed load intervals. The last column is a lower bound at the right endpoint. The test gives the same strict continuous-row conclusions as F24 through these larger increments. It does not locate a transition.

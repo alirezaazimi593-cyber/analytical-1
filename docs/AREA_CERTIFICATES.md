@@ -278,3 +278,14 @@ $$
  \end{array}}\tag{C23}
 $$
 With $k_0=1$ N/mm, the whole-load upper bounds in C17 become $13847^2/13848^3$ and $1751^2/1752^3$. The fractions of the attainable interval certified to be row-only exceed 94.08% and 88.09% by dividing the certified increments by the strict upper ceiling increments. This calculation concerns load interval lengths. It is not a probability of occurrence or a proof of the sign in the complementary intervals.
+
+### 9.9. Projected chord bound
+
+By [F30–F31](FINITE_LOAD_PLACEMENT.md) a positive band requires
+$$
+ \boxed{\begin{array}{lll}
+ (20,5):&0.019945<d<d_I<0.021055,&K>15637,\\
+ (40,10):&0.014330<d<d_I<0.016048,&K>1973 .
+ \end{array}}\tag{C24}
+$$
+Use MPa and N/mm. This follows from strict row optimality through the indicated thresholds and monotonicity of the A9 lower bound. For C17 with $k_0=1$ N/mm replace the two bounds by $15637^2/15638^3$ and $1973^2/1974^3$. Continuous extreme-row coverage exceeds 94.72% and 89.29% of the respective load ranges by division by the strict upper ceilings for the increments. No transition is inferred.

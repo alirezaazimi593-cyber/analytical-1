@@ -127,3 +127,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## First-paper integer bias and interval refinements
 
 [Manuscript §§8.60–8.61](../manuscripts/optimal-connector-placement.md) include a general component-bias formula with a projected matrix reduction in the linear case. The same update includes F24, C23 and U63–U64. The [roadmap](ROADMAP.md) distinguishes the new conditional coefficient from the missing high-load signs, spare contact maxima and full cell classification.
+
+## Fixed-count comparison and rigid projection
+
+[Manuscript §§8.62–8.63](../manuscripts/optimal-connector-placement.md) separate the finite two-screw counterexample from the strengthened continuous guarantee. The supporting derivations are F25–F31 and C24.

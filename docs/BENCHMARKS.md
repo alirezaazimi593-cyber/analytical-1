@@ -682,3 +682,12 @@ The [load output](../verification/analytical_validation/positivity_joint_certifi
 ## First-paper coefficient and interval checks
 
 The same three Python commands above were rerun with assertions enabled. The [load certificate](../verification/analytical_validation/positivity_joint_certificate.py) reproduced F22–F23 and added 26669 and 22619 terminal boxes for F24. The [output](../verification/analytical_validation/positivity_joint_certificate_results.txt) gives the lower margins and budget floors. The calculation used mpmath 1.3.0 at 65 decimal digits. The [rational pitch certificate](../verification/analytical_validation/pitch_margin_certificate.py) retained the U56, U57 and U60 checks and completed U63 with 540 terminal boxes. A trial at $c=.07$ reached a depth guard, so no assertion is made from it. The [connected-count checks](../verification/analytical_validation/connected_counts_check.py) add exact arithmetic for a Schur elimination, two-component residue costs, parity and a metric where largest-remainder rounding is suboptimal. This metric is an algebra example, not a computed sheet compliance.
+
+## F25–F31 directed checks
+
+Run with Python 3 and mpmath, assertions enabled, from verification/analytical_validation. The original positivity_joint_certificate.py replay reproduced the F22–F24 endpoints, including 26669 and 22619 F24 boxes with respective margin floors 203 and 3457 in units of $10^{-14}$.
+
+- [sparse_onset_certificate.py](../verification/analytical_validation/sparse_onset_certificate.py) gives $C^2$ about 377.724801256 and F28 cutoff increments about 0.00000532703861677 and 0.0000149587558274 MPa. The asserted smaller bounds are used in the article.
+- [projected_chord_certificate.py](../verification/analytical_validation/projected_chord_certificate.py) covers 32 closed subintervals per extension. Of 3341 and 3067 terminal boxes, 96 and 64 were infeasible. The remaining boxes gave margin floors 3151 and 40904 in units of $10^{-14}$, with A9 stiffness floors 15637 and 1973 N/mm. See [F31](FINITE_LOAD_PLACEMENT.md) for the inequalities.
+
+These are local checks using the inherited free-root bracket. No full regression or FE study was run.

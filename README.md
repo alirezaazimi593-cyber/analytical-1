@@ -247,3 +247,7 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 ## First paper, §§8.60–8.61
 
 [The count coefficient](docs/SHARP_AREA_DISCRETENESS.md) uses the projected complementary energy of the full sheets. For regular contact and no spare maximizing levels, D20–D24 give the integer penalty for free rows or finitely many connected components under the stated density assumptions. A Schur complement eliminates the redistribution variables for linear critical spaces. The sharp area equality retains input G. [F24](docs/FINITE_LOAD_PLACEMENT.md) extends the reference row-only certificates to 0.019810 and 0.014138 MPa. [U63](docs/FINITE_PITCH_CONTACT.md) proves the elementary staggered coefficient up to $8\exp(-79/50)$. See [the manuscript](manuscripts/optimal-connector-placement.md) and [current limitations](docs/ROADMAP.md).
+
+## Two screws versus two continuous rows
+
+[Manuscript §§8.62–8.63](manuscripts/optimal-connector-placement.md) give a fixed-count counterexample in both benchmarks. Near onset two equal screws half a period apart on the midline beat every two-screw arrangement on the extreme rows. Six screws are needed to match the continuous initial slope. For **continuous** placement [F31](docs/FINITE_LOAD_PLACEMENT.md) extends unique extreme-pair optimality through increments of 0.019945 and 0.014330 MPa. The sign closer to the rigid ceiling remains [open](docs/ROADMAP.md).

@@ -209,3 +209,9 @@ These are the current limitations, not a claim of complete first-paper proof. Se
 - [D20–D24](SHARP_AREA_DISCRETENESS.md) identify the integer penalty even on nonresonant sequences with regular contact recovery, no spare maximizing levels and the §10 finite-support and density conditions. Brackets replace the common coefficient without the recovery property. Unused maximizing levels, unrestricted flat density zeros, infinite components, moving supports and the next term in fixed mixed designs remain open. The purely atomic equivalent does not resolve a smaller cubic term behind a larger arithmetic remainder.
 - [U63](FINITE_PITCH_CONTACT.md) extends the staggered formula through $8\exp(-79/50)$. A failed trial box at $c=.07$ with the tested estimates gives no counterexample. The final endpoint, optimizer beyond the certified interval, general finite-ratio optimizers and sharp finite-count remainders are unresolved.
 - The external scalar input, full continuum proof review and physical validation remain distinct from the local checks. No general frictional or member model was used in these first-paper results.
+
+## First paper after F25–F31 and C24
+
+[The fixed-count analysis](FINITE_LOAD_PLACEMENT.md) settles the leading one- and two-site placements for both references, proves a strict positive-load comparison with the extreme pair at count two and characterizes all designs matching the relaxed initial slope. Counts three through five have a strict slope deficit. Their exact maximizing configurations and exact finite-load optimal coordinates remain unresolved.
+
+[C24](AREA_CERTIFICATES.md) narrows the continuous question to $0.019945<d<d_I<0.021055$ and $0.014330<d<d_I<0.016048$ MPa. No failure of the continuous pair in either strip has been established. The D, U and review limitations listed above remain.
