@@ -1,5 +1,11 @@
 # Evidence and provenance
 
+## Review of the prescribed-target results
+
+Source revision 82807229e5e18c962fc2cd593aa36eec47e16dd5. The [target guide](TARGET_BUDGET.md) combines Appendix Q (signed force normalization), R (pair comparison), U1–U3 (row measure and allocation), D1–D2 (area coefficient and counting measure), A15–A18 (formation), F36 and C26 (coverage). The quantitative area lower bound follows by integrating the positive residual on a single plateau. T1 and T2 use the autocorrelation of the triangular weights and the negative sign of stable contributions to the reciprocal. The conic construction is a derived representation. No optimization run is used to claim new coverage.
+
+The [rational regression script](../verification/analytical_validation/reciprocal_score.py) uses the free-stress bracket in the reference checks. The projected chord and rigid square certificates were rerun at the source revision. The original edge result uses a different clearance. No commercial connection dimensions or experimental inputs were inferred from it.
+
 ## From the residual five-site box to all fixed counts
 
 Base e7abfcf074c9a7f2cc4e4dc6279fa18f6d2050d7. Equations (E3) and the persistence theorem use the same isolated mode as (E1). The interior point is reused to constrain a single-site carrier. The positive-load argument transports the stable part by a local change of variables. [F46](FINITE_LOAD_PLACEMENT.md) combines F29, F33, F34 and F37 with the remaining five-site test.

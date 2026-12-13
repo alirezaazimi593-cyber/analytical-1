@@ -1,5 +1,11 @@
 # Numerical reference ledger
 
+## Interpreting the target ranges
+
+[Target guide](TARGET_BUDGET.md). The projected chord check reproduced the endpoint increments 0.020055 and 0.014470 MPa (9675 and 8911 accepted boxes). The rigid square check returned coverage floors 9543 and 9054 basis points. In the same order the ratios to the upper bounds on the ceiling increment round to 95.44% and 90.55%, and the increases over free stress round to 1.34% and 0.97%. Use 95.43% and 90.54% for conservative lower percentages. There is no new determination of the ceiling or the sign above the endpoints.
+
+The reciprocal regression checks orders 2 through 128, the lag-one factor and sign of a synthetic stable tail, the sampling bound, 11 zero-mode and 75 scalar inverse cases. It also checks the allocation and ratio identities. It does not evaluate either benchmark's full reciprocal list.
+
 ## Offset and persistence checks
 
 The [small-count table](SIX_OFFSET.md) gives the units, intervals and reproduction commands. In the order 20 and 40 mm, the lower bounds times one billion on the angular margin pairs are (3503544, 172315), (4099390, 251981) at six, (1519491, 95270), (1435080, 96173) at eight and (32101, 52826), (31981, 42673) at ten. The second spatial harmonic agrees by interval intersection in four response entries per geometry using the direct transfer exponential and reflected strip solutions.

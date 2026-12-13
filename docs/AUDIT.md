@@ -1,5 +1,13 @@
 # Mathematical claim ledger
 
+## Prescribed target and support of the optimal stiffness
+
+[Target guide](TARGET_BUDGET.md), based on the article at 82807229e5e18c962fc2cd593aa36eec47e16dd5. The Q–R results depend on the single negative direction after the two symmetries and the all-design screen. The dual quadratic form retains the fundamental pole. Only the inverse on the stable subspace has a fixed positive sign. Balance cancels the zero-block affine ambiguity. A strict reciprocal difference excludes the prescribed pair. Use the critical mixture of the unrestricted optimum for A18. Substituting the restricted trial in that test would give an unsupported conclusion.
+
+T1 uses the sign of the omitted stable scores before transverse discretization. The old two-sided absolute estimate on mode changes is sufficient but unnecessary for a one-sided loss bound. T2 is a different finite feasible family. It enforces positivity by a relative sample margin and retains the zero-mode moments in the angular mean mixture. For the conic representation the signed matrix must be restricted to the balanced symmetric subspace before factoring. Inversion of the finite value requires a certified enclosure or a separate displacement test. A solver's primal value cannot replace the exact maximum in an upper score bound.
+
+The estimates hold at fixed stress. They are not uniform conditioning estimates near the ceiling. The open-arc argument addresses finite trigonometric pressure only. Arithmetic tests do not validate the infinite-dimensional inequalities, the area coefficient or global novelty. External mathematical review remains outstanding.
+
 ## Paper 1, Theorems 8 to 12
 
 [Offset guide and reproducible enclosures](SIX_OFFSET.md). These are manuscript proofs awaiting independent mathematical review.
