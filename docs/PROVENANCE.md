@@ -1,5 +1,11 @@
 # Evidence and provenance
 
+## Paper 1 calculations and scope of the correction
+
+[Appendix D](../manuscripts/paper-1-review/article.md) combines the rigid square trial of F42 with the pole-subtracted fundamental Green matrix. The [evaluation script](../verification/analytical_validation/article_bounds.py) imports the shape, units and directed arithmetic of certified_contact.py. The rigid trial quotients are checked separately by rigid_square_certificate.py. The two-site test uses the same shape and the stable trace constant in sparse_onset_certificate.py. The [reproduction commands](../manuscripts/paper-1-review/README.md) distinguish these runs from the archived finite-strip estimates.
+
+Earlier records quoting exact F27 values are superseded by [the full-overlap test](FINITE_LOAD_PLACEMENT.md). The historical derivations are retained to identify dependencies.
+
 | Source | Material used here | Limit of the record |
 |---|---|---|
 | Persian PDF supplied for this revision, 19 pages, SHA-256 `28e29eeeaaf2ac138e7908e746a1089b18ef1be0d0609171f2f4366adf29a45f` | Stages 24 (pp. 1–4), 25 (4–8), 26 (8–12), 27 (12–16), 28 (16–19). See the [model-by-model transcription and derivations](STAGES_24_28.md). | The printed interval results include root brackets. Original interval code and certificates are unavailable here. Private navigation and chat links have been omitted. |

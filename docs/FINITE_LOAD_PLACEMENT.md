@@ -1,5 +1,7 @@
 # Finite-load continuation and exact loss-of-optimality criterion for two-row placement
 
+**Correction to the fixed-count analysis.** Sections 17.1–17.3 below supersede the former endpoint-only F25 and the equalities formerly labelled F27, including summaries in earlier manuscripts. F28 has a replacement full-contact proof. In §§19–22, the endpoint problem is a relaxation. Lower bounds for the minimum field work on that larger cone transfer to the physical cone. An upper test needs a feasible field on the entire overlap. Any use of the endpoint reduction alone for such a test, or for the convergence assertion of §19.6, is conditional pending that check. The main large-count theorem in the [journal article](../manuscripts/paper-1-review/article.md) uses the full cone independently.
+
 Source model: [scalar overlapping-plate manuscript at 95613f0](https://github.com/alirezaazimi593-cyber/analytical-1/blob/95613f0c97a99028d6182d2e20e58ed825c7685e/manuscripts/optimal-connector-placement.md). Retain its full unilateral cone, identical periodic Kirchhoff–Love plates, positive fixed clearance, fixed uniform prestress and scalar point-opening springs. No new kinematic or contact constraint is imposed. This continuation answers three different questions: when are the two extreme continuous rows globally optimal, when is their contact-free neighborhood guaranteed for the sharp discrete law, and when is any design incapable of attaining the target? The three thresholds need not coincide.
 
 ## 1. Finite-load exact optimality: a dual exposure criterion
@@ -706,19 +708,14 @@ Here $\Sigma$ is the sum of the same shapes whose difference is $F$. Write $S_c=
 
 ### 17.1 Exact reduction and a uniform finite-load remainder
 
-For $G=L$ the free gaps are $h(v)+\Re[e^{iqx}(AF+B\Sigma)]$ with $|A|^2+|B|^2=1$ and real affine $h$. Set $z_\pm=B\Sigma_0\pm A\Delta_0$. The **whole** free cone is specified by $h(\pm1)\ge|z_\pm|$. Indeed $P$ increases from $-1$ to $1$, and $|P|\le|v|$ by convexity on $[0,1]$ in the $v$ coordinate (each term in the shape difference is a positive multiple of a hyperbolic sine). Also $S\le1$. To see $S>|P|$ inside, use the monotonicity of $\phi(s+b-o)/\phi(s)$ from strict log convexity of the positive exponential sum (4). The absolute difference divided by the sum is therefore largest at the endpoints. Hence $0\le U_\pm\le1\pm v$. The amplitude is $(U_+z_++U_-z_-)/2$, proving sufficiency. This endpoint reduction applies only on the free space.
+For $G=L$ the free gaps are $h(v)+\Re[e^{iqx}(AF+B\Sigma)]$ with $|A|^2+|B|^2=1$ and real affine $h$. Set $z_\pm=B\Sigma_0\pm A\Delta_0$. The endpoint inequalities $h(\pm1)\ge|z_\pm|$ are necessary. They are insufficient. For example $h=1+v$ and amplitude $P+S$ satisfy both endpoint tests. At $y=1$ mm the amplitude exceeds $h$ by more than $0.000082$ and $0.000195$ respectively in the two references. This follows by the [directed calculation](../verification/analytical_validation/article_bounds.py). Convexity of $P$ on $[0,1]$ gives $|P|\le |v|$ by oddness, but on the negative half $P\ge v$, so one cannot infer $S+P\le1+v$.
 
-For each design define $J(\lambda)$ by the following compact formula. Set $z_\pm=r_\pm e^{i\theta_\pm}$ with $r_\pm\ge0$ and impose
+For $|A|^2+|B|^2=1$, let $Z(v)=AF+B\Sigma$. Given the real tilt $c$, the smallest admissible constant opening is $H(c)=\max_{|v|\le1}(|Z(v)|-cv)$. The corrected minimum work is
 $$
- |z_+-z_-|^2/(4\Delta_0^2)+|z_++z_-|^2/(4\Sigma_0^2)=1.
+ J(\lambda)=\min_{A,B,c}\int
+ [H(c)+cv+\Re(e^{iqx}Z(v))]^2\,d\lambda .\tag{F25}
 $$
-Then
-$$
- J(\lambda)=\min \int\left[\sum_{\pm}
- \frac{r_\pm}{2}(1\pm v+U_\pm\cos(qx+\theta_\pm))\right]^2d\lambda .
- \tag{F25}
-$$
-The minimum uses the least endpoint openings since increasing either only raises a nonnegative gap. This also proves weak continuity in $\lambda$ by uniformity over a compact parameter set. For finite sites (F25) is algebraic given their shape values. In particular a proposed lower bound can be checked by eliminating two unit circles and two nonnegative radii. For fixed phases it suffices to check the difference of the work matrix and the proposed bound times the normalization matrix on the positive quadrant. For entries $a,b,b,c$ the exact test is $a,c\ge0$, $b+\sqrt{ac}\ge0$, by completing a square.
+Indeed every gap inside the square is nonnegative, and increasing the constant raises the work. The minimum is compact after a uniform truncation. Write $M=\Delta_0+\Sigma_0$. The choice $c=0$ has work at most $4M^2$, whereas the gap on the permitted interval is at least $(1-\rho)|c|-M$. Thus $|c|\le3M/(1-\rho)$ suffices. This also proves weak continuity of $J$. For quadratic arguments that use only the endpoint constraints, the corresponding minimum is a lower bound on $J$.
 
 Let $K_\lambda$ be the minimum for this fixed probability. For $0<d\le d_U<\Gamma$ and $J>4C^2d$,
 $$
@@ -739,31 +736,13 @@ $$
 $$
 This proves (F26) uniformly, including coincident sites. A zero $J$ makes the target impossible. For at most $N$ sites maximize $J$ on the compact simplex of weights and positions, allowing collisions. The same bounds hold with that maximum. They also hold for prescribed equal weights with the corresponding maximum.
 
-### 17.2 Exact one- and two-site optima to leading order
+### 17.2 Strict lower estimates for the middle layouts
 
-Assume also $o\le b/2$ and $S_c>\rho$ for the two-site claim. For one and two sites respectively the maximal $J$ values are
+Denote by $\lambda_1$ the middle site and by $\lambda_2$ the equal antipodal pair on the middle line. In both references,
 $$
- \boxed{J_1=m^2(1-S_c)^2,\qquad J_2=m^2.}\tag{F27}
+ J(\lambda_1)>m^2(1-S_c)^2,\qquad J(\lambda_2)>m^2 .\tag{F27}
 $$
-One site is centered transversely. Two have equal stiffness, both at $y=o/2$, separated by $L/2$ modulo $L$. These are the only maximizing probabilities up to translation.
-
-Indeed $h(0)\ge (|z_+|+|z_-|)/2\ge m$ in the $v$ coordinate, since this average dominates both $|A|\Delta_0$ and $|B|\Sigma_0$. The middle gap is at least $(1-S_c)h(0)$, and opposite longitudinal samples there have mean square at least $h(0)^2$. For matching upper tests use either one-sided wave
-$$
- g_\pm=m[1\pm v+U_\pm\cos(qx-\theta)] .
-$$
-These have $G=L$, by the definition of $m$, and are globally admissible. At a single site choose cosine $-1$ and minimize over signs. The result divided by $m$ is $1-S-|v-P|\le1-S_c$, strictly smaller off center.
-
-For two sites on the same closed half choose the sign giving $1-|v|$ and a phase making both cosines nonpositive. If either site is off center the resulting weighted square is strictly below $m^2$ for positive weights. If both are centered, strict improvement holds unless antipodal. For antipodal unequal weights the normalized square is $1+2(2w-1)S_c t+S_c^2t^2$ with $t$ any cosine and $w$ the first weight, so again the minimum is strictly smaller.
-
-For opposite sides reflect and relabel so $v_1=-a$, $v_2=b'$ with $a\ge b'>0$. Use the plus wave. For the two-site result assume $o\le b/2$ and $S_c>\rho$, as in both benchmarks. Indeed
-$$
- U_+=(1/\Sigma_0+1/\Delta_0)\phi_1-(1/\Delta_0-1/\Sigma_0)\phi_2
-$$
-is strictly increasing because the first shape increases and the second decreases on this overlap. Thus $U_+(-a)<U_+(b')$ and $U_+(b')\ge S_c>b'$, writing the arguments in $v$ coordinates. Choose
-$$
- b'/U_+(b')<t<\min(1,a/U_+(-a)).
-$$
-Choose the second cosine $-t$. Of its two phases one gives the first cosine at most $t$, since their average is $-t\cos(q(x_1-x_2))$. Both gaps are strictly below $m$. Vanishing weights reduce to one site. By compactness and (F26), any asymptotically optimal sequence at count two approaches the indicated orbit. This does not assert exact centering at positive $d$.
+In fact $h(0)\ge(|z_+|+|z_-|)/2\ge\max(\Delta_0|A|,\Sigma_0|B|)\ge m$. Equality throughout would require $\Delta_0|A|=\Sigma_0|B|=m$ and equality in both complex triangle inequalities for $z_++z_-$ and $z_+-z_-$. Thus one endpoint amplitude is zero and the other has modulus $2m$. The affine opening and the amplitude modulus would be $m(1+v)$ and $m|S+P|$, or their reflections. Both possibilities violate §17.1. Compactness and the middle gap bound $(1-S_c)h(0)$ give the first strict inequality. Opposite phases have mean square at least $h(0)^2$, giving the second. These estimates withdraw the earlier equalities. They do not classify the global maximizers.
 
 ### 17.3 Strict comparison at positive loads in the original geometries
 
@@ -773,7 +752,11 @@ $$
  \frac{0.79^2}{1-4C^2d/m^2}<1
  \quad(0<d<(1-0.79^2)m^2/(4C^2)).}\tag{F28}
 $$
-The quotient is zero if the restricted target is impossible. Indeed for opposite edges $a=b'=1/2$, $U_+(-a)<0.55$ and $U_+(b')>1.4$. Use $t=0.51$ above. The two normalized gaps are at most $0.5+0.51(0.55)$ and $1.5-0.51(1.4)$, both below $0.79$. On the same edge the bound is $0.5$. Apply the free lower test on the edges and (F26) at the center. These bounds are independent of the two edge weights and phases. In particular the limiting saving relative to the restricted minimum is at least $37.59\%$ in the sense of a lower limit.
+The quotient is zero if the restricted target is impossible. Use the trial
+$$
+ g=\Delta_0[1+v/2+(P+S/2)\cos(qx-\theta)] .
+$$
+Here $G/L=1+(\Delta_0/\Sigma_0)^2/4$. The [shape bounds](../verification/analytical_validation/article_bounds.py) give $P'\ge0.995$ and $|S'|\le0.01$ on $[-1,1]$ by monotonicity of the hyperbolic sums on the positive half. Thus $P+S/2$ increases faster than $1/2$ and lies between $\pm(1+v/2)$ by comparison from the two endpoints. At $v=-1/2$ the amplitude in brackets has modulus below $0.01$. At $v=1/2$ it exceeds $0.98$. Choose cosine $-1$ at the positive site. If both sites occupy one edge, reflect to the negative edge. All sampled gaps are below $0.76\Delta_0<0.79m$. Dividing by the carrier normalization can only improve this bound. Apply the free lower test on the edges and (F26) at the center. These bounds are independent of the two edge weights and phases. In particular the limiting saving relative to the restricted minimum is at least $37.59\%$ in the sense of a lower limit.
 
 The [directed check](../verification/analytical_validation/sparse_onset_certificate.py) gives the following conservative inclusive intervals. The ranges are sufficient and small.
 
@@ -793,7 +776,7 @@ $$
 $$
 where each $\lambda_j$ is a probability. Always $J\le\beta/2$. Indeed phase averaging the feasible wave $\Delta_0+F\cos(qx-\theta)$ gives $\Delta_0^2+\int F^2d\lambda/2$. Equality requires support on the two extreme levels and constant work in phase, hence zero first moment of the row difference and zero second moment of the row sum.
 
-For completeness apply the signed variation used in [the finite-pitch argument](FINITE_PITCH_CONTACT.md) directly to (F25). Add $s[v\Sigma_0+\Sigma\cos(qx-\theta)]$ to that wave for either sign of small $s$. Endpoint openings still equal the moduli, so §17.1 proves feasibility. Geometric work is $L(1+s^2)$. The purchased cross term must vanish identically by stationarity of the quotient. Denote the unnormalized row measures by $\mu_1,\mu_2$ in increasing height. The constant, first and second cosine terms integrate respectively against their difference (far minus near), sum and difference with factors
+For completeness apply the signed variation used in [the finite-pitch argument](FINITE_PITCH_CONTACT.md) directly to (F25). Add $s[v\Sigma_0+\Sigma\cos(qx-\theta)]$ to that wave for either sign of small $s$. The endpoint openings still equal the moduli. At zero perturbation the affine opening strictly exceeds the amplitude modulus in the interior and their difference has positive inward derivatives at both ends. The amplitudes stay nonzero near the ends, so continuity in $C^1$ there and uniform convergence on the remaining compact interval preserve feasibility. Geometric work is $L(1+s^2)$. The purchased cross term must vanish identically by stationarity of the quotient. Denote the unnormalized row measures by $\mu_1,\mu_2$ in increasing height. The constant, first and second cosine terms integrate respectively against their difference (far minus near), sum and difference with factors
 $$
  \rho\Delta_0\Sigma_0+\Delta_\epsilon\Sigma_\epsilon/2,\quad
  \Delta_0\Sigma_\epsilon+\rho\Delta_\epsilon\Sigma_0,\quad
@@ -971,6 +954,12 @@ $$
 At $D_0=0.002$, $p\ge0.49$, $s\ge0.99$, direct substitution gives $(1-2C)/2>\max(2m_1,m_1+m_2)$ and smaller deficits only improve the inequality. Each three-by-three Gram matrix in F29 is strictly diagonally dominant. Both have rank three, impossible with five sites. This proves F35. The same estimates imply $2C\ge1/N$ for odd equal counts in this small-deficit range by the integer imbalance alone.
 
 ### 19.6 Unrestricted coefficients by a convergent algebraic construction
+
+**Correction.** Use the replacement below for the physical cone. The subsequent endpoint-only construction describes the relaxation.
+
+Use (F25), rescaling the gap by $\Delta_0$. With $\gamma=(\Delta_0/\Sigma_0)^2$ and $M=1+1/\sqrt\gamma$, take unit carrier variables $a,b'$ and amplitude $P a+S b'/\sqrt\gamma$ as a real two-vector. Bound the scaled tilt by a fixed rational $T>3M/(1-\rho)$. Approximate the two scalar coefficients uniformly by rational polynomials so the vector error is at most $\eta\le1$. Keep the full maximum over $[-1,1]$ in $H(c)$, using the polynomial vector there too. The reverse triangle inequality bounds the opening correction error by $\eta$, hence the gap error by $2\eta$ and the squared gap error by $2\eta(4M+4T+2)$. Choose $\eta$ so this is below $2^{-j}$. The graph of the maximum is semialgebraic by universal domination and existence of equality at some transverse coordinate, with a nonnegative square root. Quantifier elimination and the uniform error argument below then apply to the full problem.
+
+**Endpoint relaxation.**
 
 There is also an exact series for the unrestricted initial slope at each fixed count. It does not classify the optimizing shapes. Let $V_N=\max J/\Delta_0^2$. In §19.1 normalize $|a|^2+\gamma|b|^2=1$ and put $M=1+1/\sqrt{\gamma}$. At minimal openings the absolute gap divided by $\Delta_0$ is bounded by $2M$. For any $\varepsilon\le1$, replace $P,S$ by polynomials uniformly within $\varepsilon$, retaining the exact endpoint equations $H\pm D=|a\pm b|$. This changes the normalized gap by at most $M\varepsilon$ and its square by at most $5M^2\varepsilon$. This is a payoff approximation on the **same** free parameter set, so no approximate contact cone is introduced.
 

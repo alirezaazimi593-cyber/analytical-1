@@ -1,5 +1,11 @@
 # Mathematical claim ledger
 
+## Correction to the one-site and two-site results
+
+The endpoint inequalities in the former F25 do not imply nonpenetration in the interior. The trial with opening $1+v$ and amplitude $P+S$ fails at $y=1$ mm in both examples. [Sections 17.1–17.4](FINITE_LOAD_PLACEMENT.md) replace the reduction by an affine majorant on the whole overlap. F27 gives strict lower bounds for the two specified middle layouts. Withdraw the earlier equalities and the optimality conclusions drawn from those equalities. F28 survives with tilt $1/2$. In §§19–22 any upper test relying only on endpoint feasibility needs a separate interior check. Historical entries below are subject to this correction.
+
+The [article](../manuscripts/paper-1-review/article.md) uses full contact in its large-count proof. Appendix D bounds total stiffness. Its upper test gives a sufficient two-row budget without inferring optimality from feasibility.
+
 The status column identifies the evidence available in this repository. In particular the two four-piece sections have different boundary conditions, admissible fields and prestress models.
 
 | Claim | Evidence and status | Hypothesis or outstanding issue |

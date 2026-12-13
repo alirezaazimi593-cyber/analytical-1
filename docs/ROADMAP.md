@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Fixed-count questions after the full-overlap test
+
+The [corrected F25–F28](FINITE_LOAD_PLACEMENT.md) supersede the earlier one-site and two-site classifications below. Determine the exact extrema with an affine majorant over the entire overlap and check each upper test in §§19–22 against the interior constraint. The two-site counterexample in [Section 9](../manuscripts/paper-1-review/article.md) remains valid. It does not require a global maximizer at two sites.
+
 ## Analytical priorities after stages 55–58
 - Recover exact Paper 1 source package and earlier stages, not guessed transcripts. Fix original G_high using explicit one-sided limits; audit G_low, switch, pole treatment, both edges and orientation. Use independent boundary-force solve; rerun small reference checks.
 - Write complete operator theorem set with assumptions and proof ledger; independently audit arbitrary-layout N^-3 lower bound and contact matching upper bound. Do not claim proof if a uniform estimate is missing.

@@ -1,6 +1,14 @@
 # Numerical reference ledger
 
-All tables below reproduce numbers reported by the previous chat audit; no new complete numerical verification, FEM, or experiment is claimed. The high-q reference tests are a separate small verification task.
+## Paper 1 interval checks
+
+The [reproduction commands](../manuscripts/paper-1-review/README.md) give eight grid ratios for the 20 mm overlap with cutoff 2000 and three for the 40 mm overlap with cutoff 1200. At 64 sites the respective intervals are [3.018066514, 3.018066539] and [1.576234608, 1.576235124]. At 512 sites they are [1.002664330, 1.002673270] and [0.999981295, 1.000041332]. The increment is 0.000001 MPa.
+
+At 0.014 MPa, the two total stiffness bounds in N/mm are [1736.02, 8070.17] and [1665.42, 9601.98]. The [article](../manuscripts/paper-1-review/article.md) lists the other three increments in Table 2.
+
+The normalized defect $S+P-1-v$ at $y=1$ mm lies in [0.0000820673, 0.0000820674] and [0.0001953759, 0.0001953760], respectively. Both signs invalidate the former endpoint-only trial. Entries below for exact middle-site values are superseded by the strict lower bounds of F27.
+
+The historical reference tables reproduce earlier records. For those tables, no new complete numerical verification, FEM, or experiment is claimed. The high-q reference tests are a separate small verification task.
 
 ## Reference geometry
 b=150 mm, overlap o=20 mm, thickness t=1.5 mm, L=1000 mm, E=200000 MPa, ν=0.3, D=61813.1868131868 N mm, D_r=D/2. Plate intervals [0,150] and [130,280], free longitudinal edges, periodic x. Original internal rows 135/145 mm. q=2π/L.

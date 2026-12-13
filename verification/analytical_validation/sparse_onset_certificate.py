@@ -1,4 +1,4 @@
-"""Directed bounds for F25-F28. Reuse the free eigenvalue bracket of F24."""
+"""Trace constant and sufficient intervals for F28. See article_bounds.py for the admissible trial."""
 
 from mpmath import iv
 if not __debug__:
@@ -34,9 +34,7 @@ for o in (20,40):
     mid=2*phi(a-o/2)/total
     m2=delta**2/(1+(delta/total)**2)
     assert 0<de<delta and total/2>delta and se**2>2*delta**2+de**2
-    assert se/total+de/delta>I('1.4') and 0<se/total-de/delta<I('.55')
-    assert I('.5')+I('.51')*I('.55')<I('.79') and I('1.5')-I('.51')*I('1.4')<I('.79')
     assert I(".5")<mid<1 and o<=b/2
     cutoff=(1-I('.79')**2)*m2/(4*C2)
     assert cutoff>I('0.0000053' if o==20 else '0.0000149')
-    print(o, 'C^2',iv.nstr(C2,12),'m^2',iv.nstr(m2,12),'d cutoff',iv.nstr((1-I('.79')**2)*m2/(4*C2),12),'single',iv.nstr(m2*(1-mid)**2,12))
+    print(o, 'C^2',iv.nstr(C2,12),'m^2',iv.nstr(m2,12),'d cutoff',iv.nstr((1-I('.79')**2)*m2/(4*C2),12),'single lower bound',iv.nstr(m2*(1-mid)**2,12))

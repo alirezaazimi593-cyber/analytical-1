@@ -2,9 +2,9 @@
 
 ## Abstract
 
-How much additional connector stiffness is needed to reach a prescribed buckling stress when only $N$ attachment sites are available? We study two identical, longitudinally periodic Kirchhoff–Love plates that initially touch without pressure. Connectors may have different stiffnesses and may be placed anywhere within a strip of fixed positive edge clearance. Under an isolated first-mode condition and two inequalities on the free shape, two uniform rows at the boundaries of the permitted strip minimize the continuous stiffness budget $K_\infty^\star$ for targets sufficiently close to free buckling. At each such fixed target, the least additional stiffness is asymptotic to
-$\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)$,
-where $L$ is the period and $D_r$ is the relative bending rigidity. A lower bound for arbitrary sites follows by perturbing translated critical fields in regions of positive opening. Uniform grids with half the sites on each row attain the bound once elastic relaxation between sites is included. The result determines the leading cost and the limiting count split. In a benchmark with prescribed stress, the leading formula substantially underestimates the excess on coarse grids.
+We determine the extra normal stiffness required when a connection between overlapping plates is restricted to $N$ points per period. The plates are identical, carry prescribed longitudinal compression and can separate anywhere in the overlap. We allow arbitrary spring positions and positive stiffnesses within a strip of fixed positive edge clearance. Near an isolated free buckling mode, two inequalities on the transverse shape select a unique continuous optimum consisting of two uniform rows. At a fixed target stress in this range, the minimum excess over the continuous budget $K_\infty^\star$ is
+$\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)+o(N^{-3})$,
+where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment.
 
 **Keywords** — plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
 
@@ -18,11 +18,13 @@ Support placement has also been studied directly. Hu, Khezri and Rasmussen optim
 
 Two different approximation errors enter this comparison. Periodic trapezoidal quadrature can integrate a fixed analytic trace with exponentially small error [7]. That estimate alone does not control the additional elastic displacement induced by replacing a line force with point forces. Lower bounds for numerical integration in reproducing kernel spaces [8] provide a useful mathematical context for this second question. In Section 6 the relevant metric comes from the plate compliance. We derive the needed moment bound for the shifted complex forces directly, including the step that permits arbitrary transverse positions.
 
-The point springs act between the two sheets. An internal support attached to a fixed datum would impose a different constraint. The comparison uses the same material, overlap, loading and admissible contact fields in both designs. Only the admissible number of stiffness sites changes. This isolates the effect of discreteness from changes in the assumed load path. The distinction matters even in a linear plate model because contact allows separation and prevents penetration. In particular, a relative rigid opening carries no bending energy but can contribute to spring work.
+The effect of spacing on a built-up member depends on which deformation the fasteners restrain. Compression tests on built-up cold-formed sections identify local and distortional modes constrained by the fasteners [9]. The model studied here retains one such constraint, relative normal opening. Unlike the clamped plate obstacle problem [10], both surfaces can move, and a relative affine displacement can change the spring work without bending either sheet.
 
-Three steps connect the global buckling mode to the local cost of a point connection. First, averaging the squared opening over translations identifies the two transverse levels at which stiffness is most effective. Second, local plate perturbations and a Fourier moment inequality bound the loss for arbitrary sites, including sites away from these levels. Third, the complementary elastic energy of uniform grids gives a matching construction. The first step depends on the contact problem across the full overlap. The last two depend on the short-wavelength compliance at an interior point.
+A further comparison concerns the points used in a quadrature rule. Lower bounds for rules on prescribed point sets [11] address a linear integration error. Here the forces at the sites change as the sheets relax. Section 6 first bounds that change by the excess budget. Only then can one use a one-dimensional moment inequality, separately for each phase harmonic. This reduction accounts for sites displaced transversely from the limiting rows.
 
-Section 4 states the design law. Sections 5–7 prove it. Section 8 separates evaluation of the continuous budget from the large-count limit and examines a grid benchmark. The target increment is fixed before the count tends to infinity throughout the main theorem.
+The proof links three scales. Translation of the critical field selects the transverse locations. Local variations convert the stability constraint into a bound on the change in spring forces. At short wavelengths the relative compliance of the two sheets fixes the cost of that change.
+
+We fix the target increment before passing to the large-count limit. Section 8 compares this limit with calculations at specified pitches and gives separate bounds for larger stress increments.
 
 ## 2. Geometry, energies and inverse problem
 
@@ -42,7 +44,7 @@ $$
  \tag{1}
 $$
 
-The sheets initially touch without pressure. The frictionless cone is $\mathcal K=\{u:Cu\ge0\}$ on the entire closed overlap. Common invisible affine motions are quotiented out. A *relative* affine opening $a+cy$ has zero $B$ and $G$ but affects springs and admissibility. It is retained. Point evaluation of $g$ is continuous on this energy space.
+The sheets initially touch without pressure. The frictionless cone is $\mathcal K=\{u:Cu\ge0\}$ on the entire closed overlap. Common invisible affine motions are quotiented out. A *relative* affine opening $a+cy$ has zero $B$ and $G$ but affects springs and admissibility. It is retained. Use the product $H^2$ quotient norm modulo common affine motions. Point evaluation of $g$ is continuous in this norm. Bending alone does not control relative affine openings.
 
 ### 2.2 Stiffness as a design variable
 
@@ -60,7 +62,7 @@ Removing the count restriction defines $K_\infty^\star$. Infima allow merging of
 
 ![Transverse geometry and permitted attachment levels](figures/geometry.svg)
 
-**Figure 1.** The sheet traces in panel A are separated horizontally for clarity. The initial physical gap is zero. Panel B shows the overlap in plan. The lines mark the outermost admissible levels, the circles one possible periodic grid. The phase shift is illustrative. Neither panel is to scale.
+**Figure 1.** The sheet traces in panel A are separated horizontally for clarity. The initial physical gap is zero. Panel B shows the overlap in plan. The lines mark the outermost admissible levels, the circles one possible periodic grid. The phase shift is illustrative. Panels A and B are schematic. Panel C shows the normalized free gap at phases separated by half a period. The shaded interval is the permitted strip. Both limiting rows remain open at every phase.
 
 ## 3. Free mode and continuous target stiffness
 
@@ -111,7 +113,7 @@ $$
 
 Indeed the left side is $\rho^2(h(0)^2+h(o)^2)+(1-\rho^2)(h(0)+h(o))^2/2$. Apply the two endpoint amplitude bounds and the triangle inequality. The oscillatory contribution to $T/L$ is $(\Delta_\epsilon^2|a_S|^2+\Sigma_\epsilon^2|a_A|^2)/2$, while $G/L=(|a_S|^2+|a_A|^2)/2$. Condition (5) selects the equal-amplitude orbit with constant minimum opening. In the normalization $G[u_0]=L$, its gap is $g_0=\Delta_0+F(y)\cos(qx)$ and $T[u_0]/L=\mathfrak b$.
 
-For $\Lambda>0$ the two rows control both relative affine coordinates. Bending controls the complement of the full affine kernel. The two distinct row values determine an affine opening, and the trace of the affine-free part is bounded by its bending norm. Thus bending and row work together control the relative affine coordinates, so $B+\Lambda T$ controls the norm after removal of the common gauges. Weak compactness at $G=1$, compactness of $G$ and lower semicontinuity give a global minimizer.
+For $\Lambda>0$ the two rows control both relative affine coordinates. Bending controls the complement of the full affine kernel. The two distinct row values determine an affine opening, and the trace of the affine-free part is bounded by its bending norm. Thus bending and row work together control the relative affine coordinates, so $B+\Lambda T$ controls the norm after removal of the common gauges. For a minimizing sequence at $G=L$, the energy bound gives a weakly convergent subsequence. The cone is weakly closed. Compactness of the embedding into $H^1$ preserves the normalization, and lower semicontinuity gives a global minimizer.
 
 Subtracting its free critical and affine parts leaves a stable component $f$ controlled by the free spectral gap. Comparison with $u_0$ first gives $\|f\|=O(\sqrt\Lambda)$ and bounded row and affine amplitudes. Removing $f$ and adding a constant opening $\|Cf\|_\infty$ gives an admissible reduced trial with row energy differing by $O(\|f\|)$ and geometric work differing by $O(\|f\|^2)$. Reduced optimality then implies $c\|f\|^2\le C\Lambda(\|f\|+\|f\|^2)$, hence $\|f\|=O(\Lambda)$. This gives (6) and convergence to the phase orbit of $u_0$.
 
@@ -134,7 +136,7 @@ $$
  }\tag{7}
 $$
 
-The continuous budget is attained by uniform stiffness on the two lines $y=\epsilon$ and $y=o-\epsilon$. Assign each discrete site to its nearer line, resolving ties arbitrarily. For any sequence attaining the leading coefficient, each line receives a fraction tending to $1/2$ of the total available count. Uniform longitudinal grids with counts differing by at most one attain this coefficient. Their origins may be chosen independently.
+The continuous budget is attained uniquely by uniform stiffness on the two lines $y=\epsilon$ and $y=o-\epsilon$. Assign each discrete site to its nearer line, resolving ties arbitrarily. For any sequence attaining the leading coefficient, each line receives a fraction tending to $1/2$ of the total available count. Uniform longitudinal grids with counts differing by at most one attain this coefficient. Their origins may be chosen independently.
 
 **Interpretation.** Denote the coefficient of $N^{-3}$ by $A_{\rm th}$. Eliminating the line density gives
 
@@ -151,6 +153,8 @@ $$
 $$
 
 This follows from (12) and the construction (14) with the same limiting fractions. A one-third to two-thirds split therefore costs $243/128$ times the optimal leading excess. A change in the longitudinal offset cannot compensate for this allocation penalty at leading order.
+
+**A test at a specified target.** The smallness of $d$ is used to establish properties that can also be checked directly. Suppose the target lies below the next free level, the uniform pair is critical with positive density, and every normalized critical field has equal row exposures, satisfies (8) and has strictly positive gap on both rows. Then (7) holds at that target. One critical orbit suffices for Section 6. For Section 7 the compactness in Section 7.1 turns strict row positivity on the whole critical set into a common margin. In particular, with a strictly positive odd sector, fixing the phase and magnitude of the even free carrier leaves a strictly convex minimization, so one normalized orbit suffices for both checks.
 
 ## 5. Global continuous optimum and admissible local perturbations
 
@@ -172,6 +176,8 @@ At high wave number $k$, scaling the transverse variable by $|k|$ makes the stri
 Testing each $u_\tau$ against a feasible $\mu$ and averaging gives $\int\psi\,d\mu\ge 2L\Lambda_\star\psi_*$. Inequality (8) proves the first assertion of (7) and confines every optimal continuous design to the two outermost permitted rows. Uniform density there is one attaining design.
 
 Since $\Delta_0>|\Delta_\epsilon|$, there are disjoint narrow bands around the rows where every critical translated gap is bounded below by a positive constant. Fix such bands strictly inside the overlap. On plate fields supported there with clamped transverse cuts the form $Q$ is coercive, by transverse Poincaré on $w_x$ after making the bands sufficiently narrow. Denote this space by $V$ and use norm $Q[v]^{1/2}$. By the continuous embedding into $C^0$, there is a radius independent of phase such that $u_\tau+v\in\mathcal K$ whenever $v\in V$ lies in that ball.
+
+**Uniqueness.** Let $\mu$ attain the same budget as the uniform pair $\mu_\star$. The work difference on $u_\tau$ is nonnegative for each phase and has mean zero by the support conclusion. Continuity gives equality at every phase. On the bands just constructed both signs of a small variation are available for either design. Subtracting the two stationarity equations gives $\int g_\tau Cv\,d(\mu-\mu_\star)=0$ for every $v\in V$. Smooth periodic traces can be prescribed independently on the two lines by transverse cutoffs. Hence $g_\tau(\mu-\mu_\star)=0$ there. Strict positivity on both lines gives $\mu=\mu_\star$.
 
 ### 5.3 Short-wave compliance
 
@@ -217,6 +223,8 @@ Consequently $\langle\|\widetilde p-p_\tau^*\|_{R^V}^2\rangle\le\psi_*\delta+o(N
 
 ### 6.3 A moment inequality for finitely many sites
 
+**Lemma 1 (complex moments).** Inequality (11) holds for arbitrary complex masses on at most $n$ points, with $n\ge1$. In particular the masses need not have a common phase.
+
 Use $\widehat g_r(j)=L^{-1}\int_0^L g(x,y_r)e^{-ijqx}\,dx$ for a row displacement and the unnormalized integral for a force measure. Appendix B records the corresponding work identity. Let $P_{rj}(m)$ be the spatial Fourier moment at $m$ of the $e^{-ij\tau}$ coefficient of the moved force on row $r$. The reference spring force at this phase harmonic has only spatial index $j$, with moment $b_*\widehat g_r(j)$. Parseval and $R_j^V>0$ imply $P_{rj}(j)\to b_*\widehat g_r(j)$ for every fixed $j$. The other spatial moments cannot all vanish for a finite set of sites. In detail, if a complex measure on at most $n$ circle sites has moments $a_\ell$ and total $a_0$, then, for either sign and $0<t_0<1$,
 
 $$
@@ -261,21 +269,21 @@ Write $Q_*=Q+S_*$ for the continuous optimal form. Split a field into its free n
 
 For $|a|=1$ these fields form a compact set in the energy norm: boundedness follows from coercivity and feasible constant-opening trials. Changing $a$ by a small amount costs an $O(|\delta a|)$ constant opening to transfer feasibility in both directions. This gives continuity of minimum values, then strong continuity of minimizers by coercivity. All fields on the zero set of $\Phi$ are critical and have a common positive gap in narrow bands around the spring rows. The same holds on a compact neighborhood $U$ of that set.
 
-**Uniform separation estimate.** For $a\in U$ the constrained equilibrium on $F_c$ has bounded pressure mass. The constant relative opening used in Section 5 belongs to $F_c$, so its test bounds the mass uniformly by compactness. The pressure lies outside fixed bands about both rows. Projection constraints involve only low harmonics. We give the high-frequency estimate explicitly because the proof of the upper bound requires a remainder uniform in $a$.
+**Lemma 2 (separation).** The row traces have exponentially decaying Fourier coefficients, uniformly on $U$. For $a\in U$ the constrained equilibrium on $F_c$ has bounded pressure mass. The constant relative opening used in Section 5 belongs to $F_c$, so its test bounds the mass uniformly by compactness. At fixed $a$ let $R(v)=Q_*(u_a,v)$ on $F_c$. Feasible addition gives $R(v)\ge0$ whenever $Cv\ge0$. Testing $\|Cv\|_\infty r_0\pm v$ shows that the induced functional on $C(F_c)$ has norm $R(r_0)$ and attains it on the constant one. Extend it to continuous gaps with the same norm by Hahn–Banach. This extension is positive since, for $0\le h\le1$, its value on $1-h$ is at most its value on one. Its representing measure has uniformly bounded mass. A smooth transverse cutoff supported within the open bands can be realized by the zero longitudinal harmonic in $F_c$. Either sign is feasible for a small step. Such cutoffs exhaust the bands, so the measure vanishes there. Projection constraints involve only low harmonics. We give the high-frequency estimate explicitly because the proof of the upper bound requires a remainder uniform in $a$.
 
 Let $k=|m|q$ and rescale the transverse coordinate to $s=ky$. Denote by $A_k$ the polarized single-sheet form of (A1) with the target geometric work subtracted and the factor $D_s k^3$ removed. Its principal terms control the $H^2$ norm uniformly by $0<\nu<1/2$, and the subtracted displacement term has coefficient $\sigma_\star t/(D_s k^2)$. For large $k$,
-$
+$$
  A_k(W,W)\ge c\|W\|_{H^2}^2 .
-$
+$$
 This holds for free ends as well as clamped cuts. For a unit point source at $s_0$ take $f(s)=\sqrt{1+(s-s_0)^2}-1$ and $V=e^{\lambda f}W$. On the finite scaled interval test the rescaled equation $A_k(W,Z)=\overline{Z(s_0)}$ (using the linear-first convention here) with $Z=e^{2\lambda f}W$. Since $|f'|,|f''|\le1$, the product rule gives
-$
+$$
  \left|A_k(e^{-\lambda f}V,e^{\lambda f}V)-A_k(V,V)\right|
  \le C\lambda\|V\|_{H^2}^2,\qquad 0<\lambda\le1 .
-$
+$$
 Indeed every derivative falling on a weight supplies at least one factor of $\lambda$, and the opposite exponentials cancel. Fix $\lambda$ so that $C\lambda<c/2$. The unit-interval trace inequality bounds $|V(s_0)|$ by $C'\|V\|_{H^2}$ uniformly up to either end. Consequently the inverse kernel for a transverse point load in the Fourier density convention is bounded by
-$
+$$
  \frac{C''}{D_s k^3}\exp(-\lambda k|y-y_0|).
-$
+$$
 A change in the constant absorbs $f(s)\ge |s-s_0|-1$. This estimate integrates against measures of bounded total variation.
 
 For completeness, the leading diagonal coefficient in the free strip is also the whole-line coefficient used in (9). For an interior source multiply the scaled whole-line solution by a smooth cutoff equal to one near the source and zero near both ends. Place its transition at scaled distance at least $k\delta$ for fixed $\delta>0$, with first and second derivatives bounded independently of $k$. The same weighted estimate on the line follows by using bounded smooth truncations of $f$ with uniformly bounded first two derivatives, then taking the limit. Subtracting the weak equation tested with the cutoff times the test field leaves only terms supported on the transition. Cauchy–Schwarz bounds this residual by $O(e^{-\lambda k\delta})$ in the scaled dual norm. Coercivity controls the correction. The argument applies equally to the clamped bands in Section 5. On the whole line the rescaled operator differs from its zero-prestress limit by $O(k^{-2})$ in form norm, giving the same order in the inverse by the resolvent identity.
@@ -283,6 +291,8 @@ For completeness, the leading diagonal coefficient in the free strip is also the
 Apply the separated-source estimate to the pressure. For high harmonics the row traces then solve a two-dimensional linear system with matrix $I+b_*R_m$, where $R_m$ is the free relative compliance in force-moment units. Its inverse is uniformly bounded because $R_m$ is positive and $O(|m|^{-3})$. Thus $|\widehat g_{a,r}(m)|\le C e^{-\beta|m|}$ for some $\beta>0$ uniformly on $U$. This estimate uses positive separation at the connector rows and does not require a smooth contact pressure.
 
 ### 7.2 The energy of the grid residual
+
+**Lemma 3 (grid relaxation).** Equation (13) holds uniformly on $U$ for both row counts proportional to $N$, independently of the two grid origins.
 
 Let $\delta S_N$ be the uncorrected grid work minus $S_*$ and $l_{a,N}=\delta S_N(u_a,\cdot)|_{F_c}$. The trapezoidal error in the row square is exponentially small uniformly on $U$. The residual force coefficient at spatial index $m$ equals $b_*$ times the sum of $\widehat g_{a,r}(j)$ for $j\equiv m\pmod{n_r}$, $j\ne m$, with unit phase factors for shifted grids. At high $m$ the row compliance of $H$ has principal term $\gamma |m|^{-3}I$. Adding the uniform springs changes the inverse row response by $O(|m|^{-6})$. Low blocks of $H^{-1}$ are bounded. Therefore
 
@@ -295,6 +305,8 @@ $$
 For a direct justification, retain $|j|\le M$ first. Distinct retained frequencies do not alias on the same row for $n_r>2M$. The principal matrix is diagonal even when aliases from different rows coincide. Summing $|j+\ell n_r|^{-3}$ over nonzero $\ell$ gives $2\zeta(3)n_r^{-3}[1+o(1)]$. For $M<|j|<n_r/2$, weighted alias energy is bounded by $C n_r^{-3}$ times the squared Fourier tail, by distinct residues. The remaining frequencies, including the Nyquist endpoints, are exponentially small in the compliance norm by absolute summability of the compliance blocks and the uniform trace decay. This proves (13) uniformly by first taking $N\to\infty$ and then $M\to\infty$.
 
 ### 7.3 Restoring stability for every admissible field
+
+**Lemma 4 (stability).** A positive sequence $\eta_N\to0$ exists for which (14) makes the grid feasible on the entire cone for all sufficiently large $N$.
 
 Increase the purchased budget of row $r$ to
 
@@ -387,13 +399,15 @@ $$
  \qquad K_N^{\rm grid}=2L\Lambda_N^{\rm grid}
 $$
 
-using (B1). The table reproduces intervals obtained for this particular grid. The calculation bounds the continuous and grid problems separately before forming the difference. The rounded budgets above are insufficient for reproducing the table by subtraction.
+using (B1). The exposure and gap checks in Section 5 of the linked continuum calculation put this target in the range of the test following Theorem 1. Table 1 reproduces intervals obtained for this particular grid. The calculation bounds the continuous and grid problems separately before forming the difference. The rounded budgets above are insufficient for reproducing the table by subtraction.
+
+**Table 1.** Excess stiffness of aligned grids relative to the leading term.
 
 | Total sites $N$ | Pitch on each row (mm) | Enclosure of $R_N$ |
 |---:|---:|---:|
 | 8 | 250 | 11.904874341–11.904874342 |
-| 16 | 125 | 8.841207529–8.841207532 |
-| 32 | 62.5 | 5.700822949–5.700822961 |
+| 16 | 125 | 8.841207530–8.841207531 |
+| 32 | 62.5 | 5.700822951–5.700822957 |
 | 64 | 31.25 | 3.018066514–3.018066539 |
 | 128 | 15.625 | 1.577178758–1.577179006 |
 | 256 | 7.8125 | 1.091954058–1.091955177 |
@@ -408,6 +422,23 @@ The [independent finite-strip calculation](../../verification/analytical_validat
 
 **Figure 2.** Panel A shows the sharp relative penalty from Section 4 for a prescribed limiting split. Panel B shows the midpoints of the grid enclosures in Section 8.4 on a doubling sequence. Interval widths are smaller than the markers. The dashed lines mark unity. Panel A compares two leading coefficients, while panel B compares a finite grid with its own asymptote.
 
+At the same increment, doubling the overlap and clearance to 40 and 10 mm gives $K_\infty^\star\simeq0.01480074744548$ N/mm. The enclosures for $R_{64}$ and $R_{256}$ are $[1.576234608,1.576235124]$ and $[1.002713625,1.002726214]$. The two examples have the same pitch at a given count. A pitch alone cannot specify the accuracy of the approximation. In both cases the interval tests at $0<d\le10^{-6}$ MPa give a positive exposure margin and a positive row gap. With the normalization of Section 3, the row gap exceeds 0.03965 and 0.10296, respectively. These are modal amplitudes, not measured separations.
+
+### 8.5 Stiffness bounds at larger stress increments
+
+The distinction between total budget and excess becomes important away from onset. Table 2 bounds the total continuous budget at increments up to 14,000 times the increment in Section 8.4. The lower bound tests every permitted design. The upper bound gives a sufficient purchase on the two uniform rows. Neither bound uses an extrapolation of (7).
+
+| $d$ (MPa) | $o=20$, $\epsilon=5$ mm | $o=40$, $\epsilon=10$ mm |
+|---:|---:|---:|
+| 0.001 | [43.58, 196.61] | [15.77, 71.58] |
+| 0.005 | [272.11, 1232.93] | [107.52, 493.99] |
+| 0.010 | [790.38, 3614.95] | [394.36, 1883.56] |
+| 0.014 | [1736.02, 8070.17] | [1665.42, 9601.98] |
+
+**Table 2.** Bounds on $K_\infty^\star$ in N/mm, rounded outwards. The intervals reflect the difference between the tests in Appendix D. They are not numerical error bars on an estimated optimum.
+
+At $d=0.014$ MPa the first geometry requires at least 1736 N/mm. The linear term in (6) alone would predict about 581 N/mm. This discrepancy concerns the baseline purchase, before any finite-count correction. The bounds do not resolve the ranking of the two geometries at this increment.
+
 ## 9. Discussion and conclusions
 
 The placement and count decisions have different mechanical origins. The critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
@@ -416,7 +447,19 @@ For a prescribed target in the theorem's range, the design calculation begins wi
 
 Two restrictions matter in interpreting the result. First, the clearance stays positive as $N$ increases. Moving a row toward a free edge on the scale of the pitch changes the local compliance problem. Second, the target is fixed as the count increases. The theorem does not rank all layouts with a small prescribed number of screws as the target approaches free buckling. In particular, the equal count split is an asymptotic conclusion.
 
+**A two-site counterexample.** In either geometry of Section 8.5 let $\Sigma=\phi_1+\phi_2$, $v=2y/o-1$, $P=F/\Delta_0$, $S=\Sigma/\Sigma_0$ and $m^2=(\Delta_0^{-2}+\Sigma_0^{-2})^{-1}$. At $G=L$ the free oscillatory gap has amplitude $AF+B\Sigma$ with $|A|^2+|B|^2=1$. The affine opening at the middle is at least $\max(\Delta_0|A|,\Sigma_0|B|)\ge m$ by averaging the endpoint constraints. Two equal sites there, separated by $L/2$, have mean square at least $m^2$. Removing the stable part $f$ and repairing the gap as in Section 3.2 changes the root mean square by at most $C\|f\|$. Minimizing $c\|f\|^2+K(m-C\|f\|)_+^2$ at fixed carrier gives $Km^2-O(K^2)$. Thus a budget $Ld/m^2+O(d^2)$ suffices on the middle pair.
+
+For one site on each extreme line use the free trial
+$$
+ g=\Delta_0[1+v/2+(P+S/2)\cos(qx-\theta)] .
+$$
+This trial has $G/L=1+(\Delta_0/\Sigma_0)^2/4$. On the full overlap $P'\ge0.995$ and $|S'|\le0.01$ in the variable $v$. Both bounds follow from the positive hyperbolic sums in (4) by checking $P'(0)$ and $S'(1)$. Hence $P+S/2$ has derivative greater than $1/2$. Comparing with $\pm(1+v/2)$ from the respective endpoints proves nonpenetration everywhere. At $v=-1/2$ the absolute oscillatory coefficient is below $0.01$. At $v=1/2$ it exceeds $0.98$. Choose the latter cosine equal to $-1$. Both gaps are then below $0.76\Delta_0<0.79m$. If both sites occupy one extreme, reflect it to the negative side. Testing this field gives the lower budget bound $Ld/(0.79m)^2$ for either extreme layout, irrespective of the weights. Thus the middle pair costs strictly less for sufficiently small positive $d$. This comparison does not identify the exact optimum at two sites.
+
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force–displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
+
+## Data and code availability
+
+The [computational supplement](../../verification/analytical_validation/) contains the interval calculations, finite-strip comparison and input data. The two geometries use the same sheet and period. The [reproduction instructions](README.md) specify the counts, cutoffs and checks for Tables 1 and 2. No experimental data enter the estimates.
 
 ## Appendix A. Free-mode identification and normalization for (1)–(6)
 
@@ -550,6 +593,28 @@ This bounds only the omitted Fourier tail. A determinant root approximation, sub
 
 **Evaluation sequence.** Specify $b,o,L,t,E,\nu,\epsilon$. Identify and normalize the lowest mode by (A1)–(A2) and (4). Check (5). Compute $\mathfrak b$ and, if a second-order onset budget is wanted, (C2)–(C5). For an exact fixed target use (15)–(16). (17) is its small-$d$ expansion. Insert the resulting line stiffness in (7), using the total count of both rows. Use (B1) for the specified finite grid. Neither the little-$o$ in (7) nor the one-sided limit (16) provides a universal finite-count or fixed-target accuracy tolerance.
 
+## Appendix D. Bounds for the total budget
+
+Write $\Gamma$ for the gap above $\sigma_0$ on the stable complement. A lower bound follows from Appendix A by taking the smaller of the zero-mean fundamental bound and the bound for the second longitudinal harmonic, then subtracting $\sigma_0$. Suppose a feasible field $w$ vanishes in relative opening throughout the permitted strip, with $B[w]\le(\sigma_0+d_U)G[w]$ and $d<d_U<\Gamma$. Use a trial whose free projection is the equal-sheet carrier of $u_0$, after scaling and translation. Then $G[w]\le L/(1-d_U/\Gamma)$ by the gap. Apply the target test to $w+s u_0$ for $s\ge0$, translating both fields together and averaging. The constant is at most $(d_U-d)G[w]$, the linear term is $-2sdL$, and the quadratic coefficient is at most $K\mathfrak b/2-dL$. Nonnegativity gives
+$$
+ K_\infty^\star\ge\frac{2Ld}{\mathfrak b}
+ \left(1+\frac{d(1-d_U/\Gamma)}{d_U-d}\right). \tag{D1}
+$$
+For Table 2 the two trial increments are 0.021014 and 0.015981 MPa. The piecewise polynomials in the accompanying rigid-field calculation match value and slope at each join. With $z=y-o/2$ and $V=C(|z|-o/2+\epsilon)_+^2$ their gap on the overlap is $V(1+\operatorname{sign}(z)\cos(qx))^2$. The reflected sheets have equal fundamental projections. This construction permits opening outside the strip. The quotient is bounded by direct polynomial integration.
+
+For the upper bound take the first harmonic on one sheet. Let $C_-$ and $C_+$ be the stable compliances at the target for the difference and sum of the two row evaluations. Compute them by (C3), adding $\phi_i\otimes\phi_i/d$ to remove the negative free mode. In the even and odd sectors of Section 3.3 the fundamental trace on one row is respectively the difference and sum of the two evaluations on one sheet. The opposite row has the same amplitude in modulus. With a unit free carrier the stable correction to a row amplitude is bounded by $\sqrt{C_\pm}X$, where $X^2$ is the stable fundamental target work divided by $L$. Indeed the factor two for the reflected sheet cancels the longitudinal mean of the squared cosine. The same bound holds for the complex amplitude by applying it to both components.
+
+The even projection of an admissible field has nonnegative gap. For a nonnegative trace $g$ of first harmonic amplitude $f$, rotate the phase and use $|f|\le2\langle g(\cos)_+\rangle\le\langle g^2\rangle^{1/2}$. The odd projection only gives $\langle g^2\rangle\ge|f|^2/2$. Hence the target work divided by $L$ in either sector is bounded below by
+$$
+ -d+X^2+c\Lambda(a-\sqrt{C}X)_+^2,
+$$
+where $(c,a,C)=(2,\Delta_\epsilon,C_-)$ or $(1,\Sigma_\epsilon,C_+)$. Other harmonics have nonnegative elastic minus geometric work. Fields with zero carrier need no estimate. Minimizing in $X$ and adding the orthogonal sectors shows that, for positive denominators,
+$$
+ K_\infty^\star\le
+ \frac{2Ld}{\min\{2(\Delta_\epsilon^2-dC_-),\,\Sigma_\epsilon^2-dC_+\}}. \tag{D2}
+$$
+This argument certifies feasibility without assuming that either sector has a prescribed contact set.
+
 ## References
 
 1. K. J. R. Rasmussen, M. Khezri, B. W. Schafer and H. Zhang. The mechanics of built-up cold-formed steel members. *Thin-Walled Structures* **154** (2020), 106756. [Publisher](https://doi.org/10.1016/j.tws.2020.106756)
@@ -559,4 +624,7 @@ This bounds only the omitted Fourier tail. A determinant root approximation, sub
 5. J. Tenenbaum and M. Eisenberger. Analytic solution for buckling of rectangular isotropic plates with internal point supports. *Thin-Walled Structures* **163** (2021), 107640. [Publisher](https://doi.org/10.1016/j.tws.2021.107640)
 6. D. Rayneau-Kirkhope, R. Farr, K. Ding and Y. Mao. Bifurcations in the optimal elastic foundation for a buckling column. [arXiv:1010.5360](https://arxiv.org/abs/1010.5360) (2010). [Publisher](https://doi.org/10.1016/j.physleta.2010.10.054)
 7. L. N. Trefethen and J. A. C. Weideman. The exponentially convergent trapezoidal rule. *SIAM Review* **56** (2014), 385–458. [Publisher](https://doi.org/10.1137/130932132)
-8. A. Hinrichs, D. Krieg, E. Novak and J. Vybíral. Lower bounds for integration and recovery in $L_2$. [arXiv:2108.11853](https://arxiv.org/abs/2108.11853) (2021).
+8. A. Hinrichs, D. Krieg, E. Novak and J. Vybíral. Lower bounds for integration and recovery in $L_2$. *Journal of Complexity* **72** (2022), 101662. [Publisher](https://doi.org/10.1016/j.jco.2022.101662)
+9. M. Abbasi, K. J. R. Rasmussen, M. Khezri and B. W. Schafer. Experimental investigation of the sectional buckling of built-up cold-formed steel columns. *Journal of Constructional Steel Research* **203** (2023), 107803. [Publisher](https://doi.org/10.1016/j.jcsr.2023.107803)
+10. S. C. Brenner, L. Y. Sung and K. Wang. Additive Schwarz preconditioners for C$^0$ interior penalty methods for the obstacle problem of clamped Kirchhoff plates. *Numerical Methods for Partial Differential Equations* **38** (2022), 102–117. [Publisher](https://doi.org/10.1002/num.22834)
+11. A. Hinrichs, D. Krieg, E. Novak and J. Vybíral. Lower bounds for the error of quadrature formulas for Hilbert spaces. *Journal of Complexity* **65** (2021), 101544. [Publisher](https://doi.org/10.1016/j.jco.2020.101544)
