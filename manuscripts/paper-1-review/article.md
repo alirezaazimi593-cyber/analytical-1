@@ -477,6 +477,10 @@ With a common origin and pitch $L/l$ on each row, $l=N/2$, the optimal shift is 
 
 At five identical sites the two-line assumption already fails at first order. Appendix N excludes every arrangement on two levels, including arbitrary longitudinal phases. At three identical sites and at four sites with free strengths, Appendix P proves positive-load persistence of the middle triangle and the two quadrature pairs. The intervals of exact persistence are existence results. The much smaller explicit comparison intervals in Appendices H, K and N quantify particular strict inequalities.
 
+### 8.8 Beyond the small-increment interval
+
+At each fixed attainable target the distinction between the permitted pair and the full strip can be tested using two reciprocal budgets. Appendix Q gives finite two-sided expressions under the all-load symmetry screen, with an explicit reciprocal error of order $(1+\log n)/n^2$ in the construction index $n$. This index is independent of the physical spring count $N$. The construction uses the free Green inverse at the target and needs no contact-set parametrization. Appendix R gives separate certificates of strict placement loss and of exact equality with a strict exposure margin. The general all-load claim fails at some positive clearances. The remaining terminal intervals for the 5 and 10 mm clearances are distinguished from that counterexample.
+
 ## 9. Discussion and conclusions
 
 The placement and count decisions have different mechanical origins. The critical opening, averaged over longitudinal translations, selects the two outermost permitted levels. At either level there is a neighborhood in which the sheets remain separated for the critical family. A point spring there excites the short waves of an interior plate. Their compliance decays with the inverse cube of wave number. The moment bound in Section 6 makes this local response unavoidable even for irregular sites with independently chosen stiffnesses.
@@ -1466,6 +1470,165 @@ $$
 $$
 
 The first bracket equals $-u^2v_*^2/H$. The second is strictly negative by $.4983<p<.4996$, $.9983<s<.9996$, $.332<x_4<.335$ and $0<\chi<.00014$ in both references. For example $0<H<.36$, $A<.15$, $A'>.8$, $B>.95$, $B'<0$, and the positive quadratic coefficient of $\tau$ is below $.76$. These bounds follow from (H5) and the reference enclosures. The chosen test variations can be taken linear in the actual phase changes with the limiting minimizing coefficients. The exact first variations of the full group average still cancel since the derivatives in the two test parameters vanish at the origin. Thus (P4) contradicts feasibility unless $c=z_+=z_-=0$, which also forces all mass variations to vanish. This contradicts the unit direction and proves the result.
+
+## Appendix Q. An inverse formula at prescribed stress
+
+[Source results, scope and evaluation guide](../../docs/TARGET_BUDGET.md)
+
+**Theorem 13.** Fix a strict target $\sigma_0<\sigma<I(\epsilon)$ below the next free level, with the simple fundamental of Section 3 and the odd-sector screen (A1) of the all-load supplement. Here $I$ is the first stress invisible to both extreme rows, equal to the rigid-strip ceiling. The screen holds throughout the attainable interval of the two references. Let $Y=P=[\epsilon,o-\epsilon]$ or $Y=R=\{\epsilon,o-\epsilon\}$. Denote the corresponding minimum continuous budgets by $K_P=K_\infty^\star$ and $K_R$. There is a two-sided finite expression for each reciprocal budget with a prescribed absolute error. No smallness condition on $d=\sigma-\sigma_0$ beyond the stated hypotheses enters the construction.
+
+**Force normalization.** Use the full energy $Q=B-\sigma G$ and angle $\theta=qx$ with probability measure $d\theta/(2\pi)$. Take two nonnegative measures $a,p$ of equal mass on the overlap, with $a$ supported on $Y$ in the transverse variable. Require
+
+$$
+ da=h_y(\theta)\frac{d\theta}{2\pi}\,d\pi(y),\qquad
+ \int\|h_y\|_2\,d\pi(y)\le1 . \tag{Q1}
+$$
+
+Here $\pi$ may be any finite positive measure. There is no density requirement on $p$. Both measures are invariant under $\theta\mapsto-\theta$ and $(\theta,y)\mapsto(\theta+\pi,o-y)$. Set $s=a-p$ and $s_m(dy)=\int e^{-im\theta}s(d\theta,dy)$. In particular $s_0$ annihilates both affine coordinates. Use the two-sheet force kernels
+
+$$
+ R_0(y,z)=\frac{|y-z|^3}{6LD_s},\qquad
+ R_m(y,z)=\frac{H_{1m}(y,z;\sigma)+H_{2m}(y,z;\sigma)}{L}
+ \quad(m\ge1). \tag{Q2}
+$$
+
+Use actual sheet coordinates in (C3). The zero block follows by four differentiations and zero total force and moment on each sheet. Any affine ambiguity drops out. Use the **full** inverse at the target, retaining the negative fundamental. Then
+
+$$
+ \boxed{S_Y:=\frac1{K_Y}
+  =\max_{a,p}\mathcal D(a,p),\qquad
+ \mathcal D=-\sum_{m\in\mathbb Z}
+ \iint R_{|m|}(y,z)\,ds_m(y)\,d\overline{s_m}(z).} \tag{Q3}
+$$
+
+**Proof.** Average designs over translations and transverse interchange. For a symmetric design the half-period interchange splits the carrier into two sectors. The all-load screen makes the odd sector nonnegative at any possible optimal budget. Fixing the even carrier to that of $u_0$ leaves a strictly convex constrained problem in the stable displacement and relative constant. Longitudinal reflection gives a reflection-even minimizer. Equivalently one may keep the full even sector until the carrier phase has been fixed. In the doubly invariant space the free target form modulo constants has one negative square. Write it as $-z^2+\|w\|^2$ and the action of $s$ on gaps as $bz+\ell(w)$. Then $\mathcal D=b^2-\|\ell\|_*^2$ by inversion. The full inverse gives the same pairing by symmetry. Translation of the forces by half a period can make $b$ positive without changing the score.
+
+If $\mathcal D>0$, on the sheet of the negative cone with $z>0$,
+
+$$
+ \sqrt{\mathcal D}\sqrt{-Q[u]}\le bz+\ell(w)
+ \le\int Cu\,da\le\max_{y\in Y}\|Cu(\cdot,y)\|_2
+$$
+
+for admissible fields. The first inequality follows by squaring after Cauchy-Schwarz, the second by $Cu\ge0$. Test the normalized critical field for the optimal design. Its maximum squared row trace $M$ equals its mean against the optimal probability $\pi_*$, by the supporting-exposure condition. For clarity, varying the optimal probability toward any symmetric pair gives the derivative of the minimized work by testing the old and new minimizers in the opposite problems. Coercivity and uniqueness imply convergence of those minimizers. The derivative is nonpositive by optimality, giving the claimed support condition. Thus $-Q[u_*]=K_Y M$ and $\mathcal D\le 1/K_Y$.
+
+Conversely write $g=Cu_*$. The nonnegative reaction $\omega$ satisfies
+$Q(u_*,v)+K_Y\int g Cv\,d\pi_*\,d\theta/(2\pi)=\int Cv\,d\omega$
+by the constant-opening argument of Section 5. Its support is in the zero gap. Take $a$ with density $g/\sqrt M$ against the optimal row probability and $p=\omega/(K_Y\sqrt M)$. Condition (Q1) is tight. Testing with the constant opening gives mass balance. Then $C^*s=-Q u_* /(K_Y\sqrt M)$, proving equality. The factor $1/L$ in (Q2) is necessary for total forces. This proves (Q3).
+
+**A finite evaluation without a contact solve.** The following construction is intended as an error certificate. Its enumeration can be expensive. Choose $n\ge2$, $M_n=2(n-1)$, $H=n^2+1$, $D=n^5$ and $\rho=H(4M_n+4)/D$. On the full overlap and on $P$ use $H$ equally spaced transverse nodes including the endpoints. For $R$ repeat the two endpoints in an $H$-entry list. In each list enumerate real polynomials on its entries of the form
+
+$$
+ h(\theta)=b_0+2\sum_{m=1}^{M_n} b_m\cos(m\theta).
+$$
+
+Coefficients are multiples of $1/D$ with $|b_m|\le1$ for $m>0$ and $0\le b_0\le1+(2M_n+4)/D$. Require, before symmetry averaging,
+
+1. equal sums of constants on the two lists,
+2. the sum of $\sqrt{b_0^2+2\sum b_m^2}$ on the design list at most $1+\rho$,
+3. every polynomial at each of $J=\lceil 4D M_n(M_n+1)\rceil$ equispaced angles at least $1/D$.
+
+These samples certify positivity everywhere because $|h'|\le M_n(M_n+1)$ and the nearest angle is within $\pi/J$. Average each list under the two symmetries and divide both by $1+\rho$. Merging entries can only decrease the norm sum. Compute (Q3) through $M_n$ and take the largest score and zero, called $s_n$. This uses a finite list of matrix exponentials, arithmetic, square roots and comparisons. A maximum of two real values can also be written $(a+b+|a-b|)/2$.
+
+**Explicit error.** Let $A_m,B_m$ bound $|R_m|,|\partial_y R_m|$ on the overlap. The following recipe suffices. For zero use $o^3/(6LD_s),o^2/(2LD_s)$. For a finite nonzero block take the matrix $A$, $U$, $D_k$, $j$ of (C3) and $T=\exp(b\|A\|)$ in any fixed consistent Euclidean matrix norm, using fixed physical units. Set
+
+$$
+ A_m=\frac{2\|j\|}{L}\left[T+T^2\|U\|\,\|(D_k E_k(b)U)^{-1}\|\,\|D_k\|\right],
+ \qquad B_m=\|A\| A_m .
+$$
+
+The jump has zero displacement, so the same derivative estimate holds across the source. For $m\ge m_0$ choose $m_0$ with $m_0qb\ge1$ and
+$c=\min\{(1-\nu)/2,2(1-\nu)\}>0$,
+$\sigma t/(D_s m_0^2q^2)\le(1-\nu)/2$.
+Use $A_m=C/m^3$, $B_m=Cq/m^2$ with $C=4/(LD_s c q^3)$. In scaled variables the form controls the squared norms of the function and its first two derivatives times $cD_s(mq)^3$ by bounding the mixed bending term by the two pure squares. Unit-interval point and slope trace bounds each cost at most a factor two in the squared norm. Duality and the two sheets give the stated constants.
+
+Write $A_\Sigma,B_\Sigma$ for upper bounds on the sums over both signs including zero. For tails use $\sum_{m\ge j}m^{-p}\le j^{-p}+j^{1-p}/(p-1)$. For $M_n\ge m_0$ one has
+
+$$
+ \begin{aligned}
+ s_n&\le S_Y\le s_n+E_n,\\
+ E_n&=\frac{24}{n^2}\sum_{m=1}^{M_n}m^2 A_m+
+ \frac{4C}{M_n^2}+\frac{8o}{n^2}B_\Sigma+16\rho A_\Sigma .
+ \end{aligned}\tag{Q4}
+$$
+
+To prove this, convolve both maximizing measures in angle with the square of the order-$n$ Fejér kernel normalized to unit mean. Its multipliers $\lambda_m$ are the normalized autocorrelations of $v_j=(1-|j|/n)_+$. They are nonnegative and at most one. The squared norm of the first difference is $2/n$ and $\sum v_j^2=(2n^2+1)/(3n)$. Telescoping the translated differences gives $1-\lambda_m^2\le3m^2/n^2$. Each signed moment has total variation at most two. This proves the first two errors, including both frequency signs. Convolution preserves positivity and contracts (Q1). Assign each measure to nearest respective nodes, preserving its angle dependence. Each displacement is at most $o/n^2$. Reciprocity and the two kernel arguments give the third error.
+
+For each list round the constant coefficients down, then raise selected entries by one unit of $1/D$ to reach the same total $\lfloor D a(\mathrm{overlap})\rfloor/D$. Every constant error is at most $1/D$. Round other coefficients toward zero. Add $(2M_n+3)/D$ to every constant on both lists. The pointwise rounding cost before addition is at most $(2M_n+1)/D$, so the positivity and norm tests hold. Before rescaling each list changes by at most $\rho$ in total variation. Averaging preserves this bound relative to the symmetric pre-rounding measures, using symmetric assignment at grid ties. Rescaling adds at most another $\rho$ per list since their masses are at most $1+\rho$. The signed difference changes by at most $4\rho$ and its old and new variations are at most two. Polarizing gives the last error. This proves (Q4).
+
+In particular $E_n=O((1+\log n)/n^2)$. Once $s_n>0$,
+
+$$
+ \boxed{\frac1{s_n+E_n}\le K_Y\le\frac1{s_n},\qquad
+ \frac{\text{upper}}{\text{lower}}-1=\frac{E_n}{s_n}.} \tag{Q5}
+$$
+
+For every fixed strict target and positive relative tolerance the stopping rule terminates because $S_Y>0$. Intersecting successive intervals preserves validity. For a certified implementation enclose the finite expressions outwards. The list membership tests involve only real algebraic numbers, since all sample angles are rational multiples of a turn. Interval evaluation of the scores can add an arbitrarily small specified enclosure width to (Q4). This is a finite expression at prescribed accuracy, not an elementary finite evaluation of the exact obstacle solution.
+
+**Why finite angular truncation is generally strict.** Suppose every transverse slice of the critical gap is positive on some open angular arc. This holds throughout a sufficiently small onset interval by uniform convergence to the base gap, whose mean is $\Delta_0>0$ at every height. Equality in (Q3) requires $\int g\,dp=0$ by equality in the cone test, after the possible half-turn used above. A nonnegative pressure with finite angular spectrum disintegrates over its transverse marginal into trigonometric polynomials. Indeed all higher conditional coefficients vanish almost everywhere by Fourier uniqueness of the moment measures, simultaneously for the countable set of indices. Such a polynomial vanishing on an open arc is identically zero. This forces $p=0$, hence $a=0$ by mass balance, contradicting positive score. Thus no finite harmonic pressure of this type can give the exact price even in this near-onset case. This excludes one class of shortcuts, without excluding other possible finite formulas.
+
+## Appendix R. What survives at higher stress
+
+**Theorem 14.** Under the hypotheses of Appendix Q let $s_{P,n},s_{R,n}$ be the two finite scores. Use the same error bound $E_n$ for both. Then
+
+$$
+ \begin{aligned}
+ K_R=K_P
+ &\ \Longleftrightarrow\
+ s_{P,n}\le s_{R,n}+E_n\quad\text{for every eligible }n,\\
+ \max(0,s_{P,n}-s_{R,n}-E_n)
+ &\le K_P^{-1}-K_R^{-1}\le s_{P,n}-s_{R,n}+E_n .
+ \end{aligned}\tag{R1}
+$$
+
+This follows by (Q4) and nesting of the admissible design classes. Every strict loss has a finite witness. A single inconclusive comparison is insufficient to prove equality. The following complementary test can certify equality with a finite strict margin.
+
+**One-field certificate.** Use any admissible doubly symmetric trial $u=u_0+f+a r$ in the carrier normalization of Section 3. Write $g=Cu$, $\psi=\|g(\cdot,y)\|_2^2$ in the angular probability norm. Take $0<K_-\le K_R\le K_+$, for example from (Q5). Set
+
+$$
+ \begin{aligned}
+ \eta^2&=Q[u]+K_+\psi(\epsilon),\qquad
+ \xi=1-\sigma/\sigma_2,\\
+ C_1&=\frac{\sqrt{2b}+1/(q\sqrt b)}
+ {\sqrt{(1-\nu)D_s L\xi}},\qquad
+ C_0=K_-^{-1/2}+o C_1 .
+ \end{aligned}
+$$
+
+Here $\sigma_2$ is any certified lower bound above the target for the first stable free level after removing the carriers and affine kernel. The symbol $o$ in $C_0$ is overlap width. Put $M_i=\sup_{y\in P}\|\partial_y^i g(\cdot,y)\|_2$ for $i=0,1$ or use upper bounds. Define
+
+$$
+ \begin{aligned}
+ T&=2\eta(C_0M_1+C_1M_0+\eta C_0 C_1),\\
+ F(y)&=\frac{\psi(y)-\psi(\epsilon)}{y-\epsilon}
+ \quad(\epsilon<y\le o/2),\qquad F(\epsilon)=\psi'(\epsilon).
+ \end{aligned}\tag{R2}
+$$
+
+If $\max F+T\le0$, the unrestricted optimum consists of the extreme pair. If $\max F-T>0$, that pair is strictly suboptimal. With a certified strict negative first test, (7) holds at this fixed target, using the all-target count theorem cited below even if there is contact at a row.
+
+**Proof.** Let $u_R$ be the normalized critical field of the extreme pair and $w=u-u_R$. Its carrier vanishes. The variational inequality and the exact quadratic expansion give
+
+$$
+ 0\le Q[w]+K_R\|Cw(\cdot,\epsilon)\|_2^2
+ \le Q[u]+K_R\psi(\epsilon)\le\eta^2 .
+$$
+
+On the complement $Q[w]\ge\xi B[w]$. For each sheet subtract the affine part of the zero harmonic using zero mean and first moment in the centered sheet interval. Its transverse derivative vanishes somewhere by integration by parts against the positive parabolic weight vanishing at the ends. Thus its supremum is bounded by $\sqrt b$ times the transverse curvature norm. On the nonzero harmonics apply the one-dimensional trace bound to the transverse slope, using its mean in $y$ and integrating its derivative. The bound is the same curvature term plus $1/(q\sqrt b)$ times the mixed derivative norm by longitudinal Poincaré. Combine the harmonics by orthogonality and the sheets by Cauchy-Schwarz, using $B\ge(1-\nu)D_s\sum\int(w_{yy}^2+2w_{xy}^2)$. The remaining relative affine term is constant by symmetry. Consequently
+
+$$
+ \sup_P\|(Cw)_y\|_2\le C_1\eta,\qquad
+ \sup_P\|Cw\|_2\le C_0\eta .
+$$
+
+The second estimate follows by integration from the row. Differentiating the squared angular norm bounds the exposure derivative error by $T$. Each secant in (R2) is an average of that derivative, so this is a uniform bound even at the permitted endpoint. For the exact field, nonpositive maximum secant is necessary by the first variation in Appendix Q and sufficient by testing all translated critical fields against an arbitrary design. This proves the tests.
+
+In particular the test converges without reconstructing the pressure. Approximate $u_R$ in energy by the dense polynomial fields of Section 8.1, symmetrize and match the carrier by projection, and repair contact by a vanishing constant. As the budget bracket shrinks the residual tends to zero, and $M_i$ stay bounded by the same trace estimates. Strict signs can thus be certified by refinement. For a polynomial trial plus a fixed carrier, bounded derivatives of the explicit functions give interval bounds on the secants using their integral form. A zero margin may require a different argument. Every strict certificate also holds on a neighborhood of its target by continuity of the score expressions and trial work, keeping the same carrier, trial and spectral bounds.
+
+**Relation to the count law.** For the general fixed-target result we use (U1) and (U2) of the all-target discreteness supplement. With only the extreme pair permitted, the reference cost is $K_R$ and the inverse cube with coefficient $\zeta(3)L^2K_R^2/(4\pi^3D_r)$ holds at every fixed strict target. For the full strip the same coefficient with $K_P$ follows whenever (R1) gives equality. More generally, if the optimal transverse masses are purely atomic with sizes $b_i$, the coefficient is $H_I L^2(\sum_i\sqrt{b_i})^4/D_r$. A positive diffuse mass gives order $N^{-2}$. A loss of optimality of the extreme pair alone does not identify the new support or the exponent.
+
+**Limits of an all-load claim.** The positive-clearance counterexample in the edge-clearance supplement satisfies the onset tests and the all-design screen. At $o=20$ mm, $\epsilon=10^{-67}$ mm and $\sigma=1.514995$ MPa it gives a strict attainable loss for the extreme pair. The clearance is a mathematical parameter, not a proposed installation distance. Thus the general onset hypotheses cannot imply extreme-pair optimality on the entire stress interval. For the two reference clearances the sufficient bounds (F36) and (C26) extend the pair result and hence (7) to $0<d\le0.020055$ and $0<d\le0.014470$ MPa, respectively. The unresolved intervals end at their actual ceilings, bounded above in increments by $0.021014$ and $0.015981$ MPa. The tests here have not been evaluated throughout these terminal intervals. In the distinct ceiling limit, (FZ2) gives $K_R/K_P\to1$ at fixed clearance. Such a ratio limit allows strict inequality at finite stresses.
+
 
 ## References
 

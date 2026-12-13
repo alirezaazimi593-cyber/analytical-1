@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Paper 1 at a prescribed target
+
+[Appendices Q and R](TARGET_BUDGET.md) give a signed inverse formula, a finite reciprocal error estimate and exposure-slope certificates. Universal extreme-pair optimality is disproved by the earlier positive-clearance example. Both reference terminal intervals still require a sign determination. The finite harmonic obstruction in Q is not a general impossibility proof for all closed forms. Independent review of the new estimates is outstanding.
+
 ## Paper 1 after the small-count offset analysis
 
 [Appendices L to P](SIX_OFFSET.md) supersede the six-site phase question and the earlier restriction of the persistence results to one and two sites. For independent strengths the aligned six-site triangles and the four-site quadrature pairs persist locally at positive load. For identical springs the middle triangle, staggered squares and aligned pentagons do as well. At five identical sites all two-level designs are excluded. The precise optimizer and optimal value there remain open. No claim is made about arbitrary strengths at three, eight or ten sites at positive load.

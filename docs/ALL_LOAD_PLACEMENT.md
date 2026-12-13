@@ -1,5 +1,7 @@
 # All-load inverse design, invisible ceiling and a constructive transition test
 
+The [target budget guide](TARGET_BUDGET.md) connects this minimax result to the force-space formula in Appendix Q of the review article. The all-clearance question is answered negatively by the later counterexample below. The original terminal ranges remain open.
+
 Continuation of [FINITE_LOAD_PLACEMENT](FINITE_LOAD_PLACEMENT.md), source eacbdc1686e10ce533829acb7416c78818e25374. Same scalar, initially touching, periodic Kirchhoff–Love lap, full nonpenetration cone, fixed uniform prestress, free longitudinal edges and fixed positive connector clearance. No finite modal ansatz, pressure shape, or placement pattern is imposed. The purpose is to remove the design variables analytically, prove what happens at the invisible ceiling, and give a constructive exact closed-limit representation of the first placement transition. **The sign of the actual interior exposure excess along the whole branch has not been resolved; the numerical transition and the universal assertion of two-row optimality are not claimed.**
 
 ## 1. A uniform all-design symmetry screen
