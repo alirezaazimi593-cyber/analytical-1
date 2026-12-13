@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## [Extended two-row certificate](PAIR_RECHECK.md)
+
+The Ritz analysis at 65e565e420e8cff646009738f98618fd217ae98c supplied candidates. Two Arb checks at 320 and 448 bits verified the same 56 cells without using solver accuracy. The previous A1, F36 and rigid-square checks were rerun.
+
 ## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
 
 Source 849b10108d8723cc40805180c2699352aeff16d9. The archived outputs include directed calculations, two floating Fourier resolutions, free-end transfer comparisons, 160 Ritz solves, signed force trials and eight translation LPs. The comparison reuses the free Green routine for the force work. The displacement solver assembles its own energy matrices.

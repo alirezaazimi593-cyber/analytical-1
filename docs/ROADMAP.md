@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## [Extended two-row certificate](PAIR_RECHECK.md)
+
+The remaining sign windows start above 0.020858 and 0.015760 MPa respectively. The upper bounds on the ceiling increments are 0.021014 and 0.015981 MPa. A failed P1 test cannot certify a change in support.
+
 ## Distinguishing a new row from a moving pair
 
 [Appendix S](../manuscripts/paper-1-review/article.md) treats strict inward slopes with interior ties and loss of slope with isolated strictly concave cut maxima. Both nondegenerate cases preserve the inverse cube locally. For a direct onset of positive area check for a maximizing level with both first and second derivatives zero. Such a level alone gives no positive mass certificate. The remaining reference signs, any degenerate transition and independent review remain open. Appendix T reduces the scalar positivity constraints for a certified approximation to cubic order. A validated solve still requires two-sided score bounds.

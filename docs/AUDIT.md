@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## [Extended two-row certificate](PAIR_RECHECK.md)
+
+P1 bounds the exact secant by projecting the trace error on the chord between reflected cuts. Its proof uses the free spectral gap, A1, signed force work and the pair variational inequality. The two previously unresolved probes pass. The last parts of both attainable ranges remain open.
+
 ## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
 
 The independent Chebyshev assembly, free-edge matching and quadrature checks support the normalizations of Sections 6 and 7. The tests of S6, S8 and S9 cover algebra. The two terminal probes do not establish a sign. Of 160 cone solves, 79 returned reduced accuracy. Only the separate directed runs are used for interval claims.

@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## [Extended two-row certificate](PAIR_RECHECK.md)
+
+For (20,5) and (40,10) the new inclusive increments are 0.020858 and 0.015760 MPa. The certified coverage floors are 99.25% and 98.61% of the attainable increment. The earlier floating-point comparison alone did not establish these claims.
+
 ## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
 
 All eight Table 1 intervals reproduced. At 1024 aligned sites the directed ratios were [0.999758017,1.000035627] and [0.999852607,1.000116000]. The Ritz strip and cut pair were numerically close at the two terminal probes. The displacement and force work spreads preclude a new equality claim.

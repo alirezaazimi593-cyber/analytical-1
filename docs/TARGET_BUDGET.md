@@ -1,5 +1,9 @@
 # Continuous target budget and the two-row test
 
+## [Extended two-row certificate](PAIR_RECHECK.md)
+
+The two extreme rows are certified through increments of 0.020858 and 0.015760 MPa for the two references. This extends the F36 bounds quoted below.
+
 ## Local transitions and finite evaluation
 
 The article now includes the support laws (S1)–(S3) and the sign estimates (T1)–(T2) below. Theorem 15 adds a quantitative comparison (S6) using the restricted exposure excess $H$. Under strict inward slopes the stiffness transferred to the interior is comparable to $H$ and the saving is comparable to $H^2$. Under the alternative hypotheses of (S9) the two rows move off the cuts and remain equally weighted. The regularity assumptions and order of limits in Appendix S are essential.
