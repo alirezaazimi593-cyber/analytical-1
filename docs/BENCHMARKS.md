@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
+
+All eight Table 1 intervals reproduced. At 1024 aligned sites the directed ratios were [0.999758017,1.000035627] and [0.999852607,1.000116000]. The Ritz strip and cut pair were numerically close at the two terminal probes. The displacement and force work spreads preclude a new equality claim.
+
 ## Scope of Section 8.8 and Appendices S–T
 
 The [article](../manuscripts/paper-1-review/article.md) uses the existing F36 and C26 data. The conservative coverage floors are 95.43% and 90.54% of the attainable increment. The gains over free stress at the certified endpoints are about 1.34% and 0.97%. No new benchmark solve, fitted coefficient, transition location or extension of these intervals is claimed.

@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
+
+Source 849b10108d8723cc40805180c2699352aeff16d9. The archived outputs include directed calculations, two floating Fourier resolutions, free-end transfer comparisons, 160 Ritz solves, signed force trials and eight translation LPs. The comparison reuses the free Green routine for the force work. The displacement solver assembles its own energy matrices.
+
 ## Manuscript extensions from eeabf96cceb66de42ec1a8587e2a6bc7a124534d
 
 [Paper 1](../manuscripts/paper-1-review/article.md), Section 8.8 and Appendices S–T, incorporates [the target guide](TARGET_BUDGET.md), U1–U3, D1–D2 and A15–A18. The local estimates S4–S9 use the comparison in R, field continuity from A29 and trace regularity from T6 of the contact supplement. The smaller array in article T3 follows by exact equispaced integration after smoothing. Article T6 concerns reciprocal budgets. The earlier arithmetic checks do not validate the new transition proofs or solve the finite cones.

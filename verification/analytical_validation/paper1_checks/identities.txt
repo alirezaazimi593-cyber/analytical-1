@@ -1,0 +1,14 @@
+overlap mode error reciprocity min_stable 20 1 2.180976e-90 1.079016e-90 0.0002565853
+overlap mode error reciprocity min_stable 20 2 2.44666e-96 2.485809e-96 0.0002625614
+overlap mode error reciprocity min_stable 20 5 3.291527e-96 2.175353e-96 0.0002461072
+overlap mode error reciprocity min_stable 20 12 6.134771e-95 8.064784e-95 0.0002068041
+overlap mode error reciprocity min_stable 20 24 2.9029e-94 4.457838e-94 0.0001424909
+pole removed 20 7.111166298691064 7.111164031809963 7.111164029543083
+overlap mode error reciprocity min_stable 40 1 1.745264e-90 1.189244e-90 0.001920535
+overlap mode error reciprocity min_stable 40 2 1.974214e-96 1.772367e-96 0.002042207
+overlap mode error reciprocity min_stable 40 5 4.246442e-96 2.939994e-96 0.001750119
+overlap mode error reciprocity min_stable 40 12 3.926624e-95 2.575933e-95 0.001140283
+overlap mode error reciprocity min_stable 40 24 6.811728e-95 9.625724e-95 0.0004958534
+pole removed 40 3.97175610089248 3.971754821396011 3.971754820116515
+symbol, count coefficient and S6/S8/S9 algebra passed
+480 signed moment and 49 T3 synthesis tests passed

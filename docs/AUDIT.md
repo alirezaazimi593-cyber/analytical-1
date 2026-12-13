@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## [Paper 1 verification](../verification/analytical_validation/paper1_checks/README.md)
+
+The independent Chebyshev assembly, free-edge matching and quadrature checks support the normalizations of Sections 6 and 7. The tests of S6, S8 and S9 cover algebra. The two terminal probes do not establish a sign. Of 160 cone solves, 79 returned reduced accuracy. Only the separate directed runs are used for interval claims.
+
 ## Local placement and finite score bounds
 
 [Appendices S and T](../manuscripts/paper-1-review/article.md) use Q's one negative carrier and R's common normalization for the comparison of fields. S6 follows by testing the pair variational inequality and retaining the exposure deficit at the cuts. S8 requires a fixed collar and a two-sided admissible gap variation. S9 instead uses strict concavity at both cuts. No assertion of a transverse stress crossing follows. S1–S3 use the full-field supplements independently of this screen.
