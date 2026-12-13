@@ -691,3 +691,9 @@ Run with Python 3 and mpmath, assertions enabled, from verification/analytical_v
 - [projected_chord_certificate.py](../verification/analytical_validation/projected_chord_certificate.py) covers 32 closed subintervals per extension. Of 3341 and 3067 terminal boxes, 96 and 64 were infeasible. The remaining boxes gave margin floors 3151 and 40904 in units of $10^{-14}$, with A9 stiffness floors 15637 and 1973 N/mm. See [F31](FINITE_LOAD_PLACEMENT.md) for the inequalities.
 
 These are local checks using the inherited free-root bracket. No full regression or FE study was run.
+
+## F32–F36 checks
+
+Run with Python 3, mpmath and SymPy with assertions enabled. [Balanced rows](../verification/analytical_validation/balanced_rows_certificate.py) verifies the two algebraic branches with interval boxes of radius $10^{-18}$, the axial tests, the equal-count comparison and F35. The two strict Gram margins exceed 0.2824 and 0.0651 respectively. The [sparse check](../verification/analytical_validation/sparse_onset_certificate.py) reproduced $C^2<378$.
+
+[Projected chord](../verification/analytical_validation/projected_chord_certificate.py) reproduced F31 and verified F36 over ten closed load subdivisions with 32 fixed segment intervals each. The terminal totals were 9675 and 8911, including 1074 and 704 infeasible boxes. The retained product margins times $10^{14}$ exceeded 2251 and 22802, respectively. The A9 floors were 17452 and 2169 N/mm. These are sufficient inequalities. No FE calculations or full regression were run.

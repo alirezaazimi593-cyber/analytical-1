@@ -842,3 +842,171 @@ For interval verification take upper $s_*$ and lower $p$ before maximizing. This
 | 40,10 | 0.014330 | 3067 | 64 | 40904 | 1973 |
 
 Each extension uses 32 closed load intervals. The last column is a lower bound at the right endpoint. The test gives the same strict continuous-row conclusions as F24 through these larger increments. It does not locate a transition.
+
+## 19. Three to five sites at onset
+
+Use §17 in either reference geometry with freely chosen positive strengths. Call a row balanced if its conditional first Fourier moment is zero. Here each distinct transverse coordinate defines a row. Denote the largest $J/\Delta_0^2$ with at most $n$ sites and every row balanced by $R_n$. **Balance is a restriction** for these counts. It follows from F29 at the relaxed slope, which is unattainable here. It cannot be inferred just from symmetry of the plates.
+
+### 19.1 Tests and the middle row
+
+Put $r=\rho=1/2$, $p=P(r)$, $s=S(r)$, $\gamma=(\Delta_0/\Sigma_0)^2$, using $v$ as argument. Represent a free gap divided by $\Delta_0$ by
+$$
+ H+vD+P(v)a\cdot n+S(v)b\cdot n,\qquad n=(\cos qx,\sin qx),
+ \quad G/L=|a|^2+\gamma |b|^2 .
+$$
+The least endpoint openings give $H\pm D=|a\pm b|$, hence
+$H^2+D^2=|a|^2+|b|^2$, $HD=a\cdot b$, $D^2\le |b|^2$.
+For upper bounds take a unit $a$ and $b=t a$, $|t|\le1$. Then $H=1,D=t$. On a balanced row the squared work is
+$$
+ (1+vt)^2+(P(v)+S(v)t)^2\,a^T Q a,\qquad Q=\mathbb E(nn^T).
+ \tag{F32}
+$$
+Divide by $1+\gamma t^2$ to form the quotient. The same expression follows for arbitrary weights by averaging the two opposite carrier phases. In weighted upper tests below we combine the numerator **minus** the proposed value times its denominator.
+
+A single level always gives at most one. Indeed reflect to $v\ge0$, use $t=-v$ and $|P-vS|\le v$. Strict inequality holds off center. Three balanced sites must occupy one level. A regular triangle at the center gives $H^2+S_c^2|b|^2/2\ge |a|^2+\gamma |b|^2$. Thus $R_3=1$. More generally at the center with zero first moment, equality of the minimum to one is equivalent to $S_c^2 Q\succeq\gamma I$. Necessity follows by taking a small $b$ parallel to $a$ along a least eigenvector.
+
+Four or five balanced sites have at most two levels. If both are in one closed half, reflect to $v\ge0$ and average over all directions at $t=-0.15$. The numerator is bounded above by $(1-0.15v)^2+(v^2+0.15^2)/2<1.04$ by convexity and the endpoints. Otherwise label the levels by their signs. A balanced two-site row is necessarily an equally weighted antipodal pair. Its matrix $Q$ projects onto the pair axis.
+
+### 19.2 Four sites
+
+Take the smaller root $R=R_4$ and the positive $x=x_4$ given by
+$$
+ (1+p^2/2-R)(r^2+s^2/2-\gamma R)=p^2s^2/4,\qquad
+ x=\frac{ps}{2(r^2+s^2/2-\gamma R)} .
+ \tag{F33}
+$$
+Two antipodal pairs on the extreme levels with perpendicular axes and half the mass each attain this number. Indeed the mean part is $H^2+r^2D^2\ge |a|^2+r^2|b|^2$. The oscillating part in the two axes is $[(pa_1+sb_1)^2+(-pa_2+sb_2)^2]/2$. After subtracting $R(|a|^2+\gamma |b|^2)$ both two-by-two blocks are positive semidefinite with determinant zero. Equality occurs along axis one at $t=-x$.
+
+For arbitrary pair axes, test perpendicular to the negative pair at $t=-x$ and perpendicular to the positive pair at $t=x$. If either $|v|\le0.17$, a single test perpendicular to the other pair at $t=0$ gives at most $1+0.17^2<R$. Otherwise averaging the two tests bounds each row contribution at $u=|v|$ by
+$$
+ 1+u^2 x^2+(P(u)-S(u)x)^2/2 .
+$$
+It is convex, strictly below $R(1+\gamma x^2)$ at $0.17$ and equal therewith at $r$ by F33. This proves the upper bound with free levels and axes.
+
+### 19.3 Five sites
+
+Reflect so that the three-site row is positive and the pair negative. The four-site case is already covered. Use coordinates with axis two along the pair. The following equations determine a design attaining $R=R_5$. Set
+$$
+ A=r^2+s^2 c-\gamma R,\qquad E=r^2+s^2(1-c)-\gamma R.
+$$
+Choose the certified root of
+$$
+ \begin{aligned}
+ Ax&=r(2w-1)+ps c,&
+ Ey&=-r(2w-1)-ps(2w-1-c),\\
+ \lambda r x&=(1-\lambda)(r+ps)y,&
+ \lambda(p-sx)^2&=(1-\lambda)(p+sy)^2,\\
+ R&=1+c p^2-Ax^2,&
+ R&=1+(1-c)p^2-Ey^2 .
+ \end{aligned}\tag{F34}
+$$
+Here $0<c<w<1$, $0<x,y,\lambda<1$, $A,E>0$. Put the levels at $\pm r$. Assign mass $1-w$ to the pair and $w$ to a balanced triangle with $Q=\operatorname{diag}(c/w,1-c/w)$. Explicitly, with $k=c/w$, take directions $(1,0),(-k,\pm\sqrt{1-k^2})$ with conditional masses $k/(1+k),1/[2(1+k)],1/[2(1+k)]$.
+
+For this design the mean work is at least $|a|^2+r^2|b|^2+2r(2w-1)a\cdot b$ by §19.1. Adding the oscillatory terms and subtracting the proposed quotient times the normalization leaves a lower bound
+$$
+ A(b_1+x a_1)^2+E(b_2-y a_2)^2 .
+$$
+The two axial tests with $t=-x,y$ respectively are tight. This proves attainability against all complex phases and affine tilts.
+
+For the reverse bound combine those axial tests with weights $\lambda,1-\lambda$. Write
+$$
+ M(v)=\lambda(1-vx)^2+(1-\lambda)(1+vy)^2,\quad
+ T=R[1+\gamma(\lambda x^2+(1-\lambda)y^2)].
+$$
+For the pair the combined numerator is $M(v)+(1-\lambda)(P+Sy)^2$. For the triangle it is bounded by
+$M(v)+\max\{\lambda(P-Sx)^2,(1-\lambda)(P+Sy)^2\}$ since the diagonal entries of $Q$ sum to one. At $v=r$ the two alternatives coincide by F34. At the prescribed extreme levels the combined work is independent of $c,w$ for fixed tests. Indeed the coefficients of $c,w$ vanish by the middle equations of F34. Its value is $T$ by tightness, hence each endpoint row separately gives $T$. At zero all three alternatives are strictly below $T$. Convexity on each half now proves the upper bound for arbitrary allowed heights. In particular this proof permits an arbitrary triangle covariance in the upper tests.
+
+### 19.4 Certification of the algebraic branch
+
+On $|v|\le r$, $P'\ge0.98$, $|S'|,|S''|\le0.01$ by the hyperbolic sums, with minima of $P'$ at zero and maxima of the absolute derivatives of $S$ at the ends. Also $|P''|\le (o r_+/2)^2 |P|\le0.02$ by the positive sinh expansion, with $r_+$ from manuscript (4). Thus each $(P+tS)^2$ used above is convex since $(P'+tS')^2\ge0.97^2$ while $|(P+tS)(P''+tS'')|\le1.5(0.03)$.
+
+The [directed script](../verification/analytical_validation/balanced_rows_certificate.py) encloses the roots by a fixed point check. For system $F$, printed parameters as specified by the shape formulas, numerical center $z$, rounded preconditioner $B$ and box $X=z+[-10^{-18},10^{-18}]^n$, it checks in each coordinate
+$$
+ |(BF(z))_i|+10^{-18}\sum_j |(I-BF'(X))_{ij}|<10^{-18}.
+$$
+Thus $I-BF$ maps the box strictly inside itself and contracts. The derivative estimate also forces $B$ invertible. Global uniqueness of polynomial roots is unnecessary because the primal and upper tests agree.
+
+| $(o,e)$ mm | $R_4$ | $R_5$ | $w$ | $c$ |
+|---|---:|---:|---:|---:|
+| 20,5 | 1.04161543 | 1.06727954 | 0.41922023 | 0.30778310 |
+| 40,10 | 1.04146623 | 1.06699370 | 0.41944731 | 0.30794232 |
+
+Values are rounded. By F26 the corresponding balanced minimum budgets are $Ld/(\Delta_0^2 R_n)+O(d^2)$ as $d\downarrow0$. These constructions also bound unrestricted costs from above.
+
+**Identical screws give a different comparison.** For five identical screws split between two balanced extreme rows, the three equal vectors on one row summing to zero must form an equilateral triangle (the sum of each pair has length one). The other row is an antipodal pair. Reflect the triangle to the positive side and take $a$ perpendicular to the pair, $t=-0.4$. Regardless of the relative origin, F32 gives numerator
+$$
+ 0.6(1-0.4r)^2+0.4(1+0.4r)^2+0.3(p-0.4s)^2
+ =0.96+0.3(p-0.4s)^2<0.964.
+$$
+The denominator is at least one. A regular pentagon at the middle level gives exactly one by §19.1. Thus the pentagon strictly beats every such split for $0<d<0.036\Delta_0^2/(4C^2)$ by F26. With $C^2<378$ from the [sparse check](../verification/analytical_validation/sparse_onset_certificate.py), this includes $d\le5\cdot10^{-7}$ and $d\le1.4\cdot10^{-6}$ MPa respectively. The comparison neither assumes optimality of the pentagon nor covers arbitrary unbalanced splits.
+
+### 19.5 An explicit deficit without balance
+
+For any probability supported on at most five sites in either benchmark,
+$$
+ \boxed{\frac{J}{\Delta_0^2}<1+\frac{p^2}2-0.002.}\tag{F35}
+$$
+This bound is conservative. It implies a cost lower bound by F26 at every positive increment, even outside the asymptotic range of its upper estimate, since the free test always applies.
+
+Write $D_0=1+p^2/2-J/\Delta_0^2$. Suppose $0<D_0\le0.002$ (zero is already excluded by F29). For a phase $\theta$ put $c_\theta=\cos(qx-\theta)$, $U=1+Pc_\theta$, $V=v+Sc_\theta$, and use $\mathbb E$ for the site average and brackets for the phase average. Then $q_0=\mathbb E U^2-J/\Delta_0^2\ge0$, with $[q_0]\le D_0$ and $\mathbb E(p^2-P^2)\le2D_0$. Testing both signs of $t=\sqrt{D_0}$ in F32 before averaging gives
+$$
+ [|\mathbb E UV|]\le\frac{D_0+t^2(r^2+1/2)}{2t}
+ =0.875\sqrt{D_0}.
+$$
+This uses $r^2=1/4$ and drops the favorable denominator correction.
+
+Assign each site to the nearest extreme level, with ties assigned individually to one side. Write $\eta=\pm1$ for the assigned sign. By convexity of $P$ on the positive half and the shape bounds above,
+$$
+ \mathbb E|P-\eta p|\le 2D_0/p,\qquad
+ \mathbb E|v-\eta r|\le 2rD_0/p^2,\qquad
+ \mathbb E|S-s|\le0.01\,\mathbb E|v-\eta r|.
+$$
+Since $|U|,|V|\le1.5$, the phase mean absolute cross term after moving the sites is bounded by $C=0.875\sqrt{D_0}+13D_0$. Let $M_n^\pm$ denote the unnormalized Fourier moments on the assigned levels. The constant coefficient of the moved cross term has multiplier $r+ps/2$ on the mass difference. Its first and second complex Fourier coefficients have multipliers $(s+rp)/2$ and $ps/4$ on the first sum and second difference, respectively. Thus both masses are at least $(1-2C)/2$, the first sum has modulus at most $2C/s$ and the second difference at most $4C/(ps)$.
+
+The first and second Fourier coefficients of the original $q_0$ have moduli at most $D_0$. They are the moments of $P$ and $P^2/4$ up to conjugation. Moving to the extreme levels therefore bounds the first difference by $5.1D_0/p$ and the second sum by $6D_0/p^2$. Consequently on either row
+$$
+ |M_1^\pm|\le m_1=(2C/s+5.1D_0/p)/2,\qquad
+ |M_2^\pm|\le m_2=(4C/(ps)+6D_0/p^2)/2 .
+$$
+At $D_0=0.002$, $p\ge0.49$, $s\ge0.99$, direct substitution gives $(1-2C)/2>\max(2m_1,m_1+m_2)$ and smaller deficits only improve the inequality. Each three-by-three Gram matrix in F29 is strictly diagonally dominant. Both have rank three, impossible with five sites. This proves F35. The same estimates imply $2C\ge1/N$ for odd equal counts in this small-deficit range by the integer imbalance alone.
+
+### 19.6 Unrestricted coefficients by a convergent algebraic construction
+
+There is also an exact series for the unrestricted initial slope at each fixed count. It does not classify the optimizing shapes. Let $V_N=\max J/\Delta_0^2$. In §19.1 normalize $|a|^2+\gamma|b|^2=1$ and put $M=1+1/\sqrt{\gamma}$. At minimal openings the absolute gap divided by $\Delta_0$ is bounded by $2M$. For any $\varepsilon\le1$, replace $P,S$ by polynomials uniformly within $\varepsilon$, retaining the exact endpoint equations $H\pm D=|a\pm b|$. This changes the normalized gap by at most $M\varepsilon$ and its square by at most $5M^2\varepsilon$. This is a payoff approximation on the **same** free parameter set, so no approximate contact cone is introduced.
+
+For example the shape sums are positive linear combinations of $\sinh(kv)$ for $P$ and $\cosh(kv)$ for $S$ with $k=o r_\pm/2$. For each term of coefficient $c$ a Taylor truncation at degree $m$ loses at most $c e^{kr}(kr)^{m+1}/(m+1)!$. Round the resulting coefficients within the unused error budget by interval arithmetic. For $\gamma$ one can instead use unit variables $a,b'$ with $b=b'/\sqrt\gamma$. To keep the opening equations exact in rational computations, approximate $1/\sqrt\gamma$ within $\delta$ and use the same approximation in both endpoint moduli and the oscillatory term. This changes the exact gap by at most $2\delta$ since the affine part interpolates the two moduli. Take $\delta\le M\varepsilon/4$ and polynomial errors at most $\varepsilon/4$ to keep the total gap error below $M\varepsilon$. All constants for an arbitrary precision implementation require refinement of the free eigenvalue bracket from the isolated fundamental in manuscript Appendix A.
+
+Choose rational upper $M_+\ge M$ and $\varepsilon_j=2^{-j}/(5M_+^2)$, $j\ge1$. Compute the algebraic endpoint $v_j$ of the set of thresholds attained by **some** $N$ nonnegative weights summing to one, heights $|v_i|\le r$ and unit directions $n_i$, **for every** unit carrier $(a,b')$ with the nonnegative endpoint moduli imposed by squared equations. The inequality is the approximating weighted squared gap at least the threshold. This is real polynomial quantifier elimination on compact sets, with no angular mesh. Then
+$$
+ |v_j-V_N|\le2^{-j},\qquad
+ V_N=v_1+\sum_{j\ge1}(v_{j+1}-v_j).
+$$
+The series is absolutely convergent, and an attaining design of the $j$th problem has true normalized deficit from $V_N$ at most $2^{1-j}$. The set of exact optimizers is the set of subsequential limits of designs within $2^{1-j}$ of the approximate optimum, by compactness, continuity and the same uniform bound. This construction establishes convergence only. No large elimination was executed. The elementary values for unrestricted counts three to five remain open.
+
+## 20. Coupling a segment slope to the invisible field
+
+The same stable correction must produce both the adverse segment slope and the rigid cross work in F30. Normalize $u=f/\sqrt d$, $u_I'=f_I/\sqrt d$ in the stable norm of §18. Then
+$$
+ \|u\|^2=1-h,\quad (u,u_I')\ge1,\quad \|u_I'\|^2\le D_*=(1-j)^{-1}.
+$$
+For a given $z$ take the two segments of F19 and the full segment. Let $L_i$ be the signed fundamental correction to the scaled segment slope (the segment mean of half the derivative times $w$), oriented so the free slope $B_i$ is positive. Let $A_i$ be an upper bound for its stable dual norm. Full invisibility gives $L_i(f_I)=-B_i$. Choose a unit representer $e_i$ for $-L_i/A_i$, adding an orthogonal dummy component if necessary. Original fields have zero dummy components. Then
+$$
+ v=\max(0,\max_i (u,e_i))\le1,\qquad
+ (u_I',e_i)=p_i=B_i/(A_i\sqrt d).
+$$
+The same lower bounds $B_i-A_i\sqrt d\,v$ hold as in F31, including the one used in $F$. Here $v$ is the maximum normalized adverse observation, replacing the previous fundamental norm ratio.
+
+If $v>0$ choose an attaining index $i$. Remove $v e_i$ from $u$. The residual has inner product at least $1-vp_i$ with $u_I'-p_i e_i$, whose squared norm is at most $D_*-p_i^2$. Bessel's inequality therefore leaves at most
+$$
+ \boxed{s_i-h,\qquad s_i=1-v^2-\frac{(1-vp_i)_+^2}{D_*-p_i^2}}\tag{F36}
+$$
+after projecting out both directions. A zero denominator permits only a nonpositive residual requirement and then no second deduction is necessary. The nonfundamental gap curvature on the permitted interval is unchanged by both projections. Indeed $e_i$ is purely fundamental apart from the dummy component, and $u_I'$ contributes zero such curvature by §18. This proves F31 with $s_*=\min(j,\max_i s_i)$, or $s_*=j$ at $v=0$. A negative upper energy or $p>s_*$ in the notation of §18 excludes the coordinate.
+
+In the [joint certificate](../verification/analytical_validation/projected_chord_certificate.py) each of ten closed load intervals uses 32 fixed $z$ intervals. The three $A_i$ are fixed over each such box before bisecting $v$, so the definition of $v$ is unchanged across its subdivisions. The exact $B_i$ are enclosed using the F19 polynomial and the positive tail bounded by $w\,10^{-12}$ (the script checks the first coefficient times the exponential remainder). Upper bounds on $D_*-p_i^2$ and lower bounds on $(1-vp_i)_+$ give upper bounds on $s_i$. If their denominator bound is nonpositive the code drops the deduction. Boxes touching zero retain the F30 bound. All remaining maximizations and strict slope tests follow §18.
+
+| $(o,e)$ mm | Through $d$ MPa | Terminal boxes | Excluded | Margin floor times $10^{14}$ | A9 floor N/mm |
+|---|---:|---:|---:|---:|---:|
+| 20,5 | 0.020055 | 9675 | 1074 | 2251 | 17452 |
+| 40,10 | 0.014470 | 8911 | 704 | 22802 | 2169 |
+
+This extension starts at the two F31 endpoints and proves strict continuous extreme-pair optimality through the new thresholds. The sufficient test gives no converse above them.

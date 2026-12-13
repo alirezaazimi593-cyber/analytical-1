@@ -215,3 +215,9 @@ These are the current limitations, not a claim of complete first-paper proof. Se
 [The fixed-count analysis](FINITE_LOAD_PLACEMENT.md) settles the leading one- and two-site placements for both references, proves a strict positive-load comparison with the extreme pair at count two and characterizes all designs matching the relaxed initial slope. Counts three through five have a strict slope deficit. Their exact maximizing configurations and exact finite-load optimal coordinates remain unresolved.
 
 [C24](AREA_CERTIFICATES.md) narrows the continuous question to $0.019945<d<d_I<0.021055$ and $0.014330<d<d_I<0.016048$ MPa. No failure of the continuous pair in either strip has been established. The D, U and review limitations listed above remain.
+
+## First paper after F32–F36 and C25
+
+[Section 19](FINITE_LOAD_PLACEMENT.md) resolves the three-, four- and five-site initial slopes under row balance and gives an explicit unrestricted gap, an algebraic series and a separate comparison for five identical screws. The exact unrestricted maximizing patterns, equal-strength classification and optimal coordinates at positive loads remain open. No high-dimensional elimination was executed.
+
+[C25](AREA_CERTIFICATES.md) leaves $0.020055<d<d_I<0.021055$ and $0.014470<d<d_I<0.016048$ MPa. The terminal intervals, the D and U questions above, the external proof check and physical validation remain unresolved.

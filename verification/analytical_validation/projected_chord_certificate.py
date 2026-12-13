@@ -1,4 +1,4 @@
-"""F30-F31 projected chord test. Inherits F19 transfer and F24 intervals."""
+"""F31 and F36. Projection tests, starting at F24 endpoints."""
 from mpmath import iv
 from math import factorial
 if not __debug__:
@@ -51,7 +51,9 @@ def frac(x): return I(x.numerator)/x.denominator
 def box(a,b): return I([frac(a).a,frac(b).b])
 def linfty(A): return max(sum(abs(A[i,j]).b for j in range(A.cols)) for i in range(A.rows))
 
-for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019810','0.019945'),(40,10,'0.016048','0.014138','0.014330')]:
+for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019810','0.019945'),(40,10,'0.016048','0.014138','0.014330'),
+                            (20,5,'0.021055','0.019945','0.020055'),(40,10,'0.016048','0.014330','0.014470')]:
+    joint=dnew in ('0.020055','0.014470')
     o,e,dU,dl,dh=I(ov),I(cl),I(du),I(dold),I(dnew); w=o-2*e; H=w/(2*b); x=b/2-o/2; tau=1-o/(2*b)
     xi=q*q*b*b; su=sig+dU
     A=iv.matrix([[0,1,0,0],[0,0,1,0],[0,0,0,1],[su*t*xi*b*b/D-xi*xi,0,2*xi,0]])
@@ -75,6 +77,7 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019810','0.019945'),(40,10,'0.016
     rem=2*(3*H)**18/factorial(18)
     err=2*iv.exp(3*H)*rem*(b/D*linfty(row)*linfty(Z)*linfty(right)+ms[0]**2/dU)
     assert err< I('1e-12')
+    assert ms[0]*rem<I("1e-12")
     beta=2*(phi(b/2)-phi(b/2-o))**2+(phi(b/2-e)-phi(b/2-o+e))**2
     co=1-nu**2/(1-su*t/(4*D*q*q)); Cf=iv.sqrt(beta*w**3/(3*D*co))
     s1=D*((1-nu**2)*q*q+2*(1-nu)*(iv.pi/b)**2)/t
@@ -88,13 +91,27 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019810','0.019945'),(40,10,'0.016
         if positive: causal+=2*s**3/(3*(1+s)**2)
         b0=(w*val(mpoly,s)).a
         a0=(w*iv.sqrt((val(spoly,s)+err-b/D*H*causal).b)).b
-        return b0,a0
-    bf,af=seg(I(1),True)
+        return b0,a0,(w*(val(mpoly,s)+I('1e-12'))).b
+    bf,af,uf=seg(I(1),True)
     leaves=0; excluded=0; min_margin=None
     def verify(s0,s1,t0,t1,depth):
         global leaves,excluded,min_margin
-        zz=box(s0,s1); vv=box(t0,t1); v0=vv.a; v1=vv.b
+        vv=box(t0,t1); v0=vv.a; v1=vv.b
         ss=(1-v0**2).b; j=( (1-dlo/dU)/(1-dlo/gam) ).b
+
+        if not joint:
+            zz=box(s0,s1)
+            b1,a1,u1=seg(zz,True); b2,a2,u2=seg(-zz,False)
+        else:
+            b1,a1,u1,b2,a2,u2=slopes
+        if joint and v0>0:
+            ceiling=1/(1-j)
+            def cap(b0,a0,u0):
+                p=I([(b0/(a0*iv.sqrt(dhi))).a,(u0/(a0*iv.sqrt(dlo))).b])
+                gap=(ceiling-p**2).b
+                if gap<=0: return ss
+                return (ss-max(I(0),(1-v1*p).a)**2/gap).b
+            ss=min(ss,max(cap(b1,a1,u1),cap(b2,a2,u2),cap(bf,af,uf)))
         f0=max(I(0),(bf-af*iv.sqrt(dhi)*v1).a)
         # Nonnegative gap: |first real cosine amplitude| <= rms gap.
         hmin=max((f0/rb).a,(f0**2/(rb**2*j)).a)
@@ -106,22 +123,33 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019810','0.019945'),(40,10,'0.016
         h=I([max(hmin,ha.a),max(hmin,ha.b)])
         top=iv.sqrt(max(I(0),(ss-h).b))*(h+iv.sqrt(max(I(0),(h**2-loss).b)))/2
         rhs=(Cf*iv.sqrt(dhi)*top).b
-        b1,a1=seg(zz,True); b2,a2=seg(-zz,False)
+
         f1=b1-a1*iv.sqrt(dhi)*vv; f2=b2-a2*iv.sqrt(dhi)*vv
         if f1>0 and f2>0 and (f1*f2).a>rhs:
             margin=((f1*f2).a-rhs).a
             min_margin=margin if min_margin is None else min(min_margin,margin)
             leaves+=1;return
-        assert depth<32,(ov,dlo,dhi,s0,s1,t0,t1,f1,f2,rhs)
-        if (s1-s0)/40 > t1-t0:
-            mid=(s0+s1)/2;verify(s0,mid,t0,t1,depth+1);verify(mid,s1,t0,t1,depth+1)
+        assert depth<(19 if joint else 32),(ov,dlo,dhi,s0,s1,t0,t1,f1,f2,rhs)
+        if not joint and (s1-s0)/40>t1-t0:
+            mid=(s0+s1)/2
+            verify(s0,mid,t0,t1,depth+1)
+            verify(mid,s1,t0,t1,depth+1)
         else:
-            mid=(t0+t1)/2;verify(s0,s1,t0,mid,depth+1);verify(s0,s1,mid,t1,depth+1)
+            mid=(t0+t1)/2
+            verify(s0,s1,t0,mid,depth+1)
+            verify(s0,s1,mid,t1,depth+1)
     dlr=F(dold);dhr=F(dnew)
-    pieces=32
+    pieces=10 if joint else 32
     for kk in range(pieces):
         dlo=frac(dlr+(dhr-dlr)*F(kk,pieces));dhi=frac(dlr+(dhr-dlr)*F(kk+1,pieces))
-        verify(F(0),F(1),F(0),F(1),0)
+        if not joint:
+            verify(F(0),F(1),F(0),F(1),0)
+            continue
+        # Keep slope normalizations fixed throughout each v subdivision.
+        for iz in range(32):
+            zz=box(F(iz,32),F(iz+1,32))
+            slopes=seg(zz,True)+seg(-zz,False)
+            verify(F(iz,32),F(iz+1,32),F(0),F(1),0)
     print(ov,cl,'strict endpoint MPa',dnew,'accepted boxes',leaves,'infeasible energy boxes',excluded,'positive margin floor x10^14',int((min_margin*10**14).a),flush=True)
     Kmin=2*L/beta*(dh+dh*dh*(1-dU/gam)/(dU-dh))
     print('Necessary budget floor N/mm',int(Kmin.a),flush=True)

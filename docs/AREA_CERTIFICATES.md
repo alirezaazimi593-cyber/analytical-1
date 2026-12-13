@@ -289,3 +289,14 @@ $$
  \end{array}}\tag{C24}
 $$
 Use MPa and N/mm. This follows from strict row optimality through the indicated thresholds and monotonicity of the A9 lower bound. For C17 with $k_0=1$ N/mm replace the two bounds by $15637^2/15638^3$ and $1973^2/1974^3$. Continuous extreme-row coverage exceeds 94.72% and 89.29% of the respective load ranges by division by the strict upper ceilings for the increments. No transition is inferred.
+
+### 9.10. Joint projection of the worst segment and the rigid field
+
+By [F36](FINITE_LOAD_PLACEMENT.md) and the increasing A9 bound, positive area requires
+$$
+ \boxed{\begin{array}{lll}
+ (20,5):&0.020055<d<d_I<0.021055,&K>17452,\\
+ (40,10):&0.014470<d<d_I<0.016048,&K>2169 .
+ \end{array}}\tag{C25}
+$$
+Here $d$ is in MPa and $K$ in N/mm. For C17 at $k_0=1$ N/mm the bounds become $17452^2/17453^3$ and $2169^2/2170^3$. Dividing the proven increments by the strict upper increments gives continuous extreme-pair coverage above 95.25% and 90.16% respectively. These are sufficient coverage fractions and leave the terminal signs open.

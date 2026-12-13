@@ -376,3 +376,9 @@ F24 uses the previously certified free level and stability screen. The new proof
 The free cone endpoint reduction uses the positive cosh mixture and applies only to the free carrier plus affine terms. F26 restores the stable complement on the whole domain. In F28 both sites may occupy the same extreme row and may have unequal weights. The reference counterexample addresses two screws. It leaves the F24 continuous conclusion intact.
 
 F30 uses a one-sided variation in the cone, then a Hilbert projection outside the cone. Only the nonfundamental gap curvature survives this subtraction unchanged on the permitted strip. Applying the reduced norm to the original fundamental slope would be unjustified. F31 keeps the original slope estimate. The directed calculations inherit the free bracket and earlier screens. They do not independently verify the continuum theory or the external scalar input.
+
+## F32–F36 review limits
+
+Row balance in F32–F34 is imposed independently at every occupied height. Averaging a layout over translations can increase the site count. No such averaging argument establishes this restriction for an unrestricted optimum. F35 instead uses two feasible signs of a small tilt and rank after assigning each original site to one extreme. The algebraic series is a convergence result only.
+
+For F36 the normalizing constants must remain fixed as the new energy coordinate is subdivided. The certificate fixes each transverse interval first and uses its three constant upper norms. Only the nonfundamental gap curvature is unchanged by the two projections. Interval checks and replay of previous thresholds do not supply independent peer review.

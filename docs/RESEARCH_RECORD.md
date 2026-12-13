@@ -131,3 +131,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Fixed-count comparison and rigid projection
 
 [Manuscript §§8.62–8.63](../manuscripts/optimal-connector-placement.md) separate the finite two-screw counterexample from the strengthened continuous guarantee. The supporting derivations are F25–F31 and C24.
+
+## Balanced small counts and improved continuous bounds
+
+[Manuscript §§8.64–8.65](../manuscripts/optimal-connector-placement.md) distinguish freely chosen strengths, identical strengths and unrestricted first moments. F36 and C25 narrow the remaining continuous load intervals.

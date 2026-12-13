@@ -251,3 +251,7 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 ## Two screws versus two continuous rows
 
 [Manuscript §§8.62–8.63](manuscripts/optimal-connector-placement.md) give a fixed-count counterexample in both benchmarks. Near onset two equal screws half a period apart on the midline beat every two-screw arrangement on the extreme rows. Six screws are needed to match the continuous initial slope. For **continuous** placement [F31](docs/FINITE_LOAD_PLACEMENT.md) extends unique extreme-pair optimality through increments of 0.019945 and 0.014330 MPa. The sign closer to the rigid ceiling remains [open](docs/ROADMAP.md).
+
+## Small balanced layouts and continuous placement
+
+[Sections 8.64–8.65](manuscripts/optimal-connector-placement.md) determine initial slopes for three to five sites when each occupied row has zero first Fourier moment. At five identical sites the regular middle pentagon beats the balanced extreme split near onset. [F35–F36](docs/FINITE_LOAD_PLACEMENT.md) give an unrestricted small-count deficit and extend continuous row optimality through 0.020055 and 0.014470 MPa. See [the roadmap](docs/ROADMAP.md) for scope.

@@ -197,3 +197,7 @@ Base 30684aa1aa38868ddea3bf81d304e51007c68e3d. F22 commit f10ece51eb448b5b628c04
 ## Fixed-count tests and rigid projection from 4da7562dd51193ba759d476e831ce543565b2be5
 
 [F25–F29](FINITE_LOAD_PLACEMENT.md) use manuscript (3)–(5), the signed free variation in the finite-pitch proof and the stable trace estimates in the same supplement. F30–F31 use the normalized A8 field, F19 transfer and F24 endpoints. [Benchmarks](BENCHMARKS.md) record both new directed checks and the F24 replay. No fitted quantities or external physical data enter.
+
+## Balanced rows and joint projection from e7cc0482a644c58c0e758f2041042e0ed7655427
+
+[F32–F35](FINITE_LOAD_PLACEMENT.md) use the F25 free cone, F26 trace remainder and a rank test from F29. The four- and five-site algebraic branches use the benchmark shape bracket. F36 combines the F19 segment functionals and the F30 ceiling field. [Benchmarks](BENCHMARKS.md) record the directed checks. No experimental inputs or parameter fit were used.
