@@ -667,3 +667,29 @@ The [65-digit interval check](../verification/analytical_validation/positivity_j
 | 40,10 | 0.014120 | 8761 | 0 | 9792 | 1733 |
 
 The [output](../verification/analytical_validation/positivity_joint_certificate_results.txt) records both continuations. F17 and F22 together with F23 prove strict extreme-pair placement, strict inward slopes and the sharp U2 two-row coefficient through these endpoints. Failure of a sufficient test above them cannot certify a transition.
+
+## 16. Exact clipped maximization of the harmonic denominator
+
+In F23 the two separate branch maxima need not occur on the branches that generated them. The loss can be removed in closed form. Retain the F22 feasibility test and all F23 definitions, including $a=F^2/(2R_b^2)$. For $s>0$ let
+$$
+ l=\min(j,h_a),\qquad b_c=\max(j,h_b),\qquad
+ \mathcal T=\max\left\{T(l,l),\
+ \begin{cases}T(b_c,\sqrt{j b_c})&j\le s,\\0&j>s.\end{cases}\right\}.
+$$
+Then the following is sufficient, together with strict positivity of both left factors on feasible coordinates:
+$$
+ \boxed{(B_z-A_z\sqrt d\,v)(B_{-z}-A_{-z}\sqrt d\,v)>
+ C_f\sqrt d\,\mathcal T.}\tag{F24}
+$$
+Here $T(h,p)=\sqrt{s-h}(p+\sqrt{p^2-a})/2$. If a clipped argument has $p^2<a$, omit that branch. At $s=0$ the maximum is zero. F24 maximizes on the domain of real roots, which is allowed to extend below $h_{\min}$ of F22. It is exact for that relaxed scalar problem, not a necessary exposure criterion.
+
+Indeed on $h\le j$ the first unconstrained peak $h_a$ moves only if it exceeds $j$. On $h\ge j$ the second peak $h_b$ moves only if it is below $j$. This is immediate from the derivative signs proved in F23. A nonexistent first branch can also be retained with the second radical replaced by zero. That choice merely increases the bound. At conservative box endpoints $a\le\min(s^2,js)/2$ by the feasibility test, up to interval rounding, and $j>0$. As a maximum over the real domain the value is nondecreasing in $s,j$ and nonincreasing in $a$: raising $p$ expands the domain and increases the objective. Thus monotonicity is used for the full maximum, without differentiating clipped stationary points. Intersect with the previous bounds by taking the minimum of their upper bounds.
+
+The [interval script](../verification/analytical_validation/positivity_joint_certificate.py) first reproduces F22 and F23. It uses sixteen closed load subdivisions for each new extension, then closed boxes in $z,v$. The lower and upper ends of each stationary interval are clipped separately before evaluating the radicals. The [recorded output](../verification/analytical_validation/positivity_joint_certificate_results.txt) gives
+
+| $(o,e)$ mm | Through $d$ MPa | Accepted | Excluded | Margin floor times $10^{14}$ | A9 floor N/mm |
+|---|---:|---:|---:|---:|---:|
+| 20,5 | 0.019810 | 26669 | 0 | 203 | 13847 |
+| 40,10 | 0.014138 | 22619 | 0 | 3457 | 1751 |
+
+Together with the earlier intervals this gives unique extreme-pair optimality, strict inward slopes and the two-row cubic coefficient from onset through the indicated targets. The physical contact constraints remain on the full overlap. This result does not imply an actual change of support immediately above either bound.

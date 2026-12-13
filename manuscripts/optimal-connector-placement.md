@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. The limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. Under the external Gaussian minorant G of §8.56, the sharp evaluation gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. Under the same input, in a positive band asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law. We derive a finite-ratio coefficient and an explicit optimal staggering range. At fixed target under a strict spectral screen, coverage of the translated reaction support characterizes convergence of sampled prices.
+For overlapping periodic Kirchhoff–Love plates under prescribed compression and unilateral contact, we ask how much stiffness is lost by limiting the number of connectors. At any fixed target between free buckling and the rigid ceiling, the optimal continuous distribution is unique. It consists of uniform longitudinal rows and a bounded area density. For rows alone, the excess cost of $N$ sites is asymptotic to $\zeta(3)L^2(\sum_i\sqrt{b_i})^4/(16\pi^3 D_rN^3)$ in terms of the total row stiffnesses $b_i$ and relative rigidity $D_r$. If the optimum has any nonzero area density $\rho$, the excess is instead asymptotic to $\mathcal Q_2(\int\rho^{2/3})^3/(D_rN^2)$, even with additional rows. For identical strengths and regular contact, a constrained complementary energy determines the additional cost of rounding mass fractions on separated components when all exposure maxima belong to the support. For freely chosen strengths the limiting site density is proportional to $\rho^{2/3}$. We characterize formation of a positive band by two maxima of the critical exposure in a region of positive residual. Under the external Gaussian minorant G of §8.56, the sharp evaluation gives the planar factor $3L(2,\chi_{-3})/(64\pi^2)$. Under the same input, in a positive band asymptotically optimal sites have locally triangular neighborhoods up to rotation for a fraction tending to one. The proof retains full plate fields and permits contact at the springs, arbitrary locations and unequal stiffnesses. At fixed positive clearance, approaching the rigid ceiling forces actual endpoint atoms and excludes other support within each fixed multiple of the layer width. Vanishing clearance gives a separate limit. Under strict near-onset conditions the extra stiffness needed when checking contact only at $m$ optimally chosen points is asymptotic to $C_Z\log(m)/m^3$. Its coefficient comes from the two ends of each pressure interval. In a joint onset limit the ratio of patch width to sampling pitch determines the change in count law. We derive a finite-ratio coefficient and an explicit optimal staggering range. At fixed target under a strict spectral screen, coverage of the translated reaction support characterizes convergence of sampled prices.
 
 **Keywords** — elastic buckling, unilateral contact, connector placement, inverse design, Kirchhoff–Love plate, discrete stiffness.
 
@@ -958,7 +958,7 @@ This follows by reducing the rescaled coercive response to the free opposite-amp
 
 ### 8.56 External scalar input and scope of the results
 
-The exact Gaussian-minorant statement G and actual solution entry point in the pinned external Lean source are identified in [Planar cubature constant §11](../docs/PLANAR_CUBATURE_CONSTANT.md). This verifies the statement required by P8, not an independent build or proof-chain audit. The conditional triangular equality and independent scalar brackets are retained. The remaining tasks are listed in the current [roadmap](../docs/ROADMAP.md): actual reference C17/first transition outside F23, general degenerate/irregular contact bias, area/mixed equal strengths outside D14–D19, shrinking/attached crossover and fixed-mixed subleading term, remaining exact cell optimizers and equality schedules, and independent proof/physical validation. No full all-load closure is claimed.
+The exact Gaussian-minorant statement G and actual solution entry point in the pinned external Lean source are identified in [Planar cubature constant §11](../docs/PLANAR_CUBATURE_CONSTANT.md). This verifies the statement required by P8, not an independent build or proof-chain audit. The conditional triangular equality and independent scalar brackets are retained. The remaining tasks are listed in the current [roadmap](../docs/ROADMAP.md): actual reference C17/first transition outside F24, general degenerate/irregular contact bias, area/mixed equal strengths outside D14–D19, shrinking/attached crossover and fixed-mixed subleading term, remaining exact cell optimizers and equality schedules, and independent proof/physical validation. No full all-load closure is claimed.
 
 ### 8.57 A stronger sufficient test for the reference geometries
 
@@ -996,11 +996,53 @@ for positive fixed constants. Without G the upper bound uses the triangular comp
 
 Under G an exact count sequence attains the area coefficient precisely when $d_n\to0$. Allowing any diverging but sublinear number of unused sites always suffices. A fixed allowance $B$ suffices for every large count precisely when all component fractions are rational with common denominator at most $B+1$. In particular a connected mixed support needs no allowance.
 
+### 8.60 The price of rounding a prescribed count
+
+The criterion in §8.59 can be sharpened to a coefficient. Assume in addition that every exposure maximum is charged in the sense of belonging to the support, and the fixed-target contact response satisfies the recovery conditions of [D20](../docs/SHARP_AREA_DISCRETENESS.md). These include the regular edge, isolated-point and quadratic interior-curve cases of §8.55. Use $G=1$. Let $p$ be the vector of mass fractions on the connected components. For integer counts $n_i$ totaling $n$ write $a_i=n_i-np_i$.
+
+A component error $a_i$ induces a first-order transverse stiffness variation of mass $Ka_i$ on that component. Inside a band the stiffness can redistribute. At a stationary isolated row of mass $b_i$ a small translation produces a first moment $m_i$, with direct exposure loss $-\psi''(y_i)m_i^2/(2b_i)$. A row at a cut with strictly negative inward slope has zero first moment at this scale. Minimize the sum of those direct losses and the complementary work response over the allowed variations, then divide by $M$. Denote this function by $P(a)$ and its minimum over count vectors by $P_n$. The response in D20 uses the **constrained** field space and includes the normal-trace curvature penalty at a quadratic contact curve.
+
+On a linear critical space with unconstrained stationary moments, $P$ is a positive quadratic form on the sum-zero coordinates. [D23](../docs/SHARP_AREA_DISCRETENESS.md) evaluates its matrix by a projected Green inverse and a Schur complement eliminating all zero-mass redistributions. For two components of fractions $p_1,1-p_1$ this gives
+$$
+ P_n=P(1,-1)\operatorname{dist}(np_1,\mathbb Z)^2 .
+$$
+With positive area and external scalar input G, the equal-strength budget satisfies
+$$
+ n^2(K_{[n]}^{=}-K)=\mathcal A+P_n+o(1).
+$$
+Without G there are lower and upper scalar bounds with exactly the same additive arithmetic term. In particular the scaled limit can oscillate even though the continuous design is unique.
+
+For a pure finite set of rows no planar equality input is required. With $d_n$ the distance in count units from §8.59,
+$$
+ K_{[n]}^{=}-K=\frac{P_n}{n^2}
+ +\frac{H_I L^2K^3}{D_r n^3}\sum_i\frac1{b_i}
+ +o\left(d_n^2/n^2+n^{-3}\right).
+$$
+Thus the two costs add at the scale $d_n\asymp n^{-1/2}$. If the arithmetic cost dominates, this remainder need not resolve the smaller cubic term. On the symmetric extreme pair the odd coefficient reduces to §8.55 and the even leading coefficient to (7). [D20–D24](../docs/SHARP_AREA_DISCRETENESS.md) also give the at-most-count rule and separate bounds for contacts without second-order recovery.
+
+### 8.61 Reference exclusions and finite-pitch range
+
+[F24](../docs/FINITE_LOAD_PLACEMENT.md) clips each stationary argument of §8.57 to its own branch before maximizing. The extended [C23 certificate](../docs/AREA_CERTIFICATES.md) gives the following necessary conditions for any positive area. Stress increments are in MPa and stiffness is in N/mm.
+
+| $(o,e)$ mm | Unique extreme pair through $d$ | Possible positive area only in | Necessary $K$ |
+|---|---:|---|---:|
+| $(20,5)$ | 0.019810 | $0.019810<d<d_I<0.021055$ | $>13847$ |
+| $(40,10)$ | 0.014138 | $0.014138<d<d_I<0.016048$ | $>1751$ |
+
+The upper stress bounds are enclosures of the rigid ceilings. The proof gives no sign in the remaining attainable intervals.
+
+For the separate question of sample locations, the test $1-(1-e^{-1})x-e^{-x^2}$ on a unit gap vanishes at both anchors and penalizes motion beyond the nearer anchor. Its affine part cancels against a mass- and moment-preserving pressure change. [U63–U64](../docs/FINITE_PITCH_CONTACT.md) control the opposite ray and give
+$$
+ \mathcal C(r)=r^2/8+\tfrac32[\log(8/r)-3/2],
+ \qquad 0<r\le8\exp(-79/50).
+$$
+This extends the staggered **check** arrangement of §8.58. The purchased springs remain on the permitted interior strip.
+
 ## 9. Discussion and conclusions
 
 In the fixed-clearance near-onset regime, an optimal continuous design concentrates stiffness at the outer boundaries of the *permitted* connector strip. A free edge enters through the global buckling field and through the unilateral constraint, while the local compliance governing loss of stiffness between successive connectors is that of an interior plate point. These two roles explain why a coefficient derived from an interior kernel can describe a design whose global critical field is in edge contact.
 
-Sections 8.57–8.59 extend the reference exclusions and staggered interval and isolate the arithmetic cost of exact equal-strength counts. Attachment matters because a rounded fraction of one spring can be transferred locally within a connected support.
+Sections 8.57–8.61 extend the reference exclusions and staggered interval, isolate the arithmetic cost of exact equal-strength counts and compute its coefficient under contact recovery and support hypotheses. Attachment matters because a rounded fraction of one spring can be transferred locally within a connected support.
 
 Three results have distinct design uses. Equation (7) gives the least leading excess stiffness for a specified target and count. Equation (14) gives an attaining allocation, with the asymptotically optimal count divided equally between the rows. Equation (17) explains how allowing contact changes the continuous stiffness needed near first buckling. The proofs permit unequal springs and arbitrary competing sites; they establish an asymptotic optimum and leave the exact best finite-count pattern undetermined.
 

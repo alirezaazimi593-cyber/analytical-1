@@ -6,3 +6,7 @@ Necessary budget floor N/mm 1702
 Necessary budget floor N/mm 13615
 40 10 strict endpoint MPa 0.014120 accepted boxes 8761 infeasible energy boxes 0 positive margin floor x10^14 9792
 Necessary budget floor N/mm 1733
+20 5 strict endpoint MPa 0.019810 accepted boxes 26669 infeasible energy boxes 0 positive margin floor x10^14 203
+Necessary budget floor N/mm 13847
+40 10 strict endpoint MPa 0.014138 accepted boxes 22619 infeasible energy boxes 0 positive margin floor x10^14 3457
+Necessary budget floor N/mm 1751

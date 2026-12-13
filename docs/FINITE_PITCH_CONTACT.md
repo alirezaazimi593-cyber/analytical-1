@@ -676,3 +676,38 @@ $$
 The previous $B$ bound in §13 remains valid.
 
 **Closed-box certificate.** The final block of [pitch_margin_certificate.py](../verification/analytical_validation/pitch_margin_certificate.py) proves $S>\min(B,\min_q E_q)$ on every box with possible loss. It uses zero and $q=(6+4i)/100$ for $0\le i\le9$. Different boxes may choose different tests. The starting box is $[.10,.40]\times[.75,1.21]\times[0,.37]$. The upper grid for $P$ in §13 now extends through $1.5$. Use $C$ at each right endpoint since its derivative is negative there and throughout $v\ge0$ by direct differentiation. Round $t$ down as before. With $Y=4XU$ use $D(\min(1,Y))$ and bound the cross term below by the minimum of $1/X-1,(1-Y^2)(1/x-1),(1-Y^2)(1/X-1)$, covering both sides of one. All other lower bounds on $S$ are unchanged. The exact rational recursion completes with 379 terminal boxes. The U38 midpoint sum gives the lower bound, and U54 attains it. The result does not extrapolate a staggered optimum beyond the certified interval.
+
+## 18. Testing the pressure imbalance at the nearer anchor
+
+We can extend U60 further. With all its physical hypotheses,
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2),
+ \quad 0<r\le8\exp(-79/50).}\tag{U63}
+$$
+The attaining periodic mixtures still have alternating sites in aligned coordinates. The new argument uses an asymmetric test whose affine part has no cost in U33. One must control its **negative** values beyond the farther anchor.
+
+Use $2/25\le c\le2/5$ and the unit-gap notation in §17. The short-gap tangent test at $x=3/4$ remains strictly negative at both ends of this $c$ interval and hence throughout it by convexity. When no pressure improvement occurs the same quadratic tests give a strict margin off $(1,1)$ because $16c(2+3c)>25/9$ and $24c(1+c)>1$. Otherwise $a+1.28u<.28$, where $a=c+\log x$. Consequently $x<1.24$, $a>-.21$ and $u<.4$. For $w\ge1.7$ the bound $P(w)\le-(w-1)/(1+w)$ already prevents positive deficit on the left ray.
+
+Let $b=1-e^{-1}$ and use
+$$
+ F(j)=1-bj-e^{-j^2},\qquad F(0)=F(1)=0 .
+$$
+For the difference of rules $\eta$ both affine moments vanish. The non-affine Fourier modulus is $\sqrt\pi e^{-\xi^2/4}$, hence $|\eta(F)|^2\le(2/\pi)\|\eta\|_*^2$ in U33. Subtract $(1-u)qF$ from the potential deficit as in U61, now paying at most $(4/25)(1-u)^2q^2$ in normalized cost since $1/(2\pi)<4/25$.
+
+Write $t=(a+u)/(1-u)$ and $C$ as in U62's construction. On the left,
+$$
+ F(-w)\ge w[b+w C(w^2)],\qquad
+ L_q^-(t)=\max_{0\le w\le1.7}
+ w\left[P(w)-t-q\frac{b+w C(w^2)}{1+w}\right]_+ .
+$$
+This uses $1-e^{-v}\ge vC(v)$ and $C$ decreasing. The modified deficit is at most $(1-u)(1+w)L_q^-(t)$. On the other ray $F(1+w)\ge-bw$. The original deficit is at most $-w(1+w)(a+1-1.28u)$. The **sufficient** test
+$$
+ L_q^-(t)+.633q\le a+1-1.28u
+$$
+therefore makes the same affine majorant $(1-u)(1-j)L_q^-(t)$ valid for the right ray as well. This uses $.632<b<.633$ and $1-u\le1$. Integrating gives the upper bound on twelve times the improvement
+$$
+ 48x^2(1-u)^2\left[L_q^-(t)+4q^2/25\right].\tag{U64}
+$$
+Only admissible $q$ are used. The argument also permits bypassing U64 when the nonnegative-price bound $B$ of §13 already suffices.
+
+The [rational verifier](../verification/analytical_validation/pitch_margin_certificate.py) uses $q=0,.02,\ldots,.60$. Its last recursion starts at $[.08,.40]\times[.75,1.24]\times[0,.4]$. For the right-ray condition the right side is rounded down to a hundredth. On $w$ boxes of width $.005$ bound $P$ above at the right endpoint through $.275$, by $.28$ through $.285$, and at the left endpoint afterwards. These monotonicities follow from the sign of $-1-w-\log w$. Bound the fraction multiplying $q$ below by using $.632$ and the lower $w$ in the numerator, and the upper $w$ in $C(w^2)$ and in the denominator. The bound on $t$ and the margin lower bound are the same as for U60. If no $q$ is certified admissible, subdivide. All 540 terminal boxes are resolved with strict absorption or no loss. The midpoint summation, density constraint and matching upper grid from U38 and U54 now prove U63. The certificate does not imply failure for any larger particular ratio.

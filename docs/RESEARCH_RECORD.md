@@ -123,3 +123,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## First-paper continuation
 
 [Sections 8.57–8.59](../manuscripts/optimal-connector-placement.md) include the F23 reference exclusions, U60 finite-pitch coefficient and D15–D19 component-count criterion. The abstract and conclusion state the external input for sharp triangular equality explicitly. The [roadmap](ROADMAP.md) retains unresolved high-load signs, nonresonant penalties and proof limitations.
+
+## First-paper integer bias and interval refinements
+
+[Manuscript §§8.60–8.61](../manuscripts/optimal-connector-placement.md) include a general component-bias formula with a projected matrix reduction in the linear case. The same update includes F24, C23 and U63–U64. The [roadmap](ROADMAP.md) distinguishes the new conditional coefficient from the missing high-load signs, spare contact maxima and full cell classification.

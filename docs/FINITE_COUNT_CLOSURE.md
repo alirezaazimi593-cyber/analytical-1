@@ -503,3 +503,7 @@ Using the inherited directed free-mode bracket, the script [odd_onset_coefficien
 - $(o,\epsilon)=(40,10)$ mm: $[9860.211715,9860.211718]$.
 
 These are onset limits, not values at a prescribed positive load, and they inherit the small-load contact branch and the free-root certificate. The sign and normalization of the quadratic curvature term in X20 and the moment correction in D12 are checked separately by exact rational arithmetic. Neither verification substitutes for the continuum proofs.
+
+## 11. Extension of the bias calculation to free rows and connected mass components
+
+[D20–D24](SHARP_AREA_DISCRETENESS.md) use the two recovery inequalities in §10 with a general transverse distribution in place of a single bias functional. The proof first averages the macroscopic change over translations and then recovers the independent microscopic cost using compact multiplicative tests. It gives a projected Green metric for count selection in the linear critical-space case. This includes the two-row odd coefficient above, the sharp joint correction when the count error is of order $n^{-1/2}$, and an arithmetic penalty for positive bands under the stated hypotheses. It assumes no unused maximizing transverse levels. X11 continues to apply without that restriction. X14 remains the finer bias-subtracted result for odd counts on the extreme pair.

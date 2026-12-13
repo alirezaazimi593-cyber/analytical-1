@@ -267,3 +267,14 @@ $$
  \end{array}}\tag{C22}
 $$
 Use MPa for increments and N/mm for stiffness. The floors come from the increasing A9 bound using $2L/\beta$ at $L=1000$ mm. At reference stiffness one N/mm, the C17 upper bounds are now $13615^2/13616^3$ and $1733^2/1734^3$ by the decreasing envelope of §6. The upper stress enclosures imply row-only coverage greater than 93.99% and 87.98% respectively. No numerical value of the actual ceiling or sign in the remaining strips is inferred.
+
+### 9.8. Clipping each harmonic branch
+
+[F24](FINITE_LOAD_PLACEMENT.md) extends C22 with the same units and conventions. The necessary conditions for a positive area band are now
+$$
+ \boxed{\begin{array}{lll}
+ (20,5):&0.019810<d<d_I<0.021055,&K>13847,\\
+ (40,10):&0.014138<d<d_I<0.016048,&K>1751 .
+ \end{array}}\tag{C23}
+$$
+With $k_0=1$ N/mm, the whole-load upper bounds in C17 become $13847^2/13848^3$ and $1751^2/1752^3$. The fractions of the attainable interval certified to be row-only exceed 94.08% and 88.09% by dividing the certified increments by the strict upper ceiling increments. This calculation concerns load interval lengths. It is not a probability of occurrence or a proof of the sign in the complementary intervals.

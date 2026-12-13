@@ -387,3 +387,169 @@ $$
  \min_{N-B_N\le n\le N} d_n\longrightarrow0.\tag{D19}
 $$
 This follows from D15 since $n/N\to1$ uniformly in the window. For any diverging allowance the condition holds by the fixed-accuracy bounded return gaps in D11. For a fixed allowance $B$ over **all** large $N$ it holds exactly for rational component proportions with least common denominator $q\le B+1$. In the rational case every block of $q$ consecutive counts contains a multiple of $q$, and shorter blocks can avoid it by a fixed positive distance. Otherwise the closure of $Np$ on the torus is an infinite compact group. Choose a point different from $jp$ for all $0\le j\le B$; arbitrarily late visits to a small neighborhood of it miss every allowed return. This proves the assertion, including the one-component case $q=1$. The allowance counts unused connectors and never changes the physical contact constraint.
+
+## 11. The coefficient of the integer penalty at a fixed target
+
+This section computes the quadratic price left between the two constants of D15 for a class with regular contact. It also treats a purely atomic design at the scale where arithmetic and the cubic grid error compete. The rules are identical positive springs, with free positions in the **whole** permitted strip. All tests use the full plates.
+
+### 11.1. Scope and formulas
+
+Retain the fixed strict target, positive clearance and coercive carrier complement of §9. Allow the finite components and end conditions of §10, or only finitely many distinct positive rows with that same coercivity. Require
+
+1. the entire maximum set of $\psi$ on the permitted interval to equal the support of $\beta$ (no uncharged maximizing levels),
+2. a $C^2$ exposure near every isolated row, with one-sided expansion at a permitted cut,
+3. one of the contact recoveries below, with a bounded gap-preserving correction to the prescribed carrier as in [X17–X20](FINITE_COUNT_CLOSURE.md).
+
+The second condition follows also from the local trace bounds T3 in the original problem. The first is a real restriction. We do not impose an exposure gap next to a band end. Weights, pressures and carrier are normalized at $G[u]=1$. Write $A=Q_{\mu_*}$, $E$ for the carrier complement, $H=A|_E$, $Z$ for the full physical zero set, and $M=\max\psi$.
+
+Use the closed cone $\mathcal V=\{v\in E:Cv\ge0\text{ on }Z,\ A(u,v)=0\}$ and $H_c=H$ if radial zero-work directions are dense there, including X18 and X19. For X20 use $\mathcal V=E_Z$ and the augmented form
+$$
+ H_c[v]=H[v]+\sum_\Gamma\int_\Gamma
+ \frac{p_\Gamma}{2a_\Gamma}|\partial_n Cv|^2\,ds .
+$$
+These are alternatives. In X20 the normal trace is a curve trace. It is never a point port. The two properties used below, with $\tau\downarrow0$, are:
+
+- For bounded $v_\tau\rightharpoonup v$ in $E$ with $u+\tau v_\tau$ feasible and $A(u,v_\tau)=O(\tau)$, $v\in\mathcal V$ and $\liminf 2A(u,v_\tau)/\tau\ge H_c[v]-H[v]$.
+- Each $v\in\mathcal V$ admits such a sequence with strong convergence and equality in the limit.
+
+For radial density these follow from the nonnegative first variation and a diagonal choice of radial approximants. For X20 these are exactly the normal-coordinate lower estimate and the smooth quadratic lift of its proof, which apply to any bounded feasible sequence and any direction, respectively. Translate the whole statement for a different phase.
+
+Let $S_i$ be the connected transverse components and $p_i=\beta(S_i)/K$. For $a\in\mathbb R^s$ of sum zero define the following transverse distributions $\eta$ in $H^{-2}$ (dual of $H^2$ on a fixed open neighborhood of the permitted strip). The action is on a scalar test $q$.
+
+- On every interval component allow **all** such distributions supported there with mass $Ka_i$. Mass means evaluation against a smooth cutoff one near that component and zero near the others.
+- At a singleton $y_i$ of mass $b_i$ use $Ka_i q(y_i)+m_i q'(y_i)$. If $\psi'(y_i)\ne0$ impose $m_i=0$. At a stationary cut the sign of $m_i$ must point into the strip, with no sign constraint at interior points.
+
+Write $\mathcal T(a)$ for their sum class. Define
+$$
+ L_\eta(v)=\eta\!\left(y\mapsto \langle g\,Cv\rangle_x\right),\qquad
+ J(\eta)=\sup_{v\in\mathcal V}\{-H_c[v]-2L_\eta(v)\},
+$$
+$$
+ \boxed{P(a)=\frac1M\min_{\eta\in\mathcal T(a)}
+ \left[J(\eta)+
+ \sum_{\text{stationary singletons }i}
+ \frac{-\psi''(y_i)}{2b_i}m_i^2\right].}\tag{D20}
+$$
+Here $g=Cu$. Boundedness of $L_\eta$ follows by the $H^2$ product estimate and longitudinal averaging. The sign convention on $m_i$ is a physical first moment. A stationary flat row has zero direct penalty but still enters the complementary inverse. Put
+$$
+ P_n=\min_{\sum n_i=n,\ n_i\in\mathbb Z_{\ge0}}P((n_i-np_i)_i).
+$$
+When there is a positive band, the result is
+$$
+ \boxed{\mathcal A+P_n-o(1)\ \le\
+ n^2(K_{[n]}^{=}-K)\ \le\ \mathcal B+P_n+o(1).}\tag{D21}
+$$
+Thus with scalar input G, $n^2(K_{[n]}^{=}-K)=\mathcal A+P_n+o(1)$ even if the residues do not converge. Without any band the result is independent of G:
+$$
+ \boxed{K_{[n]}^{=}-K=
+ \frac{P_n}{n^2}+\frac{C_R}{n^3}
+ +o\left(\frac{d_n^2}{n^2}+\frac1{n^3}\right),\quad
+ C_R=\frac{H_I L^2 K^3}{D_r}\sum_i b_i^{-1}.}\tag{D22}
+$$
+Here $d_n$ is the **count** distance of D15, not the distance in mass fractions used in X11. The cubic coefficient in D22 is a separate sharp term when $d_n=O(n^{-1/2})$. For larger errors the stated remainder does not isolate a cubic correction after the quadratic approximation. X14 subtracts the exact biased price in its own two-row case and is stronger at that finer scale.
+
+### 11.2. Positivity and a Green matrix evaluation
+
+There are fixed constants $c,C>0$ with
+$$
+ c\|\eta\|_{-2}^2\le J(\eta)\le C\|\eta\|_{-2}^2.
+$$
+For the lower bound use relative change $gq(y)$ with a cutoff compact in the open overlap and opposite half-displacements. Correct its carrier with a gap-zero field. Both signs are radial zero-work directions since they multiply the original gap by a positive factor for sufficiently small amplitude. Their $H_c$ norm is bounded by $C\|q\|_{H^2}$, also for X20 by bounded trace. Their pairing is $\eta(\psi q)=M\eta(q)$, since $\psi=M$ on intervals, its derivative vanishes at stationary atoms and the other atoms have no derivative term. To justify the interval assertion, the annihilator in $H^2$ of smooth test densities in the open interval consists of functions zero there, with both value and first derivative zero at the ends. Such functions are approximable by functions vanishing on a neighborhood of the closed interval by the clamped $H^2_0$ characterization on its exterior (extend away from the fixed outer boundary). Hence every distribution supported in the closed interval annihilates them. Optimizing the signed scalar multiple proves the bound. The upper bound is coercivity.
+
+The class is weakly closed and $J$ is weakly lower semicontinuous as a supremum of continuous affine functionals. This proves attainment. Fixed smooth unit-mass densities and unit row atoms give $P(a)\le C|a|^2$, while cutoff tests give $P(a)\ge c|a|^2$. Convexity and finiteness give continuity on the sum-zero space. Scaling gives positive homogeneity of degree two. Nearest cumulative rounding as in D15 and these bounds show $P_n\asymp d_n^2$, and only offsets $|n_i-np_i|\le C d_n$ need be considered for minimizers.
+
+When $\mathcal V$ is a linear space and no one-sided moment is free, D20 is a quadratic form. Choose representatives $e_i$ of unit changes of mass fraction against the last component, with zero moment, so $\eta=\sum_{i<s}a_i e_i+z$ where $z$ has zero component masses. The Gram form is
+$$
+ B(\eta,\xi)=\langle L_\eta|_{\mathcal V},H_c^{-1}L_\xi|_{\mathcal V}\rangle
+ +\sum_i[-\psi''(y_i)/(2b_i)]m_i(\eta)m_i(\xi)
+$$
+with the sum restricted as in D20 and the inverse taken **on** $\mathcal V$. With independent nuisance directions $z_j$ spanning the zero-mass space or a nested dense list there, the answer is
+$$
+ \boxed{P(a)=\frac1M\lim_{k\to\infty}
+ a_{<s}^T(B_{ee}-B_{ez}B_{zz}^{-1}B_{ze})_k a_{<s}.}\tag{D23}
+$$
+Omit the subtraction for an empty nuisance space. The minimum decreases to the exact one by density and continuity. Smooth zero-mass directions in the open positive pieces suffice, by the annihilator argument and correction of the mass with a fixed bump. The countable directions can use smooth approximations to point masses at rational interior points. The Gram entries use the X18 projected Green construction with $H_c$ in place of $H$ when appropriate. For finite rows no transverse limit is needed. One-sided moment variables use a finite constrained quadratic minimization instead, enumerating faces when $\mathcal V$ is linear. For X19 with unused isolated zero-pressure contacts the projection in $J$ is onto a cone as in X17. Fixed finite-dimensional outer truncations then use a piecewise quadratic projection on the finitely many trace inequalities after eliminating the equality traces. Formula D20 remains valid. These are closed limits in continuous critical data, without a claim of elementary dependence on the sheet constants.
+
+### 11.3. Compactness at the arithmetic scale
+
+Use $\tau=1/n$ in D21 and $\tau=\max(d_n/n,n^{-3/2})$ in D22. The available comparison bounds D15 and X11 permit restriction to excess $\delta=O(\tau^2)$. Write $\beta_n$ for the transverse marginal of a competing layout. U6 gives boundedness of $(\beta_n-\beta)/\tau$ in the indicated dual norm. Pass to a weak limit $\eta$. U5 bounds $\int(M-\psi)d\beta_n$ by $M\delta$, so each point has exposure deficit $O(n\tau^2)=o(1)$. By strictness away from the support, all sites lie eventually in arbitrary fixed neighborhoods of the components. Testing cutoffs gives bounded
+$$
+ a_{n,i}=(n_i-np_i)/(n\tau)\to a_i
+$$
+on a subsequence, and $\eta$ has masses $Ka_i$. The difference from using the actual spring value $(K+\delta)/n$ in this calculation is $O(\delta/\tau)$. The limit is supported on the original closed components.
+
+At an isolated point the only continuous point-supported distributions on $H^2$ in one dimension are value and first derivative. This follows also by clamped approximation of functions with both traces zero. Testing a local linear function identifies $m_i$ as the limit of the first moment divided by $\tau$. At a cut it has the required sign. A nonzero inward slope forces absolute first moment $O(\tau^2)$ by the direct deficit. At a stationary row the one-sided or two-sided Taylor expansion and the inequality between the second moment and squared first moment divided by mass give
+$$
+ \liminf \tau^{-2}\int(M-\psi)d\beta_n
+ \ge \sum_i\frac{-\psi''(y_i)}{2b_i}m_i^2.
+$$
+For zero curvature use nonnegativity. No expansion at density endpoints is needed.
+
+### 11.4. Lower bound with two simultaneous corrections
+
+For any fixed $v\in\mathcal V$ use the strongly recovering $v_\tau$ of §11.1 and translate $w_\tau=u+\tau v_\tau$ through the whole circle. Writing $Q_n$ for the competing form, the averaged expansion is
+$$
+ \mathbb E Q_n[w_\tau]
+ = M\delta-\int(M-\psi)d\beta_n
+ +\tau^2\{H_c[v]+2L_\eta(v)+o(1)\}.
+$$
+Indeed the linear spring difference pairs the bounded scaled marginal with a strongly converging $H^2$ product, and the remaining quadratic perturbation tends to zero by compact trace convergence.
+
+A second test is needed **on these very same fields**. In the area case use the D3 direct sum of compact clamped tests with multipliers $tq$ supported inside the positive pieces. Apply the relative change $-t(Cw_\tau)q$ instead of $-tgq$. This preserves feasibility. The norm of $q$ is $O(\tau)$ and that of $q/\tau$ in $H^1$ is $O(l)$ as in D17. Hence all bilinear terms of order $\tau^2$ between the macro correction and the local variation tend to zero on the scaled level after the square size tends to zero. In detail the corrections divided by $\tau$ coming from $v_\tau$ converge strongly, while products with $q/\tau$ converge weakly to zero in the successive limits. The term involving $A(u,(Cv_\tau)q/\tau)$ obeys the same estimate with a fixed bounded lift to opposite sheet changes. All spring terms in these cross estimates are bounded by the vanishing sup norm of $q/\tau$ times a uniform constant. For the principal linear term with $gq$, stationarity is exact and averaging uses $\psi=M$ on the squares. Thus the optimization and exhaustion of D3 and D8 subtract at least $M\mathcal A/n^2$ at leading order from the displayed upper bound on trial work.
+
+In the row case use the U7 tests and the lower argument of [U2 §4](ALL_TARGET_DISCRETENESS.md) with fixed disjoint bands. The counts satisfy $n_i/n\to p_i$. The additional multipliers are fixed multiples of $n^{-3}q_i$. They have $H^2$ norm $O(n^{-3/2})$, first derivative $O(n^{-2})$ and amplitude $O(n^{-3})$. Dividing by $\tau$ hence gives a weakly null family. The same product estimates remove their cross terms, even at the arithmetic crossover. All points in the chosen bands approach their own rows, so the projection interpolation and the quadratic estimate of U7 give the gain
+$$
+ \frac{M H_I L^2}{D_r n^3}\sum_i b_i^2/p_i^3
+ =\frac{M C_R}{n^3}
+$$
+up to $o(\tau^2)$ after shrinking the bands. If $n^{-3}=o(\tau^2)$ this step can be omitted.
+
+Nonnegativity now gives the desired sum by taking the supremum over $v$ and then using D20 at the limiting $a$. Continuity of $P$ and positive homogeneity replace $\tau^2P(a)$ by $P((n_i-np_i)_i)/n^2+o(\tau^2)$ on each such subsequence. The competitor's integer vector can only cost more than the minimum.
+
+### 11.5. Upper bound with the same coefficient
+
+Choose integer offsets minimizing $P_n$. They give bounded $a_n$ by §11.2. On any subsequence let $a_n\to a$ after extraction. Begin at total mass $K$ and choose directions with cost arbitrarily close to D20 at $a$. On interval components use smooth signed densities compactly supported inside the positive pieces, correcting their masses by $K(a_{n,i}-a_i)$ times fixed unit bumps. They approximate the required distributions by §11.2. For each fixed approximation, adding $\tau$ times these densities preserves positivity eventually. On isolated rows use mass $b_i+\tau Ka_{n,i}$ and shift by $\tau m_i/b_i$. This remains permitted. These changes produce exactly the component masses $Kn_i/n$. The continuous transverse change divided by $\tau$ converges **strongly** to the chosen direction in the dual norm, since first-order translation of a point mass has remainder $O(|\text{shift}|^{3/2})$ on the $H^2$ unit ball. The direct deficit divided by $\tau^2$ tends to the sum in D20. The longitudinally uniform form difference applied to $u$ and divided by $\tau$ thus converges in dual norm to $L_\eta$ for the chosen approximation, by bounded multiplication and averaging.
+
+Discretize these intermediate components with $n_i$ equal sites. The proof of §§9–10 is unchanged for a fixed smooth perturbation multiplied by $\tau$ supported on compact positive interiors. On trimmed bands the same density ratios and one-sided bounds hold, and the internal transfers are $o(1/n)$ in dual norm and have zero diagonal work. The diagonals of all area and row grid errors are $o(\tau^2)$ by T5 and §10.3, using the squared gap of the **original** critical field, including on shifted rows. Denote the remaining linear error on $u$ divided by $\tau$ by $R_n$, using coordinates translated back to the phase of $u$. In the band case the construction gives
+$$
+ R_n\rightharpoonup0,\qquad \limsup\|R_n\|_{H^{-1}}^2\le M\mathcal B .
+$$
+Here and below $H^{-1}$ denotes the dual of the complementary energy. For the shrinking end collars use a diagonal choice so their scaled norm tends to zero and regular interiors are weakly null as in §9.4. In the row case U9 gives
+$$
+ \|R_n\|_{H^{-1}}^2=\frac{M C_R}{n^3\tau^2}+o(1),\qquad R_n\rightharpoonup0.
+$$
+Indeed the row levels converge to separated interior limits, and the rescaled modal inverse and trace estimates of U9 are uniform there. Bounded frequencies have $O(n^{-3})$ linear alias error before scaling, so density of finite harmonics proves weak convergence. All assertions hold along arbitrary phase sequences by compactness of translates, or translation of the uniform dual estimates.
+
+Increase all strengths proportionally by total $\Delta=O(\tau^2)$. Suppose feasibility fails. The complementary form stays coercive by weak convergence of the measures and compact trace embedding. Thus a negative field can be scaled to $u+\tau v_n$ in translated coordinates with $v_n\in E$ bounded: the direct work at $u$ is $O(\tau^2)$, the linear difference is $O(\tau)$ and $A(u,v_n)\ge0$ by feasibility of the field on the physical cone. The same inequality gives $A(u,v_n)=O(\tau)$. Pass to $v_n\rightharpoonup v$. The complement energy splits as $H[v]+H[v_n-v]+o(1)$. Apply §11.1 to the reaction work. The macroscopic linear term gives $2L_\eta(v)$ and
+$$
+ H[v_n-v]+2R_n(v_n)\ge-\|R_n\|_{H^{-1}}^2+o(1)
+$$
+by weak nullity on $v$. Hence the possible loss is at most the D20 charge times $M\tau^2$ plus the grid term. The proportional increase adds $M\Delta+o(\tau^2)$. Taking $\Delta$ equal to the proposed upper bound plus an arbitrarily small positive multiple of $\tau^2$ contradicts negativity after choosing the approximation errors smaller. This proves D21 and D22 on every subsequence.
+
+### 11.6. Examples and interpretation
+
+For two components in the linear case without one-sided moment constraints put $p=p_1$ and let $b_{\rm eff}=P(1,-1)$. Then
+$$
+ P_n=b_{\rm eff}\,\operatorname{dist}(np,\mathbb Z)^2.
+$$
+For fixed levels at the two extreme cuts with nonzero exposure slopes the nuisance space is empty, and $b_{\rm eff}=K^2\|\ell|_{\mathcal V}\|_{H_c^{-1}}^2/M$. At $p=1/2$ odd counts contribute $b_{\rm eff}/4$ at order $n^{-2}$, exactly X18 or X20, and even counts give X5. With two separated positive band components the same distance law uses the Schur complement, which permits **redistribution throughout both bands**. Under G and irrational $p$, all subsequential values of the scaled exact-count excess fill $[\mathcal A,\mathcal A+b_{\rm eff}/4]$ by density of the irrational rotation. For $p=l/q$ in lowest terms they form the finite set $\mathcal A+b_{\rm eff}\min(j,q-j)^2/q^2$, $0\le j<q$.
+
+For more components, rounding each fraction independently need not minimize the effective quadratic form. D23 defines the metric for the constrained nearest-integer problem. For a fixed allowance of unused springs take the least of the finitely many resulting leading costs, with the actual count in each denominator. These are conditional fixed-target formulas. Neither strict absence of spare maxima nor regularity of the contact response is being deduced from the count data.
+
+### 11.7. At-most schedules and a check on contact assumptions
+
+For pure rows let $W_n=P_n/n^2+C_R/n^3$. Then
+$$
+ \boxed{ K_N^{=}-K\sim\min_{1\le n\le N} W_n. }\tag{D24}
+$$
+Indeed $W_n$ is comparable to the whole remainder scale in D22, tends to zero, and is positive. Any minimizing counts for either problem diverge since bounded counts have a strict positive gap by U1 and compactness. Thus the relative remainder can be squeezed uniformly on the relevant tail. This refines the order comparison X11 under the additional assumptions of §11.1. It does not identify a single minimizing count when leading candidates tie.
+
+If the second-order contact recovery of §11.1 is unavailable, one can retain rigorous brackets. Use $H_c=H$ and in D20 compute $P^-$ with the closed radial cone of X17, $P^+$ with its full critical cone. Use each one's own integer minimum. Then D21 holds with $P_n^-$ below and $P_n^+$ above. The corresponding bounds for D22 are
+$$
+ C_R/n^3+P_n^-/n^2-o(\tau^2)
+ \le K_{[n]}^{=}-K\le
+ C_R/n^3+P_n^+/n^2+o(\tau^2).
+$$
+For the lower tests only radial approximation is needed. For the upper estimate the first variation may be discarded after using it to put the weak limit in the critical cone. Both projections still see the two signed multiplicative tests of §11.2. Agreement follows, for instance, if at a lower minimizing distribution the projection on the full cone is radial in closure. In the curve case X20 the curvature form gives a sharper result than these brackets.
+
+The strict support hypothesis remains necessary for the **argument** identifying labels. A neutral unused level could carry a bounded number of complete springs with no first-order exposure loss. D15–D19 still apply without assuming away such levels. The distinction prevents interpreting D20 as an unconditional formula for an arbitrary unilateral optimizer.

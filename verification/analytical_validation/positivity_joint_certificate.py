@@ -1,4 +1,4 @@
-"""F22 and F23: positivity and exact joint opening screen (continuation of F19).
+"""F22, F23 and F24: positivity and exact joint opening screen (continuation of F19).
 Inherits the A1 and F17 ceiling certificates;
 does not solve the full contact branch.
 """
@@ -54,7 +54,9 @@ def frac(x): return I(x.numerator)/x.denominator
 def box(a,b): return I([frac(a).a,frac(b).b])
 def linfty(A): return max(sum(abs(A[i,j]).b for j in range(A.cols)) for i in range(A.rows))
 
-for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016048','0.014020','0.014090'),(20,5,'0.021055','0.019770','0.019790'),(40,10,'0.016048','0.014090','0.014120')]:
+for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016048','0.014020','0.014090'),(20,5,'0.021055','0.019770','0.019790'),(40,10,'0.016048','0.014090','0.014120'),
+    (20,5,'0.021055','0.019790','0.019810'),(40,10,'0.016048','0.014120','0.014138')]:
+    clipped=dnew in ('0.019810','0.014138')
     o,e,dU,dl,dh=I(ov),I(cl),I(du),I(dold),I(dnew); w=o-2*e; H=w/(2*b); x=b/2-o/2; tau=1-o/(2*b)
     xi=q*q*b*b; su=sig+dU
     A=iv.matrix([[0,1,0,0],[0,0,1,0],[0,0,0,1],[su*t*xi*b*b/D-xi*xi,0,2*xi,0]])
@@ -123,10 +125,19 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016
         hb=ss**2/(2*ss-loss/j)
         def cost(h,a):
             return (iv.sqrt(max(I(0),(ss-h).b))*(iv.sqrt(a)+iv.sqrt(max(I(0),(a-loss).b)))/2).b
-        # Preserve the earlier F22 computation in the first two cases.
-        top=fac*joint
-        if dnew in ('0.019790','0.014120'):
-            top=min(top,cost(ha,ha**2),cost(hb,j*hb))
+        if not clipped:
+            top=fac*joint
+            if dnew in ('0.019790','0.014120'):
+                top=min(top,cost(ha,ha**2),cost(hb,j*hb))
+        # Full piecewise maximum, clipping each branch before evaluation.
+        hl=I([min(j,ha.a),min(j,ha.b)])
+        left=cost(hl,hl**2)
+        right=I(0)
+        if j<=ss:
+            hr=I([max(j,hb.a),max(j,hb.b)])
+            right=cost(hr,j*hr)
+        if clipped:
+            top=min(fac*joint,cost(ha,ha**2),cost(hb,j*hb),max(left,right))
         rhs=(Cf*iv.sqrt(dhi)*top).b
         b1,a1=seg(zz,True); b2,a2=seg(-zz,False)
         f1=b1-a1*iv.sqrt(dhi)*vv; f2=b2-a2*iv.sqrt(dhi)*vv
@@ -140,8 +151,9 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016
         else:
             mid=(t0+t1)/2;verify(s0,s1,t0,mid,depth+1);verify(s0,s1,mid,t1,depth+1)
     dlr=F(dold);dhr=F(dnew)
-    for kk in range(8):
-        dlo=frac(dlr+(dhr-dlr)*F(kk,8));dhi=frac(dlr+(dhr-dlr)*F(kk+1,8))
+    pieces=16 if clipped else 8
+    for kk in range(pieces):
+        dlo=frac(dlr+(dhr-dlr)*F(kk,pieces));dhi=frac(dlr+(dhr-dlr)*F(kk+1,pieces))
         verify(F(0),F(1),F(0),F(1),0)
     print(ov,cl,'strict endpoint MPa',dnew,'accepted boxes',leaves,'infeasible energy boxes',excluded,'positive margin floor x10^14',int((min_margin*10**14).a),flush=True)
     Kmin=2*L/beta*(dh+dh*dh*(1-dU/gam)/(dU-dh))
