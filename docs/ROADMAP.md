@@ -2,7 +2,7 @@
 
 ## Fixed-count questions after the full-overlap test
 
-The [corrected F25–F28](FINITE_LOAD_PLACEMENT.md) supersede the earlier one-site and two-site classifications below. Determine the exact extrema with an affine majorant over the entire overlap and check each upper test in §§19–22 against the interior constraint. The two-site counterexample in [Section 9](../manuscripts/paper-1-review/article.md) remains valid. It does not require a global maximizer at two sites.
+[Appendix E](../manuscripts/paper-1-review/article.md) settles global two-site placement at onset for both examples. [Sections 17.5 and 19.1](FINITE_LOAD_PLACEMENT.md) give the one-site location, rates of approach and the interior checks for §§19–22. Section 25 constructs the positive-target value and optimizer set by convergence. A symbolic classification of the exact finite-load positions, the one-site elementary value and the unrestricted five-site extrema remain distinct research questions. Earlier entries below are historical.
 
 ## Analytical priorities after stages 55–58
 - Recover exact Paper 1 source package and earlier stages, not guessed transcripts. Fix original G_high using explicit one-sided limits; audit G_low, switch, pole treatment, both edges and orientation. Use independent boundary-force solve; rerun small reference checks.

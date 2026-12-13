@@ -1,5 +1,16 @@
 # Numerical reference ledger
 
+## Two-site limit with interior contact
+
+The [directed check](../verification/analytical_validation/whole_overlap.py) gives the following outward enclosures. The value is the maximum of J divided by the squared free edge difference. Slope means total stiffness divided by the stress increment in the limit, in N/(mm MPa).
+
+| Overlap (mm) | Root of (E1) | Tilt | Value | Slope |
+|---:|---|---|---|---|
+| 20 | [0.75637436011014, 0.75637436011015] | [0.99993379465216, 0.99993379465217] | [0.99995364822741, 0.99995364822742] | [46703.667448043, 46703.667448044] |
+| 40 | [0.74964166077790, 0.74964166077791] | [0.99972131171179, 0.99972131171180] | [0.99986869012502, 0.99986869012503] | [16631.879430446, 16631.879430447] |
+
+The same check covers 12 NEAR, 10 FAR and 36 FIVE boxes. Replaying the projected chord tests gave 9675 and 8911 terminal boxes through 0.020055 and 0.014470 MPa respectively. Those tests concern the continuous optimum.
+
 ## Paper 1 interval checks
 
 The [reproduction commands](../manuscripts/paper-1-review/README.md) give eight grid ratios for the 20 mm overlap with cutoff 2000 and three for the 40 mm overlap with cutoff 1200. At 64 sites the respective intervals are [3.018066514, 3.018066539] and [1.576234608, 1.576235124]. At 512 sites they are [1.002664330, 1.002673270] and [0.999981295, 1.000041332]. The increment is 0.000001 MPa.

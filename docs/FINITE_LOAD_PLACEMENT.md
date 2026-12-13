@@ -1,6 +1,6 @@
 # Finite-load continuation and exact loss-of-optimality criterion for two-row placement
 
-**Correction to the fixed-count analysis.** Sections 17.1–17.3 below supersede the former endpoint-only F25 and the equalities formerly labelled F27, including summaries in earlier manuscripts. F28 has a replacement full-contact proof. In §§19–22, the endpoint problem is a relaxation. Lower bounds for the minimum field work on that larger cone transfer to the physical cone. An upper test needs a feasible field on the entire overlap. Any use of the endpoint reduction alone for such a test, or for the convergence assertion of §19.6, is conditional pending that check. The main large-count theorem in the [journal article](../manuscripts/paper-1-review/article.md) uses the full cone independently.
+**Correction to the fixed-count analysis.** Sections 17.1–17.3 below supersede the former endpoint-only F25 and the equalities formerly labelled F27, including summaries in earlier manuscripts. F28 has a replacement full-contact proof. Section 17.5 settles the limiting locations for one and two sites. Section 19.1 verifies the admissibility of the specific tests used in §§19–22. Section 25 gives finite-target enclosures. The main large-count theorem in the [journal article](../manuscripts/paper-1-review/article.md) uses the full cone independently.
 
 Source model: [scalar overlapping-plate manuscript at 95613f0](https://github.com/alirezaazimi593-cyber/analytical-1/blob/95613f0c97a99028d6182d2e20e58ed825c7685e/manuscripts/optimal-connector-placement.md). Retain its full unilateral cone, identical periodic Kirchhoff–Love plates, positive fixed clearance, fixed uniform prestress and scalar point-opening springs. No new kinematic or contact constraint is imposed. This continuation answers three different questions: when are the two extreme continuous rows globally optimal, when is their contact-free neighborhood guaranteed for the sharp discrete law, and when is any design incapable of attaining the target? The three thresholds need not coincide.
 
@@ -742,7 +742,7 @@ Denote by $\lambda_1$ the middle site and by $\lambda_2$ the equal antipodal pai
 $$
  J(\lambda_1)>m^2(1-S_c)^2,\qquad J(\lambda_2)>m^2 .\tag{F27}
 $$
-In fact $h(0)\ge(|z_+|+|z_-|)/2\ge\max(\Delta_0|A|,\Sigma_0|B|)\ge m$. Equality throughout would require $\Delta_0|A|=\Sigma_0|B|=m$ and equality in both complex triangle inequalities for $z_++z_-$ and $z_+-z_-$. Thus one endpoint amplitude is zero and the other has modulus $2m$. The affine opening and the amplitude modulus would be $m(1+v)$ and $m|S+P|$, or their reflections. Both possibilities violate §17.1. Compactness and the middle gap bound $(1-S_c)h(0)$ give the first strict inequality. Opposite phases have mean square at least $h(0)^2$, giving the second. These estimates withdraw the earlier equalities. They do not classify the global maximizers.
+In fact $h(0)\ge(|z_+|+|z_-|)/2\ge\max(\Delta_0|A|,\Sigma_0|B|)\ge m$. Equality throughout would require $\Delta_0|A|=\Sigma_0|B|=m$ and equality in both complex triangle inequalities for $z_++z_-$ and $z_+-z_-$. Thus one endpoint amplitude is zero and the other has modulus $2m$. The affine opening and the amplitude modulus would be $m(1+v)$ and $m|S+P|$, or their reflections. Both possibilities violate §17.1. Compactness and the middle gap bound $(1-S_c)h(0)$ give the first strict inequality. Opposite phases have mean square at least $h(0)^2$, giving the second. These estimates withdraw the earlier equalities. Section 17.5 separately classifies the global maximizers.
 
 ### 17.3 Strict comparison at positive loads in the original geometries
 
@@ -785,6 +785,26 @@ $$
 All are positive. This gives the remaining conditions. Conversely these moments integrate every free squared gap exactly as the equal continuous rows, so manuscript §3 gives equality under (5).
 
 Each row needs at least three sites. The Gram matrix of $1,e^{iqx},e^{2iqx}$ is the identity. With just three sites the weighted evaluation matrix is unitary, forcing equal weights by the row norms and cube-root spacing by row orthogonality. Hence six sites suffice and are minimal, with independent origins. All $N\ge6$ with freely chosen strengths can use regular polygons of at least three sites per row and half the mass per row. With identical positive strengths exactly the even $N\ge6$ can attain this slope. Compactness gives a strict deficit at every excluded fixed count. Thus for three through five sites (F25) gives a finite reduction and (F29) proves a strict cost penalty, leaving the maximizing configurations undetermined. Matching a slope does not prove exact finite-load optimality.
+
+### 17.5 Global one-site and two-site placement at onset
+
+[Appendix E of the article](../manuscripts/paper-1-review/article.md) proves the exact two-site result in the notation $\chi=(\Delta_0/\Sigma_0)^2$:
+$$
+ \max_{\#\operatorname{supp}\lambda\le2}J(\lambda)=J(\lambda_2)
+ =\frac{\Delta_0^2}{1+\chi\tau^2},\qquad
+ \tau=\min_{0\le z\le1}\frac{1+P(z)}{S(z)+z}.
+$$
+Equation (E1) is a unique scalar root with a sign bracket, so the minimum needs no optimization search. The sole maximizing family has equal strengths on the middle line, a half period apart. This is strictly above the old $m^2$ because $\tau<1$. In this subsection $B(v)=P(v)+\tau S(v)$ and $n_i$ denotes the phase direction at site $i$.
+
+**Localization at small positive increments.** Let $J_2=\Delta_0^2/(1+\chi\tau^2)$ and $\delta=1-J/J_2$. Near the maximizing family the two weights are at least $1/4$ by compactness. Put $X=\max |v_i|$. The one-half trial loses at least $\tau X$ in the farther gap. In the mixed trial the loss at $-x$ is at least
+$$
+ \tau[x-y+y(B(y)-B(-x))/B(y)]\ge .2x^2,
+$$
+since $B'>.98$, $B(y)\le1.5$ and either $y\ge x/2$ or $x-y>x/2$. Nonnegative gaps below one lose at least as much in their squares. Hence $X^2=O(\delta)$.
+
+Average the trial with its transverse reflection for the same $e$. Each resulting square is $(1+\tau S(v)e\cdot n)^2+(\tau v+P(v)e\cdot n)^2$, within $O(X^2)$ of the center test. Taking $e$ opposite the direction sum gives $|n_1+n_2|=O(\delta)$, since both projections are $-|n_1+n_2|/2$. Replacing $n_2$ by $-n_1$ now costs $O(\delta)$. In the last quadratic of the proof take $s=1-2w$, available near equal weights. Thus $|2w-1|=O(\sqrt\delta)$. For an exact optimum at positive $d$, or any feasible purchase within $O(d^2)$ of (E2), the free test gives $\delta=O(d)$. Heights and weights therefore deviate by $O(\sqrt d)$ and the angular separation by $O(d)$ in fixed units.
+
+**One site.** The middle line uniquely maximizes the one-site coefficient up to translation. Take a minimizing free field for a middle site in the notation of §19.1, rotating the phase to give $H-S(0)|b|$ there. Necessarily $b\ne0$ since $b=0$ gives a normalized square at least one while even the admissible trial $a=0$, $H=|b|=1$, $D=0$ gives $(1-S(0))^2/\gamma<1$ by the directed bounds. At any nonzero $v$ average the two gaps of this field and its transverse reflection, retaining the same phase. The average $H-S(v)|b|$ is strictly smaller, and both gaps are nonnegative. The smaller gap proves strict loss at that height. F27 gives positivity and §19.6 gives an absolutely convergent coefficient, without the former spurious elementary equality.
 
 ## 18. A stronger continuous-row test by projection on a rigid field
 
@@ -839,12 +859,31 @@ $$
 $$
 The least endpoint openings give $H\pm D=|a\pm b|$, hence
 $H^2+D^2=|a|^2+|b|^2$, $HD=a\cdot b$, $D^2\le |b|^2$.
-For upper bounds take a unit $a$ and $b=t a$, $|t|\le1$. Then $H=1,D=t$. On a balanced row the squared work is
+For the endpoint calculation take a unit $a$ and $b=t a$, $|t|\le1$. Then $H=1,D=t$. An upper test on the physical cone also needs the interior check below. On a balanced row the squared work is
 $$
  (1+vt)^2+(P(v)+S(v)t)^2\,a^T Q a,\qquad Q=\mathbb E(nn^T).
  \tag{F32}
 $$
-Divide by $1+\gamma t^2$ to form the quotient. The same expression follows for arbitrary weights by averaging the two opposite carrier phases. In weighted upper tests below we combine the numerator **minus** the proposed value times its denominator.
+Divide by $1+\gamma t^2$ to form the quotient. For a fixed trial direction the same expression follows for arbitrary weights by averaging the two opposite carrier phases. In weighted upper tests below we combine the numerator **minus** the proposed value times its denominator.
+
+**Full-overlap lemma for the upper tests.** Normalize $|a|=1$. If $|b|\le.6$, the endpoint interpolant is feasible on the whole physical interval. Indeed $1\le H\le1.6$, $|D|\le|b|$ and
+$$
+ (H+vD)^2-|va+b|^2=(1-v^2)(1-D^2).
+$$
+Thus $H+vD-|va+b|\ge .2(1-v^2)$ by division by the sum, at most $3.2$. The [whole-overlap check](../verification/analytical_validation/whole_overlap.py) gives $P''(1)<.04$ and $S''(1)<.01$. Positive hyperbolic coefficients and parity bound the absolute curvatures everywhere by these values. Linear interpolation with endpoints $\pm1$ gives
+$$
+ |P-v|+|b||S-1|\le(.04+.6\cdot.01)(1-v^2)/2 .
+$$
+This proves the claim including nonparallel vectors. For arbitrary $b$ the endpoint interpolant need not dominate the modulus. In lower bounds for balanced rows one may still decrease the affine opening to that interpolant. Use cancellation of the linear oscillatory term, so only the nonnegative affine square decreases. For unbalanced rows use the actual opening unless feasibility has been proved.
+
+**Dependency check.** The following list covers the uses of the endpoint construction in §§19–22.
+
+* F32 with $t=-v,-.15$ or small $t$, F33 with $x<.335$, F34 with $x,y<.35$, the identical test $-.4$ and F35 with $|t|\le\sqrt{.002}$ satisfy the lemma. The matching lower arguments in §§19.1–19.4 are balanced. The inequality for the mean square follows by substituting $H^2=|a|^2+|b|^2-D^2$ and $D^2\le|b|^2$.
+* Section 19.6 uses the full maximum, including $|v|>.5$. F36 in §20 works with the physical stable and invisible fields and Hilbert projections. It never uses the endpoint trial.
+* F37 in §21.1 uses $T\le.5/.997$ and $t=\sqrt E\le.5$ even in the nonparallel average. In §21.2 the 12 NEAR boxes use $25|b|^2\le4|a|^2$ before rounding. Rounding the two opening endpoints upwards preserves feasibility. All 10 FAR boxes of F38 and 36 FIVE boxes of F40 have $|t|\le.4$. The check reads the integer lists themselves. Scalar and angular boxes in these estimates bound the values of actual trials. The arbitrary coefficient combinations used for bounding need not themselves represent plate shapes.
+* The F39 tests use $|t|\le x+d_t k$ with $d_t<.1$ and $x\le.4$ in all three branches. The perpendicular five-site trial uses $y<.35$. For F41, $|t|=u\le.5$ or at $a=r$ one uses $0<C\le.25$, $E\ge.6(.24)^2+.1+.3(.997)^2-.001(1.026)>.43$, hence $C/E<.6$. The same trial is retained when reducing $a$. The lower argument is balanced. The later F43 lower bound uses monotonicity of its quadratic correction in the actual endpoint openings, without replacing the gap at an unbalanced site.
+
+These verifications discharge the interior-contact condition for these tests. They do not extend the endpoint rule to all carriers, including the inadmissible trial in §17.1.
 
 A single level always gives at most one. Indeed reflect to $v\ge0$, use $t=-v$ and $|P-vS|\le v$. Strict inequality holds off center. Three balanced sites must occupy one level. A regular triangle at the center gives $H^2+S_c^2|b|^2/2\ge |a|^2+\gamma |b|^2$. Thus $R_3=1$. More generally at the center with zero first moment, equality of the minimum to one is equivalent to $S_c^2 Q\succeq\gamma I$. Necessity follows by taking a small $b$ parallel to $a$ along a least eigenvector.
 
@@ -955,22 +994,14 @@ At $D_0=0.002$, $p\ge0.49$, $s\ge0.99$, direct substitution gives $(1-2C)/2>\max
 
 ### 19.6 Unrestricted coefficients by a convergent algebraic construction
 
-**Correction.** Use the replacement below for the physical cone. The subsequent endpoint-only construction describes the relaxation.
+Use the full contact interval for both the trial and the polynomial approximation.
 
-Use (F25), rescaling the gap by $\Delta_0$. With $\gamma=(\Delta_0/\Sigma_0)^2$ and $M=1+1/\sqrt\gamma$, take unit carrier variables $a,b'$ and amplitude $P a+S b'/\sqrt\gamma$ as a real two-vector. Bound the scaled tilt by a fixed rational $T>3M/(1-\rho)$. Approximate the two scalar coefficients uniformly by rational polynomials so the vector error is at most $\eta\le1$. Keep the full maximum over $[-1,1]$ in $H(c)$, using the polynomial vector there too. The reverse triangle inequality bounds the opening correction error by $\eta$, hence the gap error by $2\eta$ and the squared gap error by $2\eta(4M+4T+2)$. Choose $\eta$ so this is below $2^{-j}$. The graph of the maximum is semialgebraic by universal domination and existence of equality at some transverse coordinate, with a nonnegative square root. Quantifier elimination and the uniform error argument below then apply to the full problem.
-
-**Endpoint relaxation.**
-
-There is also an exact series for the unrestricted initial slope at each fixed count. It does not classify the optimizing shapes. Let $V_N=\max J/\Delta_0^2$. In §19.1 normalize $|a|^2+\gamma|b|^2=1$ and put $M=1+1/\sqrt{\gamma}$. At minimal openings the absolute gap divided by $\Delta_0$ is bounded by $2M$. For any $\varepsilon\le1$, replace $P,S$ by polynomials uniformly within $\varepsilon$, retaining the exact endpoint equations $H\pm D=|a\pm b|$. This changes the normalized gap by at most $M\varepsilon$ and its square by at most $5M^2\varepsilon$. This is a payoff approximation on the **same** free parameter set, so no approximate contact cone is introduced.
-
-For example the shape sums are positive linear combinations of $\sinh(kv)$ for $P$ and $\cosh(kv)$ for $S$ with $k=o r_\pm/2$. For each term of coefficient $c$ a Taylor truncation at degree $m$ loses at most $c e^{kr}(kr)^{m+1}/(m+1)!$. Round the resulting coefficients within the unused error budget by interval arithmetic. For $\gamma$ one can instead use unit variables $a,b'$ with $b=b'/\sqrt\gamma$. To keep the opening equations exact in rational computations, approximate $1/\sqrt\gamma$ within $\delta$ and use the same approximation in both endpoint moduli and the oscillatory term. This changes the exact gap by at most $2\delta$ since the affine part interpolates the two moduli. Take $\delta\le M\varepsilon/4$ and polynomial errors at most $\varepsilon/4$ to keep the total gap error below $M\varepsilon$. All constants for an arbitrary precision implementation require refinement of the free eigenvalue bracket from the isolated fundamental in manuscript Appendix A.
-
-Choose rational upper $M_+\ge M$ and $\varepsilon_j=2^{-j}/(5M_+^2)$, $j\ge1$. Compute the algebraic endpoint $v_j$ of the set of thresholds attained by **some** $N$ nonnegative weights summing to one, heights $|v_i|\le r$ and unit directions $n_i$, **for every** unit carrier $(a,b')$ with the nonnegative endpoint moduli imposed by squared equations. The inequality is the approximating weighted squared gap at least the threshold. This is real polynomial quantifier elimination on compact sets, with no angular mesh. Then
+Use (F25), rescaling the gap by $\Delta_0$. With $\gamma=(\Delta_0/\Sigma_0)^2$ and $M=1+1/\sqrt\gamma$, take unit carrier variables $a,b'$ and amplitude $P a+S b'/\sqrt\gamma$ as a real two-vector. Bound the scaled tilt by a fixed rational $T>3M/(1-\rho)$. Approximate the two scalar coefficients uniformly by rational polynomials so the vector error is at most $\eta\le1$. Keep the full maximum over $[-1,1]$ in $H(c)$, using the polynomial vector there too. The reverse triangle inequality bounds the opening correction error by $\eta$, hence the gap error by $2\eta$ and the squared gap error by $2\eta(4M+4T+2)$. Choose $\eta$ so this is below $2^{-j}$. The graph of the maximum is semialgebraic by universal domination and attainment, using a nonnegative square root. Use positive hyperbolic sums as in §19.4. For a term with coefficient $c$ and scaled rate $k=o r_\pm/2$ bound the degree $m$ truncation error by $|c|e^k k^{m+1}/(m+1)!$ on the full interval. Include $1/\sqrt\gamma$ in the second coefficient function before rounding. Refine the isolated eigenvalue bracket as needed. Compute the algebraic endpoint $v_j$ of the set of thresholds attained by **some** $N$ nonnegative weights summing to one, heights $|v_i|\le r$ and unit directions $n_i$, **for every** unit carrier $(a,b')$ and every $|c|\le T$, with the polynomial maximum imposed as above. The inequality is the approximating weighted squared gap at least the threshold. This is real polynomial quantifier elimination on compact sets, with no angular mesh. Then
 $$
  |v_j-V_N|\le2^{-j},\qquad
  V_N=v_1+\sum_{j\ge1}(v_{j+1}-v_j).
 $$
-The series is absolutely convergent, and an attaining design of the $j$th problem has true normalized deficit from $V_N$ at most $2^{1-j}$. The set of exact optimizers is the set of subsequential limits of designs within $2^{1-j}$ of the approximate optimum, by compactness, continuity and the same uniform bound. This construction establishes convergence only. No large elimination was executed. The elementary values for unrestricted counts three to five remain open.
+The series is absolutely convergent, and an attaining design of the $j$th problem has true normalized deficit from $V_N$ at most $2^{1-j}$. The set of exact optimizers is the set of subsequential limits of designs within $2^{1-j}$ of the approximate optimum, by compactness, continuity and the same uniform bound. This construction establishes convergence only. No large elimination was executed. Sections 21–22 give sharper results at counts three through five.
 
 ## 20. Coupling a segment slope to the invisible field
 
@@ -1049,9 +1080,9 @@ $$
 These contradict the second moment test since $.95^2(.46)>(21/8)^2(.031)$. Hence $E=0$. In every remaining mixed case the perpendicular test gives exactly one and the three vectors are collinear with $\mathbb E(Sn)=0$. Write $n_i=\sigma_i n$ with $\sigma_i=\pm1$. Stationarity at the perpendicular test, varying the angle and then using $b=t a$ with perpendicular $a$, implies
 $\mathbb E(\sigma P)=\mathbb E v=0$.
 Since $\mathbb E(\sigma S)=0$, the singleton sign must have $P/S$ equal to the positive weighted average of the other two ratios. Strict monotonicity forces the singleton to be the middle index and excludes tied heights in this mixed case. Orient $n$ so that only $\sigma_2=-1$. Then $w_2>.49$ and
-$
+$$
  2 w_2P(y)=\mathbb E P\le .005\,\mathbb E|v|\le.0025 ,
-$
+$$
 so $y<.0026$. For small $t>0$ take unit $a$ with $a\cdot n=-t$ and $b=ta$. The gaps are $1+t(v-\sigma P)-t^2\sigma S$ with mean one. Their mean square is
 $1+t^2\mathbb E(v-\sigma P)^2+O(t^3)$.
 But $|v-\sigma P|\le.0052$ on all three sites, and $.0052^2<.00004<\gamma$ in both examples. This contradicts the hypothesized minimum. Thus all optimizers lie on the middle line and are characterized exactly by $\mathbb E n=0$ and $S_c^2 Q\succeq\gamma I$ as in §19.1.
@@ -1256,7 +1287,7 @@ where the last diagonal is by blocks. With $z_1=(a_1,b_1)^T$, $z_2=(H,D,a_2,b_2)
 $$
  z_1^T Xz_1+z_2^T Yz_2+(h-k)(|b|^2-D^2).
 $$
-Indeed summing the reflected pair at height $u$ eliminates just its odd cross term. The correction follows by $HD=a\cdot b$ and $H^2+D^2=|a|^2+|b|^2$. It is nonnegative since $h>k$ and $D^2\le|b|^2$. The [directed check](../verification/analytical_validation/free_sites_certificate.py) recursively takes scalar Schur complements without pivoting. All six pivots exceed $.0013$ for each geometry. Thus both matrices are positive definite. This argument includes nonparallel modes, either vanishing amplitude, affine tilts and every phase. By §17 increasing the endpoint openings cannot reduce the work.
+Indeed summing the reflected pair at height $u$ eliminates just its odd cross term. Here the displayed identity is for the endpoint interpolant only, using $HD=a\cdot b$ and $H^2+D^2=|a|^2+|b|^2$. For the actual affine opening replace the final correction by $(H,D)A(H,D)^T-h|a|^2-2m a\cdot b-k|b|^2$. Its derivatives in the two endpoint openings are $hH+mD\pm(mH+kD)\ge(h-2|m|-k)H\ge0$ since $|D|\le H$. Thus the interpolant gives a lower bound on the correction alone. It is nonnegative since $h>k$ and $D^2\le|b|^2$. The [directed check](../verification/analytical_validation/free_sites_certificate.py) recursively takes scalar Schur complements without pivoting. All six pivots exceed $.0013$ for each geometry. Thus both matrices are positive definite. This argument includes nonparallel modes, either vanishing amplitude, affine tilts and every phase. No squaring of a possibly negative interpolated gap is used in this comparison.
 
 By F26 the constructed design costs strictly less than every balanced equal-strength layout for
 $$
@@ -1264,3 +1295,57 @@ $$
  0<d\le1.2\cdot10^{-7}\ {\rm MPa}\quad(40,10),
 $$
 since $1512d<.0035\Delta_0^2$. In the onset limit the relative saving over the best balanced equal-strength design exceeds $1-1.0185/1.022>.00342$. This is a lower bound on achievable saving. No claim of optimality of the three specified levels is needed.
+
+
+## 25. Positive targets at any fixed count
+
+This gives an alternative to guessing an active set at a positive increment. The output is a convergent construction of the global value and the entire optimizer set. No elementary placement formula at positive load is assumed. Use the periodic reference model, prescribed stress, fixed clearance and $N$ weighted sites (zero weights and collisions allowed). Take $G=1$ in this section. For a probability layout $\lambda$ and budget $K$ define
+$$
+ r(\lambda,K)=\min_{Cu\ge0,\ G=1}(B+K\int (Cu)^2d\lambda),\qquad
+ R_N(K)=\max_\lambda r(\lambda,K).
+$$
+Here $R_N$ is a stress, unrelated to the balanced coefficients in §19. The common wave $w_1=w_2=\cos qx$ gives $r\le R=D_s q^2/t$. At $K>0$ a minimizing sequence with bounded energy is bounded modulo the common gauges. In fact bending controls the nonzero harmonics and the zero harmonic modulo its affine part. The remaining relative affine opening is bounded below at both ends by a uniform negative constant from contact. Its value is bounded above at some permitted site by the purchased mean square and the trace bound. The site stays a fixed distance from both ends, so both affine coefficients are bounded. Compact embedding into continuous functions and strong $H^1$ compactness give attainment, also for varying layouts with $K$ bounded away from zero. A fixed minimizing test gives upper semicontinuity. At zero use the free trial uniformly. Thus $r$ is jointly continuous, and the maximum is attained.
+
+### 25.1 Uniform error for two nested approximations
+
+Use longitudinal modes $|m|\le M$ and piecewise cubic, continuously differentiable transverse coefficients with mesh size at most $h$ on each sheet. Enforce the contact inequality everywhere, including between knots. Let $r_{M,h}$ be the restricted minimum. Set
+$$
+ H=\sqrt{R/[D_s(1-\nu)]},\quad k=Mq,\quad
+ e=H\left(\sqrt{\frac{8}{Lq^3 M^2}}+
+             \sqrt{\frac{2(2M+1)}{3L}}h^{3/2}\right).
+$$
+For $k b\ge1$ define
+$$
+ \begin{aligned}
+ U&=\frac{tH^2}{[(M+1)q]^2}+2\sqrt t\, k h^2 H,\\
+ W&=D_s H^2[2k^2h^2+k^4h^4+
+       2(1-\nu)(2kh+k^2h^2)+4\nu k^2h^2],\\
+ E(K)&=\frac{W+4e\sqrt{KR}+4Ke^2+RU}{1-U}.
+ \end{aligned}
+$$
+Then for $U<1$,
+$$
+ 0\le r_{M,h}-r\le E(K). \tag{F44}
+$$
+All bounds are uniform in the positions and weights.
+
+**Proof.** The summed squared Hessian norm of a minimizer is at most $H^2$. Fourier truncation reduces $B$, loses at most the first term of $U$ in $G$, and changes the gap by at most the first term of $e$. Indeed for a discarded coefficient $f$ of frequency $l=|m|q$, averaging on an interval of length $1/l$ containing the evaluation point gives
+$|f(y)|^2\le2l\|f\|^2+2l^{-1}\|f'\|^2$.
+Apply Cauchy–Schwarz over both sheets and both signs with $\sum_{m>M}m^{-3}\le1/(2M^2)$ and Parseval with factor $L$.
+
+Interpolate the retained transverse coefficients by cubic Hermite polynomials. Only one-dimensional $H^2$ coefficients are differentiated at knots. Write $w$ for the truncation, $p$ for its interpolant and $z=w-p$. Each $z_{yy}$ is orthogonal to every linear polynomial on its cell by the four endpoint conditions. Hence $\|p_{yy}\|^2+\|z_{yy}\|^2=\|w_{yy}\|^2$. Integrating from a knot gives $\|z_y\|\le hH$, $\|z\|\le h^2 H$ and point evaluation bounded per coefficient by $h^{3/2}\|z_{yy,m}\|/\sqrt3$. Summation gives the second term of $e$. Also $\|z_{xx}\|\le k^2h^2H$, $\|z_{xy}\|\le khH$ and $\|z_x\|\le kh^2H$, giving the remaining geometric loss. In the Poisson term write the change as $-\langle z_{xx},p_{yy}\rangle-\langle w_{xx},z_{yy}\rangle$. In the last pairing subtract the cellwise linear interpolant of $w_{xx}$, with error at most $h^2\|w_{xxyy}\|\le h^2 k^2H$ by two Poincaré inequalities. Expanding the other squares gives $B[p]\le B[w]+W$.
+
+Add the constant opening $e$ to repair the entire gap. Its final error is at most $2e$. The spring increment is bounded by $4e\sqrt{KR}+4Ke^2$ by Cauchy–Schwarz. Division by the remaining geometric work, at least $1-U$, proves F44. For $M=2^j$ and $M^2$ equal cells per sheet this is $O(2^{-j})$ on every bounded budget interval.
+
+### 25.2 Recovering the minimum budget and layouts
+
+All finite problems use polynomial constraints. Represent each phase by a unit vector, higher harmonics by powers of its complex coordinate and each transverse piece by its polynomial. Split at both sets of knots. A universal quantifier over phase and transverse position enforces contact. Integrals are polynomial moments by orthogonality. For a trial stress the quantifiers are existence of a layout followed by the inequality for every feasible coefficient vector. Real quantifier elimination computes the finite values, including maxima on closed layout boxes. For the rational benchmark inputs coefficients are in the ordered field generated by $\pi$ (or its real algebraic closure), with polynomial signs decided by transcendence and interval refinement after symbolic zero testing. The error estimate does not depend on efficiency of this elimination.
+
+Take $\sigma_0<\sigma_\star<\sigma_{\rm next}$, below the next distinct free level. Suppose the target is attainable at finite budget. Then $K_N^\star$ is the unique crossing $R_N(K)=\sigma_\star$. Indeed if a fixed layout has equal minima at two distinct budgets at this stress, a minimizer at the higher budget has zero spring work and minimizes at the lower one. It has nonzero projection on the free fundamental by the spectral gap. Add a small positive multiple of that projection with enough constant opening to make the addition admissible. Its cross work in $B-\sigma_\star G$ is strictly negative and the spring cross work vanishes, a contradiction. Using a maximizing layout at the first crossing excludes a plateau of the envelope.
+
+Thus on each bounded budget interval, maximize F44 over layouts and bracket the crossing by strict tests at rational budgets using refined errors. Search pairs of rational budgets in parallel to avoid equality tests. Finite bracketing terminates under the stated attainability condition, which follows near onset for $N\ge2$ by F26 and Appendix E. If $l_j,u_j$ are nested brackets of width $2^{-j}$ or less, then
+$$
+ K_N^\star=l_1+\sum_{j\ge1}(l_{j+1}-l_j),\qquad
+ 0\le K_N^\star-l_j\le2^{-j}. \tag{F45}
+$$
+For the entire set of optimizers retain at stage $j$ the layouts satisfying $r_{M,h}(\lambda,u_j)\ge\sigma_\star$, with the dyadic refinement above and $U<1$. These compact semialgebraic sets are nested by inclusion of the trial spaces and decreasing budgets. Every optimizer belongs to each, and F44 and continuity put every point of the intersection in the optimizer set. Hence the sets converge in Hausdorff distance by compactness. No rate for this last distance is claimed. If finite feasibility is unknown, F45 gives no stopping rule for proving infeasibility. This result supplies an exact limiting construction, not a finite symbolic classification of the optimal coordinates.

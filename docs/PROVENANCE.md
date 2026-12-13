@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Full contact and the two-site limit
+
+Base 46b79525a700ff6e4fe031858e083d7459f29491. The [whole-overlap calculation](../verification/analytical_validation/whole_overlap.py) calls the isolated fundamental and shape normalization in certified_contact.py. It differentiates the two hyperbolic sums in the scaled coordinate, encloses the scalar root by 90 dyadic sign tests and reads the exact integer witness arrays of free_sites_certificate.py. The [proof ledger](AUDIT.md) records the independent checks of the two bounds in the sense of mathematical rederivation within this project. F44–F45 use Fourier truncation, cubic interpolation of the retained coefficients and a constant feasibility lift. No finite-element run or global numerical search is used.
+
 ## Paper 1 calculations and scope of the correction
 
 [Appendix D](../manuscripts/paper-1-review/article.md) combines the rigid square trial of F42 with the pole-subtracted fundamental Green matrix. The [evaluation script](../verification/analytical_validation/article_bounds.py) imports the shape, units and directed arithmetic of certified_contact.py. The rigid trial quotients are checked separately by rigid_square_certificate.py. The two-site test uses the same shape and the stable trace constant in sparse_onset_certificate.py. The [reproduction commands](../manuscripts/paper-1-review/README.md) distinguish these runs from the archived finite-strip estimates.

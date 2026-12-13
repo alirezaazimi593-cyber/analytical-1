@@ -4,7 +4,7 @@
 
 We determine the extra normal stiffness required when a connection between overlapping plates is restricted to $N$ points per period. The plates are identical, carry prescribed longitudinal compression and can separate anywhere in the overlap. We allow arbitrary spring positions and positive stiffnesses within a strip of fixed positive edge clearance. Near an isolated free buckling mode, two inequalities on the transverse shape select a unique continuous optimum consisting of two uniform rows. At a fixed target stress in this range, the minimum excess over the continuous budget $K_\infty^\star$ is
 $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_r N^3)+o(N^{-3})$,
-where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment.
+where $L$ is the period and $D_r$ the relative bending rigidity. The coefficient follows from a lower bound on the force error at arbitrary sites and a matching relaxation calculation for two uniform grids. Each row receives asymptotically half the sites. In one example the excess for 64 aligned sites is 3.02 times the leading estimate. Doubling both overlap and clearance reduces that ratio to 1.58 at the same stress increment. With only two sites and stress tending to free buckling, both examples instead select equal springs half a period apart on the middle line.
 
 **Keywords** — plate buckling, unilateral contact, connector placement, discrete elastic restraints, spectral optimization
 
@@ -208,6 +208,8 @@ $$
                  \|p-p_\tau^*\|_{R^V}^2\right\rangle . \tag{10}
 $$
 
+For clarity, the identity behind (10) is exact before phase averaging. In the $Q$ inner product on $V$, stationarity reads $Q(v_\tau,w)=-\langle p-p_\tau^*,Cw\rangle$ for every $w$. Thus the decrease from $D_\tau$ equals $A_N[v_\tau]=\|p-p_\tau^*\|_{R^V}^2+\sum_i k_i|Cv_\tau(X_i)|^2$. This explains why the dual norm uses the bare band form even though the displacement minimization includes the springs.
+
 ### 6.2 Reduction to two lines
 
 Move each force, retaining its value and phase, to the nearer permitted row. Call the new force $\widetilde p$. The spring layout need not remain feasible under this proof operation. By (8)–(10), $\sum k_i\ell_i=O(\delta)$. For any $1/2<\alpha<1$, the $H^2$ displacement trace is $C^{0,\alpha}$. The mean-square dual norm of the move, after taking the square root, is bounded by a constant times
@@ -304,6 +306,15 @@ $$
 
 For a direct justification, retain $|j|\le M$ first. Distinct retained frequencies do not alias on the same row for $n_r>2M$. The principal matrix is diagonal even when aliases from different rows coincide. Summing $|j+\ell n_r|^{-3}$ over nonzero $\ell$ gives $2\zeta(3)n_r^{-3}[1+o(1)]$. For $M<|j|<n_r/2$, weighted alias energy is bounded by $C n_r^{-3}$ times the squared Fourier tail, by distinct residues. The remaining frequencies, including the Nyquist endpoints, are exponentially small in the compliance norm by absolute summability of the compliance blocks and the uniform trace decay. This proves (13) uniformly by first taking $N\to\infty$ and then $M\to\infty$.
 
+One can quantify the remainder in (13). Section 7.1 gives a block error $O(|m|^{-5})$ after removal of the principal diagonal term. For $|j|<n/2$ the two aliases at $\ell n\pm j$ with $\ell\ge1$ contribute a combined scalar weight $2(\ell n)^{-3}+O(j^2(\ell n)^{-5})$ by Taylor's theorem. The block error, including cross terms bounded by the sum of the two squared components, costs $O(N^{-5})$ after summation. Uniform exponential decay bounds the second frequency moment and the discarded tail. Thus (13) has error $O(N^{-5})$ for count fractions bounded below.
+
+Moreover the trace on an interior row belongs to the periodic Sobolev space $H^{3/2}$ with bounded trace operator. This space is an algebra, as follows by convolution using the summability of absolute Fourier coefficients and the triangle inequality for the frequency weights. For a product $h$ of two traces, the grid error in its mean is bounded by
+$$
+ \sum_{\ell\ne0}|\widehat h(\ell n)|
+ \le (2\zeta(3))^{1/2} n^{-3/2}\|h\|_{H^{3/2}},
+$$
+using weights $(1+m^2)^{3/2}$ in the squared norm. This bound is independent of the grid origin.
+
 ### 7.3 Restoring stability for every admissible field
 
 **Lemma 4 (stability).** A positive sequence $\eta_N\to0$ exists for which (14) makes the grid feasible on the entire cone for all sufficiently large $N$.
@@ -315,7 +326,7 @@ $$
  \tag{14}
 $$
 
-Here $\eta_N$ has units of row stiffness. Choose it positive and tending to zero slowly enough to dominate the uniform remainder. Appendix B gives the exact common-grid alternative when no remainder modulus is available. The additional work cancels (13). The increment changes the residual by only $O(N^{-3})$ in the dual norm.
+Here $\eta_N$ has units of row stiffness. The estimate below gives a specific choice. Appendix B gives a direct test for a specified count. The additional work cancels (13). The increment changes the residual by only $O(N^{-3})$ in the dual norm.
 
 The row grid forms converge in operator norm on the energy space by uniform Hölder continuity of bounded traces. Hence the corrected complement $H_N=(Q+S_N)|_{F_c}$ is coercive and its inverse converges to $H^{-1}$. For any admissible $u_a+v$ at the same $a$, the variational inequality gives $Q_*(u_a,v)\ge0$. With $\delta S$ now the corrected work difference, completion of squares yields
 
@@ -325,6 +336,8 @@ $$
 $$
 
 On $U$ this is nonnegative for large $N$ by (13)–(14) and the positive lower bound on $\sum_r\psi_r(a)$ near the critical set. Away from a smaller neighborhood $\Phi$ has a strictly positive margin. Operator convergence and compactness suffice. The case $a=0$ follows from complement coercivity. Positive homogeneity covers all amplitudes. Taking $n_r=N/2+O(1)$ and summing (14) gives $16\cdot2\zeta(3)\gamma b_*^2$ as the upper coefficient, equal to (12). Substitution of (9) proves (7).
+
+In particular one may take $\eta_N=b_*/N$. Indeed the trace estimate gives $\|H_N^{-1}-H^{-1}\|=O(N^{-3/2})$ by the resolvent identity. The uncorrected residual has norm $O(N^{-3/2})$, so changing the inverse or adding the $O(N^{-3})$ residual correction changes its squared dual norm by $O(N^{-9/2})$. The grid error on the unperturbed row squares is exponentially small. The positive margin $b_*N^{-4}\sum_r\psi_r(a)$ therefore dominates all remainders on $U$. This gives an explicit asymptotically sufficient purchase without specifying the first feasible count.
 
 ## 8. Analytical evaluation and order of limits
 
@@ -447,13 +460,7 @@ For a prescribed target in the theorem's range, the design calculation begins wi
 
 Two restrictions matter in interpreting the result. First, the clearance stays positive as $N$ increases. Moving a row toward a free edge on the scale of the pitch changes the local compliance problem. Second, the target is fixed as the count increases. The theorem does not rank all layouts with a small prescribed number of screws as the target approaches free buckling. In particular, the equal count split is an asymptotic conclusion.
 
-**A two-site counterexample.** In either geometry of Section 8.5 let $\Sigma=\phi_1+\phi_2$, $v=2y/o-1$, $P=F/\Delta_0$, $S=\Sigma/\Sigma_0$ and $m^2=(\Delta_0^{-2}+\Sigma_0^{-2})^{-1}$. At $G=L$ the free oscillatory gap has amplitude $AF+B\Sigma$ with $|A|^2+|B|^2=1$. The affine opening at the middle is at least $\max(\Delta_0|A|,\Sigma_0|B|)\ge m$ by averaging the endpoint constraints. Two equal sites there, separated by $L/2$, have mean square at least $m^2$. Removing the stable part $f$ and repairing the gap as in Section 3.2 changes the root mean square by at most $C\|f\|$. Minimizing $c\|f\|^2+K(m-C\|f\|)_+^2$ at fixed carrier gives $Km^2-O(K^2)$. Thus a budget $Ld/m^2+O(d^2)$ suffices on the middle pair.
-
-For one site on each extreme line use the free trial
-$$
- g=\Delta_0[1+v/2+(P+S/2)\cos(qx-\theta)] .
-$$
-This trial has $G/L=1+(\Delta_0/\Sigma_0)^2/4$. On the full overlap $P'\ge0.995$ and $|S'|\le0.01$ in the variable $v$. Both bounds follow from the positive hyperbolic sums in (4) by checking $P'(0)$ and $S'(1)$. Hence $P+S/2$ has derivative greater than $1/2$. Comparing with $\pm(1+v/2)$ from the respective endpoints proves nonpenetration everywhere. At $v=-1/2$ the absolute oscillatory coefficient is below $0.01$. At $v=1/2$ it exceeds $0.98$. Choose the latter cosine equal to $-1$. Both gaps are then below $0.76\Delta_0<0.79m$. If both sites occupy one extreme, reflect it to the negative side. Testing this field gives the lower budget bound $Ld/(0.79m)^2$ for either extreme layout, irrespective of the weights. Thus the middle pair costs strictly less for sufficiently small positive $d$. This comparison does not identify the exact optimum at two sites.
+At fixed count two the order of limits changes the placement decision. Appendix E proves that the unique optimal limiting design in both examples places two equal springs on the middle line half a period apart. Its cost divided by $d$ tends to 46703.66745 and 16631.87943 N/(mm MPa), respectively. In contrast, a design restricted to the two outermost levels has a strictly larger leading cost by compactness. The proof tests the gap throughout the overlap. Checking only its two endpoints gives a different coefficient.
 
 Finally, the design variable is incremental normal stiffness under prescribed compression. A prediction for a fabricated connection would require a model for the load path, the fastener footprint and its force–displacement law, together with the relevant geometric imperfections. The calculated stiffness budget is a property of the stated stability model.
 
@@ -512,7 +519,7 @@ Both signs of $\ell$ contribute and $\Gamma(3)=2$. The minimum of $\alpha_1^{-3}
 
 For (13), an unshifted grid of $n$ points acts on a trace mode by $n^{-1}\sum_{i=0}^{n-1}e^{2\pi i(j-m)i/n}=\mathbf1_{n\mid(j-m)}$. Adding an origin $\theta_r$ multiplies this by $e^{i(j-m)\theta_r}$. Subtracting the continuous work removes $j=m$. The squared force scale is $b_*^2$. The two tails give $2\sum_{\ell>0}\ell^{-3}$. This independently reproduces the coefficient in the upper bound.
 
-**Reproducing the attaining design at a specified count.** Equation (14) is an asymptotic existence construction. There is an alternative requiring no choice of the unknown dominating sequence. For $N\ge2$ take $n_1=\lfloor N/2\rfloor,\ n_2=N-n_1$ and set
+**Reproducing the attaining design at a specified count.** The explicit margin in (14) suffices for all sufficiently large counts. To test a given count directly, use the following common-density construction. For $N\ge2$ take $n_1=\lfloor N/2\rfloor,\ n_2=N-n_1$ and set
 
 $$
  T_N[u]=\sum_{r=1}^2\frac{L}{n_r}\sum_{i=0}^{n_r-1}g(x_{ri},y_r)^2,\quad
@@ -614,6 +621,55 @@ $$
  \frac{2Ld}{\min\{2(\Delta_\epsilon^2-dC_-),\,\Sigma_\epsilon^2-dC_+\}}. \tag{D2}
 $$
 This argument certifies feasibility without assuming that either sector has a prescribed contact set.
+
+## Appendix E. Two sites at the onset of buckling
+
+Use the two geometries of Section 8, with all positions and positive strengths free. Write $v=2y/o-1$, $P=F/\Delta_0$, $S=(\phi_1+\phi_2)/\Sigma_0$ as functions of $v$, and $\chi=(\Delta_0/\Sigma_0)^2$. For $0\le z\le1$ put
+$$
+ T(z)=\frac{1+P(z)}{S(z)+z},\qquad
+ \tau=T(z_*),\qquad
+ P'(z_*)[S(z_*)+z_*]=[1+P(z_*)][1+S'(z_*)]. \tag{E1}
+$$
+Primes here mean derivatives in the dimensionless coordinate. The root in $(0,1)$ is unique.
+
+**Theorem 2.** At fixed count two, as $d\downarrow0$,
+$$
+ K_2^\star=\frac{Ld}{\Delta_0^2}(1+\chi\tau^2)+O(d^2). \tag{E2}
+$$
+The unique layout attaining this first-order coefficient, up to translation and interchange, has equal weights, both heights $o/2$ and longitudinal separation $L/2$. Every sequence optimal to first order approaches this family.
+
+**Shape estimates.** The positive hyperbolic sums in Section 3 give $P(1)=S(1)=1$, $P$ odd, $S$ even, with nonnegative derivatives on $[0,1]$. Direct interval substitution gives
+$$
+ P'(0)>.995,\quad S(0)>.997,\quad S'(1)<.01,\quad
+ 0<\chi<.001,\quad P'''(0)S(0)>P'(1)S''(1)+2S'''(1).
+$$
+Thus the numerator $N$ of $T'$ with denominator $(S+z)^2$ satisfies $N''=P'''(S+z)+P''(1+S')-P'S''-(1+P)S'''>0$. The same substitution gives $N(0)<0<N(1)$. Hence there is one crossing, a strict minimum of $T$, and $.99<\tau<1$ since $P(z)\ge.995z$ and $T(1)=1$. The two values of $\tau$ are approximately $0.999933795$ and $0.999721312$, respectively.
+
+**Reduction to free fields.** In units of $\Delta_0$ write the free gap and normalization as
+$$
+ H+Dv+(P(v)a+S(v)b)\cdot n,\qquad
+ G/L=|a|^2+\chi|b|^2,\qquad n=(\cos qx,\sin qx).
+$$
+Here $a,b$ are real two-vectors local to this proof. For a probability on the sites let $J$ be the minimum physical mean square gap at unit normalization $G/L=1$, subject to $H+Dv\ge|Pa+Sb|$ everywhere. The minimum exists and depends continuously on the design. Indeed $H\ge|D|$, the oscillatory part is uniformly bounded and the permitted strip has $|v|\le1/2$, so large $H$ can be discarded uniformly.
+
+A free trial requires $KJ\ge Ld$. Conversely at unit carrier normalization the stable component has target work $X^2$ controlling its squared energy norm uniformly for small $d$. Absorb the relative affine part into the free field. Removing the stable component and adding a constant opening to repair contact changes the root mean square gap by at most $C X$, uniformly in the design, by the trace bound. Total target work is therefore at least
+$$
+ -Ld+X^2+K(\sqrt J-CX)_+^2\ge -Ld+\frac{KJ}{1+KC^2}.
+$$
+Zero carrier needs no estimate. Thus maximizing $J$ determines the leading cost, with a quadratic remainder wherever $J$ is bounded away from zero.
+
+**Middle pair.** By homogeneity set $H=1$, possible since $H=0$ forces both endpoint amplitudes to vanish. Write $A=|a|$ and resolve $b$ along $a$ with scalar component $u\ge0$, reflecting the transverse coordinate if necessary. For $A=0$ choose the axis along $b$. The endpoint tests give $A\le1$, $D\ge A+u-1$ and $|a+b|+|a-b|\le2$. The last inequality describes the ellipse with foci $\pm a$, so $u\le1$ and $|b|^2-u^2\le(1-A^2)(1-u^2)$, also in the degenerate case $A=1$. Project the constraint at $-z_*$ along this axis. It gives
+$$
+ (S(z_*)+z_*)u\le 1+P(z_*)A+z_*(1-A),
+ \qquad u\le\tau+1-A .
+$$
+Consequently $|b|^2\le\tau^2+4(1-A)$ and $A^2+\chi|b|^2\le1+\chi\tau^2$. The equal antipodal middle pair has normalized mean square at least one in these units, since its oscillations cancel in the mean.
+
+For any unit $e$ take $a=e$, $b=\tau e$, $D=\tau$. This field is feasible. At $v=-z$ the upper amplitude inequality follows from $\tau\le T(z)$ and the lower one from $P(z)\le z\le S(z)$. At $v=z$ use $P(z)\le z$, $S(z)\le1$ and $\tau\le1$. Taking $e$ perpendicular to the pair makes both gaps one. Hence $J=\Delta_0^2/(1+\chi\tau^2)$ there.
+
+**All competing layouts.** Keep this trial and write $B(v)=P(v)+\tau S(v)>0$ on the permitted strip. If both sites are in one closed half, reflect to make their heights nonpositive and take $e$ with both phase projections nonpositive. Both gaps are at most one and any off-center site gives strict inequality. For mixed heights reflect and reorder to write them as $-x,y$ with $0<y\le x\le1/2$. Put $c=\tau y/B(y)<1$. Choose $e\cdot n_2=-c$ and the sign of the perpendicular component so $e\cdot n_1\le-c(n_1\cdot n_2)\le c$. Since $B(-x)<B(y)$, the first gap is strictly below one and the second equals one. Thus no off-center design ties the middle pair.
+
+At the center, two directions which are not opposite admit a common strictly negative projection. For opposite directions of weights $w,1-w$, the mean square is $1+2(2w-1)s+s^2$ with $s=\tau S(0)e\cdot n_1$. Small signed $s$ improve the test unless $w=1/2$. This also excludes a single site. Compactness and continuity of $J$ now give the sequence assertion. The theorem concerns the limiting layout. It does not assert that its positions remain exactly stationary under every finite change of stress.
 
 ## References
 
