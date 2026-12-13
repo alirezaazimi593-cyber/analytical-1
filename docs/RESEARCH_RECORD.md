@@ -119,3 +119,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 [Manuscript §§8.42–8.44](../manuscripts/optimal-connector-placement.md) give two-sided rigid ceiling enclosures, a larger extreme-row interval and the sharp fifth-order exclusion cost. [A35–A37](AREA_FORMATION.md) include a comparison of two optimal designs valid on positive bands at arbitrary multiplicity. [U56–U58](FINITE_PITCH_CONTACT.md) extend the elementary ratio interval, prove a strict improvement by pitch mixing and remove continuous weight and phase searches for specified periodic lists. [G47–G51](GENERAL_SPECTRAL_CONTROL.md) cover a hard continuum step and a separate coupled vector time limit. The two reference signs above C21's lower thresholds remain open.
 
 [A38](AREA_FORMATION.md) separates the quadratic and cubic prices for excluding an interior concentrated row, including the exact coefficient at a flat maximum.
+
+## First-paper continuation
+
+[Sections 8.57–8.59](../manuscripts/optimal-connector-placement.md) include the F23 reference exclusions, U60 finite-pitch coefficient and D15–D19 component-count criterion. The abstract and conclusion state the external input for sharp triangular equality explicitly. The [roadmap](ROADMAP.md) retains unresolved high-load signs, nonresonant penalties and proof limitations.

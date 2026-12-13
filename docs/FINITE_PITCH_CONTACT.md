@@ -632,3 +632,47 @@ decreasing in y since $c+\log x\le c$. Thus use the full expression at $Y=\min(.
 The [extension certificate](../verification/analytical_validation/pitch_margin_extension.py) starts at the closed box $[.19,.20]\times[.75,1.13]\times[0,.321]$. It discards boxes with no possible positive deficit, or accepts boxes whose directed lower S exceeds the upper B or upper E_1. To bound L_1 use 260 consecutive w intervals of width .005, upper P from the right endpoint through .275, upper .28 on the turning interval, upper P from the left endpoint from .28 onward. Monotonicity follows by differentiating P: the sign changes at $\log w+1+w=0$, between .275 and .28, with both bounds verified. The lower R_1 is its lower logarithm formula at the left endpoint, or one at zero. The two arguments of L_1 increase in the relevant variables, and rounding them down to multiples of 1/1000 preserves the upper bound (L_1 is nonincreasing in both since R_1>=1). For each w box multiply the upper positive bracket by its right endpoint. The original rational Taylor log/exp bounds are used. Bisect the longest side in c,x,u in that order for ties. All 1244 terminal boxes are accepted or discarded; no unresolved depth guard is reached. [Raw output](../verification/analytical_validation/pitch_margin_extension_results.txt). Attempts at lower endpoints .16, .18 and .185 did not certify the complete box inequality with the tested bounds and depth guard. They are not counterexamples to the theorem, and no stronger interval is claimed.
 
 Consequently the positive-loss margin is strictly positive across the new interval. Sum over complete enclosing gaps exactly as in U38 and U56; the pointwise exterior loss is absorbed before the density averaging. For the matching upper bound use the staggered lists of U54 since $c>0$. Together with U56 this proves U59. It does not locate the actual final validity endpoint or classify optimal patterns beyond it; U55 and U57 still apply.
+
+## 17. A Gaussian test for the discarded quadratic work
+
+Retaining part of the positive quadratic term improves U59 to
+$$
+ \boxed{\mathcal C(r)=r^2/8+\tfrac32(\log(8/r)-3/2),
+ \qquad 0<r\le8\exp(-8/5).}\tag{U60}
+$$
+Equality on attaining periodic mixtures has the same spacing and staggering condition as U37. The new ingredient is an explicit test in the dual norm U33. No external planar minorant is needed here.
+
+Use the notation of §§13 and 16, with $1/10\le c\le2/5$. The tangent is negative for $x<3/4$ by the same convex endpoint test, now checked at $1/10$ and $2/5$. On $x\ge3/4$ the no-loss margin $S$ is strictly positive except at $x=y=1$. For $x<1<y$ retain the larger coefficient $8(2+3c)$ of $(x-1)^2$ available in §13. Its product with $2c$ exceeds $25/9$. For $y<1<x$ the product $8(1+c)3c$ exceeds one. These are the two strict quadratic tests with the same cross bounds as before.
+
+In a gap scaled to $[0,1]$, write $\omega_0=(1-u)\delta_0+u\delta_1$ and $\eta=\omega-\omega_0$ for any competitor on the exterior with the same moments. Let $d(j)$ be the chord minus the potential of the bracketing rule for the kernel $s^2(\log|s|+a)$, $a=c+\log x$, as in §16. The actual decrease in U30 divided by $(2x)^2$ is
+$$
+ \int d\,d\omega-\|\eta\|_*^2 ,
+$$
+where the norm uses U33 in unit-gap coordinates. Indeed the factor one half in the kernel cancels the two in the linear variation, and rescaling the quadratic logarithm changes the kernel by a quadratic whose integral against $\eta\otimes\eta$ is zero.
+
+Put $F(j)=1-\exp[-j(j-1)]$, which vanishes at both anchors and is nonnegative on both exterior rays. The Fourier transform of its nonconstant part has modulus $\sqrt\pi\exp(1/4-\xi^2/4)$. Thus
+$$
+ |\eta(F)|^2\le \|\eta\|_*^2\frac{1}{2\pi^2}
+ \int_{\mathbb R}|\xi|^3\pi e^{1/2-\xi^2/2}\,d\xi
+ =\frac{2\sqrt{\mathrm e}}{\pi}\|\eta\|_*^2
+ <\frac{11}{10}\|\eta\|_*^2
+$$
+for nonzero $\eta$ (the weak inequality suffices). For $q\ge0$ complete the square with multiplier $(1-u)q$. An upper bound on the normalized decrease is
+$$
+ \int[d-(1-u)q F]\,d\omega+\tfrac{11}{40}(1-u)^2 q^2 .\tag{U61}
+$$
+This bound is simultaneous for every rule, including those with many sites outside the gap.
+
+A positive deficit still requires $a+1.28u<.28$, hence $x<1.21$, $a>-.19$ and $u<.37$. Define
+$$
+ t=(a+u)/(1-u),\qquad
+ C(v)=\frac{1+v/2+v^2/6}{1+v+v^2/2+v^3/6},\quad
+ L_q(t)=\max_{0\le w\le1.5}w[P(w)-t-qC(w(1+w))]_+ .
+$$
+Since $1-e^{-v}\ge v C(v)$ for $v\ge0$ by the exponential Taylor lower bound, the left-ray integrand of U61 at $j=-w$ is at most $(1-u)(1+w)L_q(t)$. Above $1.5$ the original deficit is nonpositive by $P(w)\le-(w-1)/(1+w)$ and $t\ge a$. On the right ray the original deficit is at most $-w(1+w)(a+1-1.28u)$, where the last factor exceeds $.336$. The certificate bounds $L_0(-.19)<.33$. Thus the same affine majorant $(1-u)(1-j)L_q(t)$ works also for $j=1+w$. Integration uses the prescribed mean. Twelve times the actual loss is therefore bounded by
+$$
+ E_q=48x^2(1-u)^2\left(L_q(t)+11q^2/40\right).\tag{U62}
+$$
+The previous $B$ bound in §13 remains valid.
+
+**Closed-box certificate.** The final block of [pitch_margin_certificate.py](../verification/analytical_validation/pitch_margin_certificate.py) proves $S>\min(B,\min_q E_q)$ on every box with possible loss. It uses zero and $q=(6+4i)/100$ for $0\le i\le9$. Different boxes may choose different tests. The starting box is $[.10,.40]\times[.75,1.21]\times[0,.37]$. The upper grid for $P$ in §13 now extends through $1.5$. Use $C$ at each right endpoint since its derivative is negative there and throughout $v\ge0$ by direct differentiation. Round $t$ down as before. With $Y=4XU$ use $D(\min(1,Y))$ and bound the cross term below by the minimum of $1/X-1,(1-Y^2)(1/x-1),(1-Y^2)(1/X-1)$, covering both sides of one. All other lower bounds on $S$ are unchanged. The exact rational recursion completes with 379 terminal boxes. The U38 midpoint sum gives the lower bound, and U54 attains it. The result does not extrapolate a staggered optimum beyond the certified interval.

@@ -638,3 +638,32 @@ The [65-digit script](../verification/analytical_validation/positivity_joint_cer
 |40,10|0.014090|3282|0|113272|1702|
 
 The inherited F17 lower ceiling bounds exceed both new endpoints. All boxes were accepted by strict margin, without needing an infeasible-box exclusion. The necessary budget floors are lower integer floors of the A9 expression, not rounded-to-nearest. Thus every positive fixed target through these endpoints has unique global extreme-pair placement, strict inward cut slopes and the U2 sharp inverse-cube coefficient. The remaining strips are still unresolved; failure of this sufficient screen above the endpoints gives no actual exposure sign.
+
+## 15. Joint rationalization with the endpoint amplitude retained (F23)
+
+Use §14 with $s=1-v^2$, $j=(1-d/d_U)/(1-d/\Gamma)$ and put $a=F^2/(2R_b^2)$. The comparison of the remaining harmonic norms at a putative interior tie uses the sum of the two square roots in §14. Keep the current $h$ in **both** roots. For $p=\min(h,\sqrt{jh})$ the normalized upper bound is
+$$
+ \frac{\sqrt{s-h}}2\left(p+\sqrt{p^2-a}\right).
+$$
+Indeed the actual endpoint rms is at most $R_b p$ and the nonfundamental endpoint norm is at most $\sqrt{R_b^2p^2-F^2/2}$. The first square root at the tie threshold is bounded by the endpoint rms. All arguments are nonnegative on the feasible range of F22.
+
+There are two elementary upper bounds obtained by maximizing the two branches separately on their full real domains within $[0,s]$. Write
+$$
+ h_a=(4s-\sqrt{4s^2-3a})/3,\qquad h_b=s^2/(2s-a/j),
+ \qquad T(h,p)=\tfrac12\sqrt{s-h}(p+\sqrt{p^2-a}).
+$$
+On the linear branch the sign of the logarithmic derivative is the sign of $2(s-h)-\sqrt{h^2-a}$. On the square-root branch it is the sign of $s-h-\sqrt{h(h-a/j)}$. Both are decreasing through zero, giving $h_a,h_b$. With $a=0$ the same formulas hold by continuity. If $s=0$ the maximum is zero. The previous feasibility test ensures $a\le\min(s^2,js)/2$. Thus in F22 it suffices to replace its entire factor following $C_f\sqrt d$ by
+$$
+ \boxed{\min\{\eta\sqrt{s-h_c}\min(h_c,\sqrt{jh_c}),
+ T(h_a,h_a),T(h_b,\sqrt{jh_b})\}.}\tag{F23}
+$$
+Taking separate maxima can overestimate the required maximum, which is safe for strict exclusion. Each new maximum increases weakly with $s,j$ and decreases weakly with $a$ by comparison of the objective and inclusion of its real domain. For the closed boxes take the same adverse bounds as F22, with lower $a$ computed from the endpoint amplitude lower bound. The displayed stationary points are enclosed by interval operations, not rounded sample locations.
+
+The [65-digit interval check](../verification/analytical_validation/positivity_joint_certificate.py) continues from F22 using eight closed load pieces in each geometry. Its additional run gives
+
+| $(o,e)$ mm | New endpoint MPa | Terminal boxes | Infeasible | Floor of $10^{14}$ times margin | Necessary budget floor N/mm |
+|---|---:|---:|---:|---:|---:|
+| 20,5 | 0.019790 | 7611 | 0 | 98 | 13615 |
+| 40,10 | 0.014120 | 8761 | 0 | 9792 | 1733 |
+
+The [output](../verification/analytical_validation/positivity_joint_certificate_results.txt) records both continuations. F17 and F22 together with F23 prove strict extreme-pair placement, strict inward slopes and the sharp U2 two-row coefficient through these endpoints. Failure of a sufficient test above them cannot certify a transition.

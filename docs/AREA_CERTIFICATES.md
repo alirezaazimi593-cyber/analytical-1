@@ -256,3 +256,14 @@ $$
  \quad (o,e)=(40,10).
 $$
 Here stress is MPa and stiffness N/mm. For $k_0=1$ the full-load C17 bounds become $13389^2/13390^3$ and $1702^2/1703^3$. The ceilings themselves are inherited enclosures, not exact values; these restrictions and upper bounds do not decide the signs in the remaining attainable strips.
+
+### 9.7. Amplitude-dependent denominator
+
+[F23](FINITE_LOAD_PLACEMENT.md) sharpens the necessary restrictions to
+$$
+ \boxed{\begin{array}{lll}
+ (20,5):&0.019790<d<d_I<0.021055,&K>13615,\\
+ (40,10):&0.014120<d<d_I<0.016048,&K>1733 .
+ \end{array}}\tag{C22}
+$$
+Use MPa for increments and N/mm for stiffness. The floors come from the increasing A9 bound using $2L/\beta$ at $L=1000$ mm. At reference stiffness one N/mm, the C17 upper bounds are now $13615^2/13616^3$ and $1733^2/1734^3$ by the decreasing envelope of §6. The upper stress enclosures imply row-only coverage greater than 93.99% and 87.98% respectively. No numerical value of the actual ceiling or sign in the remaining strips is inferred.

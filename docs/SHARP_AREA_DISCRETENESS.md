@@ -295,3 +295,95 @@ $$
  \frac{K^2|\Omega|}{(\int_\Omega \rho^{2/3}dA)^3}\ge1 .}\tag{D13}
 $$
 Equality requires no row mass and constant positive areal density almost everywhere, by Holder. In the area regime a finite number of atomic row components are not a source of an additional inverse-square rounding penalty when at-most counts are allowed; D11 is the reason. They still consume their fixed fractions of the sites. D10 is not a claim that the reference geometries actually possess a positive band. The sign of C17 remains open outside F22.
+
+## 10. Connected support, vanishing density and exact integer counts
+
+Use the fixed target, positive clearance, simple carrier orbit and coercive complement of §9. All displacements are still full plate fields. A component here means a **connected component of the transverse support**, with its endpoints included. The following extension distinguishes attachment from separation.
+
+Suppose there are finitely many components, each either a single row or a nondegenerate closed interval. On the latter allow finitely many positive row atoms, including at the ends, and a finite partition into subintervals with continuous strictly positive areal density in the interior of each. Assume finite one-sided limits, possibly zero or unequal. Split at all atoms. The one-sided condition at each end of a subinterval, in physical distance $z$ from that end, is
+$$
+ \rho\ge c z^\alpha,\qquad c>0,\qquad 0\le\alpha<2
+ \tag{D14}
+$$
+in some neighborhood, with constants allowed to differ. Alternatively one may omit D14 on a side if the actual squared critical gap has uniform longitudinal coefficient bound $C(1+|k|)^{-p}$ there and D14 holds with $\alpha<p-3$, $p\ge5$. The universal case uses T5. A further version for faster Fourier decay is specified below. Let $p_j$ now denote the **whole component mass** divided by $K$, not the separate row or subband proportions. Put
+$$
+ \mathcal A=\frac{\mathcal Q_2 K^2|\Omega|}{D_r},\quad
+ \mathcal B=\frac{Q_\triangle K^2|\Omega|}{D_r},\quad
+ d_n=\operatorname{dist}_\infty(np,\mathbb Z^s).
+$$
+Here $s$ counts connected components and the positive area is nonempty. Write $K_{[n]}^{=}$ for the infimum with exactly $n$ equal springs, allowing their common stiffness to be optimized. There are constants $c_*,C_*>0$ independent of the integer sequence such that
+$$
+ \boxed{\mathcal A+c_* d_n^2-o(1)
+ \le n^2(K_{[n]}^{=}-K)
+ \le \mathcal B+C_*d_n^2+o(1).}\tag{D15}
+$$
+Thus D10 holds for at-most counts in this class. Under scalar input G, the following equivalence holds on every subsequence:
+$$
+ \boxed{ n^2(K_{[n]}^{=}-K)\longrightarrow\mathcal A
+ \quad\Longleftrightarrow\quad d_n\longrightarrow0. }\tag{D16}
+$$
+In particular a connected band with attached or embedded rows has the sharp coefficient for every count tending to infinity. For separated components the liminf is $\mathcal A$ and the limsup is strictly greater under G. Indeed D11 gives recurrence, but convergence of $np$ to zero on the torus for all successive integers would imply $p=0$ on that torus. This argument gives a strict arithmetic obstruction even if there are unused exposure maxima in the gaps.
+
+### 10.1. Paying for a missing integer in addition to the area term
+
+Here is a useful strengthened D3. For a feasible sequence with excess $O(n^{-2})$, let $\Delta=\mu_n-\mu_*$ and fix finitely many smooth transverse tests $\chi$ supported strictly in the physical overlap. For each of these tests,
+$$
+ n^2\delta_n\ \ge\ \mathcal A+
+ c_\chi\left(n\int\psi\chi\,d\Delta\right)^2-o(1),
+ \qquad c_\chi>0 .\tag{D17}
+$$
+As in D3 use the Riesz field $q$ on finitely many small interior squares and add $a\chi/n$ to the multiplier $tq$ in the relative variation. Both signs of $a$ are admissible for large $n$ for bounded parameters. U6 bounds $n\int\psi\chi\,d\Delta$ (or apply the two signs directly to U5). The extra averaged linear gain is $2a n\int\psi\chi\,d\Delta$ in the scaled inequality and the quadratic cost is bounded above by $C_\chi a^2$ with $C_\chi$ fixed positive. The cross term vanishes in the successive limits of small squares. Indeed $nq$ has bounded $H^2$ norm and $H^1$ norm $O(l)$, so it tends weakly to zero in $H^2$ as the maximum side $l$ tends to zero, uniformly for the admissible $n$ by the clamped estimates. Multiplication by a fixed $H^2$ field preserves weak convergence by the two-dimensional product bound. Compactness of translates gives uniformity and the spring cross term is controlled by the sup bound $O(l)$. Thus after optimizing $a$ one retains a strictly positive multiple of the squared scalar defect in addition to the D3 contribution. More formally pass to a subsequence realizing the lower limit of the difference in D17, then apply D3 and D8 on each fixed family, exhaust the positive bands with $l\downarrow0$ and send the density oscillation to zero. The finitely many atom levels do not reduce the exhausted area. This proves D17 simultaneously for any fixed finite list by taking the minimum constant and the maximum squared defect.
+
+Choose one cutoff per component equal to one in a small closed neighborhood and zero outside a larger disjoint neighborhood. Choose a further nonnegative test supported away from the support, one on the remaining compact part of the permitted strip outside the small neighborhoods. By U5 every actual point has $M-\psi=O(1/n)$ since its mass is $(K+\delta_n)/n$. If even one lies in the remaining part, the extra test gives a scaled defect at least $KM/2$ for large $n$. Otherwise all points have definite component labels. For the component tests the scaled defect is
+$$
+ MK(n_j-np_j)+O(1/n)
+$$
+by U5 applied to the **sum** of the exposure deficits. Taking the largest defect proves the lower bound since $d_n\le1/2$. This also shows that at sharp equality all points eventually lie in any fixed neighborhood of the support, even if that neighborhood omits some exposure maxima.
+
+### 10.2. Transfer rounding within one connected component
+
+Choose integers $n_j$ summing to $n$ with $\max|n_j-np_j|\le C_s d_n$. Indeed if $sd_n<1$ use nearest integers, otherwise use cumulative rounding. With $k=K/n$ rescale each component to mass $n_j k$. The signed smooth-scale error has total variation $O(d_n/n)$, zero total mass and zero diagonal work on each translate, as in §9.1. In a band component round the mass of every atom **up** to the next multiple of $k$, taking the missing amount from one incident continuous interval. At each internal join between positive pieces round the cumulative mass to an integer multiple of $k$ by transferring at most $k$ between its two sides. Equivalently, after the atoms are rounded, round cumulative continuous masses in order and put each correction on a shrinking collar of the corresponding join. For a positive increment add uniform longitudinal mass distributed proportionally to the density on that collar and subtract it on the opposite side. Use disjoint one-sided collars each of continuous mass $\sqrt n\,k$ before correction. They exist and shrink by positivity on each open piece. The relative density change is $O(n^{-1/2})$ and nonnegativity holds. If a collar is used twice, combine the two corrections, each of size at most $k$. Components consisting of a single row need no such repair.
+
+All these internal transfers have norm $o(1/n)$ on $H^2$ tests by uniform continuity of its unit ball on the compact plate, and have exactly zero orbit diagonal since the exposure is constant on the entire component. Thus each continuous piece now carries an integer number of equal masses without shifting its ends. These transfers are intermediate continuous comparisons only. Physical atoms use uniform longitudinal grids with their assigned counts. Touching a positive band causes no leading cross term because the atomic grid error is $O(n^{-3/2})$ by U9 before combination. The continuous rescaling error of order $d_n/n$ has negligible cross term with the regular area construction: multiplied by $n$ it lies in a fixed finite-dimensional bounded set of functionals for each translate, whereas the scaled regular error is weakly null by §9.4. Uniformity follows from compactness of the orbit. This yields a quadratic, rather than linear, upper penalty in D15.
+
+### 10.3. A count construction at a low-density end
+
+Trim a short interval of length $\ell$ at any vanishing end and move its **inner** boundary to a cumulative integer quantile, a shift $O_\ell(1/n)$. The rest is covered by §9 on fixed positive subbands. The small multiplicative density changes above preserve its ratio bounds. In the trimmed part use the following construction with its actual integer count $m$. For fixed $\ell$ this count grows proportionally to $n$. Its ordered unit quantile cells have mass $k$ each. Choose a power of two $m_0$ between $m/4$ and $m/2$ and divide the list into at most four consecutive groups of sizes comparable to $m_0$ by using $\lfloor m/m_0\rfloor$ nearly equal groups. Recursively split a group of count $j$ into $\lfloor j/2\rfloor,\lceil j/2\rceil$ whenever its physical width $w$ satisfies $jw>L$. Singletons eventually pass since $\ell<L$. Each terminal group is represented by a uniform longitudinal row of $j$ sites at its mass centroid. It satisfies $jw\le L$.
+
+The terminal groups obey
+$$
+ \sum_{\rm leaves}1/j\le C\ell/L+o_\ell(1).\tag{D18}
+$$
+To see this charge each leaf to its parent which failed the width test, except for the bounded number of roots with reciprocal counts $O_\ell(1/n)$. The sum of reciprocal counts over all failed nodes is bounded by a constant times the sum over **minimal** failed nodes (those with no failed children). Assign each failed node to any minimal failed descendant. Along any ancestral chain each child has at most two thirds the count of its parent, hence a geometric sum. The minimal failed intervals are disjoint and their widths exceed $L/j$. A child count is at least one third the parent count. This proves D18 even if the density oscillates.
+
+The zero Fourier mode of the signed quadrature error on each group has a second primitive supported there by exact mass and centroid. Its sup norm is at most $kjw/L\le k$. Thus its summed squared tensor norm is $O(k^2 L\ell)$. For the nonzero modes choose independent uniform row phases temporarily. The off-row terms have expectation zero. By the line inverse $1/(4|\xi|^3)$ each row contributes at most $C k^2 L^2/j$ in squared tensor norm. By D18 some phases give a total $O(k^2 L\ell)+o_\ell(k^2)$ in squared norm. This choice is independent of the translated displacement. The tensor bound controls the entire complementary residual against $g Cv$ by the product inequality, with a constant independent of $\ell$.
+
+For the diagonal estimate D14 implies **every** interval of width $w$ in this end has mass at least $c' w^{1+\alpha}$, including the small rescalings. A failed parent thus satisfies $j\ge c'' n^{1/(2+\alpha)}$, since $w>L/j$. This holds with a changed constant for its children. T5 gives a diagonal alias bound $C k\sum j^{1-p}$, where $p=5$ normally. For clarity, D18 alone would require a stronger exponent restriction. To recover the full D14 range use the following finer count by scale.
+
+For a dyadic size $J\le j<2J$ of failed nodes, split into at most two generations of pairwise disjoint intervals (two consecutive splits reduce counts to at most $\lceil j/4\rceil$, and small counts are absent for large $n$). If the nearer end of such an interval has coordinate $z$ from the vanishing endpoint, its mass is at least $c'z^\alpha L/(2J)$ and at most $2Jk$. For $\alpha>0$ this gives $z\le C(J^2/n)^{1/\alpha}$. Disjointness and width $>L/(2J)$ give at most
+$$
+ C\left(1+J(J^2/n)^{1/\alpha}\right)
+$$
+nodes there, also at most $C_\ell J$ for the trimmed interval. The leaves are bounded by twice this count at comparable parent size. For $J\ge\sqrt n$ the resulting sum of $j^{1-p}$ is $O_\ell(n^{(2-p)/2})$. Below $\sqrt n$ sum the first bound from $J\gtrsim n^{1/(2+\alpha)}$. The two geometric sums are bounded by
+$$
+ C_\ell(1+\log n)\left(n^{(1-p)/(2+\alpha)}+n^{(2-p)/2}\right)=o(n^{-1})
+$$
+for $\alpha<p-3$ and $p>4$. At $\alpha=0$ only $J\gtrsim\sqrt n$ occurs. Consequently the actual diagonal error is $o(n^{-2})$ with no assumption on the signs of the aliases.
+
+Combine these estimates with §9.4, first letting $n$ grow, then letting the regular partition error and the trimmed lengths tend to zero. The trimmed scaled residual costs $O(\sqrt\ell)$ in norm, so all its cross terms disappear. A common increase of stiffness as in U8 proves D15. The original at-most law follows by D11 applied to connected components. The proof still needs quantitative control of aliases for an arbitrarily flat zero, and it does not evaluate the exact excess on every nonresonant integer sequence.
+
+### 10.4. A separate condition permitting flat ends
+
+One can instead assume an exponential bound $C\exp(-\gamma |k|)$ on the squared-gap coefficients in an end interval and the following lower bound on continuous mass for all subintervals of small width $w$ there:
+$$
+ \mu_*(\mathbb T_L\times I)\ge c w\exp(-C_0 w^{-\theta}),\qquad 0<\theta<1.
+$$
+For instance a density bounded below by $c'\exp(-C' z^{-\theta})$ satisfies the mass condition by using the farther half of each interval. The failed-parent test gives $j^2\exp(C_0(j/L)^\theta)\ge c' n$. Hence every leaf count grows faster than $\log n$. The sum of the aliases is bounded by total mass times a constant times the largest exponential tail, and is smaller than every inverse power of $n$. No derivative of a density at its zero is used. This is a conditional alternative. Exponential trace decay is not inferred from contact regularity alone.
+
+### 10.5. Count schedules with a bounded allowance
+
+Under G let $0\le B_N=o(N)$ be an integer allowance. The sharp D10 coefficient for a count chosen between $N-B_N$ and $N$ holds along any sequence precisely when
+$$
+ \min_{N-B_N\le n\le N} d_n\longrightarrow0.\tag{D19}
+$$
+This follows from D15 since $n/N\to1$ uniformly in the window. For any diverging allowance the condition holds by the fixed-accuracy bounded return gaps in D11. For a fixed allowance $B$ over **all** large $N$ it holds exactly for rational component proportions with least common denominator $q\le B+1$. In the rational case every block of $q$ consecutive counts contains a multiple of $q$, and shorter blocks can avoid it by a fixed positive distance. Otherwise the closure of $Np$ on the torus is an infinite compact group. Choose a point different from $jp$ for all $0\le j\le B$; arbitrarily late visits to a small neighborhood of it miss every allowed return. This proves the assertion, including the one-component case $q=1$. The allowance counts unused connectors and never changes the physical contact constraint.

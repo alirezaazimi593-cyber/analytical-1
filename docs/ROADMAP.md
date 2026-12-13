@@ -195,3 +195,10 @@ X11–X13 resolve the free-location mass rounding obstruction for any fixed fini
 - **Proof/validation:** external G's theorem statement and actual Lean solution entry point were located and matched; no dependency-complete Lean build or independent proof verification. Full independent continuum proof review, full regression, FE/physical validation remain distinct unfinished tasks. No broader member or frictional model was attempted.
 
 These are the current limitations, not a claim of complete first-paper proof. See AUDIT and PROVENANCE for hypotheses and executed checks.
+
+## First paper after F23, C22, U60–U62 and D14–D19
+
+1. [C22](AREA_CERTIFICATES.md) leaves $0.019790<d<d_I<0.021055$ and $0.014120<d<d_I<0.016048$ MPa. The actual sign of C17 and first transition remain unknown in these strips. F23 is sufficient only.
+2. [D15–D19](SHARP_AREA_DISCRETENESS.md) give two-sided arithmetic penalties, exact leading equality schedules under G, and recovery for attached rows and finite bands with controlled endpoint zeros. The sharp penalty on arbitrary nonresonant sequences, unrestricted flat density zeros, infinitely many components, moving mixed support and the fixed-mixed next term remain open.
+3. [U60](FINITE_PITCH_CONTACT.md) extends the explicit range to $8\exp(-8/5)$. The exact final endpoint, general minimizing patterns, finite-ratio optimizers and sharp finite-count remainders are not settled. U55 and U57 still constrain any continuation.
+4. The X17–X21 limitations on nonregular contact, the external scalar proof audit, independent continuum review and physical validation remain. The new results concern the first paper in the original fixed-prestress model.

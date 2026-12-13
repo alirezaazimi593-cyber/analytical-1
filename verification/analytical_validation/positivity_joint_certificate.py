@@ -1,9 +1,11 @@
-"""F22: positivity and exact joint opening screen (continuation of F19).
+"""F22 and F23: positivity and exact joint opening screen (continuation of F19).
 Inherits the A1 and F17 ceiling certificates;
 does not solve the full contact branch.
 """
 from mpmath import iv
 from math import factorial
+if not __debug__:
+    raise RuntimeError("assertions required")
 iv.dps=65
 I=iv.mpf
 b=I(150); L=I(1000); t=I(3)/2; nu=I(3)/10
@@ -52,7 +54,7 @@ def frac(x): return I(x.numerator)/x.denominator
 def box(a,b): return I([frac(a).a,frac(b).b])
 def linfty(A): return max(sum(abs(A[i,j]).b for j in range(A.cols)) for i in range(A.rows))
 
-for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016048','0.014020','0.014090')]:
+for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016048','0.014020','0.014090'),(20,5,'0.021055','0.019770','0.019790'),(40,10,'0.016048','0.014090','0.014120')]:
     o,e,dU,dl,dh=I(ov),I(cl),I(du),I(dold),I(dnew); w=o-2*e; H=w/(2*b); x=b/2-o/2; tau=1-o/(2*b)
     xi=q*q*b*b; su=sig+dU
     A=iv.matrix([[0,1,0,0],[0,0,1,0],[0,0,0,1],[su*t*xi*b*b/D-xi*xi,0,2*xi,0]])
@@ -116,7 +118,16 @@ for ov,cl,du,dold,dnew in [(20,5,'0.021055','0.019720','0.019770'),(40,10,'0.016
             # hs interval is enclosed, so account for rounding by bounding h from both sides.
             hhhi=max(hmin,hs.b)
             joint=(iv.sqrt(max(I(0),(ss-hh).b))*min(hhhi,iv.sqrt(j*hhhi).b)).b
-        rhs=(Cf*iv.sqrt(dhi)*fac*joint).b
+        loss=(f0*f0/(2*rb**2)).a
+        ha=(4*ss-iv.sqrt(4*ss**2-3*loss))/3
+        hb=ss**2/(2*ss-loss/j)
+        def cost(h,a):
+            return (iv.sqrt(max(I(0),(ss-h).b))*(iv.sqrt(a)+iv.sqrt(max(I(0),(a-loss).b)))/2).b
+        # Preserve the earlier F22 computation in the first two cases.
+        top=fac*joint
+        if dnew in ('0.019790','0.014120'):
+            top=min(top,cost(ha,ha**2),cost(hb,j*hb))
+        rhs=(Cf*iv.sqrt(dhi)*top).b
         b1,a1=seg(zz,True); b2,a2=seg(-zz,False)
         f1=b1-a1*iv.sqrt(dhi)*vv; f2=b2-a2*iv.sqrt(dhi)*vv
         if f1>0 and f2>0 and (f1*f2).a>rhs:

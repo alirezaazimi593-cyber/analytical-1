@@ -666,3 +666,15 @@ python verification/analytical_validation/contact_extension_checks.py
 - [Identity checks](../verification/analytical_validation/contact_extension_checks.py) passed the A35 polynomial identity for the squared curvature integral modulo $a^3+3a^2-9a-3$ and enclosed $0.07223425316<c_5<0.07223425317$. G50 checks polar membership and orthogonality for rational examples of the cone projection. The preceding contact and history checks in the same file passed again.
 
 The A38 block in the contact identity checks passed the triangular work and cubic jump factors and tested the two-ray affine support including zero on either side.
+
+## F23, U60 and connected equal counts
+
+Run from the repository root with Python 3 and assertions enabled. The first script uses mpmath 1.3.0 with 65-digit interval arithmetic. The other two use the standard library.
+
+~~~sh
+python verification/analytical_validation/positivity_joint_certificate.py
+python verification/analytical_validation/pitch_margin_certificate.py
+python verification/analytical_validation/connected_counts_check.py
+~~~
+
+The [load output](../verification/analytical_validation/positivity_joint_certificate_results.txt) reproduces 4104 and 3282 boxes for F22 and adds 7611 and 8761 boxes for F23. The minimum certified margins multiplied by ten to the fourteenth and rounded down are 98 and 9792 on the new strips. The [pitch check](../verification/analytical_validation/pitch_margin_certificate.py) reproduced the 2150-box U56 result and U57 signs, then passed 379 terminal rational boxes for U60. The [count checks](../verification/analytical_validation/connected_counts_check.py) passed for rational periods 1, 2 and 12, four list sizes and three quantile powers. They test the integer bookkeeping and transfer examples only.
