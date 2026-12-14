@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Identifying the support of a continuous connection
+
+[Theorem 6](manuscripts/paper-1-journal/article.md#810-identifying-the-occupied-levels-from-work) · [Proof](manuscripts/paper-1-journal/supplement.md#appendix-y-recovering-the-transverse-stiffness-from-admissible-fields) · [Rational checks](verification/analytical_validation/support_moments.py)
+
+For the fixed rectangular slip average, dual critical work identifies the unique transverse stiffness measure. Separate tests characterize finite row support, positive area mass and the normal contribution to the area coefficient. Only the near-onset screen uses a single input inequality.
+
 ## Paper 1 – distributed connections with linear shear
 
 [Section 8.9](manuscripts/paper-1-journal/article.md#89-a-strip-with-distributed-stiffness) · [Appendix X](manuscripts/paper-1-journal/supplement.md#appendix-x-the-area-law-with-linear-shear-transfer) · [Exact checks](verification/analytical_validation/area_shear_certificate.py)

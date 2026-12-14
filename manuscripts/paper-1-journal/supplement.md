@@ -1970,3 +1970,105 @@ $$
 The power of $N$ in the denominator is $4-d$ in these two proved cases. The mechanical prefactors differ because the row budget is integrated over the period and the area density is per unit area. Equation (X.15) does not interpolate to arbitrary fractal dimensions. A purely singular optimum has zero coefficient on the area scale, and need not have finite row support.
 
 **Algebraic check.** Consider two unit-area regions of densities 1 and 8 with equal unit total exposures in each of two test states. Give the states normal fractions $(1,0)$ and $(0,1)$. The common mixture of weights $t,1-t$ maximizes $t^{1/3}+4(1-t)^{1/3}$ at $t=1/9$. The fractions of the count are $1/9,8/9$ and the factor in (X.15) is 81. Equivalently minimize the maximum of $1/\alpha^2$ and $64/(1-\alpha)^2$. Taking both normal fractions as one would give 125. This is an allocation check, with no claim of realization by the reference plates.
+
+## Appendix Y. Recovering the transverse stiffness from admissible fields
+
+### Y.1. Elimination of the design variable
+
+Work at a fixed strict target under Theorem 5. Use the gauges of Appendix V and omit membrane variables when $R=0$. Write $A=B+M-\sigma_\star G$ for the design-independent form and $A(u,v)$ for its polarization. Use $u$ for the complete field and $a_u=\mathcal A s_u$ for averaged slip. The admissible fields belong to the full contact cone with $G=L$. Let $\lambda$ be a finite positive measure of compact support on these fields. Put $W_\lambda=\int W_u\,d\lambda$ and $p_\lambda=\int P_u\,d\lambda$. Then
+
+$$
+ K=\max_{\lambda\ge0}\left\{-\int A[u]\,d\lambda(u):
+             W_\lambda(y)\le1\quad(y\in Y)\right\}.
+ \tag{Y.1}
+$$
+
+Indeed integrate stability of a longitudinally uniform optimum against any such measure. Equality is attained by (X.1), since $A[u]=-\int W_u\,d\beta$ on the critical family. For any maximizer and any uniform optimum, both nonnegative terms on the right of
+
+$$
+ K+\int A[u]\,d\lambda
+ =\int \mathcal Q_{\mu_*,R}[u] \,d\lambda+
+   \int(1-W_\lambda)\,d\beta
+ \tag{Y.2}
+$$
+
+vanish. Thus the maximizing measures are precisely the supporting measures of (X.1). Compact support in field space does not require a finite number of modes or fields. The supremum over finite mixtures is the same by uniform approximation on the compact critical family and rescaling to restore $W_\lambda\le1$. Formula (Y.1) requires no assumed locations, budget or equilibrium multipliers. Solving it can still be demanding.
+
+### Y.2. Recovery of both work channels
+
+Fix one maximizer. For a real polynomial $f(z)$ extend it smoothly with a cutoff equal to one on $Y$ and supported inside the physical overlap. Let $V_u(f)$ be the opposite normal variation of W.2 with this multiplier. It preserves slip and permits either sign at small amplitude. Stationarity gives
+
+$$
+ H_\lambda(f):=\int f p_\lambda\,d\beta
+       =-\int A(u,V_u(f))\,d\lambda .
+ \tag{Y.3}
+$$
+
+This alone cannot see stiffness at a zero of $p_\lambda$. For shear, change the two membrane fields by $\pm b_u/2$ with no change in bending. Denote the variation by $Z(b_u)$. Both signs are admissible and the relative translation is retained. Hence
+
+$$
+ -A(u,Z(b_u))=\int_Y
+ \langle a_u^T R\,\mathcal A b_u\rangle_x\,d\beta .
+ \tag{Y.4}
+$$
+
+We construct $b_{u,j}$ with $\mathcal A b_{u,j}\to f a_u$ uniformly for the fields in the support of $\lambda$. First apply angular Fejér means to $a_u$. The Fourier coefficient at $m$ vanishes if $\ell_m=\sin(mqh)/(mqh)$ vanishes, with $\ell_0=1$. Multiplication by $f$ preserves these zeros. Approximate each remaining transverse coefficient of the product by Bernstein polynomials on $Y$, preserving conjugacy. These two approximations converge uniformly in successive limits by joint continuity on a compact set. Divide each retained coefficient by its nonzero $\ell_m$. The remaining transverse averaging map on polynomials is triangular with unit diagonal, since
+
+$$
+ \frac1{2c}\int_{-c}^c(y+s)^i\,ds
+ =\sum_{0\le 2l\le i}{i\choose 2l}
+       \frac{c^{2l}y^{i-2l}}{2l+1}.
+ \tag{Y.5}
+$$
+
+Back substitution gives a polynomial preimage. Use it throughout the overlap and extend to the sheets. The positive clearance $c<\epsilon$ ensures that the same polynomial is averaged throughout $Y$. Each finite construction is an admissible periodic membrane perturbation, continuous in the field. Its variation changes only membrane energy and slip work. In particular, no derivative of the contact reaction is needed. Uniform boundedness of its inverse norm as the degree increases is unnecessary. Take the limit on the work side of (Y.4). On the support of $\beta$, $W_\lambda=1$, so
+
+$$
+ \boxed{\int f\,d\beta=H_\lambda(f)
+       -\lim_j\int A(u,Z(b_{u,j}))\,d\lambda.}
+ \tag{Y.6}
+$$
+
+For $R=0$ the last term is absent. No point values of membrane displacement or of plate slope enter the proof. A general smoothing operator need not permit this construction.
+
+The right side is the same for every uniform optimum at this fixed maximizer. Polynomial density determines the measure on the compact interval. Averaging a nonuniform optimum by longitudinal translations preserves feasibility, mass and its transverse marginal. This proves marginal uniqueness for all optima. It makes no assertion of longitudinal uniqueness. Reflection invariance now implies symmetry of the marginal. Scaling the lengths by $b$ in (2a) gives (15k). For (15l), $D_x$ is four times $e^2q^2$ times the product of the two positive averaged shapes. The stated numerical intercepts and slopes follow by interval evaluation of (4) and (15a).
+
+### Y.3. Row recovery and exclusion with finite accuracy
+
+The first test in (15m) integrates the nonnegative polynomial $z(1-z)$, whose only zeros are the cuts. Symmetry and $K>0$ give equal masses there. For the second test the matrix is the Gram matrix of $1,z,\ldots,z^j$. A null vector gives a nonzero polynomial vanishing on the support. Conversely the polynomial with the occupied levels as roots gives a null vector. At the first zero determinant the monic null polynomial therefore recovers all the levels. Solve the Vandermonde equations with moments of orders zero through $j-1$ for $\beta$ and $H_\lambda$ separately. The second vector of masses divided by the first gives the normal shares for this maximizer. Retain the common maximization in (15f).
+
+There is also a finite error test. Let $\lambda$ now be any feasible finite mixture in (Y.1) and $U$ any verified upper cost. Set $D=U+\int A[u]\,d\lambda$. Choose a finite membrane approximation with $\sup_{u,x,y}|\mathcal A b_u-f a_u|_R\le\delta$ on these fields and write $V_u=V_u(f)+Z(b_u)$. Let $C$ bound $\int \mathcal Q_{\mu_*,R}[V_u]\,d\lambda$ from above. One may use $\int (B[V_u]+M[V_u]+U\max_Y W_{V_u})\,d\lambda$. For $0<\tau\|f_{\rm ext}\|_\infty\le1$, where the extension includes the cutoff, one has
+
+$$
+ \left|\int f\,d\beta+\int A(u,V_u)\,d\lambda\right|
+ \le \|f\|_\infty D+U\delta\sqrt{\lambda(\mathcal K_L)}
+ +\frac{D}{2\tau}+\frac{\tau C}{2}.
+ \tag{Y.7}
+$$
+
+Here $\mathcal K_L$ denotes the normalized cone. For a zero multiplier the claim is trivial with zero variations. Indeed (Y.2) bounds each nonnegative term by $D$. Test $u\pm\tau V_u$, integrate and divide the quadratic expansion by $2\tau$. The slip error uses Cauchy–Schwarz and $W_\lambda\le1$. Replacing the mixed exposure by one costs at most $\|f\|_\infty D$. This proves (Y.7). A strictly positive lower bound with $f=z(1-z)$ excludes the extreme pair. A verified positive definite Gram matrix excludes every design on at most $j$ levels at optimum. Neither test relies on declaring a small computed determinant zero.
+
+**A sequence using only the input problem.** One can recover moments without knowing an exact maximizer. Enumerate an energy-dense countable family of admissible normalized fields. For instance approximate the periodic fields by smooth trigonometric and transverse polynomials, repair the gap by a vanishing constant using uniform convergence, and renormalize. Rational coefficients before repair and normalization suffice. On the first $n$ fields maximize (Y.1), discarding terms with $A[u]\ge0$. Each retained field has positive work somewhere by strict feasibility. Its allowed mass is therefore bounded, and a finite maximizer exists. The constraint is polynomial in the transverse coordinate for these fields, including the translated rectangle integrals. The values increase to $K$ by the finite-mixture approximation in Y.1 and continuity. This is a hierarchy of field problems with no purchase coordinates.
+
+For its maximizing mixtures $\lambda_n$, the masses are uniformly bounded by testing a strict competitor as in (W.1). More precisely if its cost is $K^+$ at stress $\sigma_\star+\Delta$, the bound is $K^+/(L\Delta)$. The integral of the squared energy-space norm in the chosen gauge is bounded uniformly as well. Indeed $A[u]<0$ bounds bending and membrane energies individually at fixed normalization. Work at one fixed permitted level, integrated against the mixture, is at most one. The affine and translation bounds of W.1 then give the assertion.
+
+Use the same linear approximation in Y.2 on the unit ball of that space. Compactness of the observation gives uniform error $\delta_j\to0$, choosing the transverse degree after the angular order. For each fixed $j$ the variation has bounded operator norm, so the quadratic bounds in (Y.7) stay finite uniformly in $n$. The integrated slip error is bounded by $K\delta_j(\int\|u\|^2\,d\lambda_n)^{1/2}$ by Cauchy–Schwarz. In the proof of (Y.7) take $U=K$ for convergence only. First let $n$ tend to infinity, then let $\tau$ decrease to zero and finally increase $j$. Thus the limsup and liminf in $n$ of the negative polarized free work both approach the same moment as $j$ increases. No rate or known upper price is required for this limit. A certified finite error bound still needs a verified upper cost. The recovered stiffness moments are unique. One maximizing sequence alone need not maximize the normal contribution in (15o).
+
+### Y.4. A decreasing area test
+
+For any two finite nonnegative measures on the unit interval, the limit in (15n) equals
+
+$$
+ J(B,H)=\int_0^1 (B'_a H'_a)^{1/3}\,dz ,
+ \tag{Y.8}
+$$
+
+where the primes denote densities of the absolutely continuous parts. To see monotonicity, mix the binomial distribution of $n$ trials against each of $B,H,dz$. The last mixture is uniform on $0,\ldots,n$. From $n+1$ trials discard one uniformly chosen trial. This same stochastic map acts on all three vectors. Hölder at each output and summation show that discarding a trial increases or preserves the sum of cube roots of the triple products.
+
+For the limit, let $\gamma=B+H+dz$ and let $b_1,b_2,b_3$ be the three Radon–Nikodym derivatives. If $\gamma$ is normalized to a probability for sampling, draw $z$ from it and then $k$ from the binomial law at $z$. The sum in (15n) is $\gamma([0,1])$ times the expectation of the geometric mean of the three conditional means of $b_i$ given $k$. Each conditional mean converges in mean absolute error to $b_i(z)$. For continuous functions this follows by comparison with the estimator evaluated at $k/n$ and the variance bound $1/(4n)$. Approximate bounded measurable functions in $L^1(\gamma)$ by continuous ones and use contraction of conditional expectation. The geometric mean is uniformly continuous on the unit cube. On the singular part the density of Lebesgue measure relative to $\gamma$ vanishes almost everywhere, giving (Y.8).
+
+For the pushforward of $\beta$ the density is $Lw\rho$ and for $H_\nu$ it is $Lw\rho p_\nu$. Hence $I(\nu)=(Lw)^{1/3}J(\beta,H_\nu)$, which gives (15o). The finite sums decrease uniformly over the compact set of maximizers in (Y.1) by Dini's theorem, since $p_\nu$ varies continuously in the uniform norm and (Y.8) is continuous there. Thus one may also maximize each finite sum before taking its limit. This gives descending upper estimates for the coefficient, without a uniform finite termination rule for testing zero.
+
+For example an equal pair of total mass $K$ at the endpoints gives $(2K^2/(n+1))^{1/3}$ for $B=H=\beta$ and $n\ge1$, whereas a uniform distribution gives $K^{2/3}$ at every order. Both have mean coordinate $1/2$. An infinite singular distribution can have all Gram determinants positive and still give zero in (Y.8). The two tests are complementary.
+
+**Why finite moments do not generally certify area.** A uniform probability and three atoms at $0,1/2,1$ with weights $1/6,2/3,1/6$ agree on degrees zero through three. More generally, for any fixed degree $m$, the normalized vector of moments of degrees one through $m$ lies in the convex hull of the compact curve $(z,\ldots,z^m)$. It therefore has a representation on at most $m+1$ levels. This obstruction concerns unrestricted positive measures. Additional plate equations can exclude a moment-matching rule. It would be incorrect to identify area from full rank at a finite order alone.

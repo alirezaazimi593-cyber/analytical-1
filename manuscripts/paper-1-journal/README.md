@@ -22,6 +22,12 @@ Run `python3 verification/analytical_validation/critical_rows_certificate.py` fo
 
 Run `python3 verification/analytical_validation/area_shear_certificate.py` for the common-mixture examples, the unequal-area allocation, polynomial moments and second differences of box averages. The checks cover algebra only. They do not validate the regularity or sharp recovery proof. The new result uses independent stiffnesses and a prescribed prestate. It does not decide the next rate for general singular support or vanishing normal share.
 
+### Support identification with the same linear shear law
+
+[Theorem 6](article.md#810-identifying-the-occupied-levels-from-work) and [Appendix Y](supplement.md#appendix-y-recovering-the-transverse-stiffness-from-admissible-fields) give transverse marginal uniqueness, a bound for ruling out a prescribed number of levels, and a decreasing area test. The single inequality (15l) is a sufficient near-onset screen. The arbitrary-stress result uses the field optimization (Y.1). Unknown plate parameters cannot be replaced by the two benchmark values.
+
+Run `python3 verification/analytical_validation/support_moments.py` from the repository root for rational threshold bounds, polynomial inversion, Gram determinants and Bernstein identities. The free spectral input is the same archived bracket as in the earlier shear check.
+
 ## Separate mechanics notes
 
 The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs/BOLT_CELL.md) and [elastic contact calculation](../../docs/ELASTIC_CONTACT.md) explore other questions. Their verification scripts are listed there. They are not prerequisites for the manuscript. In particular the 5% four-site tolerance in the small-count note has a different denominator and a different design objective from (V.7).
@@ -30,6 +36,7 @@ The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs
 
 | Question | Main article | Proof or computational input | Scope |
 |---|---|---|---|
+| Can the occupied levels be identified without a proposed layout? | Section 8.10, (15k) to (15o) | Appendix Y | Strict target, full strip, fixed rectangular average |
 | How is stiffness spread over an area sampled? | Section 8.9, (15h) to (15j) | Appendix X | Strict target, fixed footprint, independent weights |
 | Which critical fields determine the count at a fixed load? | Section 8.8, (15e) to (15g) | Appendix W | Strict target, finite occupied levels, independent weights |
 | When can shear be eliminated? | Section 2.3 | Proposition 1 and (2b) | Prescribed prestate and homogeneous increments |

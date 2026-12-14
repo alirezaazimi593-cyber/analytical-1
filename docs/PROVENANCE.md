@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Transverse moments under the rectangular slip observation
+
+Source d4accb8c8d81ef5efbe358aeb18d5fdd14432b13. [The support checks](../verification/analytical_validation/support_moments.py) reuse the point-opening branch of slip_count_certificate.py and its free-mode input. The moment examples are algebraic measures. They are not fitted or computed plate optima.
+
 ## [Paper 1, Sections 8.8–8.9 and Appendix U](../manuscripts/paper-1-review/article.md)
 
 Source 4630f86a5acd5572502f6ce90a3c8da3622f7981. The directed contact runs, identity tests and 320- and 448-bit ledgers matched the archived outputs. The manuscript checker compares Markdown and LaTeX for Tables 1–5 and recomputes six endpoint brackets. The Ritz and translation LP diagnostics reuse the archived solves.

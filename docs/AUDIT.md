@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 6 and Appendix Y
+
+The dual equality uses W.1 and X.1. Recovery uses the complete cone, the relative translation, and the polynomial right inverse of the transverse box average. No bounded inverse on arbitrary functions is asserted. The proof obtains transverse marginal uniqueness, not longitudinal uniqueness. The decreasing limit does not license a finite positive area decision. Independent review of the functional argument remains open.
+
 ## [Paper 1, Sections 8.8–8.9 and Appendix U](../manuscripts/paper-1-review/article.md)
 
 Theorem 17 controls continuous placement. Appendix U, equation (U.6), is the reflected trace estimate P1 from PAIR_RECHECK.md. Section 8.9 reports the earlier numerical diagnostics separately. A fixed finite grid remains a distinct design problem.

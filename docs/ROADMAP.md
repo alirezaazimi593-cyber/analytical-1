@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## From support moments to load intervals
+
+[Appendix Y](../manuscripts/paper-1-journal/supplement.md#appendix-y-recovering-the-transverse-stiffness-from-admissible-fields) supplies the field hierarchy and an a posteriori moment bound. Next obtain verified trial mixtures and feasible upper prices for the coupled benchmarks. Test (Y.7) with the quadratic cut deficit before attempting higher moments. A high finite rank cannot establish a nonzero area component. The zero normal coefficient and general singular-support rates remain open.
+
 ## Area and row contributions with shear
 
 [Theorem 5](../manuscripts/paper-1-journal/article.md#89-a-strip-with-distributed-stiffness) and [Appendix X](../manuscripts/paper-1-journal/supplement.md#appendix-x-the-area-law-with-linear-shear-transfer) determine the limit of the excess multiplied by the square of the count. The result allows arbitrary singular stiffness alongside the area part. Positivity requires a supporting critical mixture with normal work on positive area stiffness. The compactness, contact cancellation and rotated moment construction in X.3–X.6 warrant independent mathematical review. The [algebra checks](../verification/analytical_validation/area_shear_certificate.py) concern specific identities only.

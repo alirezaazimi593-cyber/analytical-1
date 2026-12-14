@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Shear selection at onset
+
+For the two journal geometries with h = c = 2 mm and e = 0.75 mm, the isotropic equality thresholds in (15l) are enclosed by [45560.59757744, 45560.59757745] and [45385.42508450, 45385.42508451]. These are bounds for the strict sufficient modal test only. No finite-load transition or material calibration is inferred.
+
 ## [Paper 1, Sections 8.8–8.9 and Appendix U](../manuscripts/paper-1-review/article.md)
 
 Table 1 now gives both geometries. Tables 3 and 4 use the 56-cell certificate. Table 5 reports joint Ritz refinements for eight targets. The old F36 endpoints appear as the start of the extension.
