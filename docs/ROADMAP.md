@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Generalization at fixed stress
+
+[Theorem 4](../manuscripts/paper-1-journal/article.md#88-a-fixed-target-with-several-critical-fields) and [Appendix W](../manuscripts/paper-1-journal/supplement.md#appendix-w-a-fixed-target-law-for-finitely-many-occupied-rows) remove single-mode and near-onset assumptions when a uniform optimal design has finitely many occupied levels. They include two prescribed reflected rows at every strict target. Contact need not be separated from the rows. The same linear tangential law is used throughout.
+
+Open questions include deciding when the unrestricted shear problem has infinite or area support, the next rate if the normal coefficient vanishes, uniform estimates as the stress varies, and the identical-weight problem with shear. The fixed-target result is conditional on the prescribed initial compression and fixed averaging dimensions. The new reduction and analytical proofs remain subject to independent review.
+
 ## Journal paper scope
 
 [Theorem 3](../manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) and [Appendix V](../manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) address the effect of shear on the leading stiffness penalty. Equations (15c) and (V.7) quantify when neglecting slip is accurate for this coefficient. The two normal-model certified intervals, the uniform remainder and identical-spring parity law have not been transferred to positive coupling. The separate component studies below are not assumptions of the paper.

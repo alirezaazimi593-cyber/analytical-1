@@ -16,7 +16,7 @@
 
 \section*{Guide to the analysis}
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15d), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 3. Appendix V proves Theorem 3 for tangential work at a fixed footprint. The preceding appendices concern the scalar model.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15g), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 4. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows.
 
 \textbf{Reading the proofs.} For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -1447,5 +1447,182 @@ As $d$ decreases to zero the normalized critical fields converge to the orbit in
 \]
 
 This last equivalence assumes the branch conditions of Theorem 3. It compares coefficients obtained by taking $N\to\infty$ first. Neither a finite pitch error guarantee nor a tolerance on the member load follows.
+
+\section{A fixed-target law for finitely many occupied rows}
+
+We prove (15e) to (15g). The only tangential law is (2a) with fixed averaging dimensions. The proof adapts the projected interpolation used in the scalar row analysis cited in Appendix S. We give its construction here. The new issue is that the normal part of the work can vary between rows and between critical fields. The necessary correction to the budget must stabilize all of them at once.
+
+\subsection{Compactness and critical work}
+
+Let $Q_*$ be (2a) with the uniform optimal rows, and let $A(u)=B+M-\sigma_\star G$ denote the part independent of the design. Here $u$ denotes the complete field. Write $S_\mu$ in this appendix for the sum of both connector terms. Let $U$ be the set of critical fields $Q_*[u]=0$, $G[u]=L$, in the contact cone. Use the gauges of Appendix V, omitting membrane variables for $R=0$. A strict competitor at stress $\sigma_\star+\Delta$, $\Delta>0$, can be averaged over translations. Write its transverse measure as $\omega$. Then
+
+\[
+ \int_Y W_u\,d\omega\ge \sum_i b_i W_u(y_i)+\Delta L
+ \quad (u\in U). \tag{W.1}
+\]
+
+For clarity, strict feasibility and compactness of the design domain give a minimizer by the argument of Section 2.2. The work of a fixed field is continuous in the site, and translation averaging preserves every stability constraint. Thus one can always choose a uniform-in-length optimum. Its mass is positive since a free mode can be made admissible by a constant opening. Only the finiteness of its transverse support is additional.
+
+On the cone, bounded bending, membrane and row work bound the fields in their energy spaces even with one occupied row. In fact the nonaffine components are controlled by bending and Korn's inequality. The remaining affine gap is bounded below on the overlap by nonpenetration and bounded above at an interior level by its row mean plus the bounded nonaffine trace. These bounds control both coefficients. Mean slip controls the remaining translation. The unit ball of the controlled space has compact normal and averaged tangential observations in the uniform norm by the plate embedding and translation continuity of the rectangular kernel in $L^2$.
+
+Consequently $G=L$ and $Q_*\to0$ on admissible fields imply precompactness in energy. Weak convergence preserves the constraint and normalization, observations converge uniformly, and equality of the limiting elastic norms implies strong convergence. The same argument applies if the row masses vary by small relative amounts and nonnegative work is added elsewhere. If $U$ were empty, a sequence of unsuccessful proportional reductions of the row masses tending to zero reduction would give a normalized minimizing sequence and hence a critical field. Thus $U$ is nonempty and compact.
+
+For a signed transverse correction $\eta$ with negative part supported only on the occupied rows write $T\eta(u)=\int_Y W_u\,d\eta$. We may use only finite sums of atoms for corrections. The following elementary duality will also be used at positive error levels. For continuous $h$ on $U$ put
+
+\[
+ J(h)=\inf\{\eta(Y): T\eta>h\text{ on }U\}.
+ \tag{W.2}
+\]
+
+The inequality is strict. Finite positive atoms can approximate the work of $\omega$ uniformly on $U$ by joint continuity, so $J(h)<+\infty$. If $T\eta>0$ and the mass were negative, adding a small positive multiple of $\eta$ to the optimum would reduce the cost while retaining stability. Otherwise a sequence of violating fields normalized by $G=L$ would converge along a subsequence to $U$ with nonpositive correction. Thus $J(0)=0$.
+
+For any finite $a<J(h)$, the cone of pairs $(\eta(Y),T\eta)$ is disjoint from the open convex set $\{(x,f):x<a,\ f>h\}$. Separation in $\mathbb R\times C(U)$ gives a nonzero functional $\ell(x,f)=c x-\int f\,d\nu$ nonnegative on the cone and nonpositive on the open set. The unbounded directions give $c\ge0$ and $\nu\ge0$. Strict positive work from (W.1) excludes $c=0$. Normalize $c=1$. Testing both signs on the occupied levels and positive atoms elsewhere gives precisely the constraints on $\nu$ in Section 8.8, denoted by $\nu\in\mathcal D$. In particular $\mathcal D$ is nonempty by using $h=0$. Equation (W.1) bounds $\Delta L\,\nu(U)\le\omega(Y)-K$, so $\mathcal D$ is weakly compact. Weak duality now also rules out $J(h)=-\infty$. Taking $a$ up to the infimum gives
+
+\[
+ J(h)=\max_{\nu\in\mathcal D}\int_U h\,d\nu . \tag{W.3}
+\]
+
+The same work inequalities certify optimality of any feasible uniform candidate possessing such a measure, by testing all its critical translates. For $m$ permitted levels and $J$ occupied levels, the vectors of $m$ total and $J$ normal means are finite dimensional. Any feasible moment vector is a conic combination of at most $m+J$ such vectors. Indeed divide by total mass, use compactness and the convex hull theorem, then eliminate a linear dependence if necessary. This bounds the number of fields needed, without assuming that the critical set itself is finite.
+
+\subsection{What a supporting measure detects}
+
+Fix $\nu\in\mathcal D$ and include independent uniform longitudinal translations of its fields in averages, denoted by square brackets. Put $P(y)=[g^2]$ and $W(y)=[g^2+|\mathcal A s|_R^2]$, so $P(y_i)=p_i$ and $W(y_i)=1$. For any feasible design $\mu$ with excess $\delta$,
+
+\[
+ 0\le[Q_\mu[u]]=\delta-\int(1-W)\,d\mu\le\delta . \tag{W.4}
+\]
+
+For a smooth $q$ supported in the open overlap, let $V_u(q)$ change the two transverse fields by $\pm gq/2$ and leave the membrane fields fixed. These changes leave the slip unchanged identically. Both sufficiently small signs preserve the gap constraint, even at contact. Thus $Q_*(u,V_u(q))=0$ in polarized notation. Testing both signs at size $\sqrt\delta$ for fixed $q$ in (W.4), with bounded quadratic term by compactness, gives
+
+\[
+ \left|\int q P\,d(\mu-\mu_*)\right|\le C_q\sqrt\delta .\tag{W.5}
+\]
+
+At zero excess take the limit with the step tending to zero. Therefore along near-optimal sequences $P\mu$ converges weakly to $P\mu_*$. No uniqueness of the full optimum or nonzero normal observation on every row is required. Only rows with $p_i>0$ need to be detected by this test.
+
+\subsection{Interpolation at sites of arbitrary transverse position}
+
+For any $n\ge1$ sites on the periodic cylinder there is a real $q$ of longitudinal mean zero at every height, equal to one at each site, satisfying
+
+\[
+ \|q\|_\infty\le8,\qquad \|\nabla q\|_\infty\le C n/L,\qquad
+ \int|D^2q|^2\le \frac{16\pi^3 n^3}{L^2\zeta(3)} .\tag{W.6}
+\]
+
+Here the integral covers the whole cylinder. For a proof scale coordinates to $\theta=2\pi x/L,\ z=2\pi y/L$. For each real $t$ project the sites to $\xi_j=\exp(i(\theta_j+t z_j))$. For $u>0$ put $r=\exp(-u/(2n))$ and
+
+\[
+ B_u(w)=\prod_{j=1}^n\frac{w-r\xi_j}{1-r\bar\xi_j w},\quad
+ F_u(w)=1-\frac{B_u(rw)}{B_u(0)},\quad
+ F(w)=\frac1{2\zeta(3)}\int_0^\infty\frac{u^2F_u(w)}{e^u-1}\,du .
+\]
+
+Multiplicity is retained. The weight integrates to one by geometric expansion. The real part $p_t(\theta)$ of $F(e^{i\theta})$ has zero mean and equals one at the projected sites. On the disk $|w|\le1/r$ we have $|F_u-1|\le e^{u/2}$. Integration gives $\|p_t\|_\infty\le8$ by the sum over positive half-integers. Cauchy's estimate at the unit circle with distance $1/r-1\ge u/(2n)$ gives an angular derivative bounded by $C n$. Write $f_k(u), f_k$ for the Taylor coefficients. By unimodularity on the unit circle and Parseval, $\sum_{k\ge1} e^{ku/n}|f_k(u)|^2=e^u-1$. Apply Cauchy–Schwarz under the defining integral, putting $e^{-ku/(2n)}u$ in the first factor. Its squared integral is $2n^3/k^3$. Summing proves $\sum k^3|f_k|^2\le n^3/\zeta(3)$, hence $\sum_{k\ne0}|k|^3|\widehat p_t(k)|^2\le n^3/(2\zeta(3))$.
+
+Take $h(t)=2/[\pi(1+t^2)^2]$ and $q=\int h(t)p_t(\theta+tz)\,dt$. This weight has mass one and finite absolute first moment. All projections interpolate the prescribed sites. Plancherel in $z$ gives the Hessian integral as
+
+\[
+ \frac{16\pi^4}{L^2}\int_{\mathbb R}(1+t^2)^2 h(t)^2
+ \sum_{k\ne0}|k|^3|\widehat p_t(k)|^2\,dt .
+\]
+
+The change of variable in transverse frequency contributes $1/|k|$. The integral of $(1+t^2)^2h(t)^2$ is $2/\pi$. This proves (W.6), including its constant. The formulas are measurable in $t$ even for coincident projected sites.
+
+\subsection{Necessary cost for each allocation}
+
+Use $c_*=\zeta(3)L^2/(16\pi^3D_r)$. By the upper construction below we need consider only $\delta=O(N^{-3})$. Pass to a weak limit of transverse counting measures divided by $N$ and denote its atom at $y_i$ by $\alpha_i$. Choose disjoint narrow bands about the finitely many rows with $p_i>0$. Count sites in the inner half of each band, choosing its boundaries null for the limiting count measure. Interpolate those $n_i$ sites by (W.6), then multiply by a smooth cutoff equal to one on the inner half and zero outside the band. The resulting $q_i$ has zero mean at every height. For fixed bands the increase in the Hessian bound is $O(N^{5/2}+1)$ by the derivative bound and product rule. With no sites use zero. By (W.5) the inner mass weighted by $P$ tends to $b_i p_i$ and the transition region has vanishing weighted mass.
+
+Test every translated critical field with the admissible change $-N^{-3}\sum_i t_i V_u(q_i)$ for fixed $t_i\ge0$. The continuous linear pairing with the row force averages to zero by longitudinal mean zero. The competitor pairing tends to $\sum_i t_i b_i p_i$. The mean leading quadratic work on each band is $D_r\int P(y)|D^2q_i|^2$. Indeed the integrated Hessian determinant of the compact relative perturbation vanishes by integration by parts. In expanding $D^2(gq_i)$ the lower derivative terms have $L^2$ norm $O(N+1)$ by compactness and (W.6), so cross terms cost at most $O(N^{5/2}+1)$. Geometric work is nonpositive, connector work is bounded, and the slip change is zero. Distinct bands do not interact. Use the maximum of $P$ on each band, take the count limit and then shrink the bands. Continuity of the averaged gap square holds also outside the permitted set within the overlap. Equation (W.4) yields
+
+\[
+ \liminf N^3\delta\ge\sum_i p_i(2t_i b_i-c_*^{-1}t_i^2\alpha_i^3).
+\]
+
+Optimizing the $t_i$ gives, for every supporting measure,
+
+\[
+ \liminf N^3\delta\ge c_*\sum_i b_i^2 p_i/\alpha_i^3 .\tag{W.7}
+\]
+
+A missing positive term has infinite cost and zero numerators contribute zero. The argument moved no physical spring and used no assumed rate of decay of the work away from a row.
+
+\subsection{Grid estimates allowing contact on a row}
+
+Project onto \textbf{all} affine-free bending modes at or below the target, including equality. The space is finite dimensional by compactness of the geometric form, and has only finitely many longitudinal frequencies. At a fixed unit projection $a$ minimize $Q_*$ on the feasible slice. The complement contains the membrane fields and relative affine gap. Its form $H$ is coercive modulo a possible kernel $Z$ of affine gaps zero on the occupied levels, represented by opposite affine motions. For one row this leaves a tilt. Indeed the spectral gap controls the stable part and the observations control the remaining finite coordinates modulo $Z$.
+
+A constant gap repairs any bounded carrier. The cone bounds the tilt as in W.1, so the minimum $\Phi(a)$ exists and minimizers $u_a$ are unique modulo $Z$. The whole family is compact in energy. Changing $a$ by a small amount and adding a constant opening transfers feasibility at a cost tending to zero, giving continuity of values. Coercivity on the quotient then gives strong subsequential convergence and the remaining bounded tilt is finite dimensional. All occupied row observations are independent of this ambiguity. At a zero of $\Phi$ the minimizer is critical, with positive $G$, and can be rescaled into $U$.
+
+Let $G_N$ denote the connector form of regular grids with $n_i/N\to\alpha_i>0$ and row totals $b_i$, minus continuous row work. This notation is local to Appendix W. Uniformly on the minimizing family,
+
+\[
+ \begin{aligned}
+ G_N[u_a]&=o(N^{-3}),\\
+ \|G_N(u_a,\cdot)\|_{H^{-1}}^2
+ &= c_*\sum_i b_i^2 n_i^{-3}P_{u_a}(y_i)+o(N^{-3}).
+ \end{aligned}\tag{W.8}
+\]
+
+The norm is on the complement modulo $Z$. We give details of the first estimate because contact can remove exponential decay.
+
+\textbf{Pressure and observed harmonics.} At fixed projection the polarized first variation is represented on the complement by nonnegative pressure supported on $g=0$. For this purpose define a functional on complement gap traces plus the span of $g$ by assigning zero to $g$ and the first variation to the traces. If a trace plus $t g$ is nonnegative, adding a small positive multiple of the corresponding variation to $u_a$ is feasible. This proves positivity and well-definedness. The relative constant bounds the norm, so extend positively as in Lemma 2. The mass is uniformly bounded by the constant test. The remaining projection reactions have only finitely many frequencies.
+
+Use the single-sheet bare inverse at large harmonic $m$ as in Section 7.1. A unit measure of normal pressure has dual energy norm $O(|m|^{-3/2})$ by the scaled trace inequality uniformly up to the physical edges. Each normal row observation has the same order, and the fixed area slip observation has order $O(|m|^{-2})$ by Appendix V.4. The bare response of the row vector to pressure has normal part $O(|m|^{-3})$ and slip part $O(|m|^{-7/2})$. If $R_m$ is the bare compliance and $D_b$ is diagonal with repeated row budgets, the feedback inverse is $(I+R_m D_b)^{-1}=I+O(|m|^{-3})$. Thus these orders hold for the constrained observations as well. Products of slip traces have coefficients $O((1+|m|)^{-7/2})$ by convolution.
+
+\textbf{Cancellation in the squared gap.} On an interior row $y_i$ the leading pressure response in the normal Fourier coefficient $g_m$ is
+$\int e^{-imqx'}K_m(y_i-y')\,dp(x',y')$ with $q=2\pi/L$. The relative whole-line kernel has transform
+$[L D_r((\xi^2+k^2)^2-\tau k^2)]^{-1}$, $k=|m|q$, $\tau=\sigma_\star t/(2D_r)$. Replacing the finite-strip response by this kernel costs exponentially little uniformly in $y'$. Cut off the row source solution in an interior neighborhood and use the weighted estimate of Lemma 2 on the error, then reciprocity. The row feedback in $g_m$ costs $O(|m|^{-6})$. The kernel is bounded by $C k^{-3}e^{-c k|y_i-y'|}$, with derivative in $k$ bounded by $C k^{-4}$ uniformly in the separation. For example, factor the denominator at $k^2\pm\sqrt{\tau}k$ and write the divided difference as the average of $(1+\sqrt z|y|)e^{-\sqrt z|y|}/(4z^{3/2})$ between these two values, times $1/(LD_r)$. Differentiating after setting $z=k^2+t\sqrt\tau k$ gives the derivative bound.
+
+In $\widehat{g^2}_m$ at the row, sum twice over $|j|<m/3$ in $g_j g_{m-j}$ for large positive $m$. The remaining sum is $O(m^{-5})$. Replace $K_{m-j}$ by $K_m$ at cost $O(m^{-4})$ since $\sum |j g_j|$ is uniformly bounded. Completing the low sum to all $j$ costs $O(m^{-5})$. The resulting integral contains $g(x',y_i)$ multiplying the pressure kernel. On the pressure support $g(x',y')=0$. Uniform transverse Hölder continuity of $H^2$ fields and the exponential kernel bound now give $O(m^{-3-\rho})$ for any fixed $0<\rho<1$. Conjugacy handles negative $m$. Summing multiples of the row count proves the first line of (W.8) without a separation assumption.
+
+\textbf{Residual.} For any fixed distinct rows the high-frequency normal block is $\gamma |m|^{-3} I+o(|m|^{-3})$ by (9) and localization. Cross blocks and slip blocks have orders $O(|m|^{-7/2})$ and $O(|m|^{-4})$. Feedback preserves the leading term. Low frequency inverse blocks are bounded on the quotient. Each row trace coefficient at index $j$ contributes at $m=j+\ell n_i$, $\ell\ne0$, with a phase and factor $b_i$. Keep finitely many $j$ first. Distinct retained indices in one row have distinct residues. Coincident aliases across rows have a lower order cross block. Summing the two signs gives $2\gamma\zeta(3)=c_*$. Up to $|j|<n_i/2$ the omitted tail contributes at most $C n_i^{-3}$ times its squared coefficient tail. Beyond that cutoff, the sum of absolute coefficients in any residue is $O(n_i^{-3})$, so its total squared cost is $O(n_i^{-6})$ by summability of the inverse blocks. Cauchy–Schwarz controls the cross terms. Parseval proves the second line of (W.8).
+
+\subsection{Simultaneous recovery and optimal fractions}
+
+For fixed positive fractions summing to one define
+$h_\alpha(u)=c_*\sum_i b_i^2 P_u(y_i)/\alpha_i^3$.
+Choose a finite signed $\eta$ in (W.2) with $T\eta>h_\alpha$ and mass arbitrarily near $J(h_\alpha)$. Add $N^{-3}\eta$ to the row budgets. At a new level use $\lfloor\sqrt N\rfloor$ uniform sites, reserving those sites first and rounding the remaining counts to retain their limiting fractions. Negative corrections occur only on occupied levels and simply reduce positive row budgets. Call the gridded correction before the factor $N^{-3}$ the form $T_N$. Its norm is bounded and it tends in form norm to the continuous correction by compactness of the observations. The same compactness gives $\|G_N\|\to0$.
+
+If the constructed design were unstable along a subsequence, normalize a violating field $u$ by unit projection. A zero projection is stable since $H$ is coercive modulo $Z$, $G_N$ and all occupied-level changes annihilate $Z$, and new levels add nonnegative work. For unit projection the violating fields are bounded. Indeed the bare form is bounded below by a positive multiple of the stable norm squared minus a constant, the occupied grids retain positive budgets, and their observations control the affine and translation coordinates on the cone as in W.1. Write $v=u-u_a$. The variational inequality and completion of squares on the quotient give
+
+\[
+ Q_*[u]+G_N[u]+N^{-3}T_N[u]\ge
+ \Phi(a)+G_N[u_a]-(1+o(1))\|G_N(u_a,\cdot)\|_{H^{-1}}^2+N^{-3}T_N[u].
+ \tag{W.9}
+\]
+
+The correction is evaluated on the actual field, so no coercivity of $H$ on the tilt kernel is needed. Retaining half the coercive term in the square completion first shows $\Phi(a)\to0$ and $\|v\|_{H}\to0$ under a violation. By compactness and boundedness of the kernel coordinates a subsequence of actual fields converges in energy to a critical $u_0$ with positive $G$. Its occupied traces equal those of the limiting minimizer. Multiply (W.9) by $N^3$ and apply (W.8). The lower limit is at least $T\eta(u_0)-h_\alpha(u_0)>0$ by homogeneity, a contradiction. This proves the upper bound (W.3) for this allocation. It also justifies the order restriction in W.4.
+
+Let $\mathcal P_0$ be the compact convex set of vectors $p$ in the theorem and maximize $S(p)=\sum_i\sqrt{b_i}p_i^{1/4}$. Strict concavity gives a unique maximizing vector $p^*$. If $S(p^*)>0$, every coordinate that can be positive is positive there. Otherwise mixing in a small fraction of a vector positive in a missing coordinate would gain order $\delta^{1/4}$ against at most order $\delta$ loss. Drop the identically zero coordinates temporarily. By Hölder and then the first variation of $S$ at $p^*$,
+
+\[
+ \begin{aligned}
+ \sum_i b_i^2 p_i^*/\alpha_i^3 &\ge S(p^*)^4,\\
+ \sum_i b_i^2 p_i/(\alpha_i^*)^3
+ &=S(p^*)^3\sum_i\sqrt{b_i}(p_i^*)^{-3/4}p_i
+ \le S(p^*)^4 ,
+ \end{aligned}\tag{W.10}
+\]
+
+where $\alpha^*$ is (15g). The first inequality holds for total fraction at most one and equality requires the stated fractions and total one. Give omitted levels arbitrarily small fixed positive fractions in the upper construction and pass to the limit in the bound. If all coordinates vanish, any positive fractions give infimum correction zero by (W.3). This completes the proof of (15f) and (15g).
+
+\subsection{Two reflected rows at arbitrary strict targets}
+
+Averaging over translations and the interchange in Appendix V.1 proves that the equal pair is optimal for two permitted reflected rows, at every feasible stress. A strict competitor can be symmetrized the same way. Hence $W_1+W_2$ is bounded below by a positive number on $U$ by (W.1). Reflection preserves the critical set. The sum $p_1+p_2$ is at most $2\chi_{\max}$ since $\int(W_1+W_2)\,d\nu=2$. Equality with $p_1=p_2=\chi_{\max}$ follows by averaging a maximizing field with its reflection and normalizing the two total means to one. Concavity in (W.10) then proves (15e). If $P_1+P_2=0$, the gap vanishes on both rows. Below the scalar two-row ceiling a higher-stress scalar design would then require $B>\sigma_\star G$, contradicting coupled criticality. This proves positivity there.
+
+For the derivative, use row averages $P=(P_1+P_2)/2$ and $T$ for unweighted slip mean square averaged over the two rows. The continuous price is nonincreasing and $K(r+h)\ge r K(r)/(r+h)$ for $h>0$ by feasible rescaling. Critical fields at $r+h$ are precompact as $h\downarrow0$ by W.1 and converge along subsequences to critical fields at $r$. Testing at $r+h$ on each field critical at $r$ gives
+
+\[
+ \frac{K(r+h)-K(r)}{h}\ge-\frac{K(r)T}{P+(r+h)T}.
+\]
+
+Testing in the reverse order gives an upper bound $-K(r+h)T_h/(P_h+rT_h)$ using any field critical at $r+h$. Passing to subsequences gives the maximum of $-K(r)T/(P+rT)$ as the right derivative. This proves the second identity in (15e) without a differentiable critical branch. The two inequalities of (15c) follow by the same tests on scalar and coupled fields, now using averages of the two rows and any scalar critical field for the sufficient bound. No unrestricted two-row conclusion follows from symmetrization on a larger allowed set.
+
+\subsection{Algebraic checks on the allocation and sensitivity}
+
+These small examples test the optimization algebra. They make no claim that the chosen work vectors occur for the reference plates. Divide costs by $c_*$. Suppose two occupied rows have budgets 1 and 8. Two critical states have total mean work $(1,1)$ each and normal work $(1,0)$ and $(0,1)$ respectively. A common supporting measure assigns weights $t,1-t$. Formula (15f) maximizes $t^{1/4}+\sqrt8(1-t)^{1/4}$ at $t=1/5$, giving coefficient 125 and fractions $1/5,4/5$. Equivalently equalize the two costs $1/\alpha^3$ and $64/(1-\alpha)^3$. Taking both normal maxima independently would give $(1+\sqrt8)^4$ and uses incompatible weights.
+
+Now allow a third, unoccupied level with total mean work 0 and 5 in the respective states. Feasibility of the dual requires $5(1-t)\le1$, so the maximum moves to $t=4/5$. The two limiting count fractions become $1/3,2/3$. Their required work increments are 27 and 216. Buying 27 on the occupied levels and $189/5$ on the third supplies both at cost $324/5$, exactly the dual value. Add arbitrarily small slack for (W.2). A level can thus enter the leading budget correction while receiving zero limiting count fraction.
+
+For the derivative test consider the two constraints with prices $1/(1+3r)$ and $2/(7+r)$. The larger price switches at $r=1$. The right derivative there is $-1/32$ and the left is $-3/16$. With $K=1/4$ the right derivative selects the larger normal fraction $7/8$, while the left selects $1/4$. The sign and direction in (15e) both matter.
 
 \end{document}

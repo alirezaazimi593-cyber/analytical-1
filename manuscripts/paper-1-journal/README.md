@@ -10,6 +10,12 @@ This directory is a separate journal manuscript based on [the full review editio
 
 From the root run `python3 verification/analytical_validation/shear_penalty_certificate.py`. It checks the two ratios and the limiting 5% thresholds and verifies the directional inequality on the square of ratios from 0 to 2. It uses the current [slip module](../../verification/analytical_validation/slip_count_certificate.py) and the archived [free-mode brackets](../../verification/analytical_validation/paper1_checks/intervals.txt). The earlier revision cited above supplies the scalar baseline. These checks require Python 3.10+ with assertions enabled.
 
+### Fixed targets and multiple critical fields
+
+[Theorem 4 and the two-row corollary](article.md#88-a-fixed-target-with-several-critical-fields) use the same energy (2a) with fixed point opening and averaged slip. [Appendix W](supplement.md#appendix-w-a-fixed-target-law-for-finitely-many-occupied-rows) proves the result including contact at the rows, competition between modes and corrections on unused levels. Strict feasibility means that a higher stress is attainable within the same class. A finite list of allowable rows guarantees finite support. In the unrestricted strip the support of the continuous optimum must first be determined.
+
+Run `python3 verification/analytical_validation/critical_rows_certificate.py` for the exact finite work examples in Appendix W.8. These are checks of the formulas, not realizations of plate modes. The maximum in (15f) is over supporting measures of the continuous problem. It reduces to a direct expression for a single critical orbit.
+
 ## Separate mechanics notes
 
 The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs/BOLT_CELL.md) and [elastic contact calculation](../../docs/ELASTIC_CONTACT.md) explore other questions. Their verification scripts are listed there. They are not prerequisites for the manuscript. In particular the 5% four-site tolerance in the small-count note has a different denominator and a different design objective from (V.7).
@@ -18,6 +24,7 @@ The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs
 
 | Question | Main article | Proof or computational input | Scope |
 |---|---|---|---|
+| Which critical fields determine the count at a fixed load? | Section 8.8, (15e) to (15g) | Appendix W | Strict target, finite occupied levels, independent weights |
 | When can shear be eliminated? | Section 2.3 | Proposition 1 and (2b) | Prescribed prestate and homogeneous increments |
 | How sensitive is the coefficient to eccentric shear transfer? | Theorem 3, (15b) to (15d) | Appendix V and the [interval check](../../verification/analytical_validation/shear_penalty_certificate.py) | Fixed small positive stress increment, large count first |
 | Which continuous layout is optimal? | Sections 3 and 5 | Appendix A and the two strict inequalities (5) | Small positive increments, fixed positive clearance |

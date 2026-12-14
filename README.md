@@ -1,10 +1,16 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – optimal counts with competing critical fields
+
+[Section 8.8](manuscripts/paper-1-journal/article.md#88-a-fixed-target-with-several-critical-fields) · [Appendix W](manuscripts/paper-1-journal/supplement.md#appendix-w-a-fixed-target-law-for-finitely-many-occupied-rows) · [Allocation checks](verification/analytical_validation/critical_rows_certificate.py)
+
+Linear resistance to slip averaged over a fixed rectangle suffices for the fixed-target extension. For two prescribed reflected rows, the largest critical normal work fraction determines the cubic coefficient. With more levels, a common weighting of the critical fields determines the optimal fractions. Theorem 4 covers every strict target for a finite set of permitted levels and also a strip if a continuous optimum has finitely many occupied levels. It makes no two-row or area exclusion claim for a general strip.
+
 ## Paper 1 – when shear changes the inverse-cube penalty
 
 [Energy and exact separation](manuscripts/paper-1-journal/article.md#23-when-shear-transfer-enters-the-stability-problem) · [Theorem 3](manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) · [Proof in Appendix V](manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) · [Interval check](verification/analytical_validation/shear_penalty_certificate.py)
 
-At zero offset the membrane variables separate exactly for every design. With eccentric transfer and a fixed slip footprint the normal work fraction corrects the cubic coefficient under the stated mode condition. The normal-only continuous field gives a sufficient tolerance test. Sections 2.3 and 8.7 are the complete shear treatment in the journal paper. The component and small-count studies below are separate research notes.
+At zero offset the membrane variables separate exactly for every design. With eccentric transfer and a fixed slip footprint the normal work fraction corrects the cubic coefficient under the stated mode condition. The normal-only continuous field gives a sufficient tolerance test. Sections 2.3, 8.7 and 8.8 give the shear treatment in the journal paper. The component and small-count studies below are separate research notes.
 
 ## Related study – elastic contact at a supported hole
 
