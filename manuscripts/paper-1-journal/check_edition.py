@@ -27,7 +27,7 @@ def math_text(s):
 
 
 md, tex = [], []
-for stem, expected in (("article", 49), ("supplement", 188)):
+for stem, expected in (("article", 52), ("supplement", 191)):
     m, t = (read(here / (stem + ext)) for ext in (".md", ".tex"))
     left = re.findall(r"\$\$(.*?)\$\$", m, re.S)
     right = re.findall(r"^\\\[(.*?)\\\]", t, re.M | re.S)
@@ -52,18 +52,20 @@ used = [x for c in re.findall(r"\\cite\{([^}]+)\}", tex[0]) for x in c.split(","
 assert len(set(refs)) == len(refs) == 18 and used == refs
 assert re.findall(r"https://doi.org/([^)]*)\)", md[0]) == re.findall(
     r"https://doi.org/([^}]*)\}", tex[0])
-assert len(re.findall(r"^## Appendix [A-Y]\.", md[1], re.M)) == 25
+assert len(re.findall(r"^## Appendix [A-Z]\.", md[1], re.M)) == 26
 # Compare inline mathematics in the shear sections as well as displays.
 for i, hm, ht, endm, endt in (
     (0, "### 2.3 ", r"\subsection{When shear transfer", "## 3. ", r"\section{Free mode"),
     (0, "### 8.7 ", r"\subsection{How shear transfer", "### 8.8 ", r"\subsection{A fixed target"),
     (0, "### 8.8 ", r"\subsection{A fixed target", "### 8.9 ", r"\subsection{A strip with"),
     (0, "### 8.9 ", r"\subsection{A strip with", "### 8.10 ", r"\subsection{Identifying the occupied"),
-    (0, "### 8.10 ", r"\subsection{Identifying the occupied", "## 9. ", r"\section{Discussion"),
+    (0, "### 8.10 ", r"\subsection{Identifying the occupied", "### 8.11 ", r"\subsection{How much stiffness"),
+    (0, "### 8.11 ", r"\subsection{How much stiffness", "## 9. ", r"\section{Discussion"),
     (1, "## Appendix V.", r"\section{Proof of the shear", "## Appendix W.", r"\section{A fixed-target law"),
     (1, "## Appendix W.", r"\section{A fixed-target law", "## Appendix X.", r"\section{The area law"),
     (1, "## Appendix X.", r"\section{The area law", "## Appendix Y.", r"\section{Recovering the transverse"),
-    (1, "## Appendix Y.", r"\section{Recovering the transverse", None, None),
+    (1, "## Appendix Y.", r"\section{Recovering the transverse", "## Appendix Z.", r"\section{Testing prescribed rows"),
+    (1, "## Appendix Z.", r"\section{Testing prescribed rows", None, None),
 ):
     m = md[i].split(hm, 1)[1]
     t = tex[i].split(ht, 1)[1]

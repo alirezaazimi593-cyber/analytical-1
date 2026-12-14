@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Testing the coupled pair
+
+Use (15q) at targets verified strictly feasible on the two cuts. Enclose the entire critical family before applying the lower test in Z.2. Outside that range seek a feasible strip cost and a mixture with cut work below its reciprocal in (15p). The free plate boundary conditions remain unchanged.
+
 ## From support moments to load intervals
 
 [Appendix Y](../manuscripts/paper-1-journal/supplement.md#appendix-y-recovering-the-transverse-stiffness-from-admissible-fields) supplies the field hierarchy and an a posteriori moment bound. Next obtain verified trial mixtures and feasible upper prices for the coupled benchmarks. Test (Y.7) with the quadratic cut deficit before attempting higher moments. A high finite rank cannot establish a nonzero area component. The zero normal coefficient and general singular-support rates remain open.

@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Redistribution identities
+
+In the two abstract work games of Z.3 the triples (unrestricted reciprocal cost, peak ratio, required outside fraction) are (5/3, 3, 1/3) and (1, 1, 0). These dimensionless regression data describe no particular plate geometry.
+
 ## Shear selection at onset
 
 For the two journal geometries with h = c = 2 mm and e = 0.75 mm, the isotropic equality thresholds in (15l) are enclosed by [45560.59757744, 45560.59757745] and [45385.42508450, 45385.42508451]. These are bounds for the strict sufficient modal test only. No finite-load transition or material calibration is inferred.

@@ -2,7 +2,7 @@
 
 ## Abstract
 
-How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. Near free buckling, two strict mode inequalities select two equal uniform rows at fixed positive edge clearance. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. The estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For a strip we also derive the inverse-square coefficient from the area density of stiffness and the normal work of the competing critical fields. A dual work identity determines the unique transverse stiffness measure from admissible fields. Two tests on its moments characterize finite row support and the presence of an area component, respectively.
+How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. Near free buckling, two strict mode inequalities select two equal uniform rows at fixed positive edge clearance. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. The estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For a strip we also derive the inverse-square coefficient from the area density of stiffness and the normal work of the competing critical fields. A dual work identity determines the unique transverse stiffness measure from admissible fields. Two tests on its moments characterize finite row support and the presence of an area component, respectively. We also derive the marginal saving from moving stiffness off the two rows and a test of their global optimality using their critical fields.
 
 **Keywords** — plate buckling, unilateral contact, elastic restraints, stiffness optimization, discrete supports, interfacial slip
 
@@ -708,6 +708,51 @@ $$
 
 Appendix Y derives every moment in these tests from a maximization over admissible fields with no design variable. In the finite-row case its moment equations also recover the masses and normal shares needed in (15f). A finite positive value of a sum in (15n) alone cannot certify its limit. Infinite singular support and an area component with zero normal share must be distinguished from a finite row system.
 
+### 8.11 How much stiffness must leave the proposed rows?
+
+Keep the assumptions of Theorem 6. For a nonempty closed set $S\subset Y$ let $K_S(t)$ be the least total normal stiffness when at most a fraction $t$ may be installed outside $S$. The same fixed shear ratios apply everywhere. The parameter $0\le t\le1$ limits the share of stiffness, independently of the number of bolts. With $S$ equal to the two cuts, $K_S(0)$ is the cost of the equal uniform pair by symmetry, possibly infinite. At $t=1$ the cost is $K$.
+
+For any admissible field with $G=L$ and deficit $d_u=-A[u]>0$, divide its mean connector work by that deficit. Let $F$ be any finite convex combination of the resulting functions $W_u/d_u$. Write $a_F=\max_S F$ and $b_F=\max_Y F$. Both have units of reciprocal stiffness.
+
+**Theorem 7 (redistribution of normal and shear restraint).** With $1/\infty=0$, the reciprocal cost is increasing in the weak sense and concave. It satisfies
+
+$$
+ \begin{aligned}
+ H_S(t)&=1/K_S(t)=\inf_F\{a_F+t(b_F-a_F)\},\\
+ t_S&=\min\{t:H_S(t)=1/K\}=\frac{\beta(Y\setminus S)}{K}\\
+ &=\sup_{F:\ b_F>a_F}
+ \frac{(1/K-a_F)_+}{b_F-a_F}.
+ \end{aligned}\tag{15p}
+$$
+
+An empty supremum here means zero. In particular a verified feasible budget $U$ and just one mixture with $a_F<1/U$ exclude every optimum confined to $S$. Replacing $1/K$ by $1/U$ in the last line gives a certified lower bound on the fraction required elsewhere. This test can succeed without solving the continuous design problem.
+
+For the two cuts there is also a local test. Assume a higher stress can be stabilized on those cuts alone. Let $\mathcal U_c$ be the normalized critical family of the equal pair at $K_c=K_S(0)$ and $C_u$ the average of its two row exposures $W_u$. With $\pi$ ranging over probability measures on this family, set
+
+$$
+ \begin{aligned}
+ \Gamma&=\min_\pi\max_{y\in Y}
+       \int_{\mathcal U_c}\frac{W_u(y)}{C_u}\,d\pi(u),\\
+ K_S(t)&=K_c[1-(\Gamma-1)t+o(t)],\qquad t\downarrow0,\\
+ K_c=K&\quad\Longleftrightarrow\quad\Gamma=1 .
+ \end{aligned}\tag{15q}
+$$
+
+Thus the pair can be checked using only its critical fields. A gain requires $\Gamma>1$. For a single critical orbit under translation and reflection, average the exposures of the reflected fields before taking the maximum. With competing orbits, moving to the peak of just one field may destabilize another. The shear term in $W_u$ enters both the denominator and the search for the peak.
+
+A positive fraction outside the cuts does not identify an area distribution. To separate the alternatives, let $\mathcal I_\ell$ consist of nonempty finite unions of closed subintervals of $Y$ of total length at most $\ell$. Then
+
+$$
+ \begin{aligned}
+ \inf_{S\ {\rm finite}} t_S
+    &=1-\frac{\sum_y\beta(\{y\})}{K},\\
+ \lim_{\ell\downarrow0}\inf_{S\in\mathcal I_\ell}t_S
+    &=\frac{L\int_Y\rho(y)\,dy}{K}.
+ \end{aligned}\tag{15r}
+$$
+
+Their difference gives the singular continuous fraction. The number of intervals must be allowed to grow. Appendix Z proves these statements and gives a sufficient certificate for retaining the pair. The limits classify stiffness mass. The normal work test in (15o) is still needed to infer an inverse-square penalty.
+
 ## 9. Discussion and conclusions
 
 Two operations account for the stiffness loss. A continuous row restrains a smooth opening, so a regular grid integrates its work very accurately. Releasing the plate between the sites permits short waves. Their compliance decays as the inverse cube of wave number. The force estimate and the moment bound show why irregular placement cannot eliminate this contribution, even with individually adjustable stiffnesses.
@@ -720,7 +765,7 @@ The distinction between a point opening and an averaged slip matters. A normal p
 
 For two prescribed reflected rows, (15e) gives the fixed-target coefficient even if the controlling mode changes. On a wider permitted set, (15f) uses a common weighting of the critical fields and allows a small corrective purchase on previously unused levels. A finite set of allowed rows and an optimum with finitely many occupied rows are different hypotheses. The former guarantees the latter. For a distributed optimum the corresponding weight in the count density is the cube root of the normal fraction. Equations (15i) and (15j) show why even a small amount of area stiffness can dominate the asymptotic loss if it carries normal work. They leave open whether area stiffness occurs for the reference pairs at higher stress.
 
-Theorem 6 separates detection of interior stiffness from detection of a change in the count exponent. One positive moment can exclude the extreme pair. Establishing a positive area contribution at an arbitrary target requires further information about the entire measure. The rectangular averaging law permits recovery of the shear part even on a closed contact region.
+Theorem 7 quantifies how much stiffness must leave a proposed set of rows. Its local test requires strict feasibility on the cuts, whereas the fraction test requires strict feasibility only on the strip. Theorem 6 separates detection of interior stiffness from detection of a change in the count exponent. One positive moment can exclude the extreme pair. Establishing a positive area contribution at an arbitrary target requires further information about the entire measure. The rectangular averaging law permits recovery of the shear part even on a closed contact region.
 
 The two load certificates establish continuous placement in most of the attainable increment for the stated geometries. They leave a narrow terminal interval in each example. Other geometries can lose extreme-row optimality (Appendix R). A change of row locations alone need not change the exponent (Appendix S). The two certificates and the identical-spring comparison concern the separated problem. They do not certify the same stress ranges or parity effects with face slip. Predicting the resistance of a fabricated joint would require its load path, footprint, slip and force law, together with imperfections. The present results quantify an elastic stiffness requirement within the stated model.
 

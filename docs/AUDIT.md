@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 7 and Appendix Z
+
+The envelope follows from separation for finite work vectors and compactness of probability measures. Its plateau identifies the required fraction using Theorem 6. The pair derivative uses strict feasibility on the cuts, strong compactness from W.1 and a common mixture. A positive derivative of reciprocal cost excludes the pair but does not prove area. No high-load reference branch is resolved by the algebraic examples.
+
 ## Theorem 6 and Appendix Y
 
 The dual equality uses W.1 and X.1. Recovery uses the complete cone, the relative translation, and the polynomial right inverse of the transverse box average. No bounded inverse on arbitrary functions is asserted. The proof obtains transverse marginal uniqueness, not longitudinal uniqueness. The decreasing limit does not license a finite positive area decision. Independent review of the functional argument remains open.

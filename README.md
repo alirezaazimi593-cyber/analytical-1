@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Can stiffness be saved by moving it off the two rows?
+
+[Section 8.11](manuscripts/paper-1-journal/article.md#811-how-much-stiffness-must-leave-the-proposed-rows) and [Appendix Z](manuscripts/paper-1-journal/supplement.md#appendix-z-testing-prescribed-rows-by-redistribution) give a global test using the critical fields of the equal pair at a target strictly feasible on the cuts. The fraction test also applies when only the strip is strictly feasible.
+
 ## Identifying the support of a continuous connection
 
 [Theorem 6](manuscripts/paper-1-journal/article.md#810-identifying-the-occupied-levels-from-work) · [Proof](manuscripts/paper-1-journal/supplement.md#appendix-y-recovering-the-transverse-stiffness-from-admissible-fields) · [Rational checks](verification/analytical_validation/support_moments.py)

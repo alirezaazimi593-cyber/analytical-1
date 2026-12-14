@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Critical work and redistribution
+
+Base f6e291341fc9a83edae84669e0a56ec532d6307d. [Rational checks](../verification/analytical_validation/redistribution.py) compare the direct and mixture formulations at 121 allowances per game, using the affine examples in Z.3. No plate data or fitted parameters enter this check.
+
 ## Transverse moments under the rectangular slip observation
 
 Source d4accb8c8d81ef5efbe358aeb18d5fdd14432b13. [The support checks](../verification/analytical_validation/support_moments.py) reuse the point-opening branch of slip_count_certificate.py and its free-mode input. The moment examples are algebraic measures. They are not fitted or computed plate optima.

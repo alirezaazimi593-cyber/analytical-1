@@ -2072,3 +2072,51 @@ For the pushforward of $\beta$ the density is $Lw\rho$ and for $H_\nu$ it is $Lw
 For example an equal pair of total mass $K$ at the endpoints gives $(2K^2/(n+1))^{1/3}$ for $B=H=\beta$ and $n\ge1$, whereas a uniform distribution gives $K^{2/3}$ at every order. Both have mean coordinate $1/2$. An infinite singular distribution can have all Gram determinants positive and still give zero in (Y.8). The two tests are complementary.
 
 **Why finite moments do not generally certify area.** A uniform probability and three atoms at $0,1/2,1$ with weights $1/6,2/3,1/6$ agree on degrees zero through three. More generally, for any fixed degree $m$, the normalized vector of moments of degrees one through $m$ lies in the convex hull of the compact curve $(z,\ldots,z^m)$. It therefore has a representation on at most $m+1$ levels. This obstruction concerns unrestricted positive measures. Additional plate equations can exclude a moment-matching rule. It would be incorrect to identify area from full rank at a finite order alone.
+
+## Appendix Z. Testing prescribed rows by redistribution
+
+### Z.1. A scalar constraint on the layout
+
+Use the contact cone, gauges and fixed footprint of Appendix Y. Translation averaging preserves the fraction constraint. Write a uniform transverse design as a budget times a probability $q$ on $Y$. The allowed probabilities are exactly $(1-t)q_S+tq_Y$, with $q_S$ supported on $S$ and $q_Y$ arbitrary. Indeed one can extract mass $1-t$ proportionally from the restriction to $S$ when $t<1$. This gives a compact convex set in the weak topology. No change is made to the physical contact domain.
+
+Fields with $G=0$ or $A[u]\ge0$ impose no restriction. For the rest homogeneity and stability give
+
+$$
+ H_S(t)=\max_q\inf_{u:\ d_u>0}\int_Y (W_u/d_u)\,dq .
+ \tag{Z.1}
+$$
+
+The maximum exists by upper semicontinuity. The family of fields is nonempty above free buckling. A zero value means no finite budget suffices. For a finite list of fields the maximum of the minimum equals the minimum over mixtures of the maximum. Indeed the compact convex set of attainable work vectors is disjoint from the open orthant strictly above the game value in all entries. A separating normal is nonnegative and can be normalized to sum to one. It supplies the required mixture. If a number exceeds (Z.1), the closed constraints demanding at least that number have empty intersection. Compactness gives a finite subfamily with empty intersection. Taking the number down to (Z.1) proves the same infimum formula for the full family. Maximizing each mixture over the two independent probabilities gives (15p). In particular even when the cuts cannot stabilize the target, $H_S(t)\ge t/K$.
+
+Each line ends at $b_F\ge1/K$. The envelope reaches $1/K$ precisely when every line has reached that level. Horizontal lines impose no restriction. Solving the other affine inequalities gives the supremum in (15p). At equality the maximizing probability in (Z.1) yields an unrestricted optimum, whose marginal must be $\beta$ by Theorem 6. Conversely $\beta/K$ attains equality as soon as it is permitted. This establishes the mass identity including both endpoints.
+
+**Finite exclusion.** If $U\ge K$ is a proven feasible cost, every mixture obeys $b_F\ge1/U$. When $a_F<1/U$ the positive fraction bound in (15p) decreases as either maximum increases with the other fixed. Upper enclosures of both maxima therefore suffice, provided the first stays below $1/U$. For polynomial trial fields one can bound the maxima by endpoints and stationary points. Admissibility on the whole overlap and the upper cost must be verified separately. A finite list of trial fields alone generally gives only a lower cost bound.
+
+### Z.2. The right derivative for the two cuts
+
+Write $q_c$ for equal cut weights. Symmetry and concavity in $q$ make this a maximizing choice at zero. Write $C_u=\int W_u\,dq_c$. A strict pair competitor of cost $K^+$ at increment $\Delta>0$ above target can be symmetrized, so $K^+C_u\ge d_u+\Delta L$. On $\mathcal U_c$ one has $d_u=K_c C_u>0$. By W.1 the family is compact. The minimum in (15q) exists by joint continuity and compactness, and $\Gamma\ge1$ by cut averaging. Symmetrizing a minimizing mixture cannot increase its maximum and gives equal values at the cuts. Testing this mixture in (Z.1) yields
+
+$$
+ K_c H_S(t)\le 1+t(\Gamma-1).
+ \tag{Z.2}
+$$
+
+Indeed on the critical family $K_c W_u/d_u=W_u/C_u$. General mixtures here are uniform limits of finite mixtures in their work functions.
+
+There exists a probability $q_1$ on $Y$ for which every critical field has $\int W_u\,dq_1\ge\Gamma C_u$. Apply the finite separation and compactness argument of Z.1 to the continuous functions $W_u/C_u$ on the critical family. Symmetrize $q_1$ if desired. Take $q_t=(1-t)q_c+tq_1$. Choose fields within $t^2$ of the infimum of $K_c\int W_u\,dq_t/d_u$ at this choice. By (Z.2) and stability,
+
+$$
+ 1\le K_c C_u/d_u\le
+ \frac{1+t(\Gamma-1)+t^2}{1-t}.
+ \tag{Z.3}
+$$
+
+Since $d_u\le\sigma_\star L$, their pair energies $K_c C_u-d_u$ tend to zero. W.1 gives subsequential strong convergence along any sequence tending to zero, with critical limit and positive limiting deficit. The liminf of $K_c\int W_u\,dq_1/d_u$ is therefore at least $\Gamma$. Substitution into the work of $q_t$ gives the reverse first-order bound. Invert to obtain (15q). If $\Gamma=1$, (Z.2) forces equality throughout. If $\Gamma>1$, every sufficiently small positive allowance strictly reduces cost. This argument does not require differentiating the contact pressure.
+
+**Bounds from the pair alone.** For any trial probability on the critical family let $B$ be an upper bound on the maximum in (15q). Equation (Z.2) gives $K_c/B\le K\le K_c$. If $B=1$, the equal pair is optimal over the strip. Conversely a distribution $q_1$ with a verified lower bound strictly above one on $\int W_u\,dq_1/C_u$ for every critical field excludes the pair. For a single orbit reflection averaging minimizes the maximum by convexity and invariance. When $R=0$, all these tests use only the mean squared opening. With fixed positive $R$ they use the same averaged slip as (2a), including the relative membrane translation.
+
+### Z.3. Recovering the three mass fractions
+
+The supremum of the mass on finite sets equals the sum of the atomic masses by countable additivity. For unions in (15r) the absolutely continuous contribution tends uniformly to zero by absolute continuity of the integral. The singular part is carried by a null set. For any positive tolerance choose a compact subset of that set missing less singular mass than the tolerance. Cover it by open intervals of total length below $\ell$, take a finite subcover, close the intervals and intersect with $Y$. Their union retains the chosen mass. This proves the second equality in (15r), since $d\beta_a=L\rho\,dy$. The difference of the two fractions is nonnegative. A zero first fraction permits countably many atoms. Finiteness requires attainment at a finite set or the rank test (15m).
+
+**Two algebraic checks.** Let $z$ run from zero to one and put $v=4z(1-z)$. In reciprocal stiffness units take two normalized work functions $1+2v$ and $2-v$. With a cut allowance relaxed by $t$, the mean of $v$ ranges from zero to $t$. Equalizing the works at mean $1/3$ gives $H_S(t)=\min(1+2t,5/3)$, $\Gamma=3$ and $t_S=1/3$. For the second check take $1+v$ and $1-v/2$. Both are critical at the cuts. Weighting the first by $1/3$ makes the mixture constant, so $\Gamma=1$ despite the first field's interior peak. These finite games verify the optimization steps only. They are not solutions of the plate equations.

@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Redistributing stiffness under fixed shear ratios
+
+[Theorem 7](article.md#811-how-much-stiffness-must-leave-the-proposed-rows) gives the minimum fraction required outside a proposed closed set. [Appendix Z](supplement.md#appendix-z-testing-prescribed-rows-by-redistribution) derives the pair test and the decomposition by mass. Run [the rational checks](../../verification/analytical_validation/redistribution.py) with Python 3 for the exact finite examples.
+
 [Read the article](article.md) · [Supplementary proofs](supplement.md) · [Article LaTeX](article.tex) · [Supplement LaTeX](supplement.tex)
 
 This directory is a separate journal manuscript based on [the full review edition](https://github.com/alirezaazimi593-cyber/analytical-1/tree/eb06b5a28a0ec275002ca3521f74648c124fabc1/manuscripts/paper-1-review). The verification files cited here are those of revision `eb06b5a28a0ec275002ca3521f74648c124fabc1`. Both LaTeX documents are independent compilation units. The main text contains the fixed-target proof, two figures and Tables 1 to 4. The Supplement carries the detailed limits, Table 5, the finite-count results and the interval argument. Its Appendix F also contains an unnumbered coefficient table.
