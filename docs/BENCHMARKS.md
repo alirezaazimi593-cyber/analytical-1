@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Two-site lower bound and three-site shear-only slope
+
+For e = t/2, h = c = 2 mm and isotropic unit reference shear, the coefficients of d in (15ad) are in [0.54124601, 0.54124602] and [0.54621517, 0.54621518] mm. The limits of the midpoint triple shear-only cost divided by d in (15ae) after multiplication by L are [16641466.51136348, 16641466.51136349] and [23861786.50676522, 23861786.50676523] mm, in 20 and 40 mm order. Neither is a finite-load optimum for the combined problem.
+
 ## Contact check for the mixed wave
 
 The normalized left side of (Z.10) lies in [-0.0034184784, -0.0034184783] and [-0.0233593900, -0.0233593899] for 20 and 40 mm. These signs concern the reduced free problem. The distinct finite-load exclusion in Z.5 uses 20 mm, stress 1.514995 MPa, clearance at most 1e-67 mm and positive e/t at most 1/2000.

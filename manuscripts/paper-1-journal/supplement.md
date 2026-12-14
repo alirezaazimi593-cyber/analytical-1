@@ -2,7 +2,7 @@
 
 ## Guide to the analysis
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15j), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 5. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15af), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 10. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
 
 **Reading the proofs.** For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -2245,3 +2245,85 @@ $$
 Here $E_{\rm low}$ is the minimum of the maximum of the two lines in Z.4, obtained by testing $0,x_0,1$. For a true minimizer, $0\le H\le\sqrt{A_1}$ by the equal-wave trial. Rounding its angles to the nearest grid changes the wave vector by at most $\delta_n$ since its two partial derivatives have norms bounded by $S,\Sigma_0$. The change of $m$ is at most $|q_b-p|\pi/(4n)$. Raising $H$ by $\delta_n$ yields a grid competitor and proves $V_n\le E_*+\eta_n$.
 
 In the other direction the grid minimizer also has $0\le H\le\sqrt{A_1}$ by the endpoints and the same trial. The vector $Fa+\Sigma b'$ equals $P(a+b')+Q(b'-a)$. Its second derivative has norm at most $2\phi''(b/2)$ by the parallelogram identity and the positive hyperbolic expansion. Linear interpolation on a cell has error at most the squared cell length times this bound divided by eight, by integrating the Dirichlet kernel for the second derivative. The norm of the interpolated vector is bounded by the interpolated affine opening by convexity. Hence increasing $H$ by the interpolation error restores contact everywhere, even at zeros of the wave. It follows that $E_*\le V_n+2\sqrt{A_1}\lambda_n+\lambda_n^2$. This proves (15z) with absolute convergence by the dyadic error bound. No monotonicity of the raw $L_n$ is required.
+
+### Z.7. Exchange of the two stiffness budgets
+
+Write $A=B+M-\sigma_\star G$, $P=g^2$ and $T=|\mathcal A s|_{R_0}^2$ locally. Stability at ratio $r$ means $A+\int(P+rT)\,d\mu\ge0$ on the full cone. All observations are continuous functions of the site for a fixed field. The admissible measures in either class with bounded mass form a weakly compact set, by padding with zero weights for a count limit.
+
+**Scaling.** Increasing $r$ to $s$ preserves feasibility. A design feasible at $s$ becomes feasible at $r$ after multiplication by $s/r$. These operations prove the inequalities in (15aa). A shear-only design divided by $r$ is feasible at $r$. Hence $rK_{\mathcal C}(r)$ increases weakly to a limit at most $J_{\mathcal C}$. If that limit is finite, along any sequence tending to infinity the scaled optimal measures $r\mu_r$ have a weakly convergent subsequence. Normal work vanishes on each fixed field and the limit buys feasible shear-only work. This proves equality even if the original shear-only infimum was not assumed attainable. It also shows that every such limit is shear-only optimal.
+
+**Exact prices from finite field constraints.** Extend the dense repaired fields of Supplementary Note 1 by both periodic polynomial membrane fields with rational coefficients in dimensionless variables. Use growing finite lists exhausting this family. No normalization is necessary. For either observation $W=P+rT$ or $W=T$, let $a_m$ be the minimum mass satisfying the first $m$ inequalities
+$\int W_i\,d\mu\ge -A_i$. With a count limit use $N$ sites including zero weights. Without one, at most $m+1$ sites suffice for these inequalities. Indeed the vector of works per unit mass lies in the convex hull of a compact subset of $\mathbb R^m$, and a linear dependence of augmented vectors eliminates excess sites. Zero mass is handled separately.
+
+A site is described by its transverse coordinate and two coordinates on the unit circle. For the trial polynomials the translated rectangle means are polynomial in those variables, with the fixed Fourier averaging factors included in the coefficient field. Finite minima thus use real polynomial elimination as in Note 1, with exact input constants. A finite infimum is attained by bounded-mass compactness. For finite price $C$ the exact representation is
+
+$$
+ C=a_1+\sum_{m=1}^{\infty}(a_{m+1}-a_m).
+ \tag{Z.12}
+$$
+
+Indeed the sequence increases weakly. If bounded, a subsequential weak limit satisfies every listed constraint and therefore every constraint by energy density, continuity and the vanishing contact repair. If unbounded, or a finite problem is infeasible, the price is infinite. This is a series of lower approximations. No rate, elementary expression for its sum or finite equality test is implied. It requires neither a chosen active set nor a spectral truncation assumed exact.
+
+**The limit with unrestricted placement.** Every feasible measure is feasible on $\mathcal L$ with normal work alone. Conversely choose an optimal normal measure on $\mathcal L$, which exists by compactness and strict feasibility. Mix it with a small fraction $\gamma>0$ of the higher-stress design. On $\mathcal L$ at $G=1$ the resulting margin is at least $\gamma\Delta$ for the positive stress increment $\Delta$. Add an arbitrarily small fixed positive mass with full support. The resulting measure stabilizes the target for all sufficiently large $r$.
+
+To prove the last assertion, otherwise take violating fields with $G=1$ along $r\to\infty$. Bending, membrane and normal work are bounded and the integrated squared slip tends to zero. In the gauges of V.1 the nonaffine bending and mean-free membrane terms are bounded by plate coercivity and Korn's inequality. The constant relative translation is bounded by the slip observation. The remaining affine gap is bounded below on the overlap by nonpenetration and the bounded nonaffine trace. Its mean against the added mass is bounded above by normal work, which controls both coefficients since the barycenter is strictly interior. The compact observations of W.1 therefore converge uniformly along a subsequence. The limit has $G=1$ and belongs to $\mathcal L$ by full support. Lower semicontinuity gives nonpositive normal-plus-elastic target work, contradicting the margin. Fields with $G=0$ are automatically stable. Send the added mass and then $\gamma$ to zero. This proves the limit in (15ac). On $\mathcal L$ a negative free target work forces positive normal mass by bounding the gap on that field. If there is no negative work, zero mass suffices.
+
+**Shear alone.** For $\sigma_\star<\sigma_s$, use growing multiples of a fixed probability with full support to buy shear work. The same contradiction applies without normal work after resetting the relative affine gap to a sufficiently large bounded constant. This is possible because opposite affine changes of the sheets preserve their sum, bending and $G$. The bounded nonaffine part then satisfies contact after this repair. For $\sigma_\star>\sigma_s$ a violating field in $\mathcal L$ is invisible to every shear purchase. At equality a penalty can approach a constrained eigenvalue without attaining it. If a minimizing field of (15ab) exists and its transverse part is not a free eigenfield at $\sigma_s$, no finite shear-only price can attain equality. Indeed contact can be repaired by a constant for every transverse trial, so the shear-only form is nonnegative on the full linear space. Its polarization at a zero vanishes against all tests, and the zero slip removes the connector term.
+
+### Z.8. Counting independent shear observations
+
+A constant relative opening restores contact without changing $B,G,M$ or slip. Thus the shear-only problem has the same value with or without the gap inequality. At $N$ sites, two components of constant relative membrane translation remove the common observed vector. For any real $m$-dimensional transverse subspace on which $B-\sigma_\star G$ is negative definite, the remaining differences of averaged slopes define a map to $\mathbb R^{2(N-1)}$. If $m>2(N-1)$ a nonzero vector in the kernel violates stability after translation and contact repair. Consequently for a finite shear-only price one needs
+
+$$
+ N\ge 1+\lceil m/2\rceil .
+ \tag{Z.13}
+$$
+
+For a matrix of rank one the analogous difference count is $N-1$ using its observed component. This is a necessary rank bound. The actual map may lose rank even above the bound.
+
+**Two sites.** The two free sheet waves with both longitudinal phases span a real four-dimensional space at $\sigma_0$. For at most two sites choose an invisible vector as above with $G=L$. In the notation of V.1 its oscillatory gap has magnitude bounded by $\sqrt{F^2+\Sigma^2}\le\sqrt{\Delta_0^2+\Sigma_0^2}$. More precisely one can choose the relative affine opening by a constant equal to this last bound. This gives $g^2\le4(\Delta_0^2+\Sigma_0^2)$ pointwise. Testing stability proves (15ad) with this bound. The estimate is uniform in the locations, weights and shear ratio.
+
+**Three sites.** Write $f_i=\bar\phi_i(y)$ for the two positive averaged free shapes at a common level. Up to a rotation of the first pair of sine and cosine coefficients, the two harmonic slope observations act on the two sheet amplitudes through the matrix
+
+$$
+ e\begin{pmatrix}qf_1&qf_2\\ f_1'&f_2'\end{pmatrix},
+ \qquad
+ \det=e^2 q f_1 f_2\left(\frac{f_2'}{f_2}-\frac{f_1'}{f_1}\right)\ne0 .
+ \tag{Z.14}
+$$
+
+Indeed each $f_i$ is a translate of the same positive sum of hyperbolic cosines from (4), with positive averaging factors. Its logarithmic derivative is strictly increasing since the second derivative of the logarithm is the variance of the distinct signed exponential rates under positive weights. The first argument exceeds the second by $b-o>0$. Three distinct points of the unit circle are not collinear. A first harmonic taking one constant value on all three must therefore vanish identically. Applied to both components this forces zero amplitudes by (Z.14).
+
+For fixed positive weights the shear-only quotient is at least $\sigma_0$. If its infimum equalled $\sigma_0$, a sequence with $G=L$ would have vanishing stable component by the free spectral gap, vanishing membrane strain and vanishing observed slips. Remove affine bending, compensating common slopes by translation, and remove common membrane translation. Relative translation is bounded by one observation. Passing to a subsequence gives a normalized free wave invisible at all three sites, a contradiction. Thus the increase is strict. At any fixed positive increment the shear price is bounded away from zero by testing one fixed normalized free wave with contact repair and zero membrane motion, whose observed slip is uniformly bounded on the strip.
+
+**Midpoint coefficient.** At the midpoint $U=Y=0$ in (15a). A unit probability on the equilateral phases integrates the constant, first and second harmonics exactly. After minimizing over relative translation its shear work on the normalized free space equals
+
+$$
+ \tfrac12(s_xX^2|a|^2+s_yV^2|b'|^2).
+ \tag{Z.15}
+$$
+
+For any other probability on that level the mean over rotations of either pure wave at zero translation is the corresponding diagonal coefficient. The least work cannot exceed the smaller coefficient. For the equilateral rule and a small shear budget $j$, the stress increase divided by $j$ tends to the minimum of (Z.15) divided by $L$. The free trial gives the upper bound. For the lower bound take fields within $o(j)$ of the minimum quotient at $G=L$. Their stable bending part and mean-free membrane part are $O(\sqrt j)$ and their translated observations are bounded by comparison with the free trial. The same compactness argument as above gives a normalized free limit whose work is at least the minimum of (Z.15). Inverting the positive slope proves (15ae). The rotation bound gives the same lower cost bound for all other midpoint designs, including ones varying with the target.
+
+### Z.9. Exact shear-only price for a prescribed pattern
+
+Fix a probability $q_0$ of sites, including a continuous distribution if desired. In the auxiliary shear-only problem discard the gap constraint by constant repair. Remove affine bending and membrane translations as in Z.8, compensating constant slope changes by translation. Project out constant observed vectors in $L^2(q_0)$ as in (2b). Denote the resulting bounded map of both bending and membrane fields by $D$, so the added work is $j\|Du\|^2$. Here $u$ denotes the complete field. Use the elastic energy $B+M$ as the squared norm after removing the kernels. In these coordinates the bare target form is represented by $I-\sigma_\star G_{\rm el}$, where $G_{\rm el}$ represents geometric work and is compact, self-adjoint and nonnegative by the compact plate embedding.
+
+Split the energy space into negative, zero and positive spectral parts of this target operator. Denote the pieces of $D$ by $D_-,D_0,D_+$, the negative block by $-A_-$ and the positive block by $A_+$. The first two subspaces are finite dimensional, and $A_+$ has a bounded inverse. Let $m$ be the negative dimension. Project the observation onto the orthogonal complement of the range of $D_0$ by $P_0$, which exactly minimizes over zero modes at no bare cost. Set
+
+$$
+ F=P_0D_-A_-^{-1/2},\quad H=P_0D_+A_+^{-1/2},
+ \qquad Z=FF^*-HH^* .
+ \tag{Z.16}
+$$
+
+All adjoints use the stated energy and observation metrics. The observation is compact by uniform translation continuity of the rectangular averaging kernel on bounded energy sets. Thus $Z$ is compact and self-adjoint with at most $m$ positive eigenvalues. With independent energy coordinates $x,y$ the form to test is $-|x|^2+\|y\|^2+j\|Fx+Hy\|^2$. Minimizing in $y$ gives the matrix condition
+
+$$
+ F^*(j^{-1}I+HH^*)^{-1}F\ \succeq\ I_m .
+ \tag{Z.17}
+$$
+
+Write $C=j^{-1}I+HH^*$. The squared singular values of $C^{-1/2}F$ must all be at least one. Equivalently $C^{-1/2}FF^*C^{-1/2}-I$ must admit an $m$-dimensional subspace with nonnegative quadratic form. Congruence by the bounded invertible square root gives the same test for $Z-j^{-1}I$. Hence for $m>0$ a finite budget exists exactly when $Z$ has $m$ positive eigenvalues. The minimum is the reciprocal of the smallest of these. Equality in the test is allowed. With $m=0$ zero cost suffices.
+
+For finitely many sites the matrix size after the first projection is at most $2(N-1)$. In Euclidean coordinates multiply each observation by the square root of its probability before projecting. No finite mode cutoff is implicit. For an orthonormal positive-block eigenbasis $v_l$ with bare eigenvalues $\alpha_l>0$, the stable term is the sum of $(P_0D v_l)(P_0D v_l)^*/\alpha_l$. For finitely many sites it converges entrywise absolutely by Bessel's inequality and the gap on the positive block. The membrane subspace with bare eigenvalue one must be included. A truncated stable sum subtracts too little and can underestimate the required budget. For a general distribution the corresponding increasing partial sums converge in operator norm by compactness of $H$. This construction makes no simplicity assumption on the free spectrum and does not interchange optimization over layouts with spectral truncation.

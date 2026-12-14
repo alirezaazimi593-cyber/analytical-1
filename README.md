@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## How much normal stiffness can shear replace?
+
+[Section 8.14](manuscripts/paper-1-journal/article.md#814-how-much-normal-stiffness-can-shear-replace) gives the large-ratio limits, the minimum site count for a shear-only gain at onset, and a signed compliance test for a fixed pattern at arbitrary target stress.
+
 ## Shear bounds for arbitrary layouts
 
 [Theorem 9](manuscripts/paper-1-journal/article.md#813-a-bound-at-arbitrary-stress-and-the-mixed-wave-at-onset) bounds the gain from shear at any prescribed stress. [Z.6](manuscripts/paper-1-journal/supplement.md#z6-a-certified-series-for-the-mixed-free-wave) gives a separate convergent series for the onset coefficient when the two wave components coexist.

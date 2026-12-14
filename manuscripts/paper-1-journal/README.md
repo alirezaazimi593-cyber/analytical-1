@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Normal and tangential budgets
+
+[Theorem 10](article.md#814-how-much-normal-stiffness-can-shear-replace) treats the ratio limit at fixed stress. [Z.7–Z.9](supplement.md#z7-exchange-of-the-two-stiffness-budgets) derive the finite-field price series, the site count and the exact shear-only spectral test. Run [shear_exchange.py](../../verification/analytical_validation/shear_exchange.py) using Python 3. The three-site result concerns shear alone near onset.
+
 ## Slip cancellation and the intermediate regime
 
 [Section 8.13](article.md#813-a-bound-at-arbitrary-stress-and-the-mixed-wave-at-onset) and [Z.5](supplement.md#z5-cancelling-shear-and-testing-a-layout-at-finite-load) compare shear and scalar costs under the same design restrictions. [Z.6](supplement.md#z6-a-certified-series-for-the-mixed-free-wave) checks the full contact constraint in the mixed regime. Run [the comparison checks](../../verification/analytical_validation/shear_comparison.py) with Python 3. The finite-load example uses [E7 and E8](../../docs/EDGE_CLEARANCE_TRANSITION.md).

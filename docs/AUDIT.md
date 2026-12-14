@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 10 and Z.7–Z.9
+
+Compactness at fixed count applies to scaled measures of bounded mass. Enforcing zero averaged slip by a vanishing full-support purchase requires unrestricted placement. Constant opening repair removes contact only when normal work is absent. Projection of neutral observations precedes inversion of stable work. A finite stable truncation can be optimistic. The arbitrary-stress series has no certified convergence rate. Independent mathematical review remains open.
+
 ## Theorem 9 and Z.5–Z.6
 
 The comparison tests a kinematically admissible membrane field in (2a) with free relative translation. The cap bounds minimized shear plus membrane work. The strict example inherits E7 and E8 and requires a small positive offset and an extremely small clearance. In the strict mixed range (Z.10) disproves equality at the lower-line intersection for both reference geometries. The dyadic series uses a vector interpolation error, so a nonsmooth wave norm at a contact zero is allowed. The finite programs test identities, not an independent review of the infinite-dimensional proofs.

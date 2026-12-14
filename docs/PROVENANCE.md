@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Exchange of stiffness budgets
+
+Base f3784e8774a02bedbed0fe04ebedf55b708a7c74. [shear_exchange.py](../verification/analytical_validation/shear_exchange.py) uses the existing archived free eigenvalue input via the new midpoint callback. Rational unit-circle, scaling, neutral projection and signed compliance examples are algebraic checks. No finite-stress compliance matrix of a reference plate has been truncated or fitted.
+
 ## Finite-load shear bound and mixed wave
 
 Base bf9f0c4f8fab7aa65f7425105e91d1014c0a1ee3. [shear_comparison.py](../verification/analytical_validation/shear_comparison.py) obtains the normalized endpoint values and derivatives from slip_count_certificate.py using the archived free root. The E7 margin uses conservative rational bounds from [the edge calculation](../verification/analytical_validation/edge_clearance_transition_results.txt), regenerated with identical output. Projection checks use rational sample constraints and do not evaluate the entire series for a material specimen.

@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## After the shear-only spectral test
+
+Bound the stable compliance tail for the reference plates. Compare the shear-only limiting stresses for the cut pair and strip at e = t/2. The value at the limiting stress and rates at finite ratio need separate analysis. A three-site onset test cannot determine the best combined layout.
+
 ## Beyond the shear comparison
 
 Use (15x) to compare a prescribed layout to a feasible strip cost at practical clearance. The scalar line intersection fails both reference contact tests. Use (15z) for controlled values of the reduced energy. An elementary intermediate branch, higher-order selection and a first transition at the reference clearances remain open.
