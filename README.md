@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Locations for a prescribed number of bolts
+
+[Theorem 12](manuscripts/paper-1-journal/article.md#816-locating-a-finite-number-of-bolts) and [G53](docs/GENERAL_SPECTRAL_CONTROL.md#21-exact-location-sets-at-fixed-count) give the location criterion. For two individual bolts, one on each extreme cut costs more than 3.97 times the normal stiffness of a specified midpoint pair sufficiently near onset in both examples. The continuous two-row result addresses a different design class.
+
 ## Combined opening, shear and unilateral contact
 
 [Theorem 11](manuscripts/paper-1-journal/article.md#815-a-spectral-price-for-opening-and-shear-together) gives the prescribed-stress price and the allocation of stiffness over fixed sites. [G52](docs/GENERAL_SPECTRAL_CONTROL.md#20-direct-price-on-a-convex-contact-cone-with-vector-connectors) extends the force test to general closed convex cones.

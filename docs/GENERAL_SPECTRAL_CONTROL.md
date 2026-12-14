@@ -969,3 +969,16 @@ $$
 An empty feasible set or positive numerator over zero costs infinity. Zero over zero costs zero. Take $K=0$ when $m=0$. For each $k>0$ separate the image $(a\cdot x,y,\sqrt k Du)$ of the admissible cone from the open cone $t>\|(v,w)\|$. The normalized separator gives $a\cdot x+\langle b_+,y\rangle-\langle h,Du\rangle\le0$ with $\|b_+\|^2+\|h\|^2/k\le1$. Conversely this inequality for every unit $a$ gives stability by Cauchy–Schwarz. Testing every price strictly above the right side and taking the limit proves G52 including equality. This avoids a closed-image hypothesis and recomputation of a purchased spectral split. Reactions may be chosen separately for each direction. The layout may not.
 
 [Theorem 11 and Z.10–Z.13](../manuscripts/paper-1-journal/supplement.md#z10-duality-at-fixed-negative-coordinates) give the two-plate realization, a reciprocal formula, and independent pressure and stable-spectrum error bounds. Those quantitative pressure bounds use a neutral opening lifting the constant one. G52 itself needs no such lift. Prestress remains prescribed, and the cone does not depend on the purchase.
+
+## 21. Exact location sets at fixed count
+
+Use the compact dictionary of §1 with freely divisible strengths and fixed homogeneous contact. At stress $s$ above the free level define $f_u(p)=|C_p u|^2/(-Q_s[u])$ on admissible fields with $Q_s[u]<0$. Let $\mathcal F_N$ consist of mixtures of one through $N$ such functions with nonnegative coefficients summing to one. For a budget $k>0$ the entire set of feasible ordered site lists equals
+
+$$
+ P^N\setminus\bigcup_{F\in\mathcal F_N}\{p:F(p)<1/k\}^{N}.
+ \tag{G53}
+$$
+
+Indeed a successful allocation forces every mixture to attain at least $1/k$ somewhere on the list. For an unsuccessful list the closed constraints on the weight simplex have a finite infeasible subsystem. Strict separation from the required orthant gives a mixture below threshold at all sites. In $\mathbb R^N$ push its vector of values towards the lower diagonal until it meets a proper face of its finite hull, unless the hull already has dimension at most $N-1$. Elimination of affine dependencies gives at most $N$ fields. Continuity of the observations makes the excluded products open, so a compact excluded region has a finite cover. This criterion includes multiple crossings and does not require a convex field cone.
+
+[Theorem 12](../manuscripts/paper-1-journal/article.md#816-locating-a-finite-number-of-bolts) applies G53 to combined bolt restraint. Its uniform stress enclosures and the two-site corollary use additional properties of the plates. In particular the elementary constants in Z.18 depend on the averaged slip footprint. Independent strength allocation is essential in G53.

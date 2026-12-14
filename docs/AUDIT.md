@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 12 and G53
+
+The mixture bound uses strict separation only for infeasible lists. The stress bound Z.29 uses elastic orthogonality, whereas the elementary alternative Z.35 uses a separate reconstruction with a norm error. Both repair the full gap. Closed boxes retain tied solutions. The geometric coordinate error assumes correct survival decisions through the relevant depth. Z.19 uses perpendicular free amplitudes and a single relative membrane translation. The cost comparison uses the midpoint upper bound from Appendix E and does not establish global optimality of that pair with shear. Independent review of the full proof and the elementary constants is pending.
+
 ## Theorem 11 and G52
 
 Z.10 uses the relative constant opening for strict feasibility and pressure mass control. Z.13 gives a separate proof for closed convex cones by separation in the image space. Only the plate specialization uses a nonnegative pressure measure. The spectral split is bare and retains all neutral directions. Pressure atoms can vary with the tested direction, but positions and stiffnesses of the connectors cannot. Sparse pressure underestimates the reciprocal price while stable truncation overestimates it. The limits do not locate a transition in the reference geometries. Independent review of the duality and approximation arguments remains open.

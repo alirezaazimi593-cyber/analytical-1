@@ -16,7 +16,7 @@
 
 \section*{Guide to the analysis}
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15al), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 11. Sections Z.10 to Z.14 give the combined spectral price and its general cone formulation. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15ar), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 12. Sections Z.15 to Z.19 give the finite-count site test, layout recovery and explicit stress bounds. Sections Z.10 to Z.14 give the combined spectral price and its general cone formulation. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
 
 \textbf{Reading the proofs.} For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -2324,5 +2324,174 @@ This proves attainment by the fractions in (15al). If $V=\{0\}$ every allocation
 \textbf{Algebraic example.} For the two cost vectors $(4,0)$ and $(0,1)$ the maximizing mixture puts probability $4/5$ on the first vector. The optimal fractions are $4/5,1/5$ and the cost is five, equal to the minimum of $\max(4/q_1,1/q_2)$. Separately assigning all stiffness to the more effective site for each direction would report four and would not give a common layout.
 
 \textbf{Combined sign and normalization check.} For a reduced example take bare work $-x^2+y^2$, constraints $z\ge Ax$ and $z\ge-Bx$ with $A,B>0$, and observations $(z,cx+y)$. At $|x|=1$ minimization over $z,y$ gives $kt^2+kc^2/(1+k)$ where $t=A$ or $B$ according to the sign of $x$. The limiting direction uses the smaller $t$. The reciprocal threshold is the largest eigenvalue of the symmetric matrix with diagonal $t^2,c^2-1$ and off-diagonal $tc$, by expanding its characteristic equation. At equality and positive $x=1$ the force is $(kt,kc/(1+k))$ and the pressure on the first constraint is $kt$. These numbers satisfy (Z.25) for that direction. This example tests the doubled energy convention and stable compliance subtraction without representing a plate calculation.
+
+\subsection{A location criterion with the weights eliminated}
+
+For $k>0$ the stability inequalities at the proposed sites are $q\cdot v_u\ge1/k$, where $q$ ranges over the probability simplex and $v_u=(f_u(s_i))_{i=1}^N$. The other fields have nonnegative bare work. A feasible $q$ proves (15an) by averaging. Conversely if the inequalities have no common solution, closedness and compactness of the simplex give a finite infeasible subsystem. For that list the maximum of the least work is strictly below $1/k$. Separate the compact convex set of attainable vectors of works on the list from the closed orthant with every coordinate at least $1/k$. A strictly separating normal is nonnegative and can be normalized to a probability on the list. It gives a convex combination of the $v_u$ strictly below $1/k$ in every coordinate.
+
+At most $N$ vectors suffice. If the finite hull has dimension at most $N-1$, eliminate affine dependences. Otherwise move the combination in direction $-(1,\ldots,1)$ until it reaches the boundary. All coordinates remain strictly below the threshold. The reached face has dimension at most $N-1$, so the same elimination applies. This proves necessity and sufficiency including equality, without assuming attainment of a minimizing mixture. The cap is sharp for general vector observations. For $N$ coordinate work vectors on $N$ sites any mixture using fewer than $N$ has peak at least $1/(N-1)$ when $N>1$, while the equal mixture has peak $1/N$. This example concerns the finite separation step, without claiming realization by the plates.
+
+The list score in (15ao) is an infimum of continuous functions of the sites, hence upper semicontinuous. Compactness gives the maximum, with zero meaning infinite cost. For each failing list some mixture has strict deficit on every site. The open products
+
+\[
+ \{s\in\mathcal P:F(s)<1/k\}^{N},\qquad F\in\mathcal F_N ,
+ \tag{Z.27}
+\]
+
+therefore cover every compact infeasible set of lists and admit a finite subcover there. Conversely any such cover certifies exclusion. The mixtures may vary between products. A single mixture covering the whole design space would also exclude unrestricted placement and is not needed. Finite witnesses can be chosen from repaired rational polynomial fields and rational mixture weights by uniform continuity of each retained work function under energy approximation with strictly positive deficit. Indeed the maximum over the compact excluded region of the minimum of the finitely many peak values is strictly below $1/k$. Periodic sites represented by sine and cosine coordinates turn each resulting cover test on a semialgebraic region into a finite polynomial decision. This is a finite certificate of strict exclusion, without an a priori bound on the number of products.
+
+For prescribed fields the criterion depends on the contact cone only through admissibility and the work observations. It extends to the compact dictionary in the general theory whenever weights can be chosen independently and work is linear in the purchase measure. With identical mandatory weights the simplex argument must be replaced.
+
+\subsection{A uniform bound for moving sites}
+
+Work at fixed $k\ge0$ and normalize $G[u]=1$. Denote the elastic seminorm by $\|u\|_E^2=B[u]+M[u]$ and geometric work by $G[u]=\|Ju\|^2$. Retain the entire elastic kernel, including the relative affine gap and translations. Geometric work vanishes on this kernel. Choose a fixed closed complement, for example by subtracting the affine and translation moments on each sheet. The elastic norm controls the energy-space norm there by the plate and Korn inequalities. Write $D_s$ locally for the vector observation at site $s$ in (2a) and $C_z$ for gap evaluation at $z$ on the closed overlap.
+
+Take nested finite spaces containing the kernel, dense in energy, with a nonconstant common longitudinal wave already at the first stage. For the plates use trigonometric polynomials in the periodic variable and polynomials in each transverse coordinate, increasing both degrees. Use tensor products so the affine moment removal stays in the space. Let $P_j$ be elastic orthogonal projection on the complementary part and $T_j=I-P_j$ there, extended by zero on the kernel. Let $z_e$ have constant gap one, zero slip and zero elastic energy. In these units $\|D_s z_e\|=1$. Define the following norms on the elastic complement,
+
+\[
+ \eta_j=\|JT_j\|,\qquad
+ \tau_j=\sup_{s\in\mathcal P}\|D_s T_j\|
+       +\sup_{z\in\Omega_c}\|C_z T_j\| .
+ \tag{Z.28}
+\]
+
+Compactness of $J$ and operator-norm continuity of the finite-dimensional evaluations on compact site sets give convergence to zero. Indeed the adjoints of these evaluations applied to unit vectors have compact union, and the complementary projections converge strongly and uniformly on compact sets. This uses point values of the gap and only fixed-area averages of slip. Positive-block projections at a target stress in Z.12 differ from the elastic projections here.
+
+For any admissible $u$ put $w=T_j u$, $t_w=\|w\|_E$, and repair the projected gap by setting $v=u-w+\|Cw\|_\infty z_e$. Then $v$ belongs to the restricted cone, $\|Jv\|\ge1-\eta_j t_w$ and $\|v\|_E^2=\|u\|_E^2-t_w^2$. Write $E_k(u)=\|u\|_E^2+k\int|D_su|^2\,dq(s)$. Triangle inequalities in the direct sum of the elastic and observation spaces give
+
+\[
+ \begin{aligned}
+ \sqrt{\sigma_j}(1-\eta_j t_w)
+ &\le\sqrt{E_k(v)}
+ \le\sqrt{E_k(u)-t_w^2}+\sqrt{k}\,\tau_j t_w,\\
+ \sqrt{\sigma_j}
+ &\le\sqrt{E_k(u)-t_w^2}
+       +(\sqrt{k}\,\tau_j+\sqrt{\sigma_j}\,\eta_j)t_w .
+ \end{aligned}\tag{Z.29}
+\]
+
+The first inequality holds even if $Jv=0$. Cauchy–Schwarz in two real coordinates and the infimum over $u$ prove (15ap). The lower function $L_j(s,k)=s/[1+(\sqrt k\,\tau_j+\sqrt s\,\eta_j)^2]$ is increasing in $s$ and strictly below $s$ when the combined error is positive. Apply it to the best restricted design to obtain the lower bound for the true maximum. The same argument applies on any compact subset of layouts.
+
+For an explicit common upper stress $U$, take $w_1=w_2=\cos(2\pi x/L)$ and $v_1=e\nabla w_1$, $v_2=-e\nabla w_2$. Both observations vanish. By (Z.8) the quotient is $U=(1+\kappa)D_s(2\pi/L)^2/t$, where $D_s$ here is the sheet rigidity. Thus for every probability and all budgets in $[0,k_{\max}]$,
+
+\[
+ 0\le\sigma_j-\sigma\le
+ U(\sqrt{k_{\max}}\,\tau_j+\sqrt U\,\eta_j)^2 .
+ \tag{Z.30}
+\]
+
+For a modal evaluation of (Z.28), the squared norm at a site is the largest eigenvalue of the matrix of omitted observation products over an elastic orthonormal basis adapted to the projection. For the gap this is a scalar sum. The squared geometric tail is the norm of $T_jJ^*JT_j$. Numerical use of (15ap) needs certified upper bounds on these tails. The convergence proof gives no universal numerical stopping index.
+
+\subsection{Recovery of the global layouts and their coordinates}
+
+Represent a layout by $N$ triples of circle coordinates and height, together with the probability simplex. In detail each site is $(\cos(2\pi x/L),\sin(2\pi x/L),y)$ with the unit-circle equality imposed. Call the resulting compact space $X$. Coincident sites may be merged and zero weights discarded after recovery. For any fixed field its quotient is continuous in the layout. The infimum over admissible fields gives upper semicontinuity and hence attainment of each maximum over a nonempty compact region. A finite quotient is guaranteed by the common wave above. For each finite field space the condition $\sigma_j\ge s$ is a universal polynomial inequality in the coefficients, subject to the gap inequality for every point of the overlap. The latter is also polynomial after the circle substitution. Translated averages of a harmonic use its fixed sinc factor, with value one at zero frequency. All energy integrals are finite sums. Real polynomial elimination over the ordered input coefficient field therefore gives the restricted extrema and feasible sets, including multiple critical modes. This statement assumes exact comparisons of the input constants. It makes no complexity claim.
+
+Write $V_j=S_{N,j}(k)$ and $B_j=L_j(V_j,k)$. The decreasing upper bounds and the converging lower bounds give the exact fixed-budget stress
+
+\[
+ S_N(k)=V_1-\sum_{j=1}^{\infty}(V_j-V_{j+1}),
+ \qquad B_j\le S_N(k)\le V_j .
+ \tag{Z.31}
+\]
+
+All terms are nonnegative differences. Let $\mathcal X_j$ be the set of layouts with $\sigma_i\ge B_i$ for every $1\le i\le j$. They contain all optimizers, are nonempty nested compact sets and their intersection is exactly the maximizing set by convergence. Any certified tail overestimates tending to zero can be used instead. For recovery without tail evaluations one can also use the threshold $S_N(k)$ from (Z.31) at every stage. For a prescribed target with finite positive cost use $k=K_N$ from (15ao) or (Z.12) and replace every $B_i$ by $\sigma_\star$. The resulting intersection is precisely the set of minimum-cost layouts. The price is attained by compactness. Alternatively use the minimum costs $k_j$ of the nested field problems. They increase to $K_N$ by closedness of each finite feasibility condition and a convergent subsequence of bounded purchases. An unbounded sequence means infeasibility. None of these arguments requires strict increase of the stress with budget.
+
+There is a coordinate representation even when the solutions form a continuum. Cover the ambient coordinate box by closed dyadic children, intersected with $X$. A child $Q$ contains an optimizer exactly when every $\mathcal X_j\cap Q$ is nonempty. Starting at the root choose the first such child in a fixed order and repeat within it. If the ambient box has diameter $D$ and $c_l$ denotes the center of the chosen box at depth $l$, the selected layout is
+
+\[
+ x_* = c_0+\sum_{l=0}^{\infty}(c_{l+1}-c_l),
+ \qquad |x_*-c_l|\le D\,2^{-l-1}.
+ \tag{Z.32}
+\]
+
+The nested intersections with the optimizer set and shrinking diameters prove the claim. Use dimensionless height in the box and recover longitudinal position modulo $L$ by the polar angle. Keeping every surviving child recovers all solutions. An empty child is excluded at a finite stage by compactness. Survival at every stage is a limit test and need not be decidable by any finite prefix. The geometric bound in (Z.32) assumes correct child selection. It is not an error bound for choosing the first child that happens to pass one finite test.
+
+\subsection{An explicit enclosure without spectral tail inputs}
+
+A second choice of trial spaces gives a less sharp bound with elementary constants. This option makes the location test independent of evaluating a Green tail. Use longitudinal frequencies through $j\ge1$, and divide each sheet width into $j^3$ equal intervals. Use piecewise quadratic transverse deflections with continuous first derivative and continuous piecewise linear membrane fields. All coefficients may vary. Only the analysis spaces are subdivided. The contact inequality is imposed everywhere and the connector footprint is unchanged. Use dyadic $j$ for nesting. Each finite problem still admits the polynomial formulation of Z.17, splitting each translated integral at the finitely many knots. Denote its minimum stress by $\widehat\sigma_j$.
+
+Put $q_f=2\pi/L$, $P=jq_f$, $d_y=b/j^3$, $W=[D_s(1-\nu)]^{-1/2}$ and $V=[Et/(1+\nu)]^{-1/2}$, where $D_s$ denotes rigidity. Define
+
+\[
+ \begin{aligned}
+ H&=b+5/q_f+4/(bq_f^2),\qquad H'=3+P H,\\
+ A_j&=d_y\left[\sqrt{D_s(1+\nu)}(bP^2+4P)W
+       +2\sqrt{(1+\nu)/(1-\nu)}\,P H'\right],\\
+ B_j'&=\sqrt t\,W(P^{-1}+bP d_y),\\
+ C_j'&=\sqrt2 W\left[
+ \sqrt{(2j+1)b/L}\,d_y+
+ \sqrt{\frac2L\left(\frac1{3bq_f^4 j^3}
+                         +\frac1{q_f^3 j^2}\right)}\right].
+ \end{aligned}\tag{Z.33}
+\]
+
+Use $\|R\|$ for the matrix operator norm, $h,c$ for the two footprint half-widths and set
+
+\[
+ \begin{aligned}
+ F_j={}&\sqrt{2\|R\|}\left[
+ \frac{d_y(H'V+e(1+bP)W)}{\sqrt{4hc}}
+ +\frac{\sqrt{2/(Lq_f^2j)}}{h\sqrt{2c}}
+       (H V+2e W/q_f)\right],\\
+ T_j'={}&2C_j'+F_j .
+ \end{aligned}\tag{Z.34}
+\]
+
+For every layout and budget one has
+
+\[
+ \boxed{\frac{\widehat\sigma_j}
+ {(1+A_j+\sqrt k\,T_j'+\sqrt{\widehat\sigma_j}\,B_j')^2}
+ \le \sigma(q,k)\le\widehat\sigma_j .}
+ \tag{Z.35}
+\]
+
+The denominator tends uniformly to one on bounded budget intervals, with error $O(j^{-1/2})$ for fixed geometry and material. The lower function increases with its stress argument. Thus (Z.35) can replace (15ap) in the entire location construction. This conservative rate concerns approximation order, not bolt count.
+
+\textbf{Norm estimates.} It suffices by scaling to bound errors for elastic seminorm one. The two-sheet Hessian and symmetric membrane gradient have summed-square $L^2$ norms at most $W$ and $V$, respectively. Use complex harmonics orthonormal in physical length. For one nonzero frequency of magnitude $p$ write the membrane amplitude as $(u,v)$ and its strain norm as $s$. Then $p\|u\|\le s$, $\|v'\|\le s$, and $\|u'+ip v\|\le\sqrt2 s$ up to the frequency sign. Average $v$ against $\omega(y)=6y(b-y)/b^3$ on a translated sheet interval $[0,b]$. This weight has integral one, vanishes at both ends and has norms bounded by $2/\sqrt b$ and $4/b^{3/2}$ for itself and its derivative. Integrating the last strain relation against it and integrating by parts bounds $\sqrt b\,|\int\omega v|$ by $(2\sqrt2/p+4/(bp^2))s$. The distance in $L^2$ from that constant is at most $b\|v'\|$. Hence $\|(u,v)\|\le Hs$ and for $p\le P$ the derivative norm is at most $H's$. At zero frequency only the derivative estimate is needed and follows directly from the strain. No free translation is bounded or discarded by this calculation.
+
+\textbf{Reconstruction.} Discard frequencies above $j$. On each retained harmonic replace the second transverse derivative of each deflection and the first derivative of each membrane field by their cell means. Integrate with the original left-end data of the sheet. For a derivative replaced by its mean the primitive error vanishes at every knot and has $L^2$ norm at most $d_y$ times the original derivative norm, by integration and orthogonal projection. Thus errors in the retained $w_y,w$ and membrane displacement are bounded in $L^2$ by $d_yW,bd_yW,d_yH'V$, respectively. Affine bending and constant translations are reproduced exactly.
+
+Compare the reconstructed Hessian and strain with the cell means of their original retained tensors. Taking means contracts the elastic norm. The transverse second derivative of deflection agrees exactly. For the mixed derivative the discrepancy is bounded by $2P d_y W$, using also $\|f-\operatorname{mean} f\|\le d_y\|f'\|$ on each cell. For the longitudinal second derivative it is bounded by $(bP^2+P)d_y W$, using the original mixed derivative for the mean error. Combining the two mixed entries in Frobenius norm gives the bending term in $A_j$. For the membrane gradient the transverse column agrees and the longitudinal discrepancy is at most $2P d_y H'V$. Symmetrizing contracts the Frobenius norm. The largest elastic tensor factors in (1) and (2a) give the second term of $A_j$. The geometric norm error is bounded by $B_j'$ since discarded longitudinal derivatives have norm at most $W/P$.
+
+\textbf{Uniform observations.} The retained deflection error is controlled pointwise in the transverse variable by $\sqrt b$ times its derivative error in $L^2$, since it vanishes at the left end. Sum the retained harmonics by Cauchy–Schwarz. For a discarded deflection amplitude $f$ with Hessian norm $w_p$, use
+
+\[
+ \|f\|_\infty^2\le b^{-1}\|f\|^2+2\|f\|\|f'\|
+ \le (b^{-1}p^{-4}+2p^{-3})w_p^2 .
+ \tag{Z.36}
+\]
+
+The first inequality follows by averaging the integral of the derivative of $|f|^2$. Sum over both frequency signs using $\sum_{l>j} l^{-a}\le j^{1-a}/(a-1)$ for $a>1$. The two sheets give the factor $\sqrt2$ in $C_j'$, bounding the gap error on the full overlap.
+
+For the retained slip error the rectangle mean has norm at most $1/\sqrt{4hc}$ on $L^2$. The discarded displacement and slope norms are bounded by $H V$ and $2W/q_f$. The longitudinal average multiplies each discarded harmonic by a factor bounded by $1/(ph)$. Cauchy–Schwarz in harmonic index, followed by transverse averaging, gives the second term in $F_j$. Repair the gap by adding $C_j'z_e$. This costs no elastic or geometric work and changes no slip. The total connector norm error is at most $T_j'$.
+
+For arbitrary elastic seminorm $a$ the errors scale by $a$. With $G=1$ we have $a\le\sqrt{E_k(u)}$. For the repaired reconstruction $v$ the triangle inequality now gives
+$\sqrt{\widehat\sigma_j}(1-B_j'a)\le\sqrt{E_k(v)}\le\sqrt{E_k(u)}+(A_j+\sqrt k\,T_j')a$.
+Rearranging and taking the infimum proves (Z.35). The invisible common wave used for (Z.30) belongs to every one of these spaces. In particular a restricted maximizer has true stress within the explicit upper-minus-lower gap of the global maximum, even when its coordinates are not unique.
+
+\subsection{A phase-dependent trial excluding reflected two-bolt layouts}
+
+For this subsection let $p,s$ have the meanings in (15aq). Use the shapes in (4) and (15a). After a translation and, if required, reversal of the longitudinal axis, put the sites at phases $-\theta,+\theta$ with $0\le\theta\le\pi/2$, the first on the left transverse level. Equivalently choose the sign of the sine component of the trial to match the signed separation. No reflection invariance of $R$ is needed since both observed slips will vanish. Write $u=\sin\theta$, $v=\cos\theta$ locally. In the amplitude convention of V.1 choose
+
+\[
+ a=(0,-1),\qquad b'=(-\lambda\Delta_0/\Sigma_0,0),
+ \qquad H=\Delta_0\sqrt{1+\lambda^2},\quad T=0 .
+ \tag{Z.37}
+\]
+
+Here $\lambda\ge0$ is a trial parameter. Since $a,b'$ are perpendicular, the wave gap amplitude squared is $F^2+\lambda^2(\Delta_0/\Sigma_0)^2\Sigma^2\le H^2$ throughout the overlap. The geometric work is $L(1+\chi\lambda^2)$ and bending work is $\sigma_0$ times this. Both physical gaps at the sites are $H-\Delta_0(pu+\lambda s v)$.
+
+To check shear, at reflected levels indexed by $j=-1,+1$ the two incident components before adding the constant relative translation are proportional to $(X a+jU b')\cdot n_\perp$ and $(jY a+V b')\cdot n$, up to fixed signs, evaluating the amplitudes at $o-y$. Here $n=(v,ju)$ and $n_\perp=(ju,-v)$. Both expressions are independent of $j$. Centered averaging preserves parity. A single relative membrane translation therefore cancels both components at both sites at zero membrane energy. This also works for coincident phases. Consequently for every weight split stability requires
+
+\[
+ K\Delta_0^2\left(\sqrt{1+\lambda^2}-pu-\lambda s v\right)^2
+ \ge Ld(1+\chi\lambda^2).
+ \tag{Z.38}
+\]
+
+Choose $\lambda=sv/\sqrt{1-s^2v^2}$, finite because $s<1$ for interior levels. The bracket becomes $\sqrt{1-s^2+s^2u^2}-pu$. It is nonnegative by contact and convex in $u$ by the Euclidean norm representation. Its maximum on $[0,1]$ is at an endpoint. Dropping the nonnegative increment on the right proves (15aq). Keeping it gives a stronger separation-dependent screen. The proof uses the actual footprint but no restriction on its dimensions beyond (2a).
+
+For the references Appendix E supplies a normal-only midpoint design with cost $Ld(1+\chi\tau^2)/\Delta_0^2+O(d^2)$ and $\tau<1$. Nonnegative shear and membrane energies keep that design feasible. This proves (15ar). Directed evaluation of (4) gives the intervals $[3.99313145,3.99313146]$ and $[3.97294724,3.97294725]$ for the conservative expression on the right before decimal rounding. These intervals enclose a lower bound, not the actual cost ratio. The numerator bound is at arbitrary stress, whereas the comparison with Appendix E is asymptotic. More generally the same argument excludes a reflected pair near onset whenever $(1+\chi)\max\{1-s^2,(1-p)^2\}<1$ in either example. Asymmetric levels require a separate test.
 
 \end{document}

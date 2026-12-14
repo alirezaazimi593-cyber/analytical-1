@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Finite site recovery and exclusion
+
+Base 7f50ab84a88d1ba2c3d7164356127f18a8994131. [layout_certificate.py](../verification/analytical_validation/layout_certificate.py) uses the point-opening branch of slip_count_certificate.py and its archived free root. The 231 rational phase cases test parity and the 625 games test separation. The location hierarchy and the full coupled finite-stress optimum were not evaluated numerically.
+
 ## Combined spectral price
 
 Base 03a6817c01d6051cfaecb95423072e9281881ce1. [combined_cone_price.py](../verification/analytical_validation/combined_cone_price.py) uses rationally parameterized two-channel threshold examples, asymmetric contact signs, exact enumeration of pressure rules through eight draws, and common-allocation identities. The plate Green sums and global pressure extrema are not evaluated in this check.

@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Reflected two-bolt exclusion
+
+With one bolt on each extreme cut the conservative right side in (15ar) lies in [3.99313145, 3.99313146] for 20 mm and [3.97294724, 3.97294725] for 40 mm. The figures enclose a lower bound for the onset liminf relative to the specified midpoint pair. The bound does not compare two continuous rows with two discrete bolts.
+
 ## Combined algebraic checks
 
 For cost vectors (4,0) and (0,1) the common allocation is (4/5,1/5), cost 5. Reoptimizing independently by direction would give 4. The reduced tests of Z.14 have no assigned plate geometry or experimental interpretation.

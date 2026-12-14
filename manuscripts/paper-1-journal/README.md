@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Locating finite layouts
+
+[Section 8.16](article.md#816-locating-a-finite-number-of-bolts) and [Z.15–Z.19](supplement.md#z15-a-location-criterion-with-the-weights-eliminated) give the site test, two uniform enclosures and a reflected two-bolt exclusion. Run [layout_certificate.py](../../verification/analytical_validation/layout_certificate.py) with Python 3. The location series is a nested analytical limit with no guaranteed finite tie decision.
+
 ## Combined restraint at arbitrary stress
 
 [Section 8.15](article.md#815-a-spectral-price-for-opening-and-shear-together) and [Z.10–Z.14](supplement.md#z10-duality-at-fixed-negative-coordinates) include the pressure and neutral-mode balance, two approximation bounds and the fixed-site stiffness fractions. Run [combined_cone_price.py](../../verification/analytical_validation/combined_cone_price.py) with Python 3. The reduced examples check algebra and signs.

@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## After the reflected pair exclusion
+
+Use (15an) or (Z.35) to exclude asymmetric boxes. The reflected two-site bound at arbitrary stress still requires a verified competing price to infer strict finite-load loss. The full set of optimal coupled two-site coordinates at the reference targets has not been evaluated. Tightening the conservative constants in Z.18 may make the enclosure more useful.
+
 ## Applying the combined price
 
 Enclose the stable Green tail in (Z.23) at a reference stress and bound both directional and pressure extrema in (Z.24). For an exclusion test compare a lower score for a feasible competing layout with an upper score for the cuts. Equal score requires a separate equality certificate. The optimal positions of a finite number of bolts and the coupled transition at practical clearance remain open.
