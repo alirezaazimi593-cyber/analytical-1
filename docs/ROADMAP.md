@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Beyond the leading count
+
+Theorem 13 identifies the minimum count for equality of slopes. Determine the next coefficient at the two four-site cancellations and select the relative phase of six-site patterns under coupled shear. The finite-load optimum and the first change of support in the reference geometries remain separate questions.
+
 ## After the reflected pair exclusion
 
 Use (15an) or (Z.35) to exclude asymmetric boxes. The reflected two-site bound at arbitrary stress still requires a verified competing price to infer strict finite-load loss. The full set of optimal coupled two-site coordinates at the reference targets has not been evaluated. Tightening the conservative constants in Z.18 may make the enclosure more useful.

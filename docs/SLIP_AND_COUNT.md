@@ -1,5 +1,7 @@
 # Face slip, finite footprints and the minimum count at onset
 
+**Extension for point opening.** [Theorem 13](../manuscripts/paper-1-journal/article.md#817-how-many-bolts-recover-the-continuous-slope) treats the case excluded by the nonzero mixed coefficient in V6. At zero mixed coefficient perpendicular diameters integrate the free work exactly. It also gives the exact tilt condition at aligned cancellation, the mixed-wave test and the all-ratio classification for both point-opening benchmarks. The average-opening variant below retains its own hypotheses.
+
 [Theorem 3 in the journal paper](../manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) and [its proof](../manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) treat the inverse-cube coefficient with directional shear stiffnesses. This separate note uses isotropic slip and also studies small counts. Its labels V1–V12 and its four-site tolerance are distinct from the equations V.1–V.7 and the coefficient tolerance in the paper.
 
 This note extends the [periodic two-plate problem](../manuscripts/paper-1-journal/article.md) while retaining nonpenetration on the entire overlap. It specializes the elastic observations in [G15–G16](GENERAL_SPECTRAL_CONTROL.md) to a case in which one can resolve the active mode, the optimal transverse support and the first-order site count. The [bilateral vector benchmark](MECHANICAL_REALIZATION.md) has different contact, prestress and footprint assumptions. Its coefficients are not used here.

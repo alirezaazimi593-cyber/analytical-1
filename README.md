@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Four or six bolts at onset
+
+[Theorem 13](manuscripts/paper-1-journal/article.md#817-how-many-bolts-recover-the-continuous-slope) gives two distinct four-site cancellations with linear shear. At all other isotropic ratios in the reference examples the minimum count recovering the continuous slope is six. Every fixed finite count has a positive excess at a fixed strictly attainable target above onset for positive diagonal shear or the scalar model. [G54](docs/GENERAL_SPECTRAL_CONTROL.md#22-a-finite-count-for-the-initial-slope-with-arbitrary-modal-multiplicity) gives a sufficient count for general members.
+
 ## Locations for a prescribed number of bolts
 
 [Theorem 12](manuscripts/paper-1-journal/article.md#816-locating-a-finite-number-of-bolts) and [G53](docs/GENERAL_SPECTRAL_CONTROL.md#21-exact-location-sets-at-fixed-count) give the location criterion. For two individual bolts, one on each extreme cut costs more than 3.97 times the normal stiffness of a specified midpoint pair sufficiently near onset in both examples. The continuous two-row result addresses a different design class.

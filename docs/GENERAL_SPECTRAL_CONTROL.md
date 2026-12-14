@@ -982,3 +982,29 @@ $$
 Indeed a successful allocation forces every mixture to attain at least $1/k$ somewhere on the list. For an unsuccessful list the closed constraints on the weight simplex have a finite infeasible subsystem. Strict separation from the required orthant gives a mixture below threshold at all sites. In $\mathbb R^N$ push its vector of values towards the lower diagonal until it meets a proper face of its finite hull, unless the hull already has dimension at most $N-1$. Elimination of affine dependencies gives at most $N$ fields. Continuity of the observations makes the excluded products open, so a compact excluded region has a finite cover. This criterion includes multiple crossings and does not require a convex field cone.
 
 [Theorem 12](../manuscripts/paper-1-journal/article.md#816-locating-a-finite-number-of-bolts) applies G53 to combined bolt restraint. Its uniform stress enclosures and the two-site corollary use additional properties of the plates. In particular the elementary constants in Z.18 depend on the averaged slip footprint. Independent strength allocation is essential in G53.
+
+## 22. A finite count for the initial slope with arbitrary modal multiplicity
+
+Use §1. Let $s_0$ be the free minimum on $H$ with $G=1$, finite and attained. Let $Z$ be the span of all such minimizers together with $\ker B\cap\ker G$. Assume this span has finite dimension $m$. This includes a free bilateral first level of arbitrary finite multiplicity when the cone admits a normalized vector at that level. No simplicity, strict opening, finite number of contact points or assumption on which ports will be purchased is required.
+
+Restrict the symmetric forms $C_p^*C_p$ to $Z$. Write $a$ for the affine dimension of their image, so $a\le m(m+1)/2$. Define
+$$
+ J_*=\max_{q\ {\rm probability}}\,
+ \inf_{u\in H,\ G[u]=1,\ B[u]=s_0} S_q[u].
+$$
+The infimum is upper semicontinuous in $q$ and the maximum exists. For every $N\ge a+1$ and $J_*>0$,
+
+$$
+ \boxed{\lim_{\delta\downarrow0}\frac{K_N(s_0+\delta)}{\delta}
+ =\lim_{\delta\downarrow0}\frac{K(s_0+\delta)}{\delta}
+ =\frac1{J_*}.}
+ \tag{G54}
+$$
+
+If $J_*=0$, every finite purchase fails at every positive increment by testing the free minimizers. The count in G54 is sufficient and need not be sharp.
+
+**Proof.** Testing the free minimizers gives the lower price $\delta/J_*$. Mix a maximizing probability with a fraction $\gamma>0$ of a full-support probability. Its free work is at least $(1-\gamma)J_*$. In the finite-dimensional space of restricted forms the mean is in the compact convex hull, so affine dependence elimination represents it on at most $a+1$ sites. Denote that probability by $q_\gamma$. It retains strictly positive work on every nonzero vector of $H\cap\ker B\cap\ker G$ by §1 and continuity of the observations.
+
+For this fixed rule let $s(k)$ be the free quotient with $kS_{q_\gamma}$ added. Its right derivative at zero is the infimum of the rule's work on the normalized free minimizers. Testing those fields gives the upper estimate. Conversely take normalized fields within $o(k)$ of the infimum. Their $B$ tends to $s_0$ and their purchased work per unit mass is bounded. If their norms diverge, divide by the norm. The gap off the finite elastic kernel gives a strongly convergent subsequence to a unit admissible vector in $\ker B\cap\ker G$ invisible to the rule, a contradiction. Thus a weakly convergent subsequence exists. Compactness of geometric work preserves the normalization and weak lower semicontinuity gives a free minimizer. Its work bounds the liminf of the difference quotient from below. This proves the derivative. A budget slightly above $\delta/[(1-\gamma)J_*]$ by a fixed relative factor suffices for small $\delta$. Let that factor decrease to one and then $\gamma$ to zero. The proof concerns a limit of optimal prices, even if the maximizing rule at $\gamma=0$ has an uncontrolled rigid direction.
+
+For the two plates the much sharper [Theorem 13](../manuscripts/paper-1-journal/article.md#817-how-many-bolts-recover-the-continuous-slope) uses the first two angular moments to prove the four-or-six alternative. G54 does not predict that count for other members or at finite stress increments.

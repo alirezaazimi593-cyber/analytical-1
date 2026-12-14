@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Four-or-six rule
+
+Base 3a8211e9339479d7655b57039a799f8b341d6bde. [count_transition.py](../verification/analytical_validation/count_transition.py) uses the point-opening callback and the archived free root of slip_count_certificate.py. Interval sign tests classify both reference geometries. The 1020 rational vector examples and the box multiplier residue checks test identities rather than simulate a plate. V6 in SLIP_AND_COUNT.md already gives the first cancellation under additional conditions.
+
 ## Finite site recovery and exclusion
 
 Base 7f50ab84a88d1ba2c3d7164356127f18a8994131. [layout_certificate.py](../verification/analytical_validation/layout_certificate.py) uses the point-opening branch of slip_count_certificate.py and its archived free root. The 231 rational phase cases test parity and the 625 games test separation. The location hierarchy and the full coupled finite-stress optimum were not evaluated numerically.

@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Initial count cancellations for point opening
+
+With e = 0.75 mm and h = c = 2 mm, the two ratios in (15aw) are enclosed by [0.5215545153, 0.5215545154] and [63414.8980336777, 63414.8980336778] for 20 mm, and [1.4748674177, 1.4748674178] and [62687.6533997087, 62687.6533997088] for 40 mm. The second cancellation requires perpendicular diameters in the angular coordinate. Rounded values are not exact cancellation inputs. These are onset count identities, not empirical stiffness ratios.
+
 ## Reflected two-bolt exclusion
 
 With one bolt on each extreme cut the conservative right side in (15ar) lies in [3.99313145, 3.99313146] for 20 mm and [3.97294724, 3.97294725] for 40 mm. The figures enclose a lower bound for the onset liminf relative to the specified midpoint pair. The bound does not compare two continuous rows with two discrete bolts.

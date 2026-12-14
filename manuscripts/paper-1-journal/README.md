@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Minimum count for the initial slope
+
+[Section 8.17](article.md#817-how-many-bolts-recover-the-continuous-slope) and [Z.20–Z.22](supplement.md#z20-necessary-moments-for-recovery-of-the-onset-slope) cover directional shear, mixed waves and the strict finite-count penalty. [count_transition.py](../../verification/analytical_validation/count_transition.py) checks the two reference classifications and the angular identities. This count differs from the number required to gain any stress by shear alone.
+
 ## Locating finite layouts
 
 [Section 8.16](article.md#816-locating-a-finite-number-of-bolts) and [Z.15–Z.19](supplement.md#z15-a-location-criterion-with-the-weights-eliminated) give the site test, two uniform enclosures and a reflected two-bolt exclusion. Run [layout_certificate.py](../../verification/analytical_validation/layout_certificate.py) with Python 3. The location series is a nested analytical limit with no guaranteed finite tie decision.

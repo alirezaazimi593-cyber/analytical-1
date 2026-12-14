@@ -16,7 +16,7 @@
 
 \section*{Guide to the analysis}
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15ar), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 12. Sections Z.15 to Z.19 give the finite-count site test, layout recovery and explicit stress bounds. Sections Z.10 to Z.14 give the combined spectral price and its general cone formulation. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15ax), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 13. Sections Z.20 to Z.22 distinguish recovery of the initial slope from exact cost equality. Sections Z.15 to Z.19 give the finite-count site test, layout recovery and explicit stress bounds. Sections Z.10 to Z.14 give the combined spectral price and its general cone formulation. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
 
 \textbf{Reading the proofs.} For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -2493,5 +2493,86 @@ To check shear, at reflected levels indexed by $j=-1,+1$ the two incident compon
 Choose $\lambda=sv/\sqrt{1-s^2v^2}$, finite because $s<1$ for interior levels. The bracket becomes $\sqrt{1-s^2+s^2u^2}-pu$. It is nonnegative by contact and convex in $u$ by the Euclidean norm representation. Its maximum on $[0,1]$ is at an endpoint. Dropping the nonnegative increment on the right proves (15aq). Keeping it gives a stronger separation-dependent screen. The proof uses the actual footprint but no restriction on its dimensions beyond (2a).
 
 For the references Appendix E supplies a normal-only midpoint design with cost $Ld(1+\chi\tau^2)/\Delta_0^2+O(d^2)$ and $\tau<1$. Nonnegative shear and membrane energies keep that design feasible. This proves (15ar). Directed evaluation of (4) gives the intervals $[3.99313145,3.99313146]$ and $[3.97294724,3.97294725]$ for the conservative expression on the right before decimal rounding. These intervals enclose a lower bound, not the actual cost ratio. The numerator bound is at arbitrary stress, whereas the comparison with Appendix E is asymptotic. More generally the same argument excludes a reflected pair near onset whenever $(1+\chi)\max\{1-s^2,(1-p)^2\}<1$ in either example. Asymmetric levels require a separate test.
+
+\subsection{Necessary moments for recovery of the onset slope}
+
+Write $H_0=\Delta_0$, $S_0=\Sigma_0$, $\rho=1-2\epsilon/o$. Work in the normalization of V.1 with amplitudes $a,b'$ and affine gap $H+T\xi$. For readability write $b'$ as $b_c$ in this proof. Use scaled constant relative translation in the observed shear directions, dropping unobserved translations. The normalized free work of a probability is the least connector work per unit normal budget over this cone at $|a|^2+|b_c|^2=1$.
+
+\textbf{Passing to the free problem.} Denote the infimum by $J(q_0)$. The contact cone for these fields is exactly (Z.4). The infimum is attained. Indeed $H\ge |T|$ at the physical ends, so on the installation strip the affine opening is at least $(1-\rho)H$. The oscillations are uniformly bounded, as are the optimal constant translations after completing their squares. A fixed trial therefore gives common compact bounds and $J$ varies continuously with the probability and, locally, with the ratios. For the latter assertion minimize translation first, leaving weighted variances. At a free trial stability requires $KJ\ge Ld$. Conversely for a fixed design with $J>0$ the stable bending and mean-free membrane complement has target energy controlling its squared norm $X_s^2$ at small $d$. Normalize the free projection to $G=L$ if it is nonzero. Deleting the complement and repairing contact by a constant changes the root mean square observation by at most $C X_s$. Thus the energy is bounded below by $-Ld+X_s^2+K(\sqrt J-CX_s)_+^2$. With zero projection the energy is nonnegative. This proves $K=Ld/J+O(d^2)$ for that design. Hence the minimum count in (15at) is exactly the smallest support of a probability with $J=E_*$. Compactness with zero-weight padding gives necessity even for moving arrays. The argument also shows continuity of the best free work at fixed count.
+
+\textbf{Support.} Translate a minimizing wave of (Z.4) through all phases and repeat after reflection. The averaged exposure (Z.6) has strict maxima only at the cuts, with maximum $E_*$. A recovering probability must therefore be supported there. Each of the translated tests of either sign of the reflection attains exactly $E_*$ by continuity. Denote the two angular measures by $\mu_j$, $j=\pm1$, their masses by $p_j$ and set
+
+\[
+ m_j=\int n\,d\mu_j,\qquad
+ R_j=\int(nn^T-I_2/2)\,d\mu_j,\qquad n=(\cos qx,\sin qx).
+ \tag{Z.39}
+\]
+
+The matrices $R_j$ are angular moments, unrelated to the shear matrix $R$. Use subscripts $\Sigma,\Delta$ for sums and positive-minus-negative differences. The normal observation is $H+j\rho T+(jf a+S b_c)\cdot n$. The two signed slip waves are as in V.1. The following argument uses the first harmonic of the normal work alone since the squared slip waves with zero translation have no first harmonic.
+
+\textbf{Pure minimizing wave.} If $b_c=0$, equality for all rotations gives $m_\Delta=0$ and $d_a R_\Sigma=0$. Vary $b_c=\delta a$ for a unit $a$ and use the affine chord through the two physical endpoint amplitudes. For small signed $\delta$ it is feasible by the strict inward slopes in Z.4. Its derivatives are $H'=0,T'=S_0$. The normalization changes only at second order. The first harmonic of the derivative divided by two is $(H_0 S+\rho S_0 f)a\cdot m_\Sigma$, hence $m_\Sigma=0$. Its constant and second harmonics give
+
+\[
+ \left(\rho H_0 S_0+\frac{fS+r_xXU+r_yYV}{2}\right)
+ (p_+-p_-)I_2+c_{ab} R_\Delta=0 .
+ \tag{Z.40}
+\]
+
+The trace forces equal masses. For the pure $a=0$ wave start with $m_\Sigma=0$, $d_b R_\Sigma=0$. Vary $a=\delta b_c$ with $T'=H_0$. The remaining first harmonic has coefficient $S_0 f+\rho H_0 S>0$ multiplying $b_c\cdot m_\Delta$, and (Z.40) is unchanged. This also covers the ties in (15u) by using the available pure minimizer.
+
+\textbf{Mixed minimizing wave.} Suppose both amplitudes are nonzero. Their inner product cannot be zero at a free minimum. Otherwise the endpoint amplitudes are equal and their constant chord minimizes the affine cost. The squared wave norm is then $(1-x)F^2+x\Sigma^2$, strictly increasing outwards with positive end slopes. Varying the inner product slightly at fixed lengths keeps the new endpoint chord feasible, by uniform slack on the interior and the end derivatives. The sum $H^2+T^2$ of its squared coefficients is unchanged by the endpoint identities, but $T$ becomes nonzero. This strictly decreases $H^2+\rho^2T^2$ since $0<\rho<1$.
+
+After reflection take $a\cdot b_c>0$. Then $T\ge0$. Indeed the maximum wave norm is at the positive endpoint by $|F|\le H_0$, $\Sigma\le S_0$ and the sign of the cross term. A negative tilt would require an intercept larger than that maximum and could be improved by a constant. The phase means on the two cuts now differ by
+$4\rho HT+2(fS+r_xXU+r_yYV)a\cdot b_c>0$.
+Equality for the reflected trial gives equal masses. The first harmonic of the work under rotation is the sum of the two pairings of
+
+\[
+ H f a+\rho T S b_c\quad\text{with }m_\Delta,
+ \qquad H S b_c+\rho T f a\quad\text{with }m_\Sigma .
+ \tag{Z.41}
+\]
+
+Reflecting by $(b_c,T)\mapsto(-b_c,-T)$ separates the two pairings. Both vectors are nonzero, so rotating them forces both moments to vanish. Taking the difference of the second harmonics for these two trials gives $c_{ab}a^TR_\Delta b_c=0$ for all simultaneous rotations. For nonzero $a,b_c$ the amplitude of this rotating bilinear expression without $c_{ab}$ is $|a||b_c|\|R_\Delta\|_{\rm op}$ since $R_\Delta$ is traceless symmetric in dimension two. Thus every branch requires $c_{ab}R_\Delta=0$. This proof does not require either shear ratio to be positive.
+
+\subsection{Why the minimum skips five}
+
+With positive mass and zero first moment each cut needs at least two distinct sites. If it has exactly two they are equal antipodes. When $c_{ab}\ne0$, the second moments on the two cuts must coincide. The moment of an antipodal pair with mass $1/2$ has eigenvalues $\pm1/4$. Equality of moments forces the other row onto the same diameter since the squared projection on its perpendicular integrates to zero. Zero first moment then forces the other row to be an equal antipodal pair as well. Any recovering probability with at most five sites in this case is therefore the four-site aligned design.
+
+When $c_{ab}=0$ two equal antipodal pairs on perpendicular diameters have $m_j=0$, $p_j=1/2$, $R_\Sigma=0$. Their only remaining second-moment correction is $2c_{ab}a^TR_\Delta b_c$, identically zero. They integrate the entire free work including constants and translations exactly. In every case a regular triple on each row with equal weights integrates harmonics of orders one and two exactly, proving (15at).
+
+\textbf{Aligned test.} Use the free variables in (Z.4) with the same full contact constraint. The aligned antipodes cancel the cross term between the two waves, and constant translations minimize at zero. For a common diameter chosen as the first axis the pure quadratic coefficients along and perpendicular to it are $(f^2+r_yY^2,r_xX^2)$ for $a$ and $(S^2+r_yV^2,r_xU^2)$ for $b_c$. Minimizing over common rotation therefore subtracts from (Z.4) the quantity
+$\tfrac12|d_a\cos^2\theta+d_b e^{2i\omega}\sin^2\theta|$
+in the angle convention of Z.6. This yields $E_\parallel$. In (Z.11) add $(|d_a|+5|d_b|)\pi/(8n)$ to $\eta_n$ for angular rounding of this correction. Indeed the two partial derivatives of the complex argument are bounded by $|d_a|+|d_b|$ and $2|d_b|$. The intercept bound remains valid by nonnegative oscillatory work and a pure equal-wave trial. This gives a controlled series even in the mixed range.
+
+If a pure equal wave minimizes the continuous work, testing all its phases requires $d_a=0$. The least possible coefficient for the other wave is $\min(r_xU^2,S^2+r_yV^2)$. The first bound of (Z.5) proves sufficiency in (15au). Necessity follows by taking a small parallel second wave along its cheaper axis and the feasible chord in Z.4. The equal wave costs the same in either orientation. By the second bound of (Z.5) and the same perturbation near the opposite wave, for $D\ge D_+$ the exact criterion is
+
+\[
+ E_\parallel=E_*\quad\Longleftrightarrow\quad
+ d_b=0,\quad
+ \rho^2 H_0^2+\min(r_x X^2,f^2+r_yY^2)\ge B_1+S_0^2 .
+ \tag{Z.42}
+\]
+
+\textbf{Reference reduction.} In both examples directed evaluation of (4) and (15a) gives
+$S^2/2+\rho^2 S_0^2>H_0^2+f^2$ and $V^2/2>Y^2$.
+Hence $B_1+\rho^2 S_0^2>H_0^2+f^2+r_yY^2$ for all nonnegative ratios. If $D\ge D_-$, (Z.5) implies $E_*\ge B_1+\rho^2 S_0^2$. The right side of the preceding strict comparison is the cost of an aligned pure equal trial on its diameter. Thus alignment fails in that entire range. For $D<D_-$ use (15au). Conversely $d_a=0$ already implies $D<D_-$ by the strict comparison. This proves (15av). In the isotropic case both denominators in (15aw) are positive and the tilt inequality holds at the first root. The roots are distinct. At the second root $d_a\ne0$ and the equal wave is minimizing for both examples, so $R_\Sigma=0$ is necessary there. At count four this forces perpendicular diameters. At the first root $c_{ab}\ne0$, forcing aligned diameters. At other isotropic ratios the minimum is six. This argument proves a minimum count, without asserting uniqueness of the six-site rule in every regime.
+
+\subsection{Why a finite array cannot give exact equality at a strict target}
+
+Assume a finite optimal purchase equals the continuous price above free buckling. Average its translations to obtain a uniform optimum on the same finitely many distinct levels $y_i$, with positive masses $b_i$. Write the original measure on each level as $\mu_i$ and put $\delta_i=\mu_i-b_i\,dx/L$. Choose a supporting measure from W.1 for this uniform optimum. For every field in its support and every longitudinal translate, both designs have zero target work. Indeed the original work is nonnegative and its phase mean is the uniform work, which vanishes. The supporting family is nonempty by strict attainability and positive price.
+
+Equation (W.5) at zero excess, using smooth multipliers depending on both coordinates, gives $p_i\delta_i=0$ at each level. Equivalently subtract the opposite gap variations for the two designs and average translations and the supporting measure. A finite positive mass on finitely many points cannot be uniform on a circle. Hence all $p_i=0$. Since every supporting field has zero mean squared gap on every row by continuity and nonnegativity, its gap vanishes there identically. For scalar purchase this already contradicts unit exposure. The rest of the proof treats the possibility of purely tangential supporting work.
+
+\textbf{The mean slip cannot supply that work.} Fix a supporting field of the uniform optimum. Polarize its target form against the constant relative opening $z_e$ in Z.16. The value is zero since the purchased gap vanishes and this test has no slip or derivatives. For any full test field $v$ choose $c$ large enough that $cz_e\pm v$ has nonnegative gap everywhere. These are feasible one-sided directions. Nonnegative target work at perturbations of the critical field and the zero pairing with $z_e$ imply zero pairing with $v$. Thus the field is stationary even against unrestricted tests. In particular testing the longitudinal mean of the field gives zero energy of that mean by Fourier orthogonality for the uniform rows. Its geometric work vanishes, and its elastic and connector terms are nonnegative. The mean observed slip weighted by $R^{1/2}$ is therefore zero on every row. This argument is used only after proving zero purchased opening on all rows.
+
+\textbf{A nonzero wave cannot be hidden by the averaging window.} Unit supporting exposure on a chosen row supplies a field with a nonzero Fourier coefficient of $R\mathcal A s$ there at some $m\ne0$. Necessarily $\ell_m=\sin(mqh)/(mqh)\ne0$, using $q=2\pi/L$ and $\ell_0=1$. Take the difference of membrane stationarity for the original and the uniform optimum on every translate of that field. The membrane test can prescribe the averaged vector $e^{ilqx}v$ on this row and zero on all other rows whenever $\ell_l\ne0$. Indeed interpolate the finitely many row values by a transverse polynomial, invert its box average by (Y.5) and divide by $\ell_l$. Real and imaginary parts are admissible. Extracting harmonic $m$ in the translation variable and choosing the component $v$ with nonzero coefficient gives
+
+\[
+ \int e^{i(m+l)qx}\,d\delta_i(x)=0
+ \qquad(\ell_l\ne0).
+ \tag{Z.43}
+\]
+
+Translation extraction is an integral of continuous functions, requiring no absolute convergence of a Fourier series. If $2h/L$ is irrational, every integer $l$ is available. Otherwise write $2h/L=p_0/q_0$ in lowest terms. The missing harmonics are precisely the nonzero multiples of $q_0$. Since $m$ is visible and nonzero, for every integer $k$ the choice $l=kq_0-m$ is visible. Hence all multiples of $q_0$ vanish in (Z.43). The pushforward of $\mu_i$ under $x\mapsto q_0x$ modulo $L$ must equal uniform mass $b_i$ by uniqueness of Fourier coefficients. This is impossible for finitely many atoms. The irrational case gives the same contradiction directly. Attainment at fixed count by compactness now proves (15ax), including an infinite fixed-count cost. This argument concerns a fixed positive footprint and does not justify a joint shrinking-footprint limit.
 
 \end{document}

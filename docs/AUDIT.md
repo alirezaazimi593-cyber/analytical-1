@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 13 and G54
+
+Z.20 uses equality on every phase of a reflected free minimizer. The mixed argument rules out orthogonal amplitudes by the strict chord improvement, then uses both first-harmonic pairings. Z.21 handles zero mixed coefficient separately, without extending V6 outside its scope. The reference reduction checks two affine coefficient inequalities and both cancellations. Z.22 uses the full family of translates, zero mean shear after bilateral stationarity, and visible harmonics of a fixed box. Its strictness result gives no next exponent. G54 assumes a finite span of free minimizers and uses a full-support perturbation before compression. Independent review remains open.
+
 ## Theorem 12 and G53
 
 The mixture bound uses strict separation only for infeasible lists. The stress bound Z.29 uses elastic orthogonality, whereas the elementary alternative Z.35 uses a separate reconstruction with a norm error. Both repair the full gap. Closed boxes retain tied solutions. The geometric coordinate error assumes correct survival decisions through the relevant depth. Z.19 uses perpendicular free amplitudes and a single relative membrane translation. The cost comparison uses the midpoint upper bound from Appendix E and does not establish global optimality of that pair with shear. Independent review of the full proof and the elementary constants is pending.
