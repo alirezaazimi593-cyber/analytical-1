@@ -954,3 +954,18 @@ $$
  r_i\cdot\dot s_i+f_i p_i|\dot s_i|=0
 $$
 with the interpolated velocity. Right endpoint forces converge uniformly. Integrating and taking the lower limit gives a nonpositive integral for the limiting expression, by weak lower semicontinuity of the weighted norm (take its supremum over bounded measurable unit-vector tests). The shear bound makes the integrand nonnegative. This proves G51 on each patch, including zero pressure. Step uniqueness alone does not prove uniqueness of the continuous path under feedback. The strong-coupling counterexample in §16.4 and the norm obstruction of §16.5 still apply in their respective settings.
+
+## 20. Direct price on a convex contact cone with vector connectors
+
+At fixed prestress use the free splitting of §15.1. Write the complete field as $u=(x,z,y)$ in the normalized negative, neutral and positive blocks of the bare form, whose value is $-|x|^2+\|y\|^2$. Let $H$ be a closed convex cone, $D$ the bounded observation for one unit of a prescribed layout and $H^*$ its admissible reaction cone, meaning the functionals nonnegative on $H$. The observation may include both normal and averaged linear tangential channels. For $m=\dim x>0$, set $b=D^*h-l$ with $l\in H^*$ and $h$ in the observation space. The minimum stiffness multiplier is
+
+$$
+ K=\sup_{|a|=1}\inf\left\{
+ \frac{\|h\|^2}{1-\|b_+\|^2}:
+ b_-=a,\ b_0=0,\ \|b_+\|\le1\right\}.
+ \tag{G52}
+$$
+
+An empty feasible set or positive numerator over zero costs infinity. Zero over zero costs zero. Take $K=0$ when $m=0$. For each $k>0$ separate the image $(a\cdot x,y,\sqrt k Du)$ of the admissible cone from the open cone $t>\|(v,w)\|$. The normalized separator gives $a\cdot x+\langle b_+,y\rangle-\langle h,Du\rangle\le0$ with $\|b_+\|^2+\|h\|^2/k\le1$. Conversely this inequality for every unit $a$ gives stability by Cauchy–Schwarz. Testing every price strictly above the right side and taking the limit proves G52 including equality. This avoids a closed-image hypothesis and recomputation of a purchased spectral split. Reactions may be chosen separately for each direction. The layout may not.
+
+[Theorem 11 and Z.10–Z.13](../manuscripts/paper-1-journal/supplement.md#z10-duality-at-fixed-negative-coordinates) give the two-plate realization, a reciprocal formula, and independent pressure and stable-spectrum error bounds. Those quantitative pressure bounds use a neutral opening lifting the constant one. G52 itself needs no such lift. Prestress remains prescribed, and the cone does not depend on the purchase.

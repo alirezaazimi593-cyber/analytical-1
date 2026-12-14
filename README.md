@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Combined opening, shear and unilateral contact
+
+[Theorem 11](manuscripts/paper-1-journal/article.md#815-a-spectral-price-for-opening-and-shear-together) gives the prescribed-stress price and the allocation of stiffness over fixed sites. [G52](docs/GENERAL_SPECTRAL_CONTROL.md#20-direct-price-on-a-convex-contact-cone-with-vector-connectors) extends the force test to general closed convex cones.
+
 ## How much normal stiffness can shear replace?
 
 [Section 8.14](manuscripts/paper-1-journal/article.md#814-how-much-normal-stiffness-can-shear-replace) gives the large-ratio limits, the minimum site count for a shear-only gain at onset, and a signed compliance test for a fixed pattern at arbitrary target stress.

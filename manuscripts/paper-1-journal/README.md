@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Combined restraint at arbitrary stress
+
+[Section 8.15](article.md#815-a-spectral-price-for-opening-and-shear-together) and [Z.10–Z.14](supplement.md#z10-duality-at-fixed-negative-coordinates) include the pressure and neutral-mode balance, two approximation bounds and the fixed-site stiffness fractions. Run [combined_cone_price.py](../../verification/analytical_validation/combined_cone_price.py) with Python 3. The reduced examples check algebra and signs.
+
 ## Normal and tangential budgets
 
 [Theorem 10](article.md#814-how-much-normal-stiffness-can-shear-replace) treats the ratio limit at fixed stress. [Z.7–Z.9](supplement.md#z7-exchange-of-the-two-stiffness-budgets) derive the finite-field price series, the site count and the exact shear-only spectral test. Run [shear_exchange.py](../../verification/analytical_validation/shear_exchange.py) using Python 3. The three-site result concerns shear alone near onset.

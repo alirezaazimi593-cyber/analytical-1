@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Combined algebraic checks
+
+For cost vectors (4,0) and (0,1) the common allocation is (4/5,1/5), cost 5. Reoptimizing independently by direction would give 4. The reduced tests of Z.14 have no assigned plate geometry or experimental interpretation.
+
 ## Two-site lower bound and three-site shear-only slope
 
 For e = t/2, h = c = 2 mm and isotropic unit reference shear, the coefficients of d in (15ad) are in [0.54124601, 0.54124602] and [0.54621517, 0.54621518] mm. The limits of the midpoint triple shear-only cost divided by d in (15ae) after multiplication by L are [16641466.51136348, 16641466.51136349] and [23861786.50676522, 23861786.50676523] mm, in 20 and 40 mm order. Neither is a finite-load optimum for the combined problem.

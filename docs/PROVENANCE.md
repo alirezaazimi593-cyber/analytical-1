@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Combined spectral price
+
+Base 03a6817c01d6051cfaecb95423072e9281881ce1. [combined_cone_price.py](../verification/analytical_validation/combined_cone_price.py) uses rationally parameterized two-channel threshold examples, asymmetric contact signs, exact enumeration of pressure rules through eight draws, and common-allocation identities. The plate Green sums and global pressure extrema are not evaluated in this check.
+
 ## Exchange of stiffness budgets
 
 Base f3784e8774a02bedbed0fe04ebedf55b708a7c74. [shear_exchange.py](../verification/analytical_validation/shear_exchange.py) uses the existing archived free eigenvalue input via the new midpoint callback. Rational unit-circle, scaling, neutral projection and signed compliance examples are algebraic checks. No finite-stress compliance matrix of a reference plate has been truncated or fitted.

@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 11 and G52
+
+Z.10 uses the relative constant opening for strict feasibility and pressure mass control. Z.13 gives a separate proof for closed convex cones by separation in the image space. Only the plate specialization uses a nonnegative pressure measure. The spectral split is bare and retains all neutral directions. Pressure atoms can vary with the tested direction, but positions and stiffnesses of the connectors cannot. Sparse pressure underestimates the reciprocal price while stable truncation overestimates it. The limits do not locate a transition in the reference geometries. Independent review of the duality and approximation arguments remains open.
+
 ## Theorem 10 and Z.7–Z.9
 
 Compactness at fixed count applies to scaled measures of bounded mass. Enforcing zero averaged slip by a vanishing full-support purchase requires unrestricted placement. Constant opening repair removes contact only when normal work is absent. Projection of neutral observations precedes inversion of stable work. A finite stable truncation can be optimistic. The arbitrary-stress series has no certified convergence rate. Independent mathematical review remains open.

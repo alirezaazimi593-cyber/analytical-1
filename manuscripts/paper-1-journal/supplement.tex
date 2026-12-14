@@ -16,7 +16,7 @@
 
 \section*{Guide to the analysis}
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15af), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 10. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15al), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 11. Sections Z.10 to Z.14 give the combined spectral price and its general cone formulation. Appendix Y identifies the transverse distribution. Appendix Z treats redistribution, wave selection, slip cancellation and the exchange of normal and tangential stiffness. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
 
 \textbf{Reading the proofs.} For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -2199,5 +2199,130 @@ All adjoints use the stated energy and observation metrics. The observation is c
 Write $C=j^{-1}I+HH^*$. The squared singular values of $C^{-1/2}F$ must all be at least one. Equivalently $C^{-1/2}FF^*C^{-1/2}-I$ must admit an $m$-dimensional subspace with nonnegative quadratic form. Congruence by the bounded invertible square root gives the same test for $Z-j^{-1}I$. Hence for $m>0$ a finite budget exists exactly when $Z$ has $m$ positive eigenvalues. The minimum is the reciprocal of the smallest of these. Equality in the test is allowed. With $m=0$ zero cost suffices.
 
 For finitely many sites the matrix size after the first projection is at most $2(N-1)$. In Euclidean coordinates multiply each observation by the square root of its probability before projecting. No finite mode cutoff is implicit. For an orthonormal positive-block eigenbasis $v_l$ with bare eigenvalues $\alpha_l>0$, the stable term is the sum of $(P_0D v_l)(P_0D v_l)^*/\alpha_l$. For finitely many sites it converges entrywise absolutely by Bessel's inequality and the gap on the positive block. The membrane subspace with bare eigenvalue one must be included. A truncated stable sum subtracts too little and can underestimate the required budget. For a general distribution the corresponding increasing partial sums converge in operator norm by compactness of $H$. This construction makes no simplicity assumption on the free spectrum and does not interchange optimization over layouts with spectral truncation.
+
+\subsection{Duality at fixed negative coordinates}
+
+The free split in Section 8.15 is independent of the purchase. Equip the gauge-fixed space with elastic energy plus a norm on its finite rigid kernel. The bare target operator is identity plus a compact self-adjoint perturbation, since the elastic kernel is finite and geometric work is compact in this norm. Thus its nonpositive space is finite dimensional and its positive part is gapped. Rescale nonzero blocks by the square roots of the absolute target eigenvalues. The gap map into continuous functions and the averaged slip map are compact by the plate embedding and translation continuity of the averaging kernel. In particular their site evaluations vary continuously in operator norm. The neutral field $z_e$ giving constant gap one by opposite constant deflections has zero slip. Retaining this field will control pressure mass.
+
+Fix $|a|=1$ in the negative coordinates and $k>0$. The least compensation for the unit negative work is
+
+\[
+ f_k(a)=\inf_{y,z}\{\|y\|^2+k\|D(a,z,y)\|^2:
+                  C(a,z,y)\ge0\}.
+ \tag{Z.18}
+\]
+
+Here $(a,z,y)$ denotes the reconstructed field in the three blocks. Stability is equivalent to $f_k(a)\ge1$ for every such direction by positive homogeneity. Fields with zero negative projection already have nonnegative target work.
+
+The function of $(y,z)$ in (Z.18) is convex. A sufficiently large multiple of $z_e$ makes the inequality strict in the uniform norm. To see the dual equality, perturb the right side of the constraint to a continuous function $w$ and denote the infimum by $v(w)$. This convex function is finite and locally bounded above by constant-opening trials. It is continuous and admits a supporting functional at zero by separation of its open strict epigraph. Monotonicity makes the functional positive, hence it is integration against $2p$ for a finite nonnegative measure. Taking $w=C(a,z,y)$ and using the support inequality shows that the infimum after subtracting $2\int C(a,z,y)\,dp$ equals $f_k(a)$, by the reverse weak bound on feasible trials.
+
+For this fixed pressure, the remaining unconstrained least-squares problem has a minimizer. The map $(y,z)\mapsto(y,\sqrt k(D_+y+D_0z))$ has closed range as a graph plus a finite-dimensional space. Finiteness forces the linear term to vanish on its kernel, and the inverse on the orthogonal complement is bounded. The normal equations give $h=kD(a,z,y)$, $b_0=0$ and $y=-b_+$. Equivalently expand the square by its conjugate to obtain
+
+\[
+ f_k(a)=\max_{p\ge0,\ h,\ b_0=0}
+ \left[2a\cdot b_--\|b_+\|^2-k^{-1}\|h\|^2\right].
+ \tag{Z.19}
+\]
+
+The signs correspond to subtracting the work of nonnegative pressure for a nonnegative gap. Evaluating neutral balance at $z_e$ gives $p(\Omega_c)=\int h_n\,dq_0\le\|h\|$, with $h_n$ the normal component. Thus $h=0$ forces $p=0$. Optimizing (Z.19) along each nonzero ray by a nonnegative multiplier gives the quotient $(a\cdot b_-)_+^2/(\|b_+\|^2+k^{-1}\|h\|^2)$. The value reaches one or more exactly when some ray, normalized by $\|h\|=1$, scores at least $1/k$ in (15ah). Allowing the unit ball includes zero and discards negative scores. This proves the formula including the infinite-price case.
+
+For fixed $q_0$ the normalized forces and pressures are compact in the weak and weak-star topologies. The adjoints into the blocks take these bounded convergent sequences to norm-convergent sequences by compactness of the observations. The balance is closed. This proves attainment and continuity of the inner value in $a$ and attainment on the sphere. For varying patterns write $d\tau=h\,dq_0$. The norm condition is equivalent to
+
+\[
+ 2\int f\cdot d\tau-\int |f|^2\,dq_0\le1
+ \quad\text{for every continuous vector }f .
+ \tag{Z.20}
+\]
+
+Indeed scaling the tests bounds the linear functional by its $L^2(q_0)$ norm, and the converse follows by completing the square. The bounded measure pairs have closed graph by (Z.20). The same compactness argument gives upper semicontinuity of each directional maximum in the pattern, and the infimum preserves upper semicontinuity. This proves (15ai), also with a fixed bound on the number of pressure atoms. The count class is compact by padding with zero weights.
+
+\textbf{Checks on the reduction.} Without contact put $p=0$ and impose $D_0^*h=0$. In each direction both force signs are available. The condition from (Z.19) then reduces to (Z.17) with the corresponding observation. With shear only one can remove contact by constant repair as in Z.8. With normal springs the positive part cannot generally be replaced by a square. For example let the bare form be $-x^2$, the affine variable be $z$, the gap constraint $z-x\ge0$ and the sole connector measuring $z$ at a second point where $z\ge0$. At $x=-1$ zero purchase work is possible. Balance gives $h=p_1+p_2$ and $b_-=p_1$. Squaring the signed work would falsely give score one for both directions.
+
+\subsection{Sparse pressure with exact neutral balance}
+
+Fix a feasible normalized force and pressure in (15ah). Write $c_i(z)$ for the block Riesz vectors of gap evaluation at point $z$ and $P=p(\Omega_c)\le1$. When $P=0$ there is nothing to compress. For a finite pressure on more than $\ell$ points, the neutral vectors are linearly dependent. Any dependence has coefficients summing to zero by evaluation at $z_e$. Move the weights in the two opposite directions of this dependence until one vanishes in each direction. A convex combination of the resulting measures gives the original one, with the same neutral work and mass in both. Iteration gives a random measure $\widehat p$ with at most $\ell$ atoms, exact neutral work, and expectation $p$.
+
+For a general pressure first approximate it weakly by finite positive measures of the same mass. The above decompositions are probabilities on the compact space of measures of mass $P$ with at most $\ell$ atoms. A weakly convergent subsequence has barycenter $p$, by testing each continuous scalar function. Neutral work is still exact almost surely by continuity and convergence of the prescribed moments. This proof allows pressure singular with respect to area.
+
+Average $n$ independent copies of $\widehat p$ to obtain $\bar p$. The connector force is unchanged. Convexity of the squared positive part gives no loss in expectation in the negative term of the spectral split. In the stable term the cross error has zero expectation and
+
+\[
+ \mathbb E\|C_+^*(\bar p-p)\|^2
+ =\frac{\mathbb E\|C_+^*(\widehat p-p)\|^2}{n}
+ \le \frac{P^2M_+^2}{n}.
+ \tag{Z.21}
+\]
+
+Thus some realization loses at most the stated error. This is an existence proof for deterministic optimization over atom positions. Neither a random sample nor a prescribed contact mesh has that guarantee. Maximization for each direction and then minimization and placement optimization preserve the additive bound.
+
+\textbf{A spatial refinement.} Partition the two-dimensional overlap into at most $n$ cells of diameter at most $c/\sqrt n$ using a square array with $\lfloor\sqrt n\rfloor$ divisions on each axis and a geometry-dependent constant $c$. Assign shared boundaries measurably and use the cell closures for the decompositions. In each nonempty cell of mass $P_i$ use $n_i=\lceil nP_i\rceil$ independent copies for its average. Use independent choices between cells. At most $2n\ell$ atoms result. The plate embedding into $C^{0,\alpha}$ for each $0<\alpha<1$ and the stable gap give $\|c_+(z)-c_+(w)\|\le H_\alpha |z-w|^\alpha$ in the physical metric. Subtract the value at a fixed point of each cell since its mass is preserved. Variances add and $\sum_i P_i^2/n_i\le1/n$, giving
+
+\[
+ 0\le\Lambda-\Lambda_{2n}
+ \le H_\alpha^2 c^{2\alpha}n^{-1-\alpha}.
+ \tag{Z.22}
+\]
+
+For the uniform bound use the last expression, independent of the maximizing pressure. Constants depend on the fixed target and geometry. This argument does not assert uniformity through a moving spectral crossing.
+
+\subsection{Positive spectral tails and a two-sided price enclosure}
+
+For a fixed pattern of $N$ bolts, (15ah) with at most $n\ell$ pressure points uses the $3N$ real connector coordinates (zero channels may be dropped), pressure weights and positions, and an $m$-dimensional unit direction. Weight the observations by square roots of the site probabilities in Euclidean coordinates. The stable squared norm is the quadratic form of the Gram matrix of the signed observations on the positive block. Its entries are sums of products on an orthonormal basis of that block, absolutely convergent by bounded evaluation. The neutral equations and negative work need no inverse at a free pole.
+
+Let $P_j$ project onto the first $j$ positive coordinates and $d_+(s)$ be the positive-block map to the vector observation at site $s$. Define
+
+\[
+ \delta_j=
+ \sup_s\|(I-P_j)d_+(s)^*\|_{\rm op}
+ +\sup_{z\in\Omega_c}\|(I-P_j)c_+(z)\| .
+ \tag{Z.23}
+\]
+
+The suprema tend to zero by compactness of the site sets and norm continuity. By Cauchy–Schwarz and the mass bound, $\|(I-P_j)b_+\|\le\delta_j$. If $V_{n,j}$ denotes the score with both at most $n\ell$ pressure atoms and this positive projection, then
+
+\[
+ \max(0,V_{n,j}-\delta_j^2)\le\Lambda
+ \le V_{n,j}+M_+^2/n .
+ \tag{Z.24}
+\]
+
+Indeed truncating the stable penalty increases the score, whereas limiting the pressure support decreases it. Taking the same placement maximum throughout preserves the enclosure. Invert the endpoints in reverse order for the cost, with a zero lower score giving no finite upper price. A numerical certificate needs actual enclosures of both tails and global bounds on the finite extrema. These formulas do not certify a local optimizer.
+
+With the full stable sums the increasing sparse scores give the exact telescoping representation $\Lambda=\Lambda_1+\sum_{j\ge0}(\Lambda_{2^{j+1}}-\Lambda_{2^j})$. Each term at fixed count is a finite-dimensional extremum with spectral kernel entries. This is a convergent analytical reduction, not an elementary formula for the optimal bolt positions. Unlike a contact mesh the pressure points in the inner problem may depend on the tested direction. The connector positions may not.
+
+\subsection{A force certificate beyond the two plates}
+
+There is an equivalent test that does not require a strictly opening neutral field. For a closed convex cone $\mathcal K$ in the split Hilbert space, write $\mathcal K^*$ for continuous linear functionals nonnegative on it. In (15ag) replace $C^*p$ by any $l\in\mathcal K^*$. At $k>0$ the exact test is
+
+\[
+ \forall\, |a|=1\quad\exists\, h,l:\qquad
+ b_-=a,\quad b_0=0,\quad
+ \|b_+\|^2+\|h\|^2/k\le1 .
+ \tag{Z.25}
+\]
+
+For necessity, map the cone to $(a\cdot x,y,\sqrt{k}Du)$ with $u=(x,z,y)$. Stability makes its image disjoint from the open cone of triples $(t,v,w)$ with $t>(\|v\|^2+\|w\|^2)^{1/2}$. Separate the convex cones by a continuous linear functional nonpositive on the image and nonnegative on the open cone. The coefficient of $t$ must be strictly positive since otherwise the functional vanishes. Normalize it to one. The other coefficients can be written as $b_+,-h/\sqrt k$ with squared norms summing to at most one. Moving the image inequality to the other side gives $l(u)=\langle h,Du\rangle-a\cdot x-\langle b_+,y\rangle\ge0$ on $\mathcal K$, exactly (Z.25). Conversely Cauchy–Schwarz bounds $a\cdot x$ by the norm of $(y,\sqrt k Du)$ on the cone. Take the supremum over directions. This proof does not assume the image is closed.
+
+For the plates every such $l$ is $C^*p$. It vanishes on $\ker C$, so it defines a positive functional on the range of $C$. Since the range contains the constant one, this functional has uniform norm $l(z_e)$ by comparison with constants. A norm-preserving extension to continuous functions is positive, and hence represented by a nonnegative measure. For more general cones retain the dual functional unless this representation is justified.
+
+In particular each direction has a price given by the infimum of $\|h\|^2/(1-\|b_+\|^2)$ under the two linear equations and $\|b_+\|\le1$. Use zero for $0/0$, infinity for positive numerator over zero and for an empty set. The supremum of the directional prices is the required budget. Indeed feasibility gives the lower bound, and every strictly larger positive budget satisfies (Z.25). Passing down to the infimum in the primal inequalities includes the endpoint. For the plates (15ah) and (Z.25) yield the same price, but the freely varying negative reaction in (15ah) permits the pressure compression in Z.11.
+
+\subsection{Optimal stiffness fractions for a list of sites}
+
+Let $D_i$ now denote the unweighted vector observation at site $i$, including the shear square root. For each unit direction choose $f_i$ and $l\in\mathcal K^*$ such that $b=\sum_i D_i^*f_i-l$ satisfies $b_-=a$, $b_0=0$, $\|b_+\|\le1$. If the last norm is one require all forces to vanish and set $c=0$. Otherwise form $c$ as in (15al). For fractions $q_i$ the weighted dual norm squared is $\sum_i |f_i|^2/q_i$, with zero over zero set to zero and positive over zero infinite. This follows by writing the Euclidean observation as $\sqrt{q_i}D_i$ and rescaling its dual force. Thus a family works at cost $k>0$ exactly when $\sum_i c_i(a)/q_i\le k$ for every direction. Any such family is bounded since $c_i(a)\le kq_i$. Conversely (Z.25) supplies a family for every feasible purchase, with no continuity selection required.
+
+Fix a bounded family and let $V$ be its closed convex hull in $\mathbb R^N$. The supremum of the linear cost over the family equals its supremum over $V$, also for zero fractions by restricting to the supported face. By Cauchy–Schwarz every allocation costs at least $(\sum_i\sqrt{\bar c_i})^2$. If $\bar c_i=0$ then every vector in $V$ has that coordinate zero, since otherwise a small step toward that vector gains order square root of the step and loses at most linear order elsewhere. On the remaining coordinates the directional derivative at the maximizer yields
+
+\[
+ \sum_{i:\bar c_i>0}\frac{c_i}{\sqrt{\bar c_i}}
+ \le\sum_i\sqrt{\bar c_i}\qquad(c\in V).
+ \tag{Z.26}
+\]
+
+This proves attainment by the fractions in (15al). If $V=\{0\}$ every allocation works at arbitrarily small positive cost. An empty class of bounded families has infinite cost. Otherwise taking the infimum over families and using compactness of the fraction simplex at finite cost proves (15al), with a minimizing family supplied by (Z.25) at a positive optimum. At most $N+1$ vectors from the closure of the chosen family suffice to represent $\bar c$ by the finite-dimensional convex hull theorem. Feasibility must still hold in all directions.
+
+\textbf{Algebraic example.} For the two cost vectors $(4,0)$ and $(0,1)$ the maximizing mixture puts probability $4/5$ on the first vector. The optimal fractions are $4/5,1/5$ and the cost is five, equal to the minimum of $\max(4/q_1,1/q_2)$. Separately assigning all stiffness to the more effective site for each direction would report four and would not give a common layout.
+
+\textbf{Combined sign and normalization check.} For a reduced example take bare work $-x^2+y^2$, constraints $z\ge Ax$ and $z\ge-Bx$ with $A,B>0$, and observations $(z,cx+y)$. At $|x|=1$ minimization over $z,y$ gives $kt^2+kc^2/(1+k)$ where $t=A$ or $B$ according to the sign of $x$. The limiting direction uses the smaller $t$. The reciprocal threshold is the largest eigenvalue of the symmetric matrix with diagonal $t^2,c^2-1$ and off-diagonal $tc$, by expanding its characteristic equation. At equality and positive $x=1$ the force is $(kt,kc/(1+k))$ and the pressure on the first constraint is $kt$. These numbers satisfy (Z.25) for that direction. This example tests the doubled energy convention and stable compliance subtraction without representing a plate calculation.
 
 \end{document}

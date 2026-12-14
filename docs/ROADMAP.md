@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Applying the combined price
+
+Enclose the stable Green tail in (Z.23) at a reference stress and bound both directional and pressure extrema in (Z.24). For an exclusion test compare a lower score for a feasible competing layout with an upper score for the cuts. Equal score requires a separate equality certificate. The optimal positions of a finite number of bolts and the coupled transition at practical clearance remain open.
+
 ## After the shear-only spectral test
 
 Bound the stable compliance tail for the reference plates. Compare the shear-only limiting stresses for the cut pair and strip at e = t/2. The value at the limiting stress and rates at finite ratio need separate analysis. A three-site onset test cannot determine the best combined layout.
