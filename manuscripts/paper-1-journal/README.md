@@ -4,6 +4,12 @@
 
 This directory is a separate journal manuscript based on [the full review edition](https://github.com/alirezaazimi593-cyber/analytical-1/tree/eb06b5a28a0ec275002ca3521f74648c124fabc1/manuscripts/paper-1-review). The verification files cited here are those of revision `eb06b5a28a0ec275002ca3521f74648c124fabc1`. Both LaTeX documents are independent compilation units. The main text contains the fixed-target proof, two figures and Tables 1 to 4. The Supplement carries the detailed limits, Table 5, the finite-count results and the interval argument. Its Appendix F also contains an unnumbered coefficient table.
 
+## Bolt stiffness and the initial slope
+
+[Section 8.8](article.md#88-from-bolt-dimensions-to-an-onset-test) uses the [component derivation B1–B17](../../docs/BOLT_CELL.md) to connect slip and relative rotation to diameter, seat properties and hole engagement. The examples compare scaled elastic work near onset. They do not size a fastener for a prescribed member load.
+
+From the repository root run `python3 verification/analytical_validation/bolt_cell_certificate.py` with assertions enabled. This invokes the slip checks below and uses the same archived eigenvalue interval. The new calculations require only the Python standard library.
+
 ## Elastic slip extension
 
 [Section 8.7](article.md#87-how-transfer-through-the-faces-changes-the-count) and the [derivation of V1–V12](../../docs/SLIP_AND_COUNT.md) treat eccentric face slip, a fixed averaging window, four-site cancellation, off-tuning sensitivity and the distinction between point and averaged opening. For the new results use the current checkout. The historical revision above supplies the scalar inputs only. The referenced free eigenvalue brackets are in [intervals.txt](../../verification/analytical_validation/paper1_checks/intervals.txt).

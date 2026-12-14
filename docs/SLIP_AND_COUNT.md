@@ -280,3 +280,7 @@ python3 verification/analytical_validation/slip_count_certificate.py
 4. **Validate separate observables.** Compare predicted initial stiffness, the buckling load, the mode and measured slip using distinct calibration and validation specimens. [Meza, Becque and Hajirasouliha (2020)](https://doi.org/10.1016/j.tws.2019.106291) provide experimental context for connector spacing, contact and single-lap testing. Their data were not used to tune the illustrative ratios. A normal stiffness measurement is still needed.
 
 V3–V11 are analytical results for the specified incremental model. The scalar high-load certificates, the equal-spring parity coefficient, a sharp exponent for fully averaged ports, and the ultimate resistance of an assembled steel column are outside these results.
+
+## 8. From a measured ratio to a mechanical model
+
+[The bolt-cell derivation B1–B17](BOLT_CELL.md) shows why an elastic shank with rotational seats generally adds a couple. At fixed tilt the apparent shear stiffness can differ from its zero-moment value. For symmetric cells the added averaged relative rotation changes V6–V7 as in B9–B11. B10 also treats the exceptional vanishing mixed term. V1 is recovered when the additional rotational work is absent. The new count result applies at onset and does not extend V8 to the rotational model.

@@ -106,7 +106,7 @@ def inputs():
     return I(*rows[0][:2]), [I(*r[2:]) for r in rows]
 
 
-def evaluate():
+def evaluate(check=None):
     sig, baseline = inputs()
     pi = 16*atan_inv(5)-4*atan_inv(239)
     E, t, nu, a, L = 200000, I("1.5"), I(".3"), 75, 1000
@@ -145,6 +145,8 @@ def evaluate():
             if not avg:
                 assert (2*A0-ref).lo <= 0 <= (2*A0-ref).hi
             assert H.lo > f.hi and f.lo > 0
+            if check is not None:
+                check(o, avg, H, T, rho, e, f, S, X, U, Y, V)
             tuned = f**2/(X**2-Y**2)
             print('overlap', o, 'normal', 'average' if avg else 'point')
             print('r_star', tuned.printed(), 'A0', A0.printed())

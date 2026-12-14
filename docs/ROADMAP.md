@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Bolt compliance and rotational restraint
+
+[Section 8.8 and B1–B17](BOLT_CELL.md) derive a normal path, shank flexibility with moment transfer, annular seat compliance and a projected hole-bearing law. The symmetric initial-slope problem has a closed count test and a diameter inversion for a specified family. The two-root boundary and a counterexample to omitting tilt are enclosed analytically.
+
+What remains is to identify the component and observation scales without double counting sheet compliance, transfer the prestate of a seated or preloaded joint, treat the asymmetric work in B6 in the plate problem, and compare fixed purchased bolts at finite load with independent measurements. V8 is not asserted for the rotational channel.
+
 ## Elastic face slip in the two-plate problem
 
 [Section 8.7 and V1–V12](SLIP_AND_COUNT.md) resolve the small-increment placement, a conditional four-versus-six threshold and the point-normal large-count coefficient for distributed elastic slip. The fully averaged law has an upper bound. The exact leading rate for that model, positive-load persistence of the four-site configuration, competing modes when the spectral screen fails, and calibration on actual joints remain open. Priorities for a member study are matched tangent data, finite spacing and end constraints, prestate transfer and independent comparisons of load, slip and mode.

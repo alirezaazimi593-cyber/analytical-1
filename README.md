@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – when a bolt diameter can match the continuous slope
+
+[Section 8.8](manuscripts/paper-1-journal/article.md#88-from-bolt-dimensions-to-an-onset-test) · [Component model and proofs B1–B17](docs/BOLT_CELL.md) · [Reproducible checks](verification/analytical_validation/bolt_cell_certificate.py)
+
+A symmetric shank and two seats transmit tension, shear and a couple. Including the couple changes the condition for four aligned sites. A specified zero-clearance family leads to a cubic in the squared diameter. Two diameters, a double root or no diameter can satisfy the onset condition. These are elastic component-model results. Actual bearing, rotational restraint and the transfer footprint need independent identification.
+
 ## Paper 1 – when face slip changes the minimum count
 
 [Journal manuscript, Section 8.7](manuscripts/paper-1-journal/article.md#87-how-transfer-through-the-faces-changes-the-count) · [Model, proofs and scope](docs/SLIP_AND_COUNT.md) · [Rational check](verification/analytical_validation/slip_count_certificate.py)
