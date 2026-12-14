@@ -15,7 +15,7 @@
 \maketitle
 
 \begin{abstract}
-How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. For an isolated free fundamental, two equal uniform rows at fixed positive clearance remain optimal near onset through changes of the governing wave. We derive two thresholds for this change under linear shear transfer. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. Under the strict inequalities of Theorem 1 the normal-spring estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For a strip we also derive the inverse-square coefficient from the area density of stiffness and the normal work of the competing critical fields. A dual work identity determines the unique transverse stiffness measure from admissible fields. Two tests on its moments characterize finite row support and the presence of an area component, respectively. We also derive the marginal saving from moving stiffness off the two rows and a test of their global optimality using their critical fields.
+How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. For an isolated free fundamental, two equal uniform rows at fixed positive clearance remain optimal near onset through changes of the governing wave. We derive two thresholds for this change under linear shear transfer. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. Under the strict inequalities of Theorem 1 the normal-spring estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For a strip we also derive the inverse-square coefficient from the area density of stiffness and the normal work of the competing critical fields. A dual work identity determines the unique transverse stiffness measure from admissible fields. Two tests on its moments characterize finite row support and the presence of an area component, respectively. We also derive the marginal saving from moving stiffness off the two rows and a test of their global optimality using their critical fields. A slip-cancelling membrane field bounds the benefit of shear for arbitrary patterns and loads.
 \end{abstract}
 
 \textbf{Keywords} --- plate buckling, unilateral contact, elastic restraints, stiffness optimization, discrete supports, interfacial slip
@@ -873,11 +873,53 @@ where $C,D_x,D_y$ are from Section 8.10 and $r_\pm^{\rm mode}$ denote stiffness 
 Appendix Z.4 gives the reduced minimization in the intermediate range and the proof. Its main step is that reflection cancels cross terms in the connector work. Every surviving squared wave profile grows towards the cuts, even when the critical field itself loses reflection symmetry.
 
 
+\subsection{A bound at arbitrary stress and the mixed wave at onset}
+
+How much extra stability can linear bolt shear supply if the membranes are free to relax? There is a comparison independent of the bolt pattern. Let $K_R(\sigma)$ and $K_0(\sigma)$ denote minimum normal budgets with and without shear in the same design class. Fix the locations allowed, the restrictions on relative weights and any count limit, allowing common rescaling. In this section the subscript $R$ denotes the shear matrix.
+
+\textbf{Theorem 9 (comparison by cancelling slip).} For (2a), any positive semidefinite $R$ and any target, put $\kappa=12(e/t)^2$. With infinite costs allowed,
+
+\[
+ \boxed{(1+\kappa)K_0\left(\frac{\sigma}{1+\kappa}\right)
+ \le K_R(\sigma)\le K_0(\sigma).}
+ \tag{15w}
+\]
+
+No modal isolation, symmetry of the layout or small load increment enters this comparison. For a fixed probability distribution $q_0$ of normal stiffness, a stronger necessary condition on its budget $k$ holds for every admissible transverse field. Write $P=S_{q_0}[u]$, $T=\|b_{q_0}\|^2$ from (2b), $J=\kappa B[u]$ and $d_u=\sigma G[u]-B[u]$. Then
+
+\[
+ d_u\le kP+\frac{kTJ}{kT+J},
+ \tag{15x}
+\]
+
+with zero fraction at zero denominator. This caps the shear contribution even if the tangential stiffness of every bolt is increased without bound. Appendix Z.5 gives the inverse bound in radicals and a strict counterexample to universal two-row placement with positive shear. For a single bolt the projected observation in (2b) vanishes, so shear gives exactly zero gain in this model with free relative translation.
+
+\textbf{The mixed wave.} In the strict middle range of (15u) define $x_0=\Delta_0^2/(\Delta_0^2+\Sigma_0^2)$ and $E_{\rm line}=A_1+(D_--D)x_0$. The intersection of the two lower lines in Z.4 is exact if and only if
+
+\[
+ \left|\frac{F(y)}{\Delta_0}+\frac{\Sigma(y)}{\Sigma_0}\right|
+ \le \frac{2y}{o}\qquad (0\le y\le o).
+ \tag{15y}
+\]
+
+This check fails for both geometries in Table 1. In particular $E_*>E_{\rm line}$ throughout their strict mixed ranges. The unrestricted affine tilt and full contact constraint matter even in the free limit.
+
+For all three ranges Appendix Z.6 gives finite expressions $L_n$ using only samples of (4), trigonometric functions, arithmetic, square roots and finite comparisons. They provide the exact convergent representation
+
+\[
+ E_*=L_1+\sum_{j=0}^{\infty}(L_{2^{j+1}}-L_{2^j}),
+ \qquad 0\le E_*-L_n\le C_n,\quad C_n=O(n^{-1}).
+ \tag{15z}
+\]
+
+The error bound is explicit. This removes the continuous optimization from each term, at the cost of a growing number of evaluations. It gives the leading budget at onset and does not determine the entire finite-stress branch.
+
+
 \section{Discussion and conclusions}
 
 Two operations account for the stiffness loss. A continuous row restrains a smooth opening, so a regular grid integrates its work very accurately. Releasing the plate between the sites permits short waves. Their compliance decays as the inverse cube of wave number. The force estimate and the moment bound show why irregular placement cannot eliminate this contribution, even with individually adjustable stiffnesses.
 
-Theorem 8 separates selection of the two rows from selection of the wave. The same rows minimize the continuous cost near onset even when both free amplitude components are required. The best discrete design assigns half the sites to each row in the limit. The leading stiffness penalty depends on the square of the continuous budget. This dependence makes the contact problem important even after the optimal row locations have been found. A good estimate of total stiffness can still be too inaccurate to resolve the discretization loss.
+Theorem 9 bounds the gain from shear by the membrane cost of cancelling slip. The example in Z.5 shows that positive shear alone cannot guarantee all-load optimality of the cuts. Theorem 8 separates selection of the two rows from selection of the wave. The same rows minimize the continuous cost near onset even when both free amplitude components are required. The best discrete design assigns half the sites to each row in the limit. The leading stiffness penalty depends on the square of the continuous budget. This dependence makes the contact problem important even after the optimal row locations have been found. A good estimate of total stiffness can still be too inaccurate to resolve the discretization loss.
 
 For a specified count, the first decision is whether all springs must be identical and all sites must be used. The parity effect requires both restrictions. The second decision is whether the pitch is small enough for the asymptote to be informative. The finite-grid comparison shows why a design close to its stiffness limit requires the full stability check. The law concerns a fixed positive clearance. Moving a row towards a free edge on the scale of the pitch changes the short-wave problem.
 

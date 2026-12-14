@@ -2056,4 +2056,66 @@ For uniqueness one needs opening on a patch, not on an entire row. In the free l
 
 Here the count limit precedes the onset limit. At zero shear both fractions reduce to one.
 
+\subsection{Cancelling shear and testing a layout at finite load}
+
+The admissible periodic membrane pair $v^c=(e\nabla w_1,-e\nabla w_2)$ cancels slip pointwise in the weak-field sense before averaging. Its strains are signed Hessians times $e$. Substitution in (2a) gives
+
+\[
+ M[v^c]=\frac{Et e^2}{1-\nu^2}
+ \sum_i\int_{\Omega_i}\left[(1-\nu)|\nabla^2 w_i|^2+
+ \nu(\Delta w_i)^2\right]=\kappa B[u].
+ \tag{Z.8}
+\]
+
+Free longitudinal edges impose no essential trace on this trial. The contact condition involves only $u$. Testing stability with this choice gives normal-only stability after division of both stress and budget by $1+\kappa$. Nonnegative shear and membrane energy give the other bound in (15w). This also bounds the critical stress for a given design $\mu$ between its scalar value and $1+\kappa$ times the scalar value at $\mu/(1+\kappa)$.
+
+For (15x) use $\alpha v^c$ and optimize the constant relative translation. The two added energies sum to $\alpha^2 J+(1-\alpha)^2kT$. Minimization over $\alpha$ proves (15x). The bound concerns the minimum over membrane fields for a given transverse field. For $d_u>0$ and $P,T,J>0$ write $b_0=J(P+T)-d_uT$. Monotonicity gives
+
+\[
+ k\ge\frac{\sqrt{b_0^2+4PTd_uJ}-b_0}{2PT}.
+ \tag{Z.9}
+\]
+
+If $TJ=0$ require $kP\ge d_u$. If $P=0$ and $TJ>0$, a finite budget requires $J>d_u$ and $k\ge d_uJ/[T(J-d_u)]$. For the reflected cuts with diagonal shear, use equal weights by symmetry. A strict lower bound exceeding a feasible strip price excludes all layouts on the two cuts by translation and reflection averaging. The argument also applies to a specified nonsymmetric layout using its actual weights.
+
+\textbf{A strict example for every fixed positive diagonal shear matrix.} Use the trial and the trimmed competitor of (E7) and (E8) in the edge-clearance supplement, with $o=20$ mm, $\sigma=1.514995$ MPa and $0<\epsilon\le10^{-67}$ mm. Choose any fixed footprint satisfying (2a) for the chosen clearance. In the archived dimensional normalization $d_u>0.00005765$, $G[u]<10.426$, hence $B[u]<15.8$. For $0<e/t\le1/2000$ we have $J\le0.0000474$. Thus even complete cancellation costs less than the deficit and the remaining deficit exceeds $10^{-5}$. The mean normal work of the equal pair is at most $3(10^{-6})^2\epsilon^2/4$ by (E7). Consequently the necessary budget exceeds $10^7/\epsilon^2$ in N/mm with lengths in mm. The same scalar strip competitor remains feasible with shear and costs less than $2.425\times10^{57}Lo$ in these units. This proves strict loss for the pair with positive transfer offset, irrespective of the magnitude of the fixed shear ratios. These extreme clearance and offset conditions are mathematical examples only. They do not test the practical clearances or the offset $e=t/2$.
+
+\subsection{A certified series for the mixed free wave}
+
+\textbf{Equality check.} In the strict middle range the maximum of the two lines in Z.4 has a unique minimum at $x_0$. Equality there forces $H=T$ or $H=-T$ with $H=\Delta_0\sqrt{1-x_0}=\Sigma_0\sqrt{x_0}$ by equality in (Z.5) and $0<\rho<1$. One endpoint opening vanishes, forcing collinear wave amplitudes. After reflection the zero is at $y=0$ and the two amplitudes are parallel. Dividing the contact constraint by $H$ gives (15y), which also suffices by construction.
+
+Put $a_0=b/2$, $A=\phi(a_0)$, $B_0=\phi(a_0-o)$, $P(y)=\phi(a_0-o+y)$ and $Q(y)=\phi(a_0-y)$. The left side in (15y) equals $2|AP-B_0Q|/(A^2-B_0^2)$. One necessary endpoint test is
+
+\[
+ A^2-B_0^2-o[A\phi'(a_0-o)+B_0\phi'(a_0)]\ge0.
+ \tag{Z.10}
+\]
+
+The two enclosures in the normalization of (3) are $[-0.0034184784,-0.0034184783]$ and $[-0.0233593900,-0.0233593899]$ in Table 1 order. Either negative sign rules out equality by a one-sided derivative. A nonnegative sign alone need not decide the full constraint. For the exact test evaluate both signed differences $y(A^2-B_0^2)/o\pm(AP-B_0Q)$ at endpoints and all interior derivative zeros. The derivative equations are analytic and nonidentical by the hyperbolic expansion, so this test has finitely many candidates.
+
+\textbf{Finite expression.} Remove the common longitudinal phase by writing $a=(\cos\theta,0)$, $b'=\sin\theta(\cos\omega,\sin\omega)$, with $0\le\theta\le\pi/2$ and $0\le\omega\le\pi$. Only their inner products enter. Put $p=A_1-\Delta_0^2$, $q_b=B_1$ and $m=p\cos^2\theta+q_b\sin^2\theta$. For integer $n\ge1$ use the grids $\theta_i=i\pi/(2n)$, $\omega_j=j\pi/n$, $y_l=lo/n$, all indices from zero to $n$. At each angular pair take $r_l=|F(y_l)a+\Sigma(y_l)b'|$, $\xi_l=2l/n-1$, $z_l=(1,\xi_l/\rho)$. The lowest squared norm of $v=(H,\rho T)$ satisfying $z_l\cdot v\ge r_l$ at the grid points is computed as follows.
+
+Include zero, the projections $r_l z_l/|z_l|^2$, and every intersection of two distinct boundary lines $z_l\cdot v=r_l$.
+Discard candidates violating any inequality and take the least squared norm of the rest.
+
+Indeed the feasible polygon contains a constant majorant. Its nearest point to zero is zero, an orthogonal projection onto an edge, or a vertex. Distinct lines have distinct slopes because $\rho>0$. Denote the minimum of this squared norm plus $m$ over the angular grid by $V_n$.
+
+\textbf{Error without a contact-set hypothesis.} Define
+
+\[
+ \begin{aligned}
+ S&=\sqrt{\Delta_0^2+\Sigma_0^2},\qquad
+ \delta_n=(S+2\Sigma_0)\pi/(4n),\\
+ \eta_n&=2\sqrt{A_1}\delta_n+\delta_n^2+
+ |q_b-p|\pi/(4n),\\
+ \lambda_n&=\frac{2o^2\phi''(b/2)}{8n^2},\\
+ L_n&=\max\{E_{\rm low},V_n-\eta_n\},\qquad
+ C_n=\eta_n+2\sqrt{A_1}\lambda_n+\lambda_n^2 .
+ \end{aligned}\tag{Z.11}
+\]
+
+Here $E_{\rm low}$ is the minimum of the maximum of the two lines in Z.4, obtained by testing $0,x_0,1$. For a true minimizer, $0\le H\le\sqrt{A_1}$ by the equal-wave trial. Rounding its angles to the nearest grid changes the wave vector by at most $\delta_n$ since its two partial derivatives have norms bounded by $S,\Sigma_0$. The change of $m$ is at most $|q_b-p|\pi/(4n)$. Raising $H$ by $\delta_n$ yields a grid competitor and proves $V_n\le E_*+\eta_n$.
+
+In the other direction the grid minimizer also has $0\le H\le\sqrt{A_1}$ by the endpoints and the same trial. The vector $Fa+\Sigma b'$ equals $P(a+b')+Q(b'-a)$. Its second derivative has norm at most $2\phi''(b/2)$ by the parallelogram identity and the positive hyperbolic expansion. Linear interpolation on a cell has error at most the squared cell length times this bound divided by eight, by integrating the Dirichlet kernel for the second derivative. The norm of the interpolated vector is bounded by the interpolated affine opening by convexity. Hence increasing $H$ by the interpolation error restores contact everywhere, even at zeros of the wave. It follows that $E_*\le V_n+2\sqrt{A_1}\lambda_n+\lambda_n^2$. This proves (15z) with absolute convergence by the dyadic error bound. No monotonicity of the raw $L_n$ is required.
+
 \end{document}

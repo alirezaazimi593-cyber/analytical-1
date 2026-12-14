@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Contact check for the mixed wave
+
+The normalized left side of (Z.10) lies in [-0.0034184784, -0.0034184783] and [-0.0233593900, -0.0233593899] for 20 and 40 mm. These signs concern the reduced free problem. The distinct finite-load exclusion in Z.5 uses 20 mm, stress 1.514995 MPa, clearance at most 1e-67 mm and positive e/t at most 1/2000.
+
 ## Free wave changes with isotropic bolt shear
 
 At e = 0.75 mm and h = c = 2 mm, the two onset boundaries of (15v) are enclosed by [68362.83021309, 68362.83021310] and [136772.69945863, 136772.69945864] for the 20 mm overlap. For 40 mm the brackets are [68160.60483200, 68160.60483201] and [136495.12207419, 136495.12207420]. These dimensionless ratios classify limiting waves only.

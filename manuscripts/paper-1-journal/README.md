@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Slip cancellation and the intermediate regime
+
+[Section 8.13](article.md#813-a-bound-at-arbitrary-stress-and-the-mixed-wave-at-onset) and [Z.5](supplement.md#z5-cancelling-shear-and-testing-a-layout-at-finite-load) compare shear and scalar costs under the same design restrictions. [Z.6](supplement.md#z6-a-certified-series-for-the-mixed-free-wave) checks the full contact constraint in the mixed regime. Run [the comparison checks](../../verification/analytical_validation/shear_comparison.py) with Python 3. The finite-load example uses [E7 and E8](../../docs/EDGE_CLEARANCE_TRANSITION.md).
+
 ## Placement and wave selection
 
 [Section 8.12](article.md#812-row-placement-through-a-change-of-critical-mode) and [Z.4](supplement.md#z4-placement-without-a-mode-selection-inequality) remove the mode-selection inequalities for near-onset placement. [Interval checks](../../verification/analytical_validation/onset_modes.py) use the same archived free root as Section 8.10. Theorem 3 retains its stronger single-orbit hypotheses.

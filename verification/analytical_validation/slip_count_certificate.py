@@ -106,7 +106,7 @@ def inputs():
     return I(*rows[0][:2]), [I(*r[2:]) for r in rows]
 
 
-def evaluate(check=None):
+def evaluate(check=None, endpoint=None):
     sig, baseline = inputs()
     pi = 16*atan_inv(5)-4*atan_inv(239)
     E, t, nu, a, L = 200000, I("1.5"), I(".3"), 75, 1000
@@ -132,6 +132,8 @@ def evaluate(check=None):
         eps, rho = o//4, I(".5")
         assert c < eps and 2*h < L
         H, T = phi(a)-phi(a-o), phi(a)+phi(a-o)
+        if endpoint is not None:
+            endpoint(o, phi(a), phi(a-o), phi(a, False, True), phi(a-o, False, True))
         v, w = a-eps, a-o+eps
         X = e*q*(phi(v, True)+phi(w, True))
         U = e*q*(phi(v, True)-phi(w, True))

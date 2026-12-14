@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 9 and Z.5–Z.6
+
+The comparison tests a kinematically admissible membrane field in (2a) with free relative translation. The cap bounds minimized shear plus membrane work. The strict example inherits E7 and E8 and requires a small positive offset and an extremely small clearance. In the strict mixed range (Z.10) disproves equality at the lower-line intersection for both reference geometries. The dyadic series uses a vector interpolation error, so a nonsmooth wave norm at a contact zero is allowed. The finite programs test identities, not an independent review of the infinite-dimensional proofs.
+
 ## Theorem 8 and Z.4
 
 Reflection averaging is applied to the exposure of two admissible fields. Averaging the fields first would change their normalization. The lower lines are sharp near each pure wave by a full-overlap slack argument. No equality at their intersection is assumed. Positive opening on translated patches suffices for longitudinal uniqueness. The count coefficient uses Theorem 4 at fixed positive increment. Neither an explicit uniform load interval nor selection at a tie follows. Independent review remains open.

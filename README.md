@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Shear bounds for arbitrary layouts
+
+[Theorem 9](manuscripts/paper-1-journal/article.md#813-a-bound-at-arbitrary-stress-and-the-mixed-wave-at-onset) bounds the gain from shear at any prescribed stress. [Z.6](manuscripts/paper-1-journal/supplement.md#z6-a-certified-series-for-the-mixed-free-wave) gives a separate convergent series for the onset coefficient when the two wave components coexist.
+
 ## Row placement through changes of the free wave
 
 [Theorem 8](manuscripts/paper-1-journal/article.md#812-row-placement-through-a-change-of-critical-mode) gives the near-onset pair for each fixed shear ratio under the isolated fundamental hypothesis. The two wave thresholds separate equal, mixed and opposite amplitude regimes in the free limit. The high-stress problem remains separate.

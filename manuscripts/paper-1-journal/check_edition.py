@@ -27,7 +27,7 @@ def math_text(s):
 
 
 md, tex = [], []
-for stem, expected in (("article", 56), ("supplement", 195)):
+for stem, expected in (("article", 60), ("supplement", 199)):
     m, t = (read(here / (stem + ext)) for ext in (".md", ".tex"))
     left = re.findall(r"\$\$(.*?)\$\$", m, re.S)
     right = re.findall(r"^\\\[(.*?)\\\]", t, re.M | re.S)
@@ -61,7 +61,8 @@ for i, hm, ht, endm, endt in (
     (0, "### 8.9 ", r"\subsection{A strip with", "### 8.10 ", r"\subsection{Identifying the occupied"),
     (0, "### 8.10 ", r"\subsection{Identifying the occupied", "### 8.11 ", r"\subsection{How much stiffness"),
     (0, "### 8.11 ", r"\subsection{How much stiffness", "### 8.12 ", r"\subsection{Row placement"),
-    (0, "### 8.12 ", r"\subsection{Row placement", "## 9. ", r"\section{Discussion"),
+    (0, "### 8.12 ", r"\subsection{Row placement", "### 8.13 ", r"\subsection{A bound at arbitrary"),
+    (0, "### 8.13 ", r"\subsection{A bound at arbitrary", "## 9. ", r"\section{Discussion"),
     (1, "## Appendix V.", r"\section{Proof of the shear", "## Appendix W.", r"\section{A fixed-target law"),
     (1, "## Appendix W.", r"\section{A fixed-target law", "## Appendix X.", r"\section{The area law"),
     (1, "## Appendix X.", r"\section{The area law", "## Appendix Y.", r"\section{Recovering the transverse"),

@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Beyond the shear comparison
+
+Use (15x) to compare a prescribed layout to a feasible strip cost at practical clearance. The scalar line intersection fails both reference contact tests. Use (15z) for controlled values of the reduced energy. An elementary intermediate branch, higher-order selection and a first transition at the reference clearances remain open.
+
 ## After the onset thresholds
 
 Theorem 8 establishes placement for each fixed shear ratio near onset. Obtain an explicit positive range by controlling the reflected exposure derivative and the interior deficit. Resolve the remaining compact minimization in (Z.4) before attributing a specific phase to a mixed wave. Determine higher-order selection at ties separately.
