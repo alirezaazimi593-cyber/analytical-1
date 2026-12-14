@@ -4,6 +4,12 @@
 
 This directory is a separate journal manuscript based on [the full review edition](https://github.com/alirezaazimi593-cyber/analytical-1/tree/eb06b5a28a0ec275002ca3521f74648c124fabc1/manuscripts/paper-1-review). The verification files cited here are those of revision `eb06b5a28a0ec275002ca3521f74648c124fabc1`. Both LaTeX documents are independent compilation units. The main text contains the fixed-target proof, two figures and Tables 1 to 4. The Supplement carries the detailed limits, Table 5, the finite-count results and the interval argument. Its Appendix F also contains an unnumbered coefficient table.
 
+## Elastic contact extension
+
+[Section 8.9](article.md#89-what-the-support-of-a-hole-changes) and [E1–E20](../../docs/ELASTIC_CONTACT.md) replace an effective radial length by a specified elastic boundary. The support threshold and the elastic pin counterexample concern the normalized onset test. The preloaded seat and shank calculations are separate.
+
+Run `python3 verification/analytical_validation/elastic_contact_certificate.py` from the repository root with assertions enabled. This uses the archived free-mode interval and standard-library rational arithmetic.
+
 ## Bolt stiffness and the initial slope
 
 [Section 8.8](article.md#88-from-bolt-dimensions-to-an-onset-test) uses the [component derivation B1–B17](../../docs/BOLT_CELL.md) to connect slip and relative rotation to diameter, seat properties and hole engagement. The examples compare scaled elastic work near onset. They do not size a fastener for a prescribed member load.

@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Elastic bearing and seat lift
+
+[E1–E20](ELASTIC_CONTACT.md) solve the full-contact modes and bound the unilateral pressure problem on a prescribed annulus. The two-root transition at 20 mm overlap is bracketed for both opening ports. E11 and E13 distinguish initial engagement from rear separation. E14–E18 treat a smooth insert and tensioned beam. E20 rules out a rigid-pin conclusion for a specific elastic sleeve.
+
+Remaining tasks include matching the annular support to the actual sheet without counting local work twice, determining the partial-lift pressure of a three-dimensional insert, resolving through-thickness bearing and shank flexure together, and deriving the member tangent with the actual preload return path. The B13 illustrative constants have not been calibrated.
+
 ## Bolt compliance and rotational restraint
 
 [Section 8.8 and B1–B17](BOLT_CELL.md) derive a normal path, shank flexibility with moment transfer, annular seat compliance and a projected hole-bearing law. The symmetric initial-slope problem has a closed count test and a diameter inversion for a specified family. The two-root boundary and a counterexample to omitting tilt are enclosed analytically.

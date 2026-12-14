@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – elastic contact at a supported hole
+
+[Section 8.9](manuscripts/paper-1-journal/article.md#89-what-the-support-of-a-hole-changes) · [Elasticity and contact proofs E1–E20](docs/ELASTIC_CONTACT.md) · [Rational checks](verification/analytical_validation/elastic_contact_certificate.py)
+
+For a clamped elastic ring, support alone can remove two candidate diameters even at zero clearance. A compliant pin surface can do the same. Positive clearance gives logarithmic engagement in this model. Separate solutions address interference, full seating under preload and shank rotation. The count comparison retains the bilateral seats and zero axial preforce.
+
 ## Paper 1 – when a bolt diameter can match the continuous slope
 
 [Section 8.8](manuscripts/paper-1-journal/article.md#88-from-bolt-dimensions-to-an-onset-test) · [Component model and proofs B1–B17](docs/BOLT_CELL.md) · [Reproducible checks](verification/analytical_validation/bolt_cell_certificate.py)

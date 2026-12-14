@@ -332,3 +332,7 @@ The script reuses the [free-mode interval calculation](../verification/analytica
 A mechanical application must specify the tangent state and measure or justify the effective layer dimensions, radial law, moment transfer and footprint. Compare independent opening, shear and rotation tests at matching reference planes. A shear-only measurement cannot identify the normal and rotational channels. Check the outer load path, perforation, pitch, edge distances, changes in contact, and failure modes separately. Nominal thread sizes, strength, preload and ultimate capacity are not inferred here.
 
 For context on beam/plate representations with an equivalent pressure region see [Naruse, Kawasaki and Hattori (2009)](https://doi.org/10.1299/jcst.3.22). For a different preloaded force path see [NASA-STD-5020A, Appendix A.4.1](https://www.nasa.gov/wp-content/uploads/2018/01/nasa-std-5020a_w-chg_1_nasa_fastener_standards.pdf). Neither reference supplies the component parameters or validates the cancellation predictions here.
+
+## 8. Elastic alternatives to the radial foundation
+
+[Elastic contact, E1–E20](ELASTIC_CONTACT.md) replaces B3–B5 by a finite annular plane-stress problem. The logarithmic engagement law and the support-dependent B14 transition refer to that boundary condition. E14 identifies a full-contact three-dimensional realization of the B1 sliding layers and its first-lift limit. E17 reduces to B7 at zero shank preforce for a maintained linear seat. E20 gives a separate counterexample with an elastic pin sleeve.
