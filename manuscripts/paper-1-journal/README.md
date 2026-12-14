@@ -16,6 +16,12 @@ From the root run `python3 verification/analytical_validation/shear_penalty_cert
 
 Run `python3 verification/analytical_validation/critical_rows_certificate.py` for the exact finite work examples in Appendix W.8. These are checks of the formulas, not realizations of plate modes. The maximum in (15f) is over supporting measures of the continuous problem. It reduces to a direct expression for a single critical orbit.
 
+### Area contribution under the same shear law
+
+[Theorem 5](article.md#89-a-strip-with-distributed-stiffness) and [Appendix X](supplement.md#appendix-x-the-area-law-with-linear-shear-transfer) give the limit on the inverse-square scale for arbitrary transverse stiffness measures. Equation (X.15) compares the allocation formulas in the two established support cases. The only planar input is the periodic and clamped equivalence P1–P2 in the [quadrature note](../../docs/PLANAR_CUBATURE_CONSTANT.md). P3 and P7 there give bounds and a convergent series independently of the later lattice evaluation.
+
+Run `python3 verification/analytical_validation/area_shear_certificate.py` for the common-mixture examples, the unequal-area allocation, polynomial moments and second differences of box averages. The checks cover algebra only. They do not validate the regularity or sharp recovery proof. The new result uses independent stiffnesses and a prescribed prestate. It does not decide the next rate for general singular support or vanishing normal share.
+
 ## Separate mechanics notes
 
 The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs/BOLT_CELL.md) and [elastic contact calculation](../../docs/ELASTIC_CONTACT.md) explore other questions. Their verification scripts are listed there. They are not prerequisites for the manuscript. In particular the 5% four-site tolerance in the small-count note has a different denominator and a different design objective from (V.7).
@@ -24,6 +30,7 @@ The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs
 
 | Question | Main article | Proof or computational input | Scope |
 |---|---|---|---|
+| How is stiffness spread over an area sampled? | Section 8.9, (15h) to (15j) | Appendix X | Strict target, fixed footprint, independent weights |
 | Which critical fields determine the count at a fixed load? | Section 8.8, (15e) to (15g) | Appendix W | Strict target, finite occupied levels, independent weights |
 | When can shear be eliminated? | Section 2.3 | Proposition 1 and (2b) | Prescribed prestate and homogeneous increments |
 | How sensitive is the coefficient to eccentric shear transfer? | Theorem 3, (15b) to (15d) | Appendix V and the [interval check](../../verification/analytical_validation/shear_penalty_certificate.py) | Fixed small positive stress increment, large count first |

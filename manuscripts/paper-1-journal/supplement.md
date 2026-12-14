@@ -2,7 +2,7 @@
 
 ## Guide to the analysis
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15g), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 4. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15j), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 5. Appendices A to U concern the scalar model. Appendix V proves Theorem 3 for tangential work at a fixed footprint. Appendix W proves Theorem 4 and the derivative formula for two prescribed rows. Appendix X proves Theorem 5 for the area contribution including mixed designs.
 
 **Reading the proofs.** For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -1751,3 +1751,222 @@ These small examples test the optimization algebra. They make no claim that the 
 Now allow a third, unoccupied level with total mean work 0 and 5 in the respective states. Feasibility of the dual requires $5(1-t)\le1$, so the maximum moves to $t=4/5$. The two limiting count fractions become $1/3,2/3$. Their required work increments are 27 and 216. Buying 27 on the occupied levels and $189/5$ on the third supplies both at cost $324/5$, exactly the dual value. Add arbitrarily small slack for (W.2). A level can thus enter the leading budget correction while receiving zero limiting count fraction.
 
 For the derivative test consider the two constraints with prices $1/(1+3r)$ and $2/(7+r)$. The larger price switches at $r=1$. The right derivative there is $-1/32$ and the left is $-3/16$. With $K=1/4$ the right derivative selects the larger normal fraction $7/8$, while the left selects $1/4$. The sign and direction in (15e) both matter.
+
+## Appendix X. The area law with linear shear transfer
+
+We prove (15h)–(15j) for the same plates, target and admissible sites as in Section 8.9. The argument also works with the strip restricted to any compact set of permitted transverse levels $Y$ within it. Extend densities by zero across excluded levels. No support regularity theorem for the coupled optimum is used.
+
+### X.1. Continuous problem and planar constant
+
+Put $\beta=L\rho\,dy+\beta_s$, $K=\beta(Y)$, $d\mu_*=dx\,d\beta/L$. Use $U$, $P_u$, $W_u$, $Q_*$ and $T$ from Appendix W, replacing sums over rows by integrals against $\beta$. A translated average of an optimum is feasible at the same cost. The bounds of W.1 and the projection argument of W.5 apply verbatim with a mean against $\beta/K$ in place of a row mean. A bounded nonnegative gap in this mean, after subtraction of the bounded nonaffine part, controls the affine gap since the barycenter has positive clearance. If the support contains two distinct levels, the affine controls on the complement also follow without the cone by the positive definite moment matrix of $1,y$. The one-level case follows from Theorem 4. We henceforth use the coercive complement with norm $\sqrt{H[v]}$ on a test $v$, and the compact minimizing family $u_a$ of W.5.
+
+In (W.2) use corrections $\eta=\eta_+-b\beta$ with $\eta_+$ a finite sum of positive atoms and $b\ge0$ continuous. They are affordable at sufficiently small scale. Testing positive atoms and all such subtractions in the separation proof gives
+
+$$
+ \begin{aligned}
+ \mathcal D&=\{\nu\ge0\text{ on }U:
+        \int_U W_u(y)\,d\nu\le1\text{ on }Y,
+        \text{ with equality on }\operatorname{supp}\beta\},\\
+ J(h)&=\inf_{T\eta>h}\eta(Y)=\max_{\nu\in\mathcal D}\int_U h\,d\nu .
+ \end{aligned}\tag{X.1}
+$$
+
+Indeed equality first holds $\beta$-almost everywhere, then on its support by continuity. Strict feasibility gives the uniform mass bound of W.1. Thus $\mathcal D$ is nonempty and compact, and $p_\nu$ varies continuously in the uniform norm. In particular the maximum in (15i) exists. Equation (W.4) and the two-sided gap perturbations still apply. None of these steps requires uniqueness of the optimum.
+
+For the sharp constant we use P1 and P2 of the [planar quadrature proof](../../docs/PLANAR_CUBATURE_CONSTANT.md), including its boundary screening argument. On the unit square torus, for a positive probability rule $\omega$ with $j$ points, set
+
+$$
+ E(\omega)=\sum_{k\in\mathbb Z^2\setminus\{0\}}
+ \frac{|\widehat\omega(k)|^2}{(2\pi|k|)^4},\qquad
+ \mathcal Q_2=\inf_{j,\omega}j^2 E(\omega)=\lim_{j\to\infty} j^2 A_j .
+ \tag{X.2}
+$$
+
+Here $A_j$ is the best squared error for unit area measure on the open unit square, on clamped tests of unit Hessian norm, with at most $j$ nonnegative masses of arbitrary total. In particular $\mathcal Q_2>0$. The elementary bounds P3 give $0.003517<\mathcal Q_2<0.003712$, and P7 supplies a convergent evaluation. The proof does not require identifying an optimal lattice. For $0<\xi<\mathcal Q_2$ there exists $c_\xi$ with $A_j\ge(\mathcal Q_2-\xi)/(j+c_\xi)^2$ for every $j\ge0$. Each finite-count error is positive by testing an empty subsquare among more than $j$ disjoint subsquares.
+
+### X.2. A local lower bound for arbitrary measures
+
+Fix $\nu\in\mathcal D$ and write $p=p_\nu$. Let $\delta$ be the excess of a feasible design $\mu$. On finitely many disjoint open squares $B$ of side at most $l$ inside the permitted strip use clamped tests $q_B$. Put $e_B=\|p(\mu-\mu_*)\|_{-2,0;B}$ with the Hessian normalization in (X.2). Restrict for now to squares with $\min_B p\ge d_0>0$. Then, for small enough $l$,
+
+$$
+ \delta\ \ge\ \sum_B\frac{e_B^2}{D_r\sup_B p+C l} .
+ \tag{X.3}
+$$
+
+In fact, take $q_B$ to be the Riesz representative of this error divided by the denominator and use the relative perturbation $-g\sum_B q_B$ with opposite half-displacements. The slip is unchanged. The clamped bounds $\|q_B\|_\infty\le C l\|D^2 q_B\|_2$ and $e_B\le C l$ for bounded budgets ensure admissibility for either sign. The continuous first variation vanishes. After averaging all critical translates and $\nu$, the linear decrease is twice the right side of (X.3). The leading quadratic term is bounded by $\sum_B D_r\sup_B p\,\|D^2q_B\|_2^2$ after integrating the determinant of the relative perturbation to zero. The remaining terms cost at most $Cl\sum_B\|D^2 q_B\|_2^2$ by the product rule, the uniform interior $C^1$ gap bound of V.2 and bounded masses. Apply (W.4). These estimates only require $\delta$ bounded.
+
+To handle rough densities, first fix an open square $F$ with $p\ge d_0$. Partition it into equal squares of side $l\sim\sqrt{M/N}$ with $M>0$ fixed. Let $r_B$ be the cell mean of $p\rho$. Keep squares with $r_B\le R_0$ and
+$\|p\mu_*-r_B\,dx\,dy\|_{\rm TV;B}\le\varepsilon l^2$.
+On these squares, with $n_B$ interior sites, scaling and the triangle inequality give
+
+$$
+ e_B\ge l^3\left(\frac{\sqrt{\mathcal Q_2-\xi}\,r_B}{n_B+c_\xi}
+                         -C\varepsilon\right)_+ .
+ \tag{X.4}
+$$
+
+For almost every point of density value below $R_0$ its cell eventually passes these tests by Lebesgue differentiation of the density and of the singular measure. Square boundaries can be assigned arbitrarily for computing area averages. Boundary atoms of competitors are invisible on clamped tests. On squaring use $(a-b)_+^2\ge(1-\varepsilon)a^2-b^2/\varepsilon$. The scaled total subtraction is at most $C_{d_0,F}\varepsilon M^2$. Apply Hölder to the retained terms with denominators $(n_B+c_\xi)^2$. The numerator before cubing is the sum of $l^2 r_B^{2/3}/(D_r\sup_B p+Cl)^{1/3}$. The sum of the counts with offsets divided by $N$ is at most the count fraction of $F$ plus $c_\xi |F|/M+o(1)$.
+
+Take a subsequential weak limit $\alpha$ of the counts divided by $N$, and take $F$ with $\alpha$-null boundary. Pass first to the limit in $N$ using Fatou, then send $\varepsilon$ to zero, $R_0,M$ to infinity and $\xi$ to zero. The same proof on disjoint squares adds their bounds. Exhaust the open set $p>0$ by interior squares with null boundaries, using shifted nested meshes and finite partial families. By Hölder, for any finite partition into rectangles $F$ with null internal boundaries we obtain
+
+$$
+ \liminf N^2\delta\ge\frac{\mathcal Q_2}{D_r}
+ \sum_F \frac{(\int_F \rho^{2/3}p^{1/3})^3}{\alpha(F)^2}.
+ \tag{X.5}
+$$
+
+Here and below planar integrals use $dx\,dy$. Outer boundary counts may be included on the right. A positive numerator over zero is infinite and zero numerators contribute zero. With one rectangle maximize over $\nu$ to get (15i) from below. If the coefficient is positive and attained asymptotically, equality in Hölder for a maximizing $\nu$ forces mass one and (15j) on every such partition. This also proves independence of the resulting density from the maximizing measure and from the chosen uniform optimum once the upper bound holds.
+
+### X.3. Regularity needed for the direct work error
+
+Set $z=\mathcal A s$, $F_a=g_a^2+|z_a|_R^2$. We record two different properties of this fixed rectangular observation. On the full energy ball $z$ is bounded in $H^2$ on a neighborhood of the strip, and $\partial_{xy}z$ is bounded in $H^1$. Indeed one derivative of a box gives a difference of edge traces in convolution form, and one derivative in each direction gives a sum of four translates of $s\in H^1$. All footprints stay strictly inside the common physical domain. For the minimizing family we also have, componentwise,
+
+$$
+ D^4 F_a=f_a\,dx\,dy+\lambda_a,\qquad
+ \{f_a\}\text{ precompact in }L^1,\qquad
+ |\lambda_a|\le C\,dx\,( \beta_s+\tau_{2c}\beta_s+\tau_{-2c}\beta_s).
+ \tag{X.6}
+$$
+
+Here $\tau$ denotes translation in $y$ and $c$ is the transverse half-width. Measures are taken on a slightly enlarged strip. The assertion concerns fourth weak derivatives, without any claim of four classical derivatives at a spring row.
+
+**Local operators.** Use nested interior cutoffs. For the gap the principal equation is $D_r\Delta^2 g_a=$ contact pressure minus $g_a\mu_*$ plus terms precompact in $L^2$ from prestress and the finite projection. Pressures have uniformly bounded mass as in W.5. The sum of sheet deflections has no local normal or pressure source. Its leading forcing is a divergence of the shear density $\mathcal A^*(Rz_a\mu_*)$ times a fixed constant. The two membrane equations have the same density with opposite signs and the constant isotropic elasticity operator. This follows by testing (2a) in the difference, sum and membrane coordinates. Projection reactions are smooth locally with bounded coefficients, as follows by testing the finitely many carriers. The shear density is bounded in $L^2$ and precompact there by uniform convergence of $z_a$ along subsequences. The sum is locally precompact in $H^3$ by the biharmonic interior estimate.
+
+For clarity the resulting convolution estimates are detailed next. Use the principal whole-plane inverses at frequencies above one with a smooth low-frequency cut. Local remainders away from the sources are smooth by interior ellipticity. One may take the sources for the shear equations on their full compact footprints, solve first there by the whole-plane inverses, and restrict the homogeneous remainder to a neighborhood of all footprints before the last averaging. Low-frequency errors are smooth with uniform bounds. The second-order prestress in the sum equation is precompact in $H^1$ locally by the preceding $H^3$ estimate. Its response after taking a gradient and averaging once is precompact in $H^4$ locally. This argument uses only a smaller positive margin beyond the footprints.
+
+**Order-zero kernels on rows.** The fourth derivatives of the principal gap inverse are order-zero operators. For the slip, before the two box convolutions the membrane inverse and the gradient of the biharmonic inverse acting on a divergence both have order minus two. In Fourier variables each fourth derivative of their twice averaged response can therefore be written as a smooth homogeneous degree-zero multiplier at high frequencies applied to
+
+$$
+ (-\Delta)(a*a)*(R z_a\mu_*),\qquad
+ a=\frac{1_{[-h,h]\times[-c,c]}}{4hc}.
+ \tag{X.7}
+$$
+
+The box is even. The Laplacian of its tensor product of triangular kernels is a finite signed measure. In the first coordinate the second derivative gives three shifted point masses times a transverse triangle. This term has a precompact $L^2$ density after convolution with the source. In the other coordinate it gives three transverse shifts $0,\pm2c$ with a longitudinal triangle. The latter terms are longitudinally Hölder densities against translated copies of $\beta$.
+
+Here is the kernel estimate used in both equations. For a degree-zero smooth multiplier $T$ off zero in two dimensions and a source $b(x,y)\,dx\,d\gamma(y)$ with $\gamma$ fixed finite and $b$ uniformly Hölder and precompact in the uniform norm, its image consists of a constant multiple of the same source and a precompact $L^1$ remainder locally, for the even multipliers here. Indeed freeze the longitudinal factor at the evaluation coordinate $x$. Integrating the kernel along the longitudinal line corresponds to the multiplier at $(0,\xi_y)$, constant for the two signs since the symbols are even under simultaneous reversal. Subtracting low frequencies adds a smooth local term. The difference $b(x',y')-b(x,y')$ bounds the off-diagonal kernel by $C|X-X'|^{-2+\gamma_0}$ for a Hölder exponent $\gamma_0>0$, where $X=(x,y)$. The contribution within distance $d$ is $O(d^{\gamma_0})$ in $L^1$ uniformly. Truncation away from the diagonal gives compactness. For the kernel bound, decompose the smooth symbol into dyadic annuli. The inverse transforms are bounded by $C_j2^{2k}(1+2^k|X|)^{-j}$ on scale $2^k$ by integration by parts. Summation gives the stated estimate and justifies freezing by first using finite sums. Periodizing in $x$ or localizing a periodic extension changes only smooth far terms. All estimates also hold for matrix entries.
+
+**Contact cancellation.** In $g_a D^4g_a$, commute multiplication by $g_a$ past the order-zero multiplier. The commutator is precompact in $L^1$ by the same integrable difference estimate, now using the uniform Hölder bound on $g_a$ and weak compactness of bounded source measures on the cutoff domain. The pressure contribution inside the multiplier vanishes because $g_a=0$ on its support. The remaining row source is proportional to $g_a^2\mu_*$. Apply the frozen estimate above and split $\beta$ into its integrable and singular parts. The other terms in $D^4(g_a^2)$ are precompact in $L^1$. Indeed second derivatives are precompact in $L^2$, first derivatives converge uniformly along subsequences by the continuous first derivative of the local biharmonic fundamental solution, and third derivatives are precompact in $L^1$ by convolution of bounded measures with the locally integrable third derivative kernel. For a distributional justification, smooth the local equation and gap together. The commutator estimate is uniform and the smoothed product of gap and pressure tends weakly to zero before applying the multiplier. Testing against smooth functions passes this limit. Lower products converge as above.
+
+For $z_a$, (X.7) already gives the fourth derivative as a measure of the indicated form plus an $L^1$ term. The principal third derivative after the same extraction of $-\Delta$ has order minus one, hence a locally integrable kernel by the annular estimate. First derivatives of $z_a$ are precompact in the uniform norm by moving one derivative to the strongly compact $H^1$ slips and translating the $L^2$ box. Second derivatives are precompact in $L^2$. The product rule, or smooth approximation, now proves (X.6). The argument also covers $R=0$ by omitting slip throughout.
+
+**Local consequence.** A positive rule of the same mass $m_B$ as the target in a square of side $l$ and exact through total degree four has work error bounded by
+
+$$
+ C m_B l^2\left(\|f_a-d_B\|_{L^1(B)}+
+                         |\lambda_a|(B)\right)
+ \tag{X.8}
+$$
+
+for any constant fourth derivative tensor $d_B$ with the derivative symmetries. Subtract its quartic polynomial, then subtract a cubic to give vanishing means of the remaining derivatives through order three, working down by degree. On the unit square repeated $L^1$ Poincaré inequalities, the first one for bounded variation, and the bound of the sup norm by the $W^{2,1}$ norm give the estimate. The last bound also follows by integrating in each variable using the mixed derivative. Scale back and use positivity. Closed-square bounds can be used, with bounded overlap for equal grids. For variable subdivisions use the open interiors in (X.8), extending the continuous representative to the closure. The corresponding bilinear estimate on an $H^2$ test $v$ by subtraction of an affine function is $C m_B l\|D^2v\|_{2,B}$.
+
+### X.4. Square rules that suppress shear harmonics
+
+We need a positive rule on a unit square $B$ matching area moments through degree four, with error represented for all $H^2(B)$ tests by $\int_B T:D^2v$. Given any $\varepsilon>0$ we can arrange, with $j$ the point allowance (including 15 spare points),
+
+$$
+ j\|T\|_2\le\sqrt{\mathcal Q_2}+\varepsilon,\qquad
+ j\left(\left\|\int_0^1 T_{xx}\,dy\right\|_{L^2_x}
+       +\left\|\int_0^1 T_{yy}\,dx\right\|_{L^2_y}\right)\le\varepsilon .
+ \tag{X.9}
+$$
+
+Also $\int T=0$ for a symmetric representative by quadratic exactness.
+
+To prove this start from a fixed periodic $k$-site rule in (X.2). Let $P=D^2\phi$ be the zero-mean periodic tensor solving $\Delta^2\phi=\omega-1$, so $\|P\|_2^2=E(\omega)$. Rotate the pattern so every nonzero reciprocal vector has both components nonzero. This excludes countably many angles. At small pitch $d$ write $P_d$ for the rotated and scaled tensor, rotating both its indices too. The corresponding area-normalized periodic rule $\omega_d$ satisfies $\omega_d-1=d^2\operatorname{div}\operatorname{div}P_d$. Choose a smooth cutoff $0\le\chi\le1$ compactly supported inside $B$ and equal to one except in a thin boundary strip. Use the positive rule $(1-\eta^2)\chi\omega_d$ with $0<\eta<1$ and $\|1-\chi\|_2\le\eta^2$.
+
+For the error against $(1-\eta^2)\chi\,dx\,dy$ the leading tensor is $(1-\eta^2)d^2\chi P_d$. Terms differentiating $\chi$ are $o(d^2)$ in the dual of $H^2$ by weak convergence of $P_d$ to zero and compactness into $H^1$. Each of the two indicated transverse averages of $\chi P_d$ tends strongly to zero in $L^2$. For a finite Fourier sum integrate each nonconstant mode in the averaging coordinate. The general case follows by approximation in the periodic $L^2$ norm and covering the square by rotated cells. Similarly $\|\chi P_d\|_2^2\to E(\omega)\int\chi^2$.
+
+The errors on all degree-four moments are $o(d^2)$. Add to the remaining density $1-(1-\eta^2)\chi$ a polynomial of norm $o(d^2)$ to cancel them exactly using the invertible polynomial Gram matrix. The density stays positive for fixed $\eta$ and has $L^2$ norm at most $2\eta^2+o(1)$. On a grid with about $\eta k/d^2$ small squares, replace this density by positive rules of at most 15 sites per square matching the 15 monomials through degree four. Such a rule follows by taking the convex hull of the 14 nonconstant moments. By the affine estimate after (X.8) and Cauchy–Schwarz its dual error is at most $C d^2\eta/k$ in Hessian norm. After removing the leading tensor, the remaining error annihilates affine functions. The bound on $H^2$ thus gives the same order in Hessian norm up to a fixed constant by affine subtraction. Represent it by a symmetric tensor of that norm by Hilbert space duality on Hessians.
+
+The total allowance is at most $(1+15\eta)k/d^2+O_k(d^{-1}+1)$ including the spare sites. First choose $k,\omega$ nearly optimal, then $\eta$ small, then $d$ small. This proves (X.9) with a fixed finite template. The rotation is internal to the square. There is no rotation of the physical shear law.
+
+**Perturbed cells.** For any sufficiently small total variation perturbation of unit area measure to a probability on $B$, the same conclusion holds with tolerance $2\varepsilon$, using sites in its closed support. For a fixed template, move every point to that support. Distances tend uniformly to zero since a missing disk portion costs area. The induced functional changes by $o(1)$ on the $H^2$ unit ball by compact embedding. Retain a factor $1-\kappa$ of this moved rule. The moment vector still required divided by $\kappa$ tends to the uniform vector for fixed $\kappa>0$. The latter is interior to the convex hull of nonconstant monomial vectors, since a nonconstant polynomial cannot have its mean as an extremum. The hulls over the perturbed supports converge in Hausdorff distance, hence contain a fixed ball about this vector. Supply the remainder using the 15 spare points. The change of error annihilates affine functions and has Hessian dual norm $O(\kappa)+o(1)$. First take $\kappa$ small for the fixed allowance $j$, then choose the variation tolerance. This proves the claim without any assumed interior in the permitted set.
+
+### X.5. Allocating the grid and treating singular stiffness
+
+First use a bounded areal density $r=\min(\rho,R_0)$ as the main purchase, with $R_0$ fixed. Take a strictly positive bounded piecewise constant site density $a(y)$ on finitely many horizontal bands with $\int_{\mathcal P}a=1$ and a reserve fraction $0<\theta<1/2$. In each band tile from inside by squares of side $l$ given by $l^2=j/((1-\theta)Na)$. Boundary strips have vanishing area. Use (X.9) on cells whose normalized measure $r\,dx\,dy$ passes the perturbation tolerance, scaling weights to the exact cell mass. Their total count is at most $(1-\theta)N$. For fixed parameters the missed main mass tends to zero by Lebesgue differentiation at every positive Lebesgue point up to a null set.
+
+Additionally omit cells meeting a compact planar null set carrying all but an arbitrarily small mass of the fixed singular majorant in (X.6). Their total area tends to zero. For retained cells $N^2m_B l^2$ is bounded for the fixed template and parameters. Equation (X.8), with cell averages of $f_a$ as polynomial data (here the subscript refers to the minimizing family), makes the scaled direct work error arbitrarily small uniformly. Indeed cell averaging converges in $L^1$ uniformly on compact families by approximation by continuous functions. Choose the omitted singular tail small after fixing the template. The same reasoning works for the translated copies in (X.6).
+
+**Reserve rule.** For any finite positive measure on a fixed square of area $V$, mass $M_0$, subdivide into four equal squares until every nonempty leaf satisfies $m_B l^2\le t/N^2$. Assign boundary mass once. At depth $k$ the number of split cells is at most
+
+$$
+ \min\left(4^k,\ \frac{M_0 V N^2}{t\,4^k}\right).
+ \tag{X.10}
+$$
+
+Summing the two geometric tails and using at most 15 supported moment nodes per leaf gives a count at most $C(1+N\sqrt{M_0 V/t})$. Stopping is finite. The rule has absolute direct error at most $Ct/N^2$ by (X.6)–(X.8) and squared Hessian dual error at most $CtM_0/N^2$ by $\sum m_B^2 l^2\le tM_0/N^2$. These bounds can use one common bounding square by bounded extension of tests. More explicitly, lift one longitudinal period, include the strip in a square and smoothly cut off the periodically continued observations in the larger interior neighborhood where available, keeping them unchanged on the strip. This preserves the derivative bounds. All rule sites remain in the closed support of the assigned measure.
+
+Apply this construction to the singular stiffness on finitely many disjoint mesh squares covering a compact subset of its support of full mass up to a chosen small error and zero area. Such a compact subset exists by singularity and inner regularity. The total covering area can be arbitrarily small. Use one more bounding square for all remaining mass, including the omitted main cells and the tail $\rho-r$. At fixed $t$ the total count fits in $\theta N$ with strict slack for large $N$, by Cauchy–Schwarz on $\sum\sqrt{M_i V_i}$, taking the covered area and residual mass sufficiently small. Direct errors sum with bounded overlap, and so do squared dual errors with the same bounded-overlap factor. This includes dense singular supports. All reserves are exact in mass. The full rules converge weakly to $\mu_*$ by the dual estimates and density of smooth tests. In particular their work forms converge in operator norm by compactness of the observations.
+
+### X.6. The residual and the full stability test
+
+For a normalized projection write $u$ for its continuous minimizer. Denote the difference of discrete and continuous connector forms before any budget correction by $G_N$. Fix $\theta$ and tolerances $\delta_0,\gamma>0$. For sufficiently large $R_0$, any fixed allocation $a$ as above and all sufficiently large $N$, the construction gives uniformly on the minimizing family
+
+$$
+ \begin{aligned}
+ N^2|G_N[u]|&\le\delta_0,\\
+ N^2\|G_N(u,\cdot)\|_{H^{-1}}^2
+ &\le (1+\gamma)h(u)+\delta_0,\qquad
+ h(u)=\frac{\mathcal Q_2}{D_r(1-\theta)^2}
+                \int_{\mathcal P}\frac{r^2 g_u^2}{a^2}.
+ \end{aligned}\tag{X.11}
+$$
+
+The reserve count requires $R_0$ sufficiently large for the chosen reserve threshold. The order of choices below avoids a dependence of that threshold on $R_0$.
+
+**Main residual.** Let $T_B$ be the unit-square tensor of the actual rule transported in value to its physical square. The signed rule there acts by integration against $m_B T_B:D^2v$, since the derivative and area scalings cancel. The tensors $N m_B T_B$ on disjoint retained squares are bounded in $L^2$ and weakly null by their zero cell means and vanishing diameters. For unit complementary tests $v$ take a weakly convergent subsequence and subtract its limit. The limit contributes $o(1)$ after scaling by $N$, by compactness of the minimizing family and continuity of products in $H^2$. For weakly null remainders in the energy space all product terms with fewer than two derivatives on the test observations vanish in $L^2$ by compact embedding into continuous functions and $W^{1,4}$. Use compactness of the other factors where the derivative falls entirely on the minimizing field.
+
+For the shear term the mixed second derivative of $z_v$ tends strongly to zero in $L^2$ by X.3. In pairing $D_{xx}z_v$ against the $xx$ entry of the tensor times $Rz_u$, first freeze $Rz_u$ within the cell by uniform continuity. Replace $D_{xx}z_v$ by its average in $y$ there. The total $L^2$ error is $O(\max l)$ since $\partial_y D_{xx}z_v=\partial_x D_{xy}z_v$ is bounded in $L^2$. Now only the small average in (X.9) contributes. Interchange the coordinates for the other entry. Together these terms cost at most $C\varepsilon+o(1)$ at the scaled norm level for fixed density bound and allocation.
+
+The remaining normal test uses $D_r\int_{\mathcal P}|D^2 g_v|^2\le1+o(1)$. Indeed the weakly null remainder has complementary energy at most $1+o(1)$ by Hilbert splitting. Its geometric term tends to zero. Localize the relative field with a cutoff equal to one on the strip, integrate its Hessian determinant to zero, and use strong $H^1$ convergence on derivatives of the cutoff. The discarded common bending and membrane energies are nonnegative. Freeze $g_u$ by uniform continuity and use (X.9). Writing $\bar r_B$ for cell means, the squared tensor bound is
+
+$$
+ \sum_B\int_B |N m_B T_B|^2 g_u^2
+ \le \frac{(\sqrt{\mathcal Q_2}+2\varepsilon)^2}{(1-\theta)^2}
+ \sum_B\int_B\frac{\bar r_B^2 g_u^2}{a^2}+o(1).
+ \tag{X.12}
+$$
+
+Bound the sum by including the omitted cells and use $L^2$ convergence of cell means. Cauchy–Schwarz proves the main residual estimate. On the reserve, the $H^2$ product inequality and X.5 bound the scaled residual norm by $C\sqrt t$, independently of $r,a,j$. Use the squared sum inequality with a fraction of $\gamma$ on the main term and $C(1+1/\gamma)t$ on the reserve, leaving room for template and limit errors. First fix $\theta,\gamma,\delta_0$, then $t$ small, then $R_0$ large enough for the reserve count. Next choose the allocation, then the template accuracy, the compact exclusions and finally $N$.
+
+**Recovery.** Use (X.1) with $(1+\gamma)h+C_0\delta_0$ on the $G=L$ critical set. The constant $C_0$ is fixed large enough to absorb the two errors in (X.11) after normalization. Indeed on zero slices with unit projection $G$ is bounded above and bounded away from zero by compactness and the finite projection normalization. Realize a nearly infimizing strict correction $\eta=\eta_+-b\beta$ at scale $N^{-2}$ by multiplying all existing masses by $1-N^{-2}b(y)$ and adding the positive atoms as longitudinal grids with $\lfloor\sqrt N\rfloor$ sites each. The reserve slack permits this. Before scaling, the correction converges in form norm to its continuous counterpart by compact observations. Its mass converges to $\eta(Y)$.
+
+The square completion (W.9) now uses $N^{-2}$ in place of $N^{-3}$. A violating sequence has bounded unit-projection representatives by coercivity and form convergence, since there is no tilt kernel. Retaining half the coercive term shows convergence along a subsequence to a zero-slice minimizer. Multiplication by $N^2$ in the full square completion gives a strictly positive lower limit by the strict correction and (X.11), a contradiction. Zero projection is stable by coercivity. Thus the scaled upper cost is at most
+
+$$
+ \frac{(1+\gamma)\mathcal Q_2}{D_r(1-\theta)^2}
+       \max_{\nu\in\mathcal D}\int_{\mathcal P}\frac{r^2p_\nu}{a^2}
+       + C_0\delta_0\max_{\nu\in\mathcal D}\nu(U)
+ \tag{X.13}
+$$
+
+up to arbitrarily small purchase slack. Here $a,r$ depend only on $y$, so longitudinal integration replaces the squared gap by its mean.
+
+### X.7. Common allocation and the power law
+
+For bounded $r$ the infimum over the allocations used in X.5 satisfies
+
+$$
+ \inf_a\max_{\nu\in\mathcal D}\int\frac{r^2p_\nu}{a^2}
+ =\left[\max_{\nu\in\mathcal D}\int(r^2p_\nu)^{1/3}\right]^3 .
+ \tag{X.14}
+$$
+
+Hölder gives the lower bound. For the other direction add a constant $s>0$ to every $r^2 p_\nu$ inside the cube root and maximize the integral. Write $w=r^2p_{\nu_s}+s$ at a maximizer, $Z=\int w^{1/3}$. The first variation towards each other measure gives $\int w^{-2/3}(r^2p_\nu+s)\le Z$. Thus $a=w^{1/3}/Z$ bounds every cost by $Z^3$. It is bounded above and away from zero. Its band averages approximate it in $L^1$ with the same bounds, hence approximate all costs uniformly. Send $s$ down to zero using $0\le (v+s)^{1/3}-v^{1/3}\le s^{1/3}$.
+
+Since $r\le\rho$, the right side of (X.14) is at most the expression with $\rho$, finite by integrability on a bounded strip. Use (X.13) in the order of choices just given, and send $\delta_0,\gamma,\theta$ to zero. Together with (X.5) this proves Theorem 5, including the zero case. No rate of approximation of the singular measure by finite rows has been assumed.
+
+Both Theorems 4 and 5 have the same allocation structure. In dimension $d=1$ use counting measure on finitely many rows, with stiffness $b_i$ and normal fraction $p_i$. In dimension $d=2$ use area, with stiffness density $\rho$ and normal fraction $p_\nu$. Denoting these data by $b,p$ and the corresponding measure by $dm$, the optimized factor and count density for a positive leading term are
+
+$$
+ \left[\max_\nu\int (b^2p)^{1/(5-d)}\,dm\right]^{5-d},
+ \qquad
+ \frac{(b^2p_*)^{1/(5-d)}}{\int (b^2p_*)^{1/(5-d)}\,dm}.
+ \tag{X.15}
+$$
+
+The power of $N$ in the denominator is $4-d$ in these two proved cases. The mechanical prefactors differ because the row budget is integrated over the period and the area density is per unit area. Equation (X.15) does not interpolate to arbitrary fractal dimensions. A purely singular optimum has zero coefficient on the area scale, and need not have finite row support.
+
+**Algebraic check.** Consider two unit-area regions of densities 1 and 8 with equal unit total exposures in each of two test states. Give the states normal fractions $(1,0)$ and $(0,1)$. The common mixture of weights $t,1-t$ maximizes $t^{1/3}+4(1-t)^{1/3}$ at $t=1/9$. The fractions of the count are $1/9,8/9$ and the factor in (X.15) is 81. Equivalently minimize the maximum of $1/\alpha^2$ and $64/(1-\alpha)^2$. Taking both normal fractions as one would give 125. This is an allocation check, with no claim of realization by the reference plates.

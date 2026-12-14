@@ -15,7 +15,7 @@
 \maketitle
 
 \begin{abstract}
-How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. Near free buckling, two strict mode inequalities select two equal uniform rows at fixed positive edge clearance. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. The estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For two prescribed reflected rows the largest critical normal share controls the penalty and can be recovered from a one-sided derivative of the continuous cost.
+How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. Near free buckling, two strict mode inequalities select two equal uniform rows at fixed positive edge clearance. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. The estimate is uniform down to onset. Requiring an odd count of identical springs instead gives a relative excess of order $N^{-2}$ in the joint limit. We then add linear resistance to slip averaged over a fixed area. At zero transfer offset the in-plane motion separates exactly. At positive offset the leading coefficient depends on the normal share of connector work. For any finite set of permitted rows we derive the coefficient and the optimal allocation at every fixed stress above free buckling and below the attainable ceiling. The result allows several critical fields and contact at the rows. For a strip we also derive the inverse-square coefficient from the area density of stiffness and the normal work of the competing critical fields. The result admits simultaneous row and area restraint.
 \end{abstract}
 
 \textbf{Keywords} --- plate buckling, unilateral contact, elastic restraints, stiffness optimization, discrete supports, interfacial slip
@@ -32,7 +32,7 @@ An array of springs can reproduce the work of a continuous connection on a presc
 
 \textbf{Contribution.} We determine the leading difference between two optimized stiffnesses. Translation of the critical opening selects the extreme permitted levels. The short-wave response there determines the exponent, and the sharp moment inequality fixes the coefficient. The lower bound allows irregular sites throughout the strip. The upper bound controls every admissible perturbation of the two sheets. Together they specify both the cost and the limiting allocation of sites. We distinguish prescribing a count from imposing a count ceiling and test the asymptote on finite grids. We also identify when a normal spring alone gives the exact stability test and how to bound the change in the leading cost when slip and bending are coupled.
 
-Sections 2 and 3 identify the design variables and the free-mode conditions. Section 4 states the count law. Sections 5 to 7 prove it at a fixed target. Section 8 examines limits, finite grids and two certified load ranges. Section 8.7 gives an error test for omitting shear. Section 8.8 allows multiple critical fields and any finite set of permitted rows at a strict target. The accompanying Supplement contains the uniform estimates, finite-count analysis, prescribed-load formulas and interval certificates. All lettered appendices refer to that Supplement.
+Sections 2 and 3 identify the design variables and the free-mode conditions. Section 4 states the count law. Sections 5 to 7 prove it at a fixed target. Section 8 examines limits, finite grids and two certified load ranges. Section 8.7 gives an error test for omitting shear. Section 8.8 allows multiple critical fields and any finite set of permitted rows at a strict target. Section 8.9 gives the area coefficient and the limiting density of sites with the same slip law. The accompanying Supplement contains the uniform estimates, finite-count analysis, prescribed-load formulas and interval certificates. All lettered appendices refer to that Supplement.
 
 \section{Plate model and inverse stability problem}
 
@@ -144,7 +144,7 @@ For $e>0$ the minimum added work is still nonnegative, but setting $v=0$ general
 
 Let $\Pi_\mu$ be the orthogonal projection in $L^2(\mu;\mathbb R^2)$ onto the complement of constant vectors in the range of $R^{1/2}$. Set $b_\mu=e\Pi_\mu R^{1/2}\mathcal A\nabla(w_1+w_2)$ and $T_\mu v=\Pi_\mu R^{1/2}\mathcal A(v_1-v_2)$ on the mean-free membrane space with squared norm $M$. Relative translations give exactly this projection. Korn's inequality makes $T_\mu$ bounded. Minimizing $\|v\|_M^2+\|T_\mu v-b_\mu\|^2$ by its normal equation proves (2b). For zero mass take the correction as zero. It vanishes precisely when $b_\mu=0$. In particular, a spatially constant observed sum of slopes can be cancelled by relative translation.
 
-Sections 3 to 8.6 treat (2), including its exact separated realization. Sections 8.7 and 8.8 include the same linear shear law (2a) in both optimizations.
+Sections 3 to 8.6 treat (2), including its exact separated realization. Sections 8.7 to 8.9 include the same linear shear law (2a) in both optimizations.
 
 \section{Free mode and continuous target stiffness}
 
@@ -689,6 +689,38 @@ at the maximizing vector. Here $0\le p_i\le1$ is the normal share of the total w
 
 With normal restraint alone every $p_i=1$, recovering the finite-row case of (S1). With one critical field up to translation, $p_i=P_i/W_i$ and (15f) is explicit in the continuous solution. In general the same measure must weight the fields on every row (Appendix W.8). Maximizing each row's fraction separately can therefore overstate the cost. For the unrestricted strip near onset, Theorem 3 supplies the required support. At larger loads the finite-support condition must be checked or the allowed rows prescribed.
 
+\subsection{A strip with distributed stiffness}
+
+What if some stiffness spreads over an area? Keep (2a), the fixed footprint, the positive clearance, independent weights and a strict target as in Section 8.8. Choose any longitudinally uniform optimum on the permitted strip. Write its decomposition as
+
+\[
+ d\mu_*=\rho(y)\,dx\,dy+\frac{dx}{L}\,d\beta_s(y),
+ \qquad \beta_s\perp dy . \tag{15h}
+\]
+
+Here $\rho$ is stiffness per unit area. The singular part can include rows. Use the same supporting measures as in Theorem 4, with equality on the entire transverse support of $\mu_*$. Put $p_\nu(y)=\int P_u(y)\,d\nu(u)$ and $I(\nu)=\int_{\mathcal P}\rho^{2/3}p_\nu^{1/3}\,dx\,dy$. The dimensionless constant $\mathcal Q_2$ is the planar point quadrature constant defined in Appendix X.
+
+\textbf{Theorem 5 (area contribution).} At fixed stress the full minimum satisfies
+
+\[
+ \boxed{\lim_{N\to\infty} N^2(K_N-K)
+ =\frac{\mathcal Q_2}{D_r}\left[\max_\nu I(\nu)\right]^3 .}
+ \tag{15i}
+\]
+
+If the maximum is positive, every asymptotically optimal sequence at this scale has the same limiting site density. For any maximizing measure $\nu_*$,
+
+\[
+ \frac1N\sum_{\rm sites}\delta_{(x_j,y_j)}
+ \ \rightharpoonup\
+ \frac{\rho^{2/3}p_{\nu_*}^{1/3}}{I(\nu_*)}\,dx\,dy .
+ \tag{15j}
+\]
+
+The result requires neither a smooth density nor a finite number of rows. In particular, the coefficient is positive exactly when some supporting mixture detects nonzero normal opening on a set carrying positive area stiffness. The limiting count measure gives zero mass to every area-null set, including a set carrying all the singular stiffness. When the maximum vanishes, (15i) gives only $o(N^{-2})$. Theorem 4 resolves the next scale for finite row support.
+
+With a single critical field up to translation, $p_\nu=P_u/W_u$ on the support. In the separated problem $p_\nu=1$ there, recovering (S2). For a constant density on area $A$ with constant normal fraction $p$ and area budget $K_A$, the coefficient reduces to $\mathcal Q_2 A K_A^2 p/D_r$ in this single-orbit case. The fixed footprint matters in the upper bound. For a grid aligned with its sides the pure longitudinal or transverse slip derivatives need not be compact on the energy ball. Appendix X constructs rules that suppress these harmonics while retaining the sharp normal cost. The theorem evaluates the penalty from a continuous solution. It does not presume area formation for either reference geometry.
+
 \section{Discussion and conclusions}
 
 Two operations account for the stiffness loss. A continuous row restrains a smooth opening, so a regular grid integrates its work very accurately. Releasing the plate between the sites permits short waves. Their compliance decays as the inverse cube of wave number. The force estimate and the moment bound show why irregular placement cannot eliminate this contribution, even with individually adjustable stiffnesses.
@@ -699,13 +731,13 @@ For a specified count, the first decision is whether all springs must be identic
 
 The distinction between a point opening and an averaged slip matters. A normal point force can excite short waves without changing the sum of the plate slopes. The shear work still alters the continuous critical field and the value of an additional unit of stiffness. With a fixed tangential footprint, (15c) gives a test for deciding whether the scalar coefficient is accurate enough. Shrinking the footprint with pitch, averaging the opening as well or changing the initial stress with the design requires a separate analysis.
 
-For two prescribed reflected rows, (15e) gives the fixed-target coefficient even if the controlling mode changes. On a wider permitted set, (15f) uses a common weighting of the critical fields and allows a small corrective purchase on previously unused levels. A finite set of allowed rows and an optimum with finitely many occupied rows are different hypotheses. The former guarantees the latter. On a strip it remains necessary to characterize the continuous support, especially if part of the optimum spreads over an area.
+For two prescribed reflected rows, (15e) gives the fixed-target coefficient even if the controlling mode changes. On a wider permitted set, (15f) uses a common weighting of the critical fields and allows a small corrective purchase on previously unused levels. A finite set of allowed rows and an optimum with finitely many occupied rows are different hypotheses. The former guarantees the latter. For a distributed optimum the corresponding weight in the count density is the cube root of the normal fraction. Equations (15i) and (15j) show why even a small amount of area stiffness can dominate the asymptotic loss if it carries normal work. They leave open whether area stiffness occurs for the reference pairs at higher stress.
 
 The two load certificates establish continuous placement in most of the attainable increment for the stated geometries. They leave a narrow terminal interval in each example. Other geometries can lose extreme-row optimality (Appendix R). A change of row locations alone need not change the exponent (Appendix S). The two certificates and the identical-spring comparison concern the separated problem. They do not certify the same stress ranges or parity effects with face slip. Predicting the resistance of a fabricated joint would require its load path, footprint, slip and force law, together with imperfections. The present results quantify an elastic stiffness requirement within the stated model.
 
 \section*{Data and code availability}
 
-The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/supplement.md}{Supplement} contains the detailed proofs and numerical diagnostics. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/intervals.txt}{grid intervals}, \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/pair_certificate_results.txt}{cell bounds} and \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/README.md}{verification protocol} specify the computational evidence. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/README.md}{reproduction guide} maps each result to its assumptions and checks. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/shear_penalty_certificate.py}{shear check} verifies the two onset comparisons and error thresholds in Section 8.7. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/critical_rows_certificate.py}{allocation check} tests the algebraic examples in Appendix W.8. No experimental observations enter the calculations.
+The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/supplement.md}{Supplement} contains the detailed proofs and numerical diagnostics. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/intervals.txt}{grid intervals}, \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/pair_certificate_results.txt}{cell bounds} and \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/README.md}{verification protocol} specify the computational evidence. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/README.md}{reproduction guide} maps each result to its assumptions and checks. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/shear_penalty_certificate.py}{shear check} verifies the two onset comparisons and error thresholds in Section 8.7. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/critical_rows_certificate.py}{allocation check} tests the algebraic examples in Appendix W.8. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/area_shear_certificate.py}{area check} verifies the allocation algebra and moment identities used in Appendix X. No experimental observations enter the calculations.
 
 \begin{thebibliography}{99}
 

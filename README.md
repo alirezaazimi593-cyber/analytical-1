@@ -1,5 +1,11 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Paper 1 – distributed connections with linear shear
+
+[Section 8.9](manuscripts/paper-1-journal/article.md#89-a-strip-with-distributed-stiffness) · [Appendix X](manuscripts/paper-1-journal/supplement.md#appendix-x-the-area-law-with-linear-shear-transfer) · [Exact checks](verification/analytical_validation/area_shear_certificate.py)
+
+Theorem 5 gives the inverse-square contribution at a strict fixed stress, with point opening and slip averaged over a fixed rectangle. It allows mixed stiffness measures and competing critical fields. The limiting site density is proportional to the two-thirds power of the area stiffness density times the cube root of the normal fraction under one common supporting mixture. A positive coefficient requires area stiffness carrying normal work in such a mixture. The result does not establish area formation in the two examples.
+
 ## Paper 1 – optimal counts with competing critical fields
 
 [Section 8.8](manuscripts/paper-1-journal/article.md#88-a-fixed-target-with-several-critical-fields) · [Appendix W](manuscripts/paper-1-journal/supplement.md#appendix-w-a-fixed-target-law-for-finitely-many-occupied-rows) · [Allocation checks](verification/analytical_validation/critical_rows_certificate.py)

@@ -1,5 +1,11 @@
 # Research roadmap and publication plan
 
+## Area and row contributions with shear
+
+[Theorem 5](../manuscripts/paper-1-journal/article.md#89-a-strip-with-distributed-stiffness) and [Appendix X](../manuscripts/paper-1-journal/supplement.md#appendix-x-the-area-law-with-linear-shear-transfer) determine the limit of the excess multiplied by the square of the count. The result allows arbitrary singular stiffness alongside the area part. Positivity requires a supporting critical mixture with normal work on positive area stiffness. The compactness, contact cancellation and rotated moment construction in X.3–X.6 warrant independent mathematical review. The [algebra checks](../verification/analytical_validation/area_shear_certificate.py) concern specific identities only.
+
+A remaining mechanical question is whether the continuous optimum develops area stiffness for either reference geometry. If the area coefficient is zero, use Theorem 4 for finite row support. The next scale for general singular support or vanishing opening remains unresolved. Extending the law to a shrinking shear footprint would require new short-wave estimates.
+
 ## Generalization at fixed stress
 
 [Theorem 4](../manuscripts/paper-1-journal/article.md#88-a-fixed-target-with-several-critical-fields) and [Appendix W](../manuscripts/paper-1-journal/supplement.md#appendix-w-a-fixed-target-law-for-finitely-many-occupied-rows) remove single-mode and near-onset assumptions when a uniform optimal design has finitely many occupied levels. They include two prescribed reflected rows at every strict target. Contact need not be separated from the rows. The same linear tangential law is used throughout.
