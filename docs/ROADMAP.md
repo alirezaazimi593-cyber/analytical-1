@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## Journal paper scope
+
+[Theorem 3](../manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) and [Appendix V](../manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) address the effect of shear on the leading stiffness penalty. Equations (15c) and (V.7) quantify when neglecting slip is accurate for this coefficient. The two normal-model certified intervals, the uniform remainder and identical-spring parity law have not been transferred to positive coupling. The separate component studies below are not assumptions of the paper.
+
 ## Elastic bearing and seat lift
 
 [E1–E20](ELASTIC_CONTACT.md) solve the full-contact modes and bound the unilateral pressure problem on a prescribed annulus. The two-root transition at 20 mm overlap is bracketed for both opening ports. E11 and E13 distinguish initial engagement from rear separation. E14–E18 treat a smooth insert and tensioned beam. E20 rules out a rigid-pin conclusion for a specific elastic sleeve.
@@ -8,13 +12,13 @@ Remaining tasks include matching the annular support to the actual sheet without
 
 ## Bolt compliance and rotational restraint
 
-[Section 8.8 and B1–B17](BOLT_CELL.md) derive a normal path, shank flexibility with moment transfer, annular seat compliance and a projected hole-bearing law. The symmetric initial-slope problem has a closed count test and a diameter inversion for a specified family. The two-root boundary and a counterexample to omitting tilt are enclosed analytically.
+[B1–B17](BOLT_CELL.md) derive a normal path, shank flexibility with moment transfer, annular seat compliance and a projected hole-bearing law. The symmetric initial-slope problem has a closed count test and a diameter inversion for a specified family. The two-root boundary and a counterexample to omitting tilt are enclosed analytically.
 
 What remains is to identify the component and observation scales without double counting sheet compliance, transfer the prestate of a seated or preloaded joint, treat the asymmetric work in B6 in the plate problem, and compare fixed purchased bolts at finite load with independent measurements. V8 is not asserted for the rotational channel.
 
 ## Elastic face slip in the two-plate problem
 
-[Section 8.7 and V1–V12](SLIP_AND_COUNT.md) resolve the small-increment placement, a conditional four-versus-six threshold and the point-normal large-count coefficient for distributed elastic slip. The fully averaged law has an upper bound. The exact leading rate for that model, positive-load persistence of the four-site configuration, competing modes when the spectral screen fails, and calibration on actual joints remain open. Priorities for a member study are matched tangent data, finite spacing and end constraints, prestate transfer and independent comparisons of load, slip and mode.
+[The separate note V1–V12](SLIP_AND_COUNT.md) resolve the small-increment placement, a conditional four-versus-six threshold and the point-normal large-count coefficient for distributed elastic slip. The fully averaged law has an upper bound. The exact leading rate for that model, positive-load persistence of the four-site configuration, competing modes when the spectral screen fails, and calibration on actual joints remain open. Priorities for a member study are matched tangent data, finite spacing and end constraints, prestate transfer and independent comparisons of load, slip and mode.
 
 ## [Extended two-row certificate](PAIR_RECHECK.md)
 

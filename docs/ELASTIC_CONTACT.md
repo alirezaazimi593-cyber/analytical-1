@@ -1,6 +1,6 @@
 # Elastic bearing, lift-off and a tensioned shank
 
-[Paper 1, §8.9](../manuscripts/paper-1-journal/article.md#89-what-the-support-of-a-hole-changes) · [Component notation B1–B17](BOLT_CELL.md) · [Checks](../verification/analytical_validation/elastic_contact_certificate.py)
+[Related plate model, §2.3](../manuscripts/paper-1-journal/article.md#23-when-shear-transfer-enters-the-stability-problem) · [Component notation B1–B17](BOLT_CELL.md) · [Checks](../verification/analytical_validation/elastic_contact_certificate.py)
 
 **Scope.** Replace the radial fibres of B3 by the plane-stress equations on a finite clamped annulus. This removes the effective radial deformation length from that problem. The actual support radius now matters. The rigid pin is smooth. The normal gap is linearized on the reference circle. No contact arc is assumed. Separate three-dimensional and beam calculations below resolve a sliding annular seat and the effect of a prescribed tensile force on shank rotation. These are component boundary-value problems. They do not constitute a three-dimensional solution of an entire preloaded lap joint.
 

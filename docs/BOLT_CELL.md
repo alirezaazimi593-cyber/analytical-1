@@ -1,6 +1,6 @@
 # From a bolt cell to the initial buckling slope
 
-[Paper 1, §8.8](../manuscripts/paper-1-journal/article.md#88-from-bolt-dimensions-to-an-onset-test) · [Face-slip notation](SLIP_AND_COUNT.md) · [Reproduction](../verification/analytical_validation/bolt_cell_certificate.py)
+[Related plate model, §2.3](../manuscripts/paper-1-journal/article.md#23-when-shear-transfer-enters-the-stability-problem) · [Face-slip notation](SLIP_AND_COUNT.md) · [Reproduction](../verification/analytical_validation/bolt_cell_certificate.py)
 
 **Question.** Can the cancellation in V6 actually be reached by changing a diameter? This requires more than the slip stiffness of a bolt. A head that transmits moments also restrains relative rotation. Even for identical sheets this changes the cancellation condition. For one family of cells there can be two diameters, a double root or none.
 

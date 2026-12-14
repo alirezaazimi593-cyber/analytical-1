@@ -27,7 +27,7 @@ def math_text(s):
 
 
 md, tex = [], []
-for stem, expected in (("article", 32), ("supplement", 144)):
+for stem, expected in (("article", 38), ("supplement", 151)):
     m, t = (read(here / (stem + ext)) for ext in (".md", ".tex"))
     left = re.findall(r"\$\$(.*?)\$\$", m, re.S)
     right = re.findall(r"^\\\[(.*?)\\\]", t, re.M | re.S)
@@ -52,7 +52,22 @@ used = [x for c in re.findall(r"\\cite\{([^}]+)\}", tex[0]) for x in c.split(","
 assert len(set(refs)) == len(refs) == 18 and used == refs
 assert re.findall(r"https://doi.org/([^)]*)\)", md[0]) == re.findall(
     r"https://doi.org/([^}]*)\}", tex[0])
-assert len(re.findall(r"^## Appendix [A-U]\.", md[1], re.M)) == 21
+assert len(re.findall(r"^## Appendix [A-V]\.", md[1], re.M)) == 22
+# Compare inline mathematics in the shear sections as well as displays.
+for i, hm, ht, endm, endt in (
+    (0, "### 2.3 ", r"\subsection{When shear transfer", "## 3. ", r"\section{Free mode"),
+    (0, "### 8.7 ", r"\subsection{How shear transfer", "## 9. ", r"\section{Discussion"),
+    (1, "## Appendix V.", r"\section{Proof of the shear", None, None),
+):
+    m = md[i].split(hm, 1)[1]
+    t = tex[i].split(ht, 1)[1]
+    if endm:
+        m, t = m.split(endm, 1)[0], t.split(endt, 1)[0]
+    inline = lambda s: re.findall(r"\$([^$]+)\$", s)
+    a = inline(re.sub(r"\$\$.*?\$\$", "", m, flags=re.S))
+    b = inline(re.sub(r"\\\[.*?\\\]", "", t, flags=re.S))
+    assert a == b and a, hm
+    print(hm.strip(), len(a), "matching inline expressions")
 assert len(re.findall(r"^\*\*Theorem S\d+", md[1], re.M)) == 15
 assert (F(1, 3)**-3 + F(2, 3)**-3) / 16 == F(243, 128)
 

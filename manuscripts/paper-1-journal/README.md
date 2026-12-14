@@ -4,28 +4,22 @@
 
 This directory is a separate journal manuscript based on [the full review edition](https://github.com/alirezaazimi593-cyber/analytical-1/tree/eb06b5a28a0ec275002ca3521f74648c124fabc1/manuscripts/paper-1-review). The verification files cited here are those of revision `eb06b5a28a0ec275002ca3521f74648c124fabc1`. Both LaTeX documents are independent compilation units. The main text contains the fixed-target proof, two figures and Tables 1 to 4. The Supplement carries the detailed limits, Table 5, the finite-count results and the interval argument. Its Appendix F also contains an unnumbered coefficient table.
 
-## Elastic contact extension
+## Shear transfer in the paper
 
-[Section 8.9](article.md#89-what-the-support-of-a-hole-changes) and [E1–E20](../../docs/ELASTIC_CONTACT.md) replace an effective radial length by a specified elastic boundary. The support threshold and the elastic pin counterexample concern the normalized onset test. The preloaded seat and shank calculations are separate.
+[Section 2.3](article.md#23-when-shear-transfer-enters-the-stability-problem) derives the exact reduction at zero offset and gives the condensed energy at positive offset. [Theorem 3](article.md#87-how-shear-transfer-changes-the-stiffness-penalty) and [Appendix V](supplement.md#appendix-v-proof-of-the-shear-transfer-result) give the fixed-target coefficient for two positive directional stiffness ratios, point opening and fixed-area slip. The resulting criterion concerns relative error in the leading excess coefficient. It does not bound column strength or the excess at a specified finite pitch.
 
-Run `python3 verification/analytical_validation/elastic_contact_certificate.py` from the repository root with assertions enabled. This uses the archived free-mode interval and standard-library rational arithmetic.
+From the root run `python3 verification/analytical_validation/shear_penalty_certificate.py`. It checks the two ratios and the limiting 5% thresholds and verifies the directional inequality on the square of ratios from 0 to 2. It uses the current [slip module](../../verification/analytical_validation/slip_count_certificate.py) and the archived [free-mode brackets](../../verification/analytical_validation/paper1_checks/intervals.txt). The earlier revision cited above supplies the scalar baseline. These checks require Python 3.10+ with assertions enabled.
 
-## Bolt stiffness and the initial slope
+## Separate mechanics notes
 
-[Section 8.8](article.md#88-from-bolt-dimensions-to-an-onset-test) uses the [component derivation B1–B17](../../docs/BOLT_CELL.md) to connect slip and relative rotation to diameter, seat properties and hole engagement. The examples compare scaled elastic work near onset. They do not size a fastener for a prescribed member load.
-
-From the repository root run `python3 verification/analytical_validation/bolt_cell_certificate.py` with assertions enabled. This invokes the slip checks below and uses the same archived eigenvalue interval. The new calculations require only the Python standard library.
-
-## Elastic slip extension
-
-[Section 8.7](article.md#87-how-transfer-through-the-faces-changes-the-count) and the [derivation of V1–V12](../../docs/SLIP_AND_COUNT.md) treat eccentric face slip, a fixed averaging window, four-site cancellation, off-tuning sensitivity and the distinction between point and averaged opening. For the new results use the current checkout. The historical revision above supplies the scalar inputs only. The referenced free eigenvalue brackets are in [intervals.txt](../../verification/analytical_validation/paper1_checks/intervals.txt).
-
-From the repository root run `python3 verification/analytical_validation/slip_count_certificate.py`. The calculation checks both reference geometries, the sufficient inequalities on the whole ratio interval [0,2], and the two 5% tolerance intervals. The count threshold refers to the initial slope. The fixed-target asymptotics permit overlapping observations. The scalar load certificates and parity claims are unchanged.
+The [small-count analysis](../../docs/SLIP_AND_COUNT.md), [bolt cell](../../docs/BOLT_CELL.md) and [elastic contact calculation](../../docs/ELASTIC_CONTACT.md) explore other questions. Their verification scripts are listed there. They are not prerequisites for the manuscript. In particular the 5% four-site tolerance in the small-count note has a different denominator and a different design objective from (V.7).
 
 ## Reading and checking the results
 
 | Question | Main article | Proof or computational input | Scope |
 |---|---|---|---|
+| When can shear be eliminated? | Section 2.3 | Proposition 1 and (2b) | Prescribed prestate and homogeneous increments |
+| How sensitive is the coefficient to eccentric shear transfer? | Theorem 3, (15b) to (15d) | Appendix V and the [interval check](../../verification/analytical_validation/shear_penalty_certificate.py) | Fixed small positive stress increment, large count first |
 | Which continuous layout is optimal? | Sections 3 and 5 | Appendix A and the two strict inequalities (5) | Small positive increments, fixed positive clearance |
 | Can irregular sites beat uniform grids at leading order? | Theorem 1, Sections 6 and 7 | Appendix B, complex moment estimate (11) and compliance (9) | At most N independently weighted sites |
 | How many sites give a small prescribed relative excess? | Equation (7b) | Monotone inversion of (7) | Fixed positive target, vanishing tolerance |
@@ -47,7 +41,7 @@ From the repository root run the following command with Python 3.10 or newer and
 python3 manuscripts/paper-1-journal/check_edition.py
 ```
 
-The script compares displayed equations, citation keys, DOIs and table entries between Markdown and LaTeX. It checks the logged grid ratios, rounding of the eight-site relative costs, elementary load bounds, continuity and signs of the logged cells, coverage fractions and strip estimates. It does not solve the contact problem, verify the analytical arguments or regenerate the directed bounds. The six Table 4 intervals require the endpoint verifier for independent recomputation.
+The script compares displayed equations, inline formulas in the shear additions, citation keys, DOIs and table entries between Markdown and LaTeX. It checks the logged grid ratios, rounding of the eight-site relative costs, elementary load bounds, continuity and signs of the logged cells, coverage fractions and strip estimates. It does not solve the contact problem, verify the analytical arguments or regenerate the directed bounds. The six Table 4 intervals require the endpoint verifier for independent recomputation.
 
 ## Reproducing the mechanics
 

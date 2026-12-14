@@ -15,28 +15,28 @@
 \maketitle
 
 \begin{abstract}
-How much extra stiffness is required when a continuous connection between compressed plates is replaced by finitely many springs? We minimize the total normal stiffness that maintains a prescribed buckling stress for two overlapping periodic plates in frictionless unilateral contact. Under two inequalities on the isolated free mode and with fixed positive edge clearance, the unique continuous optimum near onset consists of two equal uniform rows. For at most $N$ springs of independently chosen stiffness, the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. A lower bound for arbitrary locations matches the relaxation cost of regular grids. The estimate is uniform as the target approaches free buckling. Requiring exactly an odd number of identical springs yields a relative excess of order $N^{-2}$ in the joint limit. In two examples, interval bounds certify the continuous layout through at least 99.25\% and 98.61\% of the attainable stress increments. The corresponding gains over free buckling are only 1.40\% and 1.06\%. At coarse pitches the leading term can substantially underestimate the excess.
+How much additional normal stiffness is needed to replace a continuous connection by discrete springs without lowering the buckling stress? We study two overlapping periodic plates in frictionless unilateral contact under prescribed compression. For an isolated free mode satisfying two strict inequalities and fixed positive edge clearance, the unique continuous optimum near onset consists of two equal uniform rows. With at most $N$ independently weighted normal springs the minimum excess is asymptotic to $\zeta(3)L^2(K_\infty^\star)^2/(4\pi^3D_rN^3)$, where $L$ is the period, $D_r$ the relative bending rigidity and $K_\infty^\star$ the continuous minimum. A lower bound for arbitrary sites matches the relaxation cost of regular grids. The estimate is uniform down to onset. Requiring exactly an odd number of identical springs gives a relative excess of order $N^{-2}$ in the joint limit. We then allow shear transfer through the connectors. In-plane motion separates exactly at zero offset. At positive offset, with point opening, fixed-area slip averaging and a mode separation condition, the inverse cube persists at fixed small stress increments. Its coefficient uses the coupled continuous minimum and the normal fraction of connector work. A bound based on the normal-only solution quantifies the cost of neglecting shear.
 \end{abstract}
 
-\textbf{Keywords} --- plate buckling, unilateral contact, elastic restraints, stiffness optimization, discrete supports
+\textbf{Keywords} --- plate buckling, unilateral contact, elastic restraints, stiffness optimization, discrete supports, interfacial slip
 
 \section{Introduction}
 
 An array of springs can reproduce the work of a continuous connection on a prescribed opening and still fail to stabilize the plates at the same load. Between adjacent springs the plates can bend, redistribute the spring forces and lower the energy. The design question is how much of this loss remains when the locations and the stiffness of every spring can be chosen freely. We prescribe the buckling stress and measure the loss in units of additional normal stiffness per period.
 
-\textbf{Discrete restraint and contact.} Models of built-up cold-formed members resolve the locations of individual fasteners \cite{ref1} and allow their stiffness to enter a generalized beam formulation \cite{ref2}. Experiments show that the restraint depends on the deformation mode \cite{ref3}. We isolate relative normal opening. Each spring resists opening at its site, while contact prevents interpenetration everywhere in the overlap. Complementarity formulations address unilateral plate buckling \cite{ref4}. For a clamped plate against an obstacle, stabilized discretizations and preconditioners address contact and the associated linear systems \cite{ref5,ref6}. Here both sheets deform. A relative translation or tilt costs no bending energy but changes feasibility and spring work. This distinction is essential when the row populations differ.
+\textbf{Discrete restraint and contact.} Models of built-up cold-formed members resolve the locations of individual fasteners \cite{ref1} and allow their stiffness to enter a generalized beam formulation \cite{ref2}. Experiments show that the restraint depends on the deformation mode \cite{ref3}. We distinguish the axial load path from the incremental restraint of a buckling mode. Under specified compression, each connector resists normal opening and may also transmit shear from relative motion of the plate faces. Contact prevents interpenetration everywhere in the overlap. Complementarity formulations address unilateral plate buckling \cite{ref4}. For a clamped plate against an obstacle, stabilized discretizations and preconditioners address contact and the associated linear systems \cite{ref5,ref6}. Here both sheets deform. A relative translation or tilt costs no bending energy but changes feasibility and spring work. This distinction is essential when the row populations differ.
 
 \textbf{Choosing the support.} Hu, Khezri and Rasmussen optimized internal point supports for plate buckling \cite{ref7}. Tenenbaum and Eisenberger obtained analytical buckling solutions with internal point supports \cite{ref8}. Wang and Friswell studied the stiffness needed to raise a plate frequency with support mass included \cite{ref9}. For a compressed column the optimal elastic foundation can change with the stiffness available \cite{ref10}. Related problems optimize a reinforcing network on a membrane \cite{ref11}, a one-dimensional set for a principal eigenvalue \cite{ref12}, or a glued set for a biharmonic plate \cite{ref13}. These formulations motivate separating the choice of support from the amount of stiffness assigned to it. Our comparison allows any positive stiffness measure on a permitted strip in one problem, and at most $N$ positive atoms on the same strip in the other. Both designs must stabilize the entire cone of admissible displacements.
 
 \textbf{Sampling and relaxation.} The periodic trapezoidal rule can integrate a fixed analytic trace with exponentially small error \cite{ref14}. Optimal sampling on classes of analytic functions \cite{ref15}, quadrature of periodic Fourier integrals \cite{ref16} and lower bounds in Hilbert spaces \cite{ref17,ref18} concern the error of linear information. In the plate problem the forces being sampled change with the design. We first use stability to bound their change in a norm determined by the elastic compliance. Only after this step can a moment inequality for arbitrary complex weights be applied. The algebraic cost survives even when the quadrature error on the unperturbed field is exponentially small.
 
-\textbf{Contribution.} We determine the leading difference between two optimized stiffnesses. Translation of the critical opening selects the extreme permitted levels. The short-wave response there determines the exponent, and the sharp moment inequality fixes the coefficient. The lower bound allows irregular sites throughout the strip. The upper bound controls every admissible perturbation of the two sheets. Together they specify both the cost and the limiting allocation of sites. We also distinguish prescribing a count from imposing a count ceiling, and test the accuracy of the asymptote on finite grids.
+\textbf{Contribution.} We determine the leading difference between two optimized stiffnesses. Translation of the critical opening selects the extreme permitted levels. The short-wave response there determines the exponent, and the sharp moment inequality fixes the coefficient. The lower bound allows irregular sites throughout the strip. The upper bound controls every admissible perturbation of the two sheets. Together they specify both the cost and the limiting allocation of sites. We distinguish prescribing a count from imposing a count ceiling and test the asymptote on finite grids. We also identify when a normal spring alone gives the exact stability test and how to bound the change in the leading cost when slip and bending are coupled.
 
-Sections 2 and 3 identify the design variables and the free-mode conditions. Section 4 states the count law. Sections 5 to 7 prove it at a fixed target. Section 8 examines limits, finite grids and two certified load ranges. Section 8.7 separately considers distributed shear transfer. The accompanying Supplement contains the uniform estimates, finite-count analysis, prescribed-load formulas and interval certificates. All lettered appendices refer to that Supplement.
+Sections 2 and 3 identify the design variables and the free-mode conditions. Section 4 states the count law. Sections 5 to 7 prove it at a fixed target. Section 8 examines limits, finite grids and two certified load ranges. Section 8.7 establishes the fixed-target shear result and an error test for omitting shear. The accompanying Supplement contains the uniform estimates, finite-count analysis, prescribed-load formulas and interval certificates. All lettered appendices refer to that Supplement.
 
 \section{Plate model and inverse stability problem}
 
-We consider two identical Kirchhoff plates with a common longitudinal period. Compression is prescribed independently of the connection design. The springs transmit incremental normal force. We neglect eccentricity of the midsurfaces and membrane slip transfer. Consequently the problem isolates one contribution to stiffness in a built-up member.
+We consider two identical Kirchhoff plates with a common longitudinal period. Compression is prescribed independently of the connection design. We first define the problem for normal springs. Section 2.3 introduces elastic shear transfer in both the continuous and discrete designs. The initial stress is the same in both designs. Redistribution of the applied load between components is outside this comparison.
 
 \subsection{Plate pair and contact constraint}
 
@@ -116,6 +116,36 @@ For finite infima these minima exist. A bounded sequence of positive measures on
 \caption{The sheet traces in panel A are separated horizontally for clarity. The initial physical gap is zero. Panel B shows the overlap in plan. The lines mark the outermost admissible levels, the circles one possible periodic grid. The phase shift is illustrative. Panels A and B are schematic. Panel C shows the normalized free gap at phases separated by half a period. The shaded interval is the permitted strip. Both limiting rows remain open at every phase.}
 \end{figure}
 
+\subsection{When shear transfer enters the stability problem}
+
+Each plate can carry its prescribed compressive stress without receiving axial load from the other plate. We ask whether a buckling perturbation can nevertheless mobilize shear. Let $v_i$ be periodic in-plane displacements in $H^1(\Omega_i;\mathbb R^2)$ and let $e$ be the distance from each midsurface to the transfer plane. Set $E_i=\operatorname{sym}\nabla v_i$. For a prescribed positive semidefinite matrix $R$ of tangential stiffnesses per unit normal stiffness, use the doubled target energy
+
+\[
+ \begin{aligned}
+ M[v]&=\frac{Et}{1+\nu}\sum_i\int_{\Omega_i}
+ \left(|E_i|^2+\frac{\nu}{1-\nu}(\operatorname{tr} E_i)^2\right),\\
+ s&=v_1-v_2-e\nabla(w_1+w_2),\\
+ \mathcal Q_{\mu,R}[u,v]&=Q[u]+S_\mu[u]+M[v]
+       +\int_{\mathcal P}|\mathcal A s|_R^2\,d\mu .
+ \end{aligned}\tag{2a}
+\]
+
+Here $|z|_R^2=z^TRz$. The operator $\mathcal A$ takes the mean over a translated rectangle $[-h,h]\times[-c,c]$, with $0<h<L/2$, $0<c<\epsilon$ and periodic wrapping. The square is taken after averaging. Point evaluation of the in-plane field or the plate slope is unbounded in the energy space. The rectangular average is bounded even for an atomic design. Its dimensions stay fixed and observations may overlap. Contact is frictionless between sites. Shear passes through the connectors. Only normal stiffness is priced, with $R$ fixed for both continuous and discrete designs.
+
+\textbf{Proposition 1 (exact separation).} If $e=0$, minimizing (2a) over $v$ gives $Q[u]+S_\mu[u]$ for every $u$ and every design. Indeed the added work is nonnegative and $v_1=v_2=0$ attains zero. Hence all feasible designs, critical stresses and optimal costs coincide with those of (2), including at finite count. The same argument works for any bounded slip observation independent of $u$ that vanishes at zero in-plane displacement. It requires homogeneous incremental conditions, a design-independent initial stress, contact independent of $v$ and no other coupling between the fields.
+
+For $e>0$ the minimum added work is still nonnegative, but setting $v=0$ generally leaves slip. The exact reduction is
+
+\[
+ \inf_v\mathcal Q_{\mu,R}[u,v]=Q[u]+S_\mu[u]+
+ \left\langle b_\mu,(I+T_\mu T_\mu^*)^{-1}b_\mu\right\rangle .
+ \tag{2b}
+\]
+
+Let $\Pi_\mu$ be the orthogonal projection in $L^2(\mu;\mathbb R^2)$ onto the complement of constant vectors in the range of $R^{1/2}$. Set $b_\mu=e\Pi_\mu R^{1/2}\mathcal A\nabla(w_1+w_2)$ and $T_\mu v=\Pi_\mu R^{1/2}\mathcal A(v_1-v_2)$ on the mean-free membrane space with squared norm $M$. Relative translations give exactly this projection. Korn's inequality makes $T_\mu$ bounded. Minimizing $\|v\|_M^2+\|T_\mu v-b_\mu\|^2$ by its normal equation proves (2b). For zero mass take the correction as zero. It vanishes precisely when $b_\mu=0$. In particular, a spatially constant observed sum of slopes can be cancelled by relative translation.
+
+Sections 3 to 8.6 treat (2), including its exact separated realization. Section 8.7 uses (2a) with $e>0$ and treats the shear contribution in both optimizations.
+
 \section{Free mode and continuous target stiffness}
 
 \subsection{Free spectrum and geometric conditions}
@@ -136,7 +166,7 @@ Normalize by $tq^2\int\phi^2=1$. Set $a=b/2$, $\eta=\sqrt{\sigma_0 t/(D_s q^2)}$
  \tag{4}
 \]
 
-Choose the positive sign. Set $F(y)=\phi(y+a-o)-\phi(y-a)$, $\Delta_0=-F(0)$, $\Delta_\epsilon=-F(\epsilon)$, $\Sigma_0=\phi(a)+\phi(a-o)$ and $\Sigma_\epsilon=\phi(a-\epsilon)+\phi(a-o+\epsilon)$. Strict convexity of $\phi$ gives $F'(y)>0$ and $F(o-y)=-F(y)$. Write $\rho=1-2\epsilon/o$. The results below assume
+Choose the positive sign. Set $F(y)=\phi(y+a-o)-\phi(y-a)$, $\Delta_0=-F(0)$, $\Delta_\epsilon=-F(\epsilon)$, $\Sigma_0=\phi(a)+\phi(a-o)$ and $\Sigma_\epsilon=\phi(a-\epsilon)+\phi(a-o+\epsilon)$. Strict convexity of $\phi$ gives $F'(y)>0$ and $F(o-y)=-F(y)$. Write $\rho=1-2\epsilon/o$. The normal model uses
 
 \[
  \rho\Sigma_0>\Delta_0,\qquad
@@ -570,31 +600,54 @@ Coverage in Table 3 is $100d_B/d_U$, rounded down. It bounds $100d_B/d_I$ from b
 
 \textbf{Verification.} Supplementary Note 3 compares two evaluations of the free response, a displacement calculation and directed stiffness bounds. Of 160 floating-point solves, 79 reported reduced accuracy. A refined scan detected a negative scaled gap of about $-1.44\times10^{-5}$. The interval proof therefore checks repaired fields over the whole overlap and recomputes their energies. It uses candidates from the same numerical study. Agreement of the raw estimates is a diagnostic. The sign proof uses the certified inequalities.
 
-\subsection{How transfer through the faces changes the count}
+\subsection{How shear transfer changes the stiffness penalty}
 
-The six-site threshold concerns normal restraint. We now change the connector law while keeping the periodic geometry, imposed compression and unilateral gap. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/docs/SLIP_AND_COUNT.md}{face-slip analysis} gives the hypotheses and proofs of the following extension. Add positive plane-stress membrane elasticity and let $v_i$ denote the in-plane displacements. At a site of normal stiffness $k$, take point opening and add work $rk|\mathcal A s|^2$, where $s=v_1-v_2-e\nabla(w_1+w_2)$, $e$ is the offset of each midsurface from the transfer plane and $\mathcal A$ averages over a fixed interior rectangle. Thus $r$ is the tangential-to-normal stiffness ratio in each direction. The objective remains the sum of normal stiffnesses. Contact between the sheets remains frictionless.
+For touching sheets the face offset in (2a) is $e=t/2$. Hold $e>0$ fixed and take $R=\operatorname{diag}(r_x,r_y)$ with $r_x,r_y>0$ in the longitudinal and transverse directions. Multiply $R$ by $\lambda\in[0,1]$ to compare the same plate pair with and without shear transfer. Write $K_N(\lambda)$ and $K(\lambda)$ for the two minima in (2) with stability now required for (2a) at every admissible $(u,v)$. The mass of $\mu$ is still the total normal stiffness.
 
-Under the mode separation condition (V2)--(V3), the two extreme uniform rows remain optimal at small positive increments. In the free field of Section 3, let $f=\Delta_\epsilon$ and let $X,Y$ denote the amplitudes of the averaged axial and transverse slips at the upper row. The oscillating part of the normal gap and the transverse slip vary as a cosine. The axial slip varies as a sine. The work on two equal antipodal sites therefore has second harmonic proportional to $D=f^2+r(Y^2-X^2)$. For $X>Y$ it vanishes at $r_*=f^2/(X^2-Y^2)$. Under the additional conditions of (V6), two aligned antipodal pairs then recover the continuous initial slope. Away from cancellation at least six sites are needed. This first-order statement allows arbitrary locations and individual normal stiffnesses at fixed $r$.
+For a transverse amplitude $Z$, let $\bar Z(y)$ be its average over $[y-c,y+c]$ times $\sin(qh)/(qh)$. Put $\Sigma=\phi_1+\phi_2$ and evaluate the following amplitudes at $y_2=o-\epsilon$,
 
-For the data of Section 8.4, $e=t/2$ and a 4 mm by 4 mm slip window, the cancellation ratios are approximately 0.52155 and 1.47487. At $r=1$ the aligned four-site layout requires about 9.16\% and 3.42\% more normal stiffness at onset than its respective continuous optimum. Equation (V12) shows that no single ratio in $0<r\le2$ puts this layout within 5\% of both optima. These values illustrate parameter sensitivity. They use no measured connector stiffnesses.
+\[
+ \begin{aligned}
+ (X,Y)&=(e q\bar\Sigma,e\bar\Sigma'),\quad
+ (U,V)=(e q\bar F,e\bar F'),\\
+ A_\lambda&=A_0+\lambda(r_x X^2+r_y Y^2)/2,\quad A_0=\mathfrak b/2,\\
+ B_\lambda&=(\Sigma_\epsilon^2+\lambda r_x U^2+\lambda r_y V^2)/2 .
+ \end{aligned}\tag{15a}
+\]
 
-For independently weighted sites at a fixed small positive increment, (V8) multiplies the coefficient in (7), evaluated at the new continuous budget, by the normal fraction of the critical row work. Opposite local bending variations change the gap and leave the sum of slopes unchanged. The averaged slip has a faster decaying short-wave response. Averaging the normal opening as well gives the upper bound $O(N^{-4})$ in (V9). Its sharp exponent remains open. Neither the load ranges of Theorem 2 nor the parity coefficient of Appendix K have been established for the changed connector law.
+Here $A_\lambda$ is the work per unit stiffness on the equal-amplitude free orbit. The opposite-amplitude mode costs at least $B_\lambda$ before imposing contact. All quantities follow from (4). Each hyperbolic term of rate $p$ acquires the factor $\sin(qh)\sinh(pc)/(qh\,pc)$ on averaging.
 
-\subsection{From bolt dimensions to an onset test}
+\textbf{Theorem 3 (fixed target with face slip).} Assume (5), the isolated mode of Section 3 and $B_1>A_1$. Then $B_\lambda>A_\lambda$ throughout the comparison. For every sufficiently small fixed $d>0$ the unique optimal continuous design consists of equal uniform rows at the same two cuts, with $K(\lambda)=Ld/A_\lambda+O(d^2)$. On either row of a critical field of this design, write $P_\lambda=\langle g^2\rangle_x$, $T_\lambda=\langle|\mathcal A s|_R^2\rangle_x$ and $\chi_\lambda=P_\lambda/(P_\lambda+\lambda T_\lambda)$, where brackets denote longitudinal means. Use $\chi_0=1$. For independently chosen site weights,
 
-Bending of a shank and rocking of its seats can transmit a couple across the seam. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/docs/BOLT_CELL.md}{component derivation} treats this effect in a symmetric elastic cell with frictionless hole bearing. Let $C_n$ denote axial compliance, $C_{\rm br}$ bearing compliance, $j$ the rotational compliance of each seat, and $l_s$ the distance between shear pickups. For a uniform shank of area $A_b$, second moment $I_b$ and shear factor $\kappa$, the three stiffnesses are $k_n=1/C_n$, $k_t=(C_{\rm br}+l_s/(\kappa G_b A_b)+l_s^3/(12E_b I_b)+l_s^2j/2)^{-1}$ and $k_\theta=(l_s/(E_b I_b)+2j)^{-1}$. A centred frictionless hole with positive clearance has zero initial bearing stiffness in this model. The following count test assumes positive shear stiffness.
+\[
+ \boxed{C_3(\lambda):=\lim_{N\to\infty} N^3[K_N(\lambda)-K(\lambda)]
+ =\frac{\zeta(3)L^2}{4\pi^3D_r}K(\lambda)^2\chi_\lambda .}
+ \tag{15b}
+\]
 
-Add the work $k_\theta|\mathcal A\nabla g|^2$ per site in the doubled convention. Write $\Lambda=k_\theta/k_n$, and let $P_1,Q_1$ be the axial and transverse amplitudes of the averaged gap gradient on the free carrier. The two directional oscillatory works per unit normal stiffness are $a_x=rX^2+\Lambda P_1^2$ and $a_y=f^2+rY^2+\Lambda Q_1^2$. Under the tilt bound in (B10), four aligned sites attain the continuous initial slope precisely when $a_x=a_y$. If $X>Y$ the required ratio is $r=r_0+\gamma\Lambda$, where $r_0=f^2/(X^2-Y^2)$ and $\gamma=(Q_1^2-P_1^2)/(X^2-Y^2)$. The mixed moment in (B9) determines whether a staggered alternative is possible.
+Every attaining sequence assigns asymptotically half its sites to each cut. Regular grids with nearly equal counts attain the coefficient. Neither the uniform remainder (7a) nor the odd-count law is claimed for positive coupling.
 
-For zero clearance, a fixed observation window and seat diameters proportional to shank diameter $d_b$, the family in (B13) gives a cubic in $d_b^2$. In the illustrative point-opening case with radial deformation length $d_b/4$, the 20 mm overlap has two aligned solutions near 1.654 and 2.474 mm. The 40 mm overlap has none. At radial length $0.30d_b$ even the first overlap loses both solutions, although omitting the rotational work would predict two. These comparisons vary the total stiffness at fixed ratios for each cell. They do not prescribe bolt sizes or predict member strength. The effective lengths, pressure state, rotational restraint and observation window require independent identification.
+\textbf{Mechanism.} Opposite local bending perturbations change $g$ while preserving $w_1+w_2$. They test the full normal force error without disturbing any shear spring. Conversely, at harmonic $m$ the fixed area average gives a slip compliance of order at most $|m|^{-4}$, whereas the point opening retains the $|m|^{-3}$ response in (9). Thus the leading relaxation depends on the normal work alone. The extra stiffness bought to compensate for it acts through both channels. Their ratio gives $\chi_\lambda$. Appendix V proves both bounds and the selection of the rows.
 
-\subsection{What the support of a hole changes}
+\textbf{How much does neglecting shear change the answer?} Put $\theta=K(1)/K(0)$. On the scalar critical field take the smallest possible mean shear work $T_0$ over constant relative translations, averaged over the two rows. Put $D_0=T_0/P_0$. Both ratios below are independent of the amplitude normalization. At the same target,
 
-The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/docs/ELASTIC_CONTACT.md}{elastic contact calculation} replaces the radial fibres of Section 8.8 by a plane-stress annulus with bore radius $a$ and clamped outer radius $b$. At zero clearance a smooth rigid pin has bearing stiffness $\pi Et/q$, where $q$ is the minimum complementary work factor at unit resultant. A Fourier transfer gives every compliance coefficient in closed form. Nonnegative pressure and admissible displacement trials bound $q$ from opposite sides. This removes the radial fit length while retaining dependence on the support.
+\[
+ \boxed{\frac{1}{1+D_0}\le\theta\le\chi_1\le1,\qquad
+ \theta^3\le\frac{C_3(1)}{C_3(0)}\le\theta^2 .}
+ \tag{15c}
+\]
 
-For two identical rings in series, the coefficient $C$ of (B13) becomes $2E_b q/(Et)$. At fixed $b/a$ the diameter equation remains cubic in $d_b^2$. Under the assumptions of (E10), each normal observation at 20 mm overlap has a unique transition in $1.8439<b/a<1.8460$ at which two positive roots merge. At $b/a=1.8$ a rigid pin gives two roots, but adding a deformable sleeve on a translating core of radius $0.8a$ with the sheet elastic constants excludes both. These results compare normalized initial stiffness budgets. They require the prescribed outer ports and bilateral seats.
+To see this, test the coupled optimum on the scalar critical field with the minimizing translation. It needs at least $K(0)P_0/(P_0+T_0)$. Conversely test the scalar optimum on the transverse part of the coupled critical field. Stability gives $K(0)P_1\ge K(1)(P_1+T_1)+M[v]$. Equation (15b) finishes the comparison. These bounds compare optimal costs and leading coefficients. They do not order the finite-count differences of two minima.
 
-A positive radial clearance $c$ changes the engagement law. As the excess motion $\delta$ above clearance tends to zero at fixed $c$, the rigid-pin force is asymptotic to $\pi Et\,\delta/\log(c/\delta)$. The independent radial fibres of (B5) instead give a three-halves power. The same note treats interference, a smooth three-dimensional annular seat and a tensioned beam. Axial preforce introduces work in the mean rotation and can change the contact state. The zero-preforce count theorem cannot be applied to that branch merely by replacing the shear stiffness.
+In particular $D_0\le(1+\tau)^{1/3}-1$ suffices for the scalar coefficient to overestimate the coupled one by at most a fraction $\tau$ of the latter. The test needs only the scalar continuous solution. Near onset let $\xi=(r_x X^2+r_y Y^2)/(2A_0)$. Taking the count limit first,
+
+\[
+ \lim_{d\downarrow0}\frac{K(0)}{K(1)}=1+\xi,\qquad
+ \lim_{d\downarrow0}\frac{C_3(0)}{C_3(1)}=(1+\xi)^3 .
+ \tag{15d}
+\]
+
+The criterion thus becomes sharp in this successive limit. For the 20 and 40 mm overlaps of Table 1, respectively, with $e=0.75$ mm, $h=c=2$ mm and $r_x=r_y=1$, the coupled-to-scalar budget ratios approach 0.824568 and 0.930287. The corresponding coefficient ratios approach 0.560633 and 0.805102. For $r_x=r_y=r$, (V.7) places the limiting 5\% thresholds on $r$ at approximately 0.07707 and 0.21880, respectively. The tolerance concerns the leading excess coefficient relative to its coupled value. The examples use prescribed ratios and provide no estimate of column strength.
 
 \section{Discussion and conclusions}
 
@@ -604,11 +657,13 @@ For the stated spectral and geometric conditions near onset, two uniform rows mi
 
 For a specified count, the first decision is whether all springs must be identical and all sites must be used. The parity effect requires both restrictions. The second decision is whether the pitch is small enough for the asymptote to be informative. The finite-grid comparison shows why a design close to its stiffness limit requires the full stability check. The law concerns a fixed positive clearance. Moving a row towards a free edge on the scale of the pitch changes the short-wave problem.
 
-The two load certificates establish continuous placement in most of the attainable increment for the stated geometries. They leave a narrow terminal interval in each example. Other geometries can lose extreme-row optimality (Appendix R). A change of row locations alone need not change the exponent (Appendix S). The two certificates use prescribed compression and relative normal opening. Predicting the resistance of a fabricated joint would require its load path, footprint, slip and force law, together with imperfections. The present results quantify an elastic stiffness requirement within the stated model.
+The distinction between a point opening and an averaged slip matters. A normal point force can excite short waves without changing the sum of the plate slopes. The shear work still alters the continuous critical field and the value of an additional unit of stiffness. With a fixed tangential footprint, (15c) gives a test for deciding whether the scalar coefficient is accurate enough. Shrinking the footprint with pitch, averaging the opening as well or changing the initial stress with the design requires a separate analysis.
+
+The two load certificates establish continuous placement in most of the attainable increment for the stated geometries. They leave a narrow terminal interval in each example. Other geometries can lose extreme-row optimality (Appendix R). A change of row locations alone need not change the exponent (Appendix S). The two certificates and the identical-spring comparison concern the separated problem. They do not certify the same stress ranges or parity effects with face slip. Predicting the resistance of a fabricated joint would require its load path, footprint, slip and force law, together with imperfections. The present results quantify an elastic stiffness requirement within the stated model.
 
 \section*{Data and code availability}
 
-The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/supplement.md}{Supplement} contains the detailed proofs and numerical diagnostics. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/intervals.txt}{grid intervals}, \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/pair_certificate_results.txt}{cell bounds} and \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/README.md}{verification protocol} specify the computational evidence. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/README.md}{reproduction guide} maps each result to its assumptions and checks. No experimental observations enter the calculations.
+The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/supplement.md}{Supplement} contains the detailed proofs and numerical diagnostics. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/intervals.txt}{grid intervals}, \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/pair_certificate_results.txt}{cell bounds} and \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/eb06b5a28a0ec275002ca3521f74648c124fabc1/verification/analytical_validation/paper1_checks/README.md}{verification protocol} specify the computational evidence. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/manuscripts/paper-1-journal/README.md}{reproduction guide} maps each result to its assumptions and checks. The \href{https://github.com/alirezaazimi593-cyber/analytical-1/blob/main/verification/analytical_validation/shear_penalty_certificate.py}{shear check} verifies the two onset comparisons and error thresholds in Section 8.7. No experimental observations enter the calculations.
 
 \begin{thebibliography}{99}
 

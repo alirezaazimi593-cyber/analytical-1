@@ -1,20 +1,26 @@
 # Spectral control of buckling in connected thin-walled members
 
-## Paper 1 – elastic contact at a supported hole
+## Paper 1 – when shear changes the inverse-cube penalty
 
-[Section 8.9](manuscripts/paper-1-journal/article.md#89-what-the-support-of-a-hole-changes) · [Elasticity and contact proofs E1–E20](docs/ELASTIC_CONTACT.md) · [Rational checks](verification/analytical_validation/elastic_contact_certificate.py)
+[Energy and exact separation](manuscripts/paper-1-journal/article.md#23-when-shear-transfer-enters-the-stability-problem) · [Theorem 3](manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) · [Proof in Appendix V](manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) · [Interval check](verification/analytical_validation/shear_penalty_certificate.py)
+
+At zero offset the membrane variables separate exactly for every design. With eccentric transfer and a fixed slip footprint the normal work fraction corrects the cubic coefficient under the stated mode condition. The normal-only continuous field gives a sufficient tolerance test. Sections 2.3 and 8.7 are the complete shear treatment in the journal paper. The component and small-count studies below are separate research notes.
+
+## Related study – elastic contact at a supported hole
+
+[Elasticity and contact proofs E1–E20](docs/ELASTIC_CONTACT.md) · [Rational checks](verification/analytical_validation/elastic_contact_certificate.py)
 
 For a clamped elastic ring, support alone can remove two candidate diameters even at zero clearance. A compliant pin surface can do the same. Positive clearance gives logarithmic engagement in this model. Separate solutions address interference, full seating under preload and shank rotation. The count comparison retains the bilateral seats and zero axial preforce.
 
-## Paper 1 – when a bolt diameter can match the continuous slope
+## Related study – when a bolt diameter can match the continuous slope
 
-[Section 8.8](manuscripts/paper-1-journal/article.md#88-from-bolt-dimensions-to-an-onset-test) · [Component model and proofs B1–B17](docs/BOLT_CELL.md) · [Reproducible checks](verification/analytical_validation/bolt_cell_certificate.py)
+[Component model and proofs B1–B17](docs/BOLT_CELL.md) · [Reproducible checks](verification/analytical_validation/bolt_cell_certificate.py)
 
 A symmetric shank and two seats transmit tension, shear and a couple. Including the couple changes the condition for four aligned sites. A specified zero-clearance family leads to a cubic in the squared diameter. Two diameters, a double root or no diameter can satisfy the onset condition. These are elastic component-model results. Actual bearing, rotational restraint and the transfer footprint need independent identification.
 
-## Paper 1 – when face slip changes the minimum count
+## Related study – when face slip changes the minimum count
 
-[Journal manuscript, Section 8.7](manuscripts/paper-1-journal/article.md#87-how-transfer-through-the-faces-changes-the-count) · [Model, proofs and scope](docs/SLIP_AND_COUNT.md) · [Rational check](verification/analytical_validation/slip_count_certificate.py)
+[Model, proofs and scope](docs/SLIP_AND_COUNT.md) · [Rational check](verification/analytical_validation/slip_count_certificate.py)
 
 With a fixed tangential-to-normal stiffness ratio, two aligned antipodal pairs can recover the continuous initial slope at a specific cancellation ratio. Outside this cancellation six sites are necessary under the stated screens. The two reference overlaps have disjoint 5% tolerance intervals for the aligned four-site prescription with point opening. These are theoretical comparisons for elastic incremental stiffness.
 

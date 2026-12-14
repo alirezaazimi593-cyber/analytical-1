@@ -1,5 +1,7 @@
 # Face slip, finite footprints and the minimum count at onset
 
+[Theorem 3 in the journal paper](../manuscripts/paper-1-journal/article.md#87-how-shear-transfer-changes-the-stiffness-penalty) and [its proof](../manuscripts/paper-1-journal/supplement.md#appendix-v-proof-of-the-shear-transfer-result) treat the inverse-cube coefficient with directional shear stiffnesses. This separate note uses isotropic slip and also studies small counts. Its labels V1–V12 and its four-site tolerance are distinct from the equations V.1–V.7 and the coefficient tolerance in the paper.
+
 This note extends the [periodic two-plate problem](../manuscripts/paper-1-journal/article.md) while retaining nonpenetration on the entire overlap. It specializes the elastic observations in [G15–G16](GENERAL_SPECTRAL_CONTROL.md) to a case in which one can resolve the active mode, the optimal transverse support and the first-order site count. The [bilateral vector benchmark](MECHANICAL_REALIZATION.md) has different contact, prestress and footprint assumptions. Its coefficients are not used here.
 
 **Main distinction.** For point opening and distributed face slip, only the point channel contributes to the leading short-wave compliance. All channels contribute to the work of buying an additional spring. The ratio of these two works changes the cubic coefficient. If the normal observation is also averaged over a fixed rectangle, the same cubic coefficient vanishes. At onset a cancellation between normal and tangential work can change the minimum count from six to four.

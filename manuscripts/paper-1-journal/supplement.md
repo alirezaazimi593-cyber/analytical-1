@@ -2,7 +2,7 @@
 
 ## Guide to the analysis
 
-This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 and 2.
+This Supplement accompanies the article on discrete connections between periodic plates. The article defines the plate energies, the gap $g$, the permitted strip and the stress increment $d$ in Sections 2 and 3. Equations (1) to (15d), Figures 1 and 2 and Tables 1 to 4 are in the article. The equations numbered (16) to (19) and Table 5 are here. Supplementary results S2 to S16 retain the indices of the corresponding analytical certificates. The article has its own Theorems 1 to 3. Appendix V proves Theorem 3 for tangential work at a fixed footprint. The preceding appendices concern the scalar model.
 
 **Reading the proofs.** For the sharp fixed-target law read Sections 5 to 7 of the article with A and B. For uniformity read J, and for the mandatory identical-spring constraint read K. The small-count statements use E to I and L to P. Notes 1 and 2 identify the limits to which the coefficients belong. The verification data in Note 3 serve a different purpose from the analytic lower bound for arbitrary sites.
 
@@ -1476,3 +1476,101 @@ The design force has angular density $g(\theta,\epsilon)/(2h)$ at the left cut a
 The verifier removes the zero constant of each numerator algebraically before division by $t$. For a polynomial $p(x)=\sum_{j=0}^n a_jx^j$ rescaled to a unit interval, the Bernstein coefficient at index $i$ is $\sum_{j=0}^i a_j\binom{i}{j}/\binom{n}{j}$. Their maximum bounds $p$ from above by the partition of unity. The verifier bounds $F,A,V$ separately by Bernstein coefficients on 16 closed subintervals. The logged upper value is for the chosen endpoint trial. Every cell must pass the strict comparison with $-0.005$ before rounding. The bound uses both endpoint prices even when only one of the two trial fields passes. Equation (U.6) is called P1 in the separate verification note.
 
 To reproduce Table 4 at an endpoint $d$, use the field stored at that endpoint and round $k(d)$ down and $1/S$ up to whole N/mm. The 26 cells of the first geometry and 30 of the second required 1772 and 1382 accepted contact rectangles, respectively. The upper estimate in (U.6) on the final cell was approximately $-0.15936$ for the first geometry and $-0.01234$ for the second. Both runs, at 320 and 448 bits, gave identical printed bounds. The test applies to a closed interval even if the exact location of the worst secant varies with stress. Failure of this sufficient test beyond the reported range does not establish loss of optimality.
+
+## Appendix V. Proof of the shear-transfer result
+
+This appendix proves Theorem 3 for (2a). All costs refer to one period. Use the contact cone, free modes and Fourier normalization of the article. The scalar endpoint is Theorem 1. The proof separates the near-onset choice of the two rows from the high-frequency estimate at a fixed target.
+
+### V.1. Selection of the critical field
+
+For positive $\lambda$, quotient out common in-plane translations and common affine bending with the compensating relative translation that leaves $s$ unchanged. Use zero common affine bending as gauge. Keep the relative affine gap $\ell$ and the constant relative translation. Write $p$ for this translation multiplied by $(\lambda R)^{1/2}$. A periodic rigid membrane motion is a translation. Korn's inequality controls the remaining in-plane fields. At the two uniform rows the mean normal observations control the two coefficients of $\ell$ after subtracting the nonaffine contribution. Similarly the mean tangential observations control $p$. These bounds are uniform as $\lambda$ decreases to zero in these coordinates. At zero one may keep $p$ as an auxiliary variable with positive squared cost and minimizing value zero.
+
+Write $n=(\cos qx,\sin qx)$, $n_\perp=(\sin qx,-\cos qx)$ and parameterize the free sheet waves by amplitudes $a+b,a-b$ in $\mathbb R^2$, so $G=L(|a|^2+|b|^2)$. At the two cuts indexed by $j=-1,+1$, the normal observation is $\ell_j+(j\Delta_\epsilon a+\Sigma_\epsilon b)\cdot n$. Before adding $p$ and applying the directional weights to the waves, the two incremental slip waves are
+$(X a+jU b)\cdot n_\perp$ and $-(jY a+V b)\cdot n$. This follows by differentiating the sum of the two sheet waves. The free endpoint constraints give the same affine estimate as Section 3.2. Averaging over both rows therefore gives work per unit normal stiffness at least
+
+$$
+ A_\lambda |a|^2+(B_\lambda+\rho^2\Sigma_0^2)|b|^2+|p|^2 .
+ \tag{V.1}
+$$
+
+Since $B_\lambda-A_\lambda$ is affine and positive at both endpoints, the minimum at $G=L$ has $b=0$, $|a|=1$, $\ell=\Delta_0$ and $p=0$. These fields are feasible since $|F|\le\Delta_0$. At level $y$ the work averaged over longitudinal translations is
+
+$$
+ \psi_0(y)=\Delta_0^2+\tfrac12 F(y)^2+
+ \tfrac{\lambda e^2}{2}\left(r_x q^2\bar\Sigma(y)^2+r_y\bar\Sigma'(y)^2\right).
+ \tag{V.2}
+$$
+
+About the overlap midpoint, $F$ is a positive combination of odd hyperbolic sines and $\bar\Sigma$ of even hyperbolic cosines. All averaging factors in (15a) are positive. Hence the profile increases strictly with distance from the midpoint and has a nonzero inward deficit slope at both cuts. Its maximum is $A_\lambda$.
+
+Give the uniform pair total budget $k$ and minimize its quotient at $G=L$. Existence follows as in Section 3.2 with the kernel bounds above. Write $z$ for the stable bending and mean-free membrane fields. A free trial and the spectral gap give $\|z\|=O(\sqrt k)$ and bounded affine and scaled translation coordinates. Delete $z$, keep $p$, and increase the constant opening by the supremum norm of the deleted gap. This repairs contact at a cost $O(\|z\|)$ in work per unit budget. Normalization changes by $O(\|z\|^2)$. Comparing the energies gives $\|z\|^2\le C k(\|z\|+\|z\|^2)$, hence $\|z\|=O(k)$. The critical stress is $\sigma_0+k A_\lambda/L+O(k^2)$ and normalized minimizers converge up to translation to the free orbit. The estimates are uniform on the parameter interval. The quotient is continuous for positive $k$ by concavity, and strictly increasing locally by testing the larger-budget minimizer at the smaller budget, since its row work stays positive. Inversion gives $k=Ld/A_\lambda+O(d^2)$.
+
+For exact equality of the two row means use the interchange of Section 3.3. On $w$ it is minus sheet exchange at $(x+L/2,o-y)$ and on $v$ it is sheet exchange at those coordinates followed by $\operatorname{diag}(1,-1)$ there. Thus the slip is mapped to its negative reflected vector. Both the centered rectangle and diagonal $R$ respect this symmetry. In the odd sector the carrier is $b$. Ignoring contact, its minimum free row work over the affine and translation coordinates is $B_\lambda |b|^2$, by orthogonality of constants and waves. Projecting off the kernel traces and absorbing the cross term $O(k)|b|\|z\|$ into the stable gap bounds the reduction in total energy by $O(k^2)|b|^2$. After subtracting the target increment, $k(B_\lambda-A_\lambda)+O(k^2)>0$ remains on this carrier. With no carrier, the stable gap and kernel controls give strict positivity. The symmetric projection preserves feasibility, so the odd part of a critical field vanishes. At fixed surviving carrier the complement is strictly convex, hence the normalized critical fields form one translation orbit. In particular both the normal and weighted slip mean squares agree across rows.
+
+### V.2. Continuous optimum and its uniqueness
+
+At the exact critical field write $\psi(y)$ for the translated mean of the full connector work. The pressure multiplier has mass $O(k)$ by testing a constant relative opening, which has zero slip. Existence follows by the positive extension in Section 7.1 applied to the gap variations. For interior opposite variations $(\delta w_1,\delta w_2)=(v/2,-v/2)$, the sum of slopes is unchanged. Thus locally the equation for the gap has principal part $D_r\Delta^2 g$, a second-order prestress term and measure sources of total variation $O(k)$ from pressure and normal row force. After subtracting the limiting free equation the second-order source tends to zero in $L^2$. On nested interior patches cut off the sources and convolve with $|x|^2\log|x|/(8\pi D_r)$ in two dimensions. The kernel and its first derivatives are locally continuous, so the particular solution tends to zero in $C^1$ there. Interior estimates for the remaining biharmonic function give the same conclusion from convergence in $L^2$.
+
+The averaged slip converges in $C^1$ on the permitted strip. Indeed translate the rectangular kernel in $L^2$, placing one derivative on the $H^1$ field in the convolution. The constant translation is already controlled in weighted coordinates. The strict deficit slopes in (V.2) and convergence now give, with $\psi_*=P_\lambda+\lambda T_\lambda$,
+
+$$
+ \psi_*-\psi(y)\ge c_1\operatorname{dist}(y,\{y_1,y_2\}),
+ \qquad c_1>0 .
+ \tag{V.3}
+$$
+
+There is also a positive physical gap on closed bands containing the entire transverse footprints, since $c<\epsilon$ and $\Delta_0>|F|$ in the interior. Testing any feasible measure on the translated critical fields gives $\int\psi\,d\mu\ge k\psi_*$. This proves optimality and forces equality designs onto the cuts. Each translated field is critical for such a design by nonnegativity and equality of its phase average. Subtract the two equilibrium equations on opposite variations supported in the open bands. Their normal traces can be prescribed independently on the two cuts and the gap there is positive. The difference of the two measures must vanish. This proves uniqueness.
+
+### V.3. Lower bound for arbitrary sites
+
+Fix the target and write $K=K(\lambda)$, $b_*=K/2$, $\gamma=L^2/(32\pi^3D_r)$, $\delta=\mu(\mathcal P)-K$. It suffices to treat $\delta=O(N^{-3})$ by the construction below. Restrict the test space to opposite bending variations in two disjoint narrow clamped bands about the cuts, zero outside, with zero membrane variation. The slip variation vanishes at every site even when a footprint crosses a band boundary. The bare energy on the gap variation has rigidity $D_r$ and geometric coefficient $t/2$. Narrow bands give coercivity and an admissible ball uniform over critical translations. The compliance still has the leading symbol (9).
+
+The excess work on each critical translate is nonnegative, uniformly Lipschitz in phase by the interior estimates, and has mean $\psi_*\delta-\int(\psi_*-\psi)\,d\mu$. Hence its supremum tends to zero. Testing both signs as in Section 6.1 puts the unconstrained band minimizer inside the admissible ball. With the total exposure on the left and in the deficit, (10) now contains only normal forces in its two squared errors. Indeed only normal work has varied. The first squared error and (V.3) give the transverse transport estimate of Section 6.2, of order $O(\delta^\alpha+\delta)=o(N^{-3/2})$ in root mean square dual norm for $1/2<\alpha<1$. The longitudinal moment inequality (11) therefore applies with the normal critical force $b_*g$ in the normalized angular density convention. In the last Parseval step of Section 6.4 the sum of squared gap amplitudes is $P_\lambda$, giving
+
+$$
+ \psi_*\liminf N^3\delta\ge
+ 2\zeta(3)\gamma b_*^2 P_\lambda
+ (\alpha_1^{-3}+\alpha_2^{-3}).
+ \tag{V.4}
+$$
+
+Here $\alpha_j$ are limiting fractions along a subsequence attaining the lower limit. The positive mean gap excludes a vanishing fraction by the zero phase harmonic. The unique minimizing split gives the factor 16, since the fractions sum to at most one.
+
+### V.4. Attainment on the full cone
+
+Minimize at fixed carrier as in Section 7.1, now including the membrane fields. The continuous complement form $H_c$ is coercive by the kernel controls of Appendix V.1 and the stable gap. At unit carrier the minimizing fields form a compact set by the constant-opening repair and strict convexity. In a compact neighborhood of the critical carriers the pressure still has bounded mass and is separated from the whole footprint bands. The constant-opening test and the transverse cutoffs in Lemma 2 lie in this complement. The projection reactions have only fundamental frequency.
+
+For a large longitudinal harmonic set $k=|m|q$. In unit bare energy the bending norms across the width satisfy $\|w\|_2=O(k^{-2})$, $\|\nabla w\|_2=O(k^{-1})$, and Korn's inequality gives $\|v\|_2=O(k^{-1})$. The fixed transverse mean acts boundedly on $L^2$ and the longitudinal multiplier is $O(k^{-1})$. Thus the point-gap observation has norm $O(k^{-3/2})$ by the scaled trace estimate, and the averaged slip has norm $O(k^{-2})$. The compliance on both rows has normal block $\gamma |m|^{-3}I_2+o(|m|^{-3})$, cross blocks $O(k^{-7/2})$ and slip block $O(k^{-4})$. Adding the continuous springs replaces this bare matrix $R_m$ by $(I+b_*R_m)^{-1}R_m$ and leaves these orders unchanged.
+
+The bare pressure response is exponentially small throughout the observed bands by Lemma 2. One derivative costs at most a power of $k$ by the scaled first derivative trace bound. Pressure does not act directly on the membrane fields. Applying $(I+b_*R_m)^{-1}$ to the observed response preserves the exponential estimate for the constrained row traces uniformly in the carrier neighborhood.
+
+Take regular grids with $n_j=N/2+O(1)$ and $n_1+n_2=N$. Begin with total weight $b_*$ on each. For a complementary minimizer at carrier $a$, write $P_j(a)$ for its normal mean square on row $j$. Each observed harmonic $p$ produces residual frequencies $p+\ell n_j$ for nonzero integers $\ell$. The cross and slip blocks are summably smaller even at coincident frequencies. For bounded $|p|$ the distinct residues on each row and (9) give the leading diagonal contribution. The uniform exponential bound controls the tail exactly as in Lemma 3, first below half the row count and then above it. Thus the polarized grid residual satisfies
+
+$$
+ \|l_{a,N}\|_{H_c^{-1}}^2=
+ 2\zeta(3)\gamma b_*^2\sum_{j=1}^2 n_j^{-3}P_j(a)+o(N^{-3}).
+ \tag{V.5}
+$$
+
+The work error on the unperturbed field is exponentially small. The grid forms converge in operator norm by uniform continuity of the observations on the energy unit ball, using the plate embedding and translation continuity of the averaging kernel. Hence the discrete complement inverse makes only a relative $o(1)$ error in the squared norms. Add $(2\zeta(3)\gamma b_*^2\chi_\lambda+\eta)n_j^{-3}$ on each row for any fixed $\eta>0$. On the critical orbit the added work strictly exceeds (V.5) to leading order because the total row work is the normal mean square divided by $\chi_\lambda$. The strict margin persists in a smaller neighborhood by continuity. The added residual has norm $O(N^{-3})$. The variational inequality of Section 7.3 gives stability there and compactness gives a positive continuous margin elsewhere. Zero carrier is covered by complement coercivity. Send $N$ to infinity and then $\eta$ to zero. Together with (V.4) this proves (15b).
+
+### V.5. Sensitivity and the order of limits
+
+For a fixed target on this branch let $P_\lambda,T_\lambda$ have the definitions of Section 8.7. For positive $\lambda$ the critical field varies continuously modulo translation. Indeed the kernel bounds, compactness and uniqueness above apply along each converging parameter sequence. The budgets are continuous by monotonicity and the feasible rescaling $K(s)\le(t/s)K(t)$ for $0<s<t$. Strong convergence follows by convergence of the elastic energies. Testing the design at parameter $t$ on the critical field at $s$ and reversing the test yields
+
+$$
+ K(t)(P_s+tT_s)\ge K(s)(P_s+sT_s),\qquad
+ K(s)(P_t+sT_t)\ge K(t)(P_t+tT_t).
+ \tag{V.6}
+$$
+
+The unchanged membrane work cancels in each comparison. Taking difference quotients proves $-\lambda K'(\lambda)/K(\lambda)=1-\chi_\lambda$ in the interior, with a left derivative at 1. Hence the normal fraction in (15b) can also be obtained from the sensitivity of the continuous cost. This differentiation uses no smoothness assumption on the contact set.
+
+As $d$ decreases to zero the normalized critical fields converge to the orbit in V.1, so $P_\lambda\to A_0$ and $\lambda T_\lambda\to A_\lambda-A_0$. The scalar field has the same limiting waves, with optimal constant slip zero in the limit. Thus $D_0\to\xi$. Combining the ratios of budgets and normal fractions proves (15d). In the isotropic case $r_x=r_y=r$, the limiting relative overestimate of $C_3$ is at most $\tau$ precisely when
+
+$$
+ r\le \frac{2A_0}{X^2+Y^2}\left[(1+\tau)^{1/3}-1\right].
+ \tag{V.7}
+$$
+
+This last equivalence assumes the branch conditions of Theorem 3. It compares coefficients obtained by taking $N\to\infty$ first. Neither a finite pitch error guarantee nor a tolerance on the member load follows.
