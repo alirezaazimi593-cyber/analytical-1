@@ -2120,3 +2120,66 @@ Since $d_u\le\sigma_\star L$, their pair energies $K_c C_u-d_u$ tend to zero. W.
 The supremum of the mass on finite sets equals the sum of the atomic masses by countable additivity. For unions in (15r) the absolutely continuous contribution tends uniformly to zero by absolute continuity of the integral. The singular part is carried by a null set. For any positive tolerance choose a compact subset of that set missing less singular mass than the tolerance. Cover it by open intervals of total length below $\ell$, take a finite subcover, close the intervals and intersect with $Y$. Their union retains the chosen mass. This proves the second equality in (15r), since $d\beta_a=L\rho\,dy$. The difference of the two fractions is nonnegative. A zero first fraction permits countably many atoms. Finiteness requires attainment at a finite set or the rank test (15m).
 
 **Two algebraic checks.** Let $z$ run from zero to one and put $v=4z(1-z)$. In reciprocal stiffness units take two normalized work functions $1+2v$ and $2-v$. With a cut allowance relaxed by $t$, the mean of $v$ ranges from zero to $t$. Equalizing the works at mean $1/3$ gives $H_S(t)=\min(1+2t,5/3)$, $\Gamma=3$ and $t_S=1/3$. For the second check take $1+v$ and $1-v/2$. Both are critical at the cuts. Weighting the first by $1/3$ makes the mixture constant, so $\Gamma=1$ despite the first field's interior peak. These finite games verify the optimization steps only. They are not solutions of the plate equations.
+
+### Z.4. Placement without a mode-selection inequality
+
+**Free work.** Retain the gauges of V.1 and set $\lambda=1$. Use $\rho$ as in (5), $\xi=2y/o-1$ and $\Sigma(y)=\phi(y+b/2-o)+\phi(y-b/2)$ with $b$ the sheet width. Write the affine gap as $H+T\xi$. The relative membrane translation minimizes at zero on the free waves by longitudinal averaging. The minimum $E_*$ is the minimum of
+
+$$
+ H^2+\rho^2T^2+(A_1-\Delta_0^2)(1-x)+B_1 x
+ \quad\text{subject to}\quad H+T\xi\ge |F(y)a+\Sigma(y)b'|
+ \quad(0\le y\le o).
+ \tag{Z.4}
+$$
+
+Here $x=|b'|^2$, $|a|^2=1-x$. The norms on the right account for all longitudinal phases. The work is positive since both $\Delta_\epsilon$ and $\Sigma_\epsilon$ are positive. All minimizers exist by compactness of the amplitude sphere and coercivity in $H,T$.
+
+For a scalar representation use $a\cdot b'=s\sqrt{x(1-x)}$ with $-1\le s\le1$. Minimize over $x,s,T$ after replacing $H$ by $\max_y(|Fa+\Sigma b'|-T\xi)$, which is nonnegative by the midpoint constraint. One may restrict $|T|\le\sqrt{A_1}/\rho$ by the equal-wave trial. For fixed $x,s,T$ put $J=F^2(1-x)+2F\Sigma s\sqrt{x(1-x)}+\Sigma^2 x$. Test both endpoints, zeros of $J$, and positive points satisfying $J'=4T\sqrt J/o$. The latter follow from $(J')^2=16T^2J/o^2$ with the sign checked. These analytic equations have finitely many roots on the closed overlap. Indeed the largest exponential rate in the vector $Fa+\Sigma b'$ has a nonzero coefficient in at least one direction at plus or minus infinity, by the even and odd hyperbolic expansions and $o<b$. Thus $J$ is neither identically zero nor quadratic, which also excludes the squared derivative identity. This leaves a compact minimization in three real variables, without a plate solve. It is a variational representation in the middle range.
+
+**Sharp thresholds.** Put $h=\Delta_0\sqrt{1-x}$ and $j=\Sigma_0\sqrt{x}$. Squaring the two endpoint constraints and adding gives $H^2+T^2\ge h^2+j^2$. The triangle inequality gives $H\ge\max(h,j)$. Consequently
+
+$$
+ H^2+\rho^2T^2\ge
+ \max(h^2+\rho^2j^2,j^2+\rho^2h^2).
+ \tag{Z.5}
+$$
+
+The corresponding lower bound in (Z.4) is the maximum of two lines
+$A_1+(D_--D)x$ and $B_1+\Sigma_0^2+(D-D_+)(1-x)$.
+At zero the first line is attained with $H=\Delta_0,T=0$, and at one the second is attained with $H=\Sigma_0,T=0$. The latter follows from strict convexity and equal endpoint values of $\Sigma$.
+
+The lines are also attainable in one-sided neighborhoods of their respective endpoints. Choose parallel amplitudes pointing in the same direction. Near zero take $(H,T)=(h,j)$, and near one take $(H,T)=(j,h)$. These choices interpolate the absolute wave amplitudes at both ends. At zero the slack $\Delta_0-|F|$ is strictly positive inside and increases strictly inwards at both ends because $F'>0$. At one the slack $\Sigma_0-\Sigma$ has the same properties by the positive even hyperbolic expansion. In fixed small end intervals the wave stays away from zero and the inward slack derivatives stay positive under these perturbations. On the remaining compact interval uniform convergence suffices. Thus the interpolants satisfy the full constraint. The slopes of the two lines prove (15u) including the assertions at equality. Extrapolating their intersection through the intermediate range would require a further contact check.
+
+**Passage to positive budget.** Let $k$ be the total budget of the uniform pair. The spectral gap and the two trace bounds in V.1 apply independently of amplitude selection. Compare with a minimizer of (Z.4) to get stable norm $O(\sqrt k)$ and bounded affine and translation coordinates. Deleting the stable part, repairing contact by a constant and renormalizing as in V.1 gives stable norm $O(k)$, hence minimum stress $\sigma_0+kE_*/L+O(k^2)$. Every sequence of normalized pair minimizers as $k\downarrow0$ has a subsequence converging in energy to a minimizer of (Z.4), with zero relative membrane translation. Their pair work tends to $E_*>0$. Concavity and comparison at two budgets as in V.1 give local strict increase, strict feasibility on the cuts and the inverse in (15u).
+
+**Why the cuts survive.** For any pair minimizer take the arithmetic mean of its exposure and the reflected exposure. Reflection here includes the sheet transformation of V.1, which preserves the cone. Along each convergent subsequence the mean tends in $C^1(Y)$ to
+
+$$
+ \begin{aligned}
+ \Psi(y)={}&H^2+T^2\xi^2+
+ \tfrac12[(1-x)F^2+x\Sigma^2]\\
+ &+\tfrac{e^2r_x q^2}{2}
+ [(1-x)\bar\Sigma^2+x\bar F^2]\\
+ &+\tfrac{e^2r_y}{2}
+ [(1-x)(\bar\Sigma')^2+x(\bar F')^2].
+ \end{aligned}\tag{Z.6}
+$$
+
+The bars have the meaning of (15a). To justify this convergence, the constant opening test bounds the contact mass by $O(k)$ as in V.2. Opposite bending variations cancel slip, and the free limit solves the interior gap equation even for mixed waves. The local biharmonic estimate of V.2 then gives convergence of the gap and its first derivatives on the permitted strip. Rectangle averaging gives the same conclusion for slip. These arguments need no uniqueness of the limiting orbit or strictly positive gap on the rows.
+
+About the midpoint $F$ is a positive sum of odd hyperbolic sines and $\Sigma$ a positive sum of even hyperbolic cosines. The averaging factors are positive. Every square in (Z.6) is nondecreasing with distance from the midpoint. The normal wave term is strictly increasing with positive outward derivative at the cuts for every $x$. Hence the reflected mean has strict maxima only at the two cuts for all sufficiently small positive budgets. Otherwise a contradicting sequence would have a convergent subsequence with a strict interior deficit and nonzero end slopes, which persist by $C^1$ convergence.
+
+For every critical field $u$, its reflected pair has common cut average $C_u$. Equal probabilities on these two fields give $\Gamma=1$ in (15q). This proves global optimality. The strict deficit forces every optimum onto the cuts by testing all translations. Every translate of both fields is then critical for every optimum, since the mean excess vanishes and the individual excesses are continuous and nonnegative.
+
+For uniqueness one needs opening on a patch, not on an entire row. In the free limit the mean normal work on the pair is at least $\min(\Delta_\epsilon^2,\Sigma_\epsilon^2)/2>0$. The same positivity holds at small budget. Reflection and longitudinal translation therefore supply a common critical field with strictly positive gap near any prescribed point of either cut. Subtract the two polarized equilibrium identities for that field, using smooth opposite bending variations compactly supported on the patch. Both signs are admissible and slip is unchanged. The difference of the two design measures multiplied by the positive gap vanishes there. A finite cover proves equality of the designs.
+
+**Count coefficient.** In (15f) any supporting measure satisfies $\int C_u\,d\nu=1$. Its mean normal share over the cuts is bounded by $\chi_c$ using the probability $C_u\,d\nu$. Concavity of the fourth root bounds the sum by $2\sqrt{K/2}\,\chi_c^{1/4}$. For a maximizing field in (15s) take equal masses $1/(2C_u)$ on it and its reflection. The exposure inequality just proved makes this measure admissible on the whole strip, with both shares equal to $\chi_c$. This proves (15s) and the count split by (15g). On the two strict pure branches, respectively, the limits of $\chi_c$ as $d\downarrow0$ are
+
+$$
+ \frac{\Delta_0^2+\Delta_\epsilon^2/2}{A_1},
+ \qquad
+ \frac{\Sigma_0^2+\Sigma_\epsilon^2/2}{B_1+\Sigma_0^2}.
+ \tag{Z.7}
+$$
+
+Here the count limit precedes the onset limit. At zero shear both fractions reduce to one.

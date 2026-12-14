@@ -1,5 +1,9 @@
 # Numerical reference ledger
 
+## Free wave changes with isotropic bolt shear
+
+At e = 0.75 mm and h = c = 2 mm, the two onset boundaries of (15v) are enclosed by [68362.83021309, 68362.83021310] and [136772.69945863, 136772.69945864] for the 20 mm overlap. For 40 mm the brackets are [68160.60483200, 68160.60483201] and [136495.12207419, 136495.12207420]. These dimensionless ratios classify limiting waves only.
+
 ## Redistribution identities
 
 In the two abstract work games of Z.3 the triples (unrestricted reciprocal cost, peak ratio, required outside fraction) are (5/3, 3, 1/3) and (1, 1, 0). These dimensionless regression data describe no particular plate geometry.

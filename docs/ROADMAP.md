@@ -1,5 +1,9 @@
 # Research roadmap and publication plan
 
+## After the onset thresholds
+
+Theorem 8 establishes placement for each fixed shear ratio near onset. Obtain an explicit positive range by controlling the reflected exposure derivative and the interior deficit. Resolve the remaining compact minimization in (Z.4) before attributing a specific phase to a mixed wave. Determine higher-order selection at ties separately.
+
 ## Testing the coupled pair
 
 Use (15q) at targets verified strictly feasible on the two cuts. Enclose the entire critical family before applying the lower test in Z.2. Outside that range seek a feasible strip cost and a mixture with cut work below its reciprocal in (15p). The free plate boundary conditions remain unchanged.

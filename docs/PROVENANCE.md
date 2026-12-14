@@ -1,5 +1,9 @@
 # Evidence and provenance
 
+## Reflected work at onset
+
+Base 6e6096c9fed7f5371fc7ff1abbc48b696a9a287d. [onset_modes.py](../verification/analytical_validation/onset_modes.py) reuses the point-opening branch and archived root interval through slip_count_certificate.py. It checks both line slopes by interval arithmetic, endpoint identities and reflection cancellation on rational vectors. The samples do not certify convergence of the plate fields.
+
 ## Critical work and redistribution
 
 Base f6e291341fc9a83edae84669e0a56ec532d6307d. [Rational checks](../verification/analytical_validation/redistribution.py) compare the direct and mixture formulations at 121 allowances per game, using the affine examples in Z.3. No plate data or fitted parameters enter this check.

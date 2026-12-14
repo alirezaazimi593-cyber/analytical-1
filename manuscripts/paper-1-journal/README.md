@@ -1,5 +1,9 @@
 # The stiffness cost of replacing continuous connections by point springs in plate buckling with unilateral contact
 
+## Placement and wave selection
+
+[Section 8.12](article.md#812-row-placement-through-a-change-of-critical-mode) and [Z.4](supplement.md#z4-placement-without-a-mode-selection-inequality) remove the mode-selection inequalities for near-onset placement. [Interval checks](../../verification/analytical_validation/onset_modes.py) use the same archived free root as Section 8.10. Theorem 3 retains its stronger single-orbit hypotheses.
+
 ## Redistributing stiffness under fixed shear ratios
 
 [Theorem 7](article.md#811-how-much-stiffness-must-leave-the-proposed-rows) gives the minimum fraction required outside a proposed closed set. [Appendix Z](supplement.md#appendix-z-testing-prescribed-rows-by-redistribution) derives the pair test and the decomposition by mass. Run [the rational checks](../../verification/analytical_validation/redistribution.py) with Python 3 for the exact finite examples.

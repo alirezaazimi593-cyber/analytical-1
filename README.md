@@ -1,5 +1,9 @@
 # Spectral control of buckling in connected thin-walled members
 
+## Row placement through changes of the free wave
+
+[Theorem 8](manuscripts/paper-1-journal/article.md#812-row-placement-through-a-change-of-critical-mode) gives the near-onset pair for each fixed shear ratio under the isolated fundamental hypothesis. The two wave thresholds separate equal, mixed and opposite amplitude regimes in the free limit. The high-stress problem remains separate.
+
 ## Can stiffness be saved by moving it off the two rows?
 
 [Section 8.11](manuscripts/paper-1-journal/article.md#811-how-much-stiffness-must-leave-the-proposed-rows) and [Appendix Z](manuscripts/paper-1-journal/supplement.md#appendix-z-testing-prescribed-rows-by-redistribution) give a global test using the critical fields of the equal pair at a target strictly feasible on the cuts. The fraction test also applies when only the strip is strictly feasible.

@@ -1,5 +1,9 @@
 # Mathematical claim ledger
 
+## Theorem 8 and Z.4
+
+Reflection averaging is applied to the exposure of two admissible fields. Averaging the fields first would change their normalization. The lower lines are sharp near each pure wave by a full-overlap slack argument. No equality at their intersection is assumed. Positive opening on translated patches suffices for longitudinal uniqueness. The count coefficient uses Theorem 4 at fixed positive increment. Neither an explicit uniform load interval nor selection at a tie follows. Independent review remains open.
+
 ## Theorem 7 and Appendix Z
 
 The envelope follows from separation for finite work vectors and compactness of probability measures. Its plateau identifies the required fraction using Theorem 6. The pair derivative uses strict feasibility on the cuts, strong compactness from W.1 and a common mixture. A positive derivative of reciprocal cost excludes the pair but does not prove area. No high-load reference branch is resolved by the algebraic examples.
