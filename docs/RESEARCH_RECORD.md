@@ -273,3 +273,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G537–G540 (stages 932–935)
 
 [Normal–shear §§259–263](GENERAL_NORMAL_SHEAR_SATURATION.md): truncated-pressure polar and finite lower certificates, sharp conditional logarithmic driven coefficient and vector force selection, physical joint load transfer and mode selection. Algebra checks executed; reference pressure class, actual projection profile convergence and power-divergent sharp cell coefficient remain open.
+
+## G541–G544 (stages 936–939)
+
+[Normal–shear §§264–268](GENERAL_NORMAL_SHEAR_SATURATION.md): exact radial subcell and strict nonradial improvement, finite-Hessian completion and attainment, sharp conditional power-cell transfer, joint independent shear and competing-mode physical coefficient. Algebra checks executed; unrestricted cell constant and actual reference pressure/blow-up/profile remain open.

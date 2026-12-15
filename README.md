@@ -519,3 +519,7 @@ Stages 928–931: scale-resolved pressure lower tests, global hard-driven projec
 ## Truncated pressure certificates and sharp logarithmic branch (G537–G540)
 
 Stages 932–935: true polar certificates with compensated-pressure norm defect, compatible finite matrix lower certificates, sharp conditional logarithmic driven deficit and force selection, and physical load/mode transfer with arbitrary independent linear shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#259-truncated-pressure-polar-certificates-with-a-norm-controlled-defect-g537-stage-932) · [Checks](verification/truncated_pressure_checks.py). No actual reference logarithmic pressure occurrence is asserted.
+
+## Sharp power-cell transfer and exact radial subcell (G541–G544)
+
+Stages 936–939: exact radial cell 128/sqrt(3pi), strict nonradial improvement, whole-plane finite-Hessian completion and attainment, matching conditional sharp power-cell upper/lower transfer, and joint physical coefficient with arbitrary independent linear shear and competing modes. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#264-exact-radial-obstacle-cell-optimum-and-strict-nonradial-improvement-g541-stage-936) · [Checks](verification/power_cell_checks.py). The unrestricted constant remains variational; actual reference blow-up and projection convergence remain open.

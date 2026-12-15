@@ -6504,3 +6504,126 @@ For one scalar gap per site and c_i(z)>=0 the normal coefficient is sum c_i(z)²
 ## 263. Scope after G540 (stage 935)
 
 G537 constructs global true truncated-pressure polar certificates even for infinite punctured mass, controls the dual residual directly in H² dual, and retains exact normal and shear force squares. G538 gives a compatible finite quadratic lower certificate from the same pressure data. G539 proves sharp logarithmic driven asymptotics and vector reaction selection, including joint independent linear shear. G540 transfers the logarithmic coefficient to actual physical load and competing modes under stated scale-resolved projection pressure hypotheses, without a uniform profile on the full forcing ellipsoid. The actual reference pressure regime, power-divergent sharp cell coefficient, pressure profile convergence, local homogeneous blow-up existence, moving layout/count and general folded/inclined compatibility remain open; no claim that logarithmic divergence occurs in this reference. Fixed prescribed stress, free longitudinal edges and strictly interior pins retained. Small exact algebra checks executed; no independent continuum audit, FE, experiment, full regression or journal manuscript change.
+
+
+## 264. Exact radial obstacle-cell optimum and strict nonradial improvement (G541; stage 936)
+
+Use the normalization of G430–G431, with unit relative bending and unit point penalty. The full obstacle is g_*(r,theta)=4 r^(3/2) sin³(theta/2), T_*(V)=6 int_0^infty (V(s,0)-V(0)) s^-3/2 ds. Compact H² increments are understood as zero extensions of H²_0 on sufficiently large disks. The radial subclass V(r) is feasible exactly when V>=0 (the obstacle vanishes on the positive ray). This restriction is used ONLY to derive a rigorous lower certificate, not to model the actual full contact.
+
+For radial functions write x=r/L and
+$$
+F(x)=\frac1{16}-x^{3/2}+\frac{15}{16}x²-\frac38 x²\log x,\quad
+A=\frac{16}{3\pi},\quad L=\sqrt{48\pi}.
+$$
+Set V_rad(r)=A L^(3/2) F(r/L) for r<=L and zero outside. F(0)=1/16 by continuity. Direct differentiation gives F(1)=F'(1)=Delta_rad F(1)=0, with Delta_rad=d²/dx²+x^-1 d/dx. Also
+$$
+F'(x)=\frac32\sqrt x[-1+\sqrt x(1-\tfrac12\log x)]\le0 \quad(0<x\le1)
+$$
+since t(1-log t)<=1 for 0<t<=1. Thus V_rad>=0, its Hessian singularities r^-1/2 and log r are square integrable, and its zero extension is H². In the open positive disk away from zero its radial biharmonic is -3/pi r^-5/2, exactly the negative radialized punctured residual of T_* (area factor 2pi r). At the free circle Delta V_rad is continuous and its inside outward derivative is -(3A/8)L^-3/2, so the distributional jump gives a positive circle measure. At the origin the term C r² log r, C=-3A/(8 sqrt L), gives the atom 8pi C; the r^(3/2) term cancels the COMPENSATED radialized T_* including at the origin. To check the latter assertion directly, integrate twice on r>epsilon for A r^(3/2): its Laplacian is (9A/4)r^-1/2, and the inner boundary term tends to -(9pi A/4)epsilon^-1/2 phi(0) with error O(sqrt epsilon) for a smooth radial test phi. This cancels the divergent integral of (9pi A/8) s^-3/2 phi(0) exactly; 9pi A/8=6. Localizing this identity near zero proves there is no extra atom from truncation at L. The pin value q=A L^(3/2)/16 satisfies q+8pi C=0. Therefore the radial residual
+$$
+T_*+\Delta² V_{\rm rad}+q\delta_0
+$$
+on radial tests is a positive measure supported on the contact set of V_rad, consisting of the positive circle term and the exterior radialized positive T_* density. It has zero work on V_rad. The variational inequality for minimizing 2T_*+||Delta V||²+V(0)² over nonnegative radial H² increments follows, and strict convexity on compactly supported increments proves its unique radial minimizer. No choice of free circle was assumed necessary for all radial optimizers; the constructed field satisfies sufficient global optimality conditions.
+
+By direct integration or the dilation stationarity in G542 below, the radial value is exactly
+$$
+\boxed{\mathcal C_{\rm rad}=2q²=\frac{128}{\sqrt{3\pi}}=41.6940810157\ldots.}\tag{G541a}
+$$
+This improves the G431c lower constant (1024/49)sqrt(3/pi). In fact C_infty>C_rad strictly: choose a nonnegative smooth nonzero test supported in an open ball strictly inside 0<r<L away from the positive ray and origin. There V_rad>0, hence either small sign of the test is feasible for the full obstacle. Its T_* and point work are zero while its bending pairing with V_rad is the integral of -3/pi r^-5/2 times the test, strictly negative. Adding a sufficiently small positive multiple strictly improves the full objective. Thus radial symmetry cannot give the full constant. The G431 upper bound remains valid; no elementary evaluation of the unrestricted cell is claimed.
+
+## 265. Whole-plane finite-Hessian completion, attainment and dilation identity (G542; stage 937)
+
+For c>=0 let h_c=c g_* and define the enlarged feasible cell class by V in H²_loc(R²), D²V in L²(R²), h_c+V>=0 everywhere, and, if c>0, int_1^infty V(s,0)s^-3/2 ds finite. On the positive ray V>=0. Define T_c(V)=6c int_0^infty (V(s,0)-V(0))s^-3/2 ds for c>0, and zero for c=0. The near part is finite by local H² embedding with any exponent gamma in (1/2,1). Infinite positive far work can equivalently be allowed with objective -infinity. We prove this completion has exactly the compact-support cell value c² C_infty (zero if c=0).
+
+Here are details of the critical affine cutoff at infinity. On overlapping dyadic annuli of radii 2^j, j>=1, take gradient means a_j and value means m_j on each annulus, and e_j the Hessian L² norm on the union with its two neighboring annuli. Scaled Poincare first on the gradient and then on the field yields
+$$
+|a_{j+1}-a_j|\le C e_j,\qquad
+|m_{j+1}-m_j|\le C 2^j (|a_j|+e_j),
+$$
+and the corresponding within-annulus L² estimates. These follow by applying Poincare on the connected larger annulus, comparing both means to its mean (and for the value difference subtracting its affine approximation). Since sum e_j²<infinity by bounded overlap, summing the first inequality and splitting the sum at any fixed index gives |a_j|=o(sqrt j): the finite prefix divided by sqrt j vanishes and the tail is bounded by its arbitrarily small l² norm times sqrt j. Summing the second inequality and dividing by 2^j yields |m_j|/2^j=o(sqrt j) by geometric convolution. Scaled Poincare then gives on each annulus A_j
+$$
+\int_{A_j}(|\nabla V|²/r²+|V|²/r^4)=o(j).
+$$
+This estimate includes actual affine parts; no unproved vanishing gradient at infinity is used. Take smooth radial cutoffs chi_N=1 on r<=2^N, zero on r>=2^(2N), 0<=chi_N<=1, transitioning as a smooth function of log_2 r/N; their first and second derivatives are bounded by C/(Nr) and C/(Nr²). The product rule, the preceding annular estimate, and summing j=N,...,2N show
+$$
+\boxed{\|D²(\chi_N V)-D²V\|_2\longrightarrow0.}\tag{G542a}
+$$
+Indeed the Hessian tail tends to zero and the squared derivative errors are bounded by C/N² times sum o(j)=o(1). The pin value is unchanged. Contact is preserved because h_c+chi_N V=(1-chi_N)h_c+chi_N(h_c+V). The weighted ray work converges by dominated convergence on the far ray, with the near term unchanged. Thus compact feasible cutoffs approximate every finite-value extended field in all three objective terms. Moreover the isotropic integrated bending norm equals ||Delta V||²=||D²V||² on this completion, by G542a and the compact-support Fourier identity. Scaling amplitude by c>0 gives the exact value c² C_infty. For c=0 the objective is nonpositive with zero attained at V=0.
+
+The extended unit cell supremum is attained. For compact maximizing sequences with nonnegative objective, G431's bound -T_*(V)<=24 sqrt(c_0 q H), q=V(0)>=0, H=||Delta V||, bounds q and H by Young's inequality; it extends to the completion by G542a. On each fixed disk the affine Poincare estimate and point continuity bound the affine-intercept error and the remainder in H² and uniformly in position. The remaining slope is bounded by testing h_1+V>=0 at two opposite points in each coordinate direction of the disk, using bounded q and h_1 there. Thus the sequence is bounded in H² on every disk. Diagonal weak compactness and local uniform convergence yield a feasible V with finite global Hessian by weak lower semicontinuity. The near part of T_* converges uniformly in the sequence on shrinking intervals by the local H² C^gamma bound for gamma>1/2; on each fixed punctured interval it converges by uniform convergence. On the far ray the integrand V(s,0) is nonnegative, while the subtracted q has integrable tail O(q/sqrt L). Fatou therefore gives lower semicontinuity of T_*, allowing +infinity; the nonnegative bounded-below objective excludes infinite positive work of the limit. The limsup of the objective is at most its value. Hence the maximum in the completion equals C_infty. Strict concavity of the objective in (D²V,V(0)) on a convex feasible class implies all maximizers have the same Hessian and pin value, but does not identify all possible affine parts.
+
+For any extended maximizing unit-cell field, dilation V_l(x)=l^(3/2)V(x/l) stays feasible by the homogeneity of h_1. Its objective is l[-2T_*(V)-||Delta V||²]-l³ q². Since l=1 maximizes it over l>0,
+$$
+\boxed{-2T_*(V)-||\Delta V||²=3q²,\qquad
+\mathcal C_\infty=2q².}\tag{G542b}
+$$
+This holds also for the radial optimum by radial dilation. Equivalently the sharp finite value A_*=sup_{V feasible,V(0)=1}[-2T_*(V)-||Delta V||²] satisfies C_infty=2(A_*/3)^(3/2): scaling q by l=q^(2/3) makes the fixed-pin supremum q^(2/3) A_*, and optimizing over q>=0 proves the formula (q=0 yields no gain by contact stationarity). These are exact identities, not an elementary evaluation of A_* or C_infty.
+
+## 266. Matching sharp driven power-cell upper bound by finite-Hessian recovery (G543; stage 938)
+
+Use G528's fixed-layout prescribed-prestress driven model with one common normal stiffness k, hard shear first, E0=B+R0 coercive and R0>=0 lower order. Work on H intersect ker C_t. Assume finitely many fixed disjoint interior disks with one scalar compatible gap at each, C_(n,i)=sqrt(a_i) g_i(p_i), a_i>0. In each disk two locally parallel uncoupled isotropic KL sheets with positive constant rigidities D_1,D_2, relative rigidity D_i=(D_1^-1+D_2^-1)^-1, equal Poisson ratio within the pair, positive membrane work and fixed compatible weighted transverse gap lift (weights D_i/D_1 and -D_i/D_2). Equal Poisson ratio ensures the exact pointwise positive mean/gap bending split; more general principal systems need a separate energy liminf proof. Outside the disks arbitrary compatible global geometry is allowed, with nonnegative elastic and reference work. Local increments are allowed with compact support and bounded pure membrane shear correction, normal-invisible and preserving every contact inequality. Shear observations are the fixed two-component L² footprint averages. They vanish on the corrected increments; correction norm is bounded by the gap gradient/L² norms. Reference moments and G are lower order as in G522, with local residual equation D_i Delta²g=mu+div b_i+f_i on punctured disks, bounded L² data, and compensated pressure G421. Both reference longitudinal edges remain free. These are local mechanical compatibility/source conditions, not a prescribed global contact shape.
+
+Consider a sequence of hard driven solutions h_k at bounded forcings b_k (a fixed b is allowed); let w_k be the exact driven soft-normal, hard-shear optimizer at the SAME b_k. For R_i=sqrt(D_i/(a_i k)), assume on every fixed scaled disk
+$$
+R_i^{-3/2}g_i(h_k)(p_i+R_i\,\cdot)\rightharpoonup c_i g_*(\mathcal O_i\,\cdot)
+\quad\text{in }H²_{\rm loc},\qquad c_i\ge0,
+\tag{G543a}
+$$
+where O_i is a fixed rotation (zero amplitudes permitted). Require uniform hard pressure tails O(r^-1/2), uniformly bounded cutoff residual coefficients and the stated lower-order source bounds at all small radii for this sequence. These assumptions are on ACTUAL hard projections, not assumed shapes of soft fields. For fixed h, a full all-scale weak H² blow-up of degree 3/2 with bounded lower-order data implies the upper tail by the annular test of G475 (use the weighted gap residual and its local Hessian growth); for varying h_k at the selected scales alone that implication is not asserted. The uniform tail gives uniform hard gap growth O(r^3/2) by G479. In particular G534c gives
+$$
+||w_k-h_k||_{E0}=O(k^{-1/4}),\qquad
+||C_n w_k||=O(k^{-3/4}).
+$$
+Put V_(i,k)(y)=R_i^-3/2 g_i(w_k-h_k)(p_i+R_i y). Its Hessian L² norm on the expanding disk is bounded by the reference error estimate, and its pin value q_(i,k) is bounded and nonnegative. On every fixed scaled disk, affine Poincare and positivity of the actual soft gaps at opposite points bound the affine slope of V_(i,k), as in G542 using bounded hard scaled gap. Hence extract a diagonal subsequence V_(i,k) weakly H²_loc and locally uniformly converging to V_i with finite global Hessian, c_i g_*(O_i y)+V_i>=0 and q_i=V_i(0)>=0. This is compactness of actual soft differences, not a soft homogeneous ansatz.
+
+For precision define the positive rescaled pressure measure nu_(i,k) by nu_(i,k)(E)=R_i^(1/2) mu_(i,k)(p_i+R_i E)/D_i on each scaled disk. The punctured local equation, G543a and bounded lower sources imply vague convergence off zero to 6c_i s^-3/2 ds on the rotated positive ray (zero for c_i=0). Indeed test a fixed compact punctured smooth function in the rescaled equation; the divergence-L² work is multiplied by R_i^1/2 and the L² work by R_i^3/2, both vanishing. Weak H² convergence gives the limit Laplacian pairing of G430. Positivity and a cutoff equal to one on each compact annulus give bounded annular masses and extend distribution convergence to vague convergence. Uniform tail at physical radius r gives nu_(i,k) outer mass <=C L^-1/2 beyond scaled radius L inside the fixed cutoffs, and inner weighted moment <=C epsilon^(gamma-1/2) on scaled radius epsilon by dyadic summation for gamma>1/2.
+
+The exact driven gain is -2T_k(w_k-h_k)-E0[w_k-h_k]-k||C_n w_k||², with T_k=h_k-b_k on the shear-hard space. Cut off the SOFT gaps as in G534: the remainder is genuinely hard feasible, so T_k(w_k-h_k)>=sum_i T_(i,k)(chi_i g_i(w_k)). In the compensated formula remove the hard gap contribution by pressure complementarity, using g_i(h_k)(p_i)=0. Divide the i-th term by D_i R_i. Its fixed cutoff point coefficient is O(R_i^1/2) because q_(i,k) is bounded. On any fixed scaled annulus the integral converges to int (V_i-q_i) dnu_i by local uniform convergence and vague measure convergence (choose radii with zero limit boundary mass). The part near zero has absolute value <=C epsilon^(gamma-1/2) by the uniform local C^gamma bounds. For the far part use positivity of the ACTUAL soft gap on pressure support (there the hard gap is zero), so its contribution is bounded below by -C q_(i,k) L^-1/2. First pass to the subsequence limit on annuli, then let epsilon down to zero and L up to infinity. This gives
+$$
+\liminf\frac{T_{i,k}(\chi_i g_i(w_k))}{D_i R_i}\ge T_{c_i}(V_i)
+$$
+with rotated ray, interpreted as zero for c_i=0 and possibly +infinity otherwise. Bounded gains and the other terms' lower bounds exclude +infinity at any site; thus the V_i are finite-value completed cells of G542.
+
+For the elastic term use the pointwise positive gap/mean bending decomposition on each fixed scaled disk (equal Poisson ratio), dropping mean, membrane, outside and nonnegative reference energies. Weak lower semicontinuity of the positive isotropic bending tensor gives at least D_i R_i times the corresponding limit integral on each scaled disk. Increase the scaled disk to the plane, using its finite Hessian and G542a to equate the integrated isotropic bending work to ||Delta V_i||². The spring term is exactly sum_i D_i R_i q_(i,k)². Thus, along the selected subsequence,
+$$
+\limsup \sqrt{k}(J_{k,\infty}(b_k)-J_{\infty,\infty}(b_k))
+\le \sum_i D_i^{3/2}a_i^{-1/2}
+[-2T_{c_i}(V_i)-||\Delta V_i||²-q_i²]
+\le \mathcal C_\infty\sum_i c_i² D_i^{3/2}a_i^{-1/2}.
+$$
+The last inequality uses the proved completion equality G542, not an assumed compact recovery of an unknown infinite-domain minimizer. All extraction steps can be made on a limsup subsequence, giving the asserted upper bound.
+
+For the matching lower bound take any compact feasible test V_i in each limit cell and add epsilon times a nonnegative compact cutoff equal to one on its support. By local uniform convergence in G543a this ensures actual contact after insertion at scale R_i; outside the support the addition is nonnegative. Use the weighted gap split and exact pure membrane shear correction. Its correction norm and the gradient norms are O(R_i^3/2) for fixed tests, so quadratic correction/reference work is o(R_i), and bounded lower-order residual work is o(R_i) (linear residual bounded by the lower-order norms). Constant-principal bending pairing converges by G543a; normal spring work is exact. Sum disjoint increments, take k to infinity first, epsilon to zero second, then the supremum over compact tests. This is the driven counterpart of G436 and gives the reverse bound with precisely the same coefficient. Therefore
+$$
+\boxed{J_{k,\infty}(b_k)-J_{\infty,\infty}(b_k)
+=k^{-1/2}\mathcal C_\infty\sum_i c_i²D_i^{3/2}a_i^{-1/2}+o(k^{-1/2}).}\tag{G543b}
+$$
+All constants and limits are for fixed layout and the specified sequence. No convergence of the soft active sets, global modal simplicity, finite pressure, or global secant gap is assumed. At a zero-amplitude site the upper contribution is zero; other sites need not share amplitude or orientation. This establishes sharp transfer from a GIVEN actual hard blow-up and uniform tail, not existence/homogeneity of that blow-up. No unconditional reference exponent or numerical value of C_infty is claimed.
+
+## 267. Joint sharp power law with independent shear and competing critical modes (G544; stage 939)
+
+First note the abstract exact shear separation at a moving forcing b_k, independently of the local cell. Retain G520's bounded normal-invisible contact-lineality shear right inverse J_t on the actual shear range. At fixed normal k_n (even hard) let v_n be the driven optimizer with hard shear; by G520's exact elimination and square bounds,
+$$
+J_{k_n,k_t}(b_k)-J_{k_n,\infty}(b_k)
+=k_t^{-1}||J_t^*(b_k-v_n)||²+O(k_t^{-2})
+$$
+uniformly for bounded b_k and all normal stiffnesses. Here J_t^* is the reference adjoint; normal work is invisible to the lift. As b_k->b_* and k_n->infinity, v_n->h_* (the simultaneous hard projection at b_*) strongly by G513/G525 and nonexpansiveness. Thus the shear term has sharp coefficient ||J_t^*(b_*-h_*)||² with o(1/k_t), regardless of whether shear hardens faster or slower than normal. This avoids rescaling soft transverse fields whose energy error is dominated by shear. Combining with G543b proves a joint driven expansion with error o(k_n^-1/2+k_t^-1) at the SAME moving forcing; hard groups are omitted.
+
+Now use G528 critical-forcing sandwiches and the G543 mechanical class. Let Z be the strongly compact set of simultaneous hard G-normalized critical fields z. Require each z to have a full weak H²_loc scalar 3/2 blow-up at each interior site with amplitude c_i(z)>=0 (zero allowed), and uniform source/tail hypotheses for each fixed z. Suppose the coefficients c_i(z)² are continuous on Z. For every actual critical sequence u_k->z strongly, require its simultaneous hard driven projections h_k at the actual forcing b_k=D_s u_k/sqrt(s+R[u_k]) of G528 to obey G543a and the uniform tail/source hypotheses, with amplitudes c_i(z)/||z||_E0 at the normal spring scales R_i (rotations may differ from those of z; C_infty rotation-invariant). This scale-resolved assumption is additional and not deduced from strong global convergence. When normal already hard only the shear argument is needed.
+
+Define the G-normalized physical coefficients
+$$
+L_n(z)=\mathcal C_\infty\sum_i c_i(z)^2 D_i^{3/2}a_i^{-1/2},\qquad
+L_t(z)=||J_t^*Q_d z||²,\quad Q_d=B-dG .
+$$
+Along each actual critical subsequence G543b and the exact shear separation give the driven defect at b_k, divided by ||z||_E0² in these physical coefficients. The G528a geometric factor tends to ||z||_E0², giving the physical upper bound at that cluster. For any fixed z in Z use the same driven expansion at b_*=D_d z/||z|| and G528c, whose geometric factor tends to ||z||², to get the matching physical lower bound. Along any subsequence of relative scales k_n^-1/2/(k_n^-1/2+k_t^-1) tending to theta, maximize the lower coefficient over compact Z. Comparing with the actual cluster upper bound gives
+$$
+\boxed{d-\lambda(k_n,k_t)=
+\max_{z\in Z}\left[\frac{L_n(z)}{\sqrt{k_n}}+\frac{L_t(z)}{k_t}\right]
++o(k_n^{-1/2}+k_t^{-1}).}\tag{G544}
+$$
+This is the matching conditional power-branch law for actual physical buckling, with no relative hardening restriction and with all competing hard modes retained. Any actual critical cluster maximizes theta L_n+(1-theta)L_t; not all tied maximizers need occur. The separate maxima must not be added. If some site has c_i(z)>0 and some hard critical field has nonzero shear coefficient, the competition scale is k_t of order sqrt(k_n), with the actual coefficients selecting the mode. Neither the existence of the specified hard blow-ups nor their amplitude/profile continuity for actual projections has been proved for the free-edge reference. The result closes the cell upper/recovery step in this stated mechanical and convergence class, not the general pressure classification.
+
+## 268. Scope after G544 (stage 939)
+
+G541 solves the radial subcell exactly and proves strict improvement is possible in the full nonradial space. G542 proves equality with the finite-Hessian whole-plane completion by contact-preserving logarithmic cutoffs, attainment there and the exact pin/dilation identities. G543 proves matching sharp driven power-cell upper/lower transfer from actual hard scalar 3/2 blow-ups with uniform pressure/source bounds and compatible isotropic local mechanics. G544 adds exact independent simple averaged shear and the actual physical competing-mode coefficient via the critical-forcing sandwiches, conditional on the explicit scale-resolved projection hypotheses. The full C_infty remains variational (not an elementary number); the actual reference blow-up existence, amplitude, uniform tail and projection-profile convergence remain open. General mixed anisotropic vector cell upper bounds, arbitrary folded local contact, moving layouts, design-dependent prestress and physical validation are not settled. Fixed prescribed G, free longitudinal edges and strictly interior normal pins retained. Symbolic checks of the radial equation, interface/point work and exact coefficient executed locally; no independent continuum audit, FE, full regression, experiment or journal change.

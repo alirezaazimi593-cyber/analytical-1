@@ -125,3 +125,7 @@ Run `python verification/pressure_tail_equivalence_checks.py` (SymPy). Checks ex
 ## G537–G540 truncated-pressure identities
 
 Run `python verification/truncated_pressure_checks.py` (SymPy, assertions enabled). Checks exact square completion, redundant orthant projection, coupled quadratic trial maximum and logarithmically shifted scale limits. Not a continuum solve or proof of pressure occurrence/profile convergence.
+
+## G541–G544 power-cell identities
+
+Run `python verification/power_cell_checks.py` (SymPy, assertions enabled). Checks radial biharmonic equation, free-circle trace and jump, point coefficient balance, derivative sign formula and exact energy/dilation identities. Does not compute the unrestricted cell or independently validate continuum recovery or reference blow-up hypotheses.
