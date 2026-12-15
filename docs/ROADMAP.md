@@ -346,3 +346,7 @@ The historical entries above record the assumptions and bounds at earlier stages
 ## After G311 (stage 512)
 
 The general strict-target joint optimal-value limit is now resolved (G305), but the universal additive two-term rate is disproved on the abstract class (G310–G311). Replace the previous additive conjecture by a plate-specific force-weighted analysis: derive low-eigenvalue spectral mass and inverse-moment bounds of G308–G309 from actual Green kernels and compatible membrane lifts; check periodic box resonances, varying layout and contact; then transfer uniform rates to price. The fixed-target finite placement and general contact-localization questions above remain open. No need to assume a uniform positive minimum eigenvalue when rank grows.
+
+## After G319 (stage 526)
+
+The fixed common-space covariance and compatible-lift joint energy estimate are resolved. Actual periodic one-row membrane symbol and finite-count aliases yield G317 bounds and G318 sharp finite harmonic correction, including arithmetic footprint effects. Next derive regularity/source estimates for critical and near-critical fields of the complete contact problem, extend alias/Green estimates to coupled rows and variable supports, and transfer uniformly to optimized price via G319 or a stable-complement reduction. Do not substitute the N^-4 fixed-mode shear correction for the normal discreteness law or the global optimum. All earlier finite placement/contact open problems remain.

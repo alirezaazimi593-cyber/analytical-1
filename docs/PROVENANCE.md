@@ -288,3 +288,7 @@ Base commit 83917fdd177d8d6a74265a2aa3339c7c43a6299f (the G54 / journal Theorem 
 ## Joint count/shear continuation from 92d7100242b91c6da8f5d76910b283b446ab5ec6
 
 G305–G311 derive from G1, G2, G293 and the exact new hard-space construction, finite-rank trace comparison and scalar concave allocation in [normal–shear §§8–12](GENERAL_NORMAL_SHEAR_SATURATION.md). The standard Tikhonov filter connection is noted with an external reference; the derivations do not depend on that source or on the triangular-lattice input. No fitted data or physical validation. The example's series and crossover follow from integral bounds on sums of powers.
+
+## Common-space and strip shear continuation from c2d5caa6b5ac077b13afbb1043447aa508d29cfa
+
+G312–G319 derive from G293, G305–G309, the existing strip free-edge membrane inverse, Hilbert-space resolvent order, compact observation covariance and Fourier aliasing. Classical source conditions are background only (DOI 10.1080/01630563.2021.2007948); all mechanical comparison formulas are derived in [normal–shear §§13–19](GENERAL_NORMAL_SHEAR_SATURATION.md). No new material parameters, experimental measurements or simulation results.

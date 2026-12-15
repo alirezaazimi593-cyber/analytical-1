@@ -1023,3 +1023,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 24. Joint count and shear limit (G305–G311)
 
 [Sections 8–12 of the normal–shear theory](GENERAL_NORMAL_SHEAR_SATURATION.md#8-joint-countshear-limit-and-its-hard-constraint-g305g306-stages-502504) prove the full-field joint hard-shear price limit under strict attainability, give uniform compliance spectral-tail and force-weighted saturation criteria, and derive a closed two-parameter counterexample to a universal additive rate. The hard problem is posed on the intersection of all allowed shear kernels, not merely the support of its normal optimum. The example is abstract; physical plate-specific source and recovery estimates remain open.
+
+## 25. Common-space joint normal–shear bounds (G312–G319)
+
+[Normal–shear §§13–19](GENERAL_NORMAL_SHEAR_SATURATION.md#13-common-membrane-energy-space-and-compatible-lifts-g312g313-stages-513515) develops a fixed membrane Hilbert-space covariance, a joint resolvent bound with source regularity and arbitrary measure perturbations, actual free-edge periodic single-row symbols and discrete aliases, arithmetic-dependent shear-energy rates and a conditional whole-structure price transfer. G318 is a fixed Fourier-demand correction, not a restriction on the general model or an optimized count law.

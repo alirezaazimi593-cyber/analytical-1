@@ -355,3 +355,7 @@ The exact source sequence G179–G224 was not recovered. These are research docu
 ## Joint connector count and shear stiffness (G305–G311)
 
 The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) proves the strict-target joint hard-shear optimal-value limit, uniform compliance spectral tails and weighted saturation criteria, with an exact abstract counterexample to a universal additive two-parameter rate. Physical plate-specific rates and finite-load optimal positions remain open.
+
+## Common-space and physical row shear (G312–G319)
+
+[Normal–shear §§13–19](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives an exact common-space resolvent, general joint energy bound, physical free-edge periodic row compliance and alias formulas, arithmetic-dependent upper rates, a sharp fixed-harmonic correction and a conditional target-price enclosure. No universal optimized sharp rate is claimed.

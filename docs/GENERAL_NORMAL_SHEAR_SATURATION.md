@@ -243,3 +243,153 @@ The branches agree at a_c. In the second branch m/N->1 and h/N^q->a+1/(q+1); in 
 
 G305–G306 determine the hard-shear optimum in the general strict-target full-field model, with no assumption of membrane positivity beyond G1. G307–G309 determine what uniform spectral information is necessary for the G293 saturation expansion, rather than assuming a fixed minimum eigenvalue. G310–G311 show that the two-parameter additive conjecture of §7 cannot be a universal theorem on the abstract class. All preserve linear shear. Remaining: prove force-weighted source conditions and their sharp rate for physical plate Green operators, including rectangular footprint resonances, free boundaries, changing contact and arbitrary optimal layouts; transfer these estimates uniformly to optimized price. Exact finite-load placement and missing G179–G224 remain open. No FE, specimen tests, numerical parameter fit, or new independent proof verification. The first journal manuscript is unchanged; these are developments of the general theory.
 
+## 13. Common membrane energy space and compatible lifts (G312–G313; stages 513–515)
+
+Keep G293 hypotheses for membrane condensation at a fixed target: Q=Q0[w]+M[z] after completing the square, contact depends only on w, M coercive on the complement of its genuine rigid kernel R. Both free longitudinal edges and positive connector clearance of the reference remain. Shear is linear with two fixed nonnegative directional ratios and a bounded finite footprint observation. All work uses the full squared-energy convention. In this section t is the scalar shear multiplier of G293 (t=K tau in G298); avoid confusing it with plate thickness.
+
+**G312.** On the fixed normalized membrane Hilbert space Z=M^(1/2)R^perp set A_N=T_N M^(-1/2), J_N=A_N A_N*, C_N=A_N* A_N. The positive spectra, including multiplicities, of J_N and C_N coincide. This follows from the singular-vector correspondence; C_N has the same finite rank. The field space of C_N does not change with N. For a compatible lift z(w) with A_N z(w)=L_N w, the resolvent identity gives
+$$
+S_{t,N}[w]=\langle z,t C_N(I+t C_N)^{-1}z\rangle,\qquad
+S_{\infty,N}[w]=\|\Pi_N z\|^2,
+$$
+where Pi_N is orthogonal projection onto (ker C_N)^perp. Hence
+$$
+S_{\infty,N}[w]-S_{t,N}[w]=\langle\Pi_N z,(I+t C_N)^{-1}\Pi_N z\rangle.\tag{G312}
+$$
+The choice of lift is immaterial modulo ker C_N. Proof: insert A_N z for L_Nw in G293, use (I+t A_N A_N*)A_N=A_N(I+t C_N), then spectral decomposition. No small-eigenvalue lower bound. Incompatible directions retain the divergent t||P0 L_Nw||² term and cannot use this finite hard-energy identity.
+
+**G313.** Define continuum observation on Z and rigid coordinates r in finite-dimensional R by bounded norm-continuous maps a_p:Z->R^r and b_p:R->R^r (r is the number of retained shear channels here, not the rigid vector). Absorb the directional stiffness square roots in these maps. For a probability mu on compact P define
+$$
+U_\mu=\int a_p^*a_p\,d\mu,\quad V_\mu=\int a_p^*b_p\,d\mu,\quad W_\mu=\int b_p^*b_p\,d\mu,
+\quad C_\mu=U_\mu-V_\mu W_\mu^\dagger V_\mu^* .
+$$
+This is exact because minimizing integral ||a_p z+b_p r||² over r is a weighted least squares problem; ker W annihilates V. Equivalently C_mu=A_mu* P_(ran B_mu)^perp A_mu with A_mu z(p)=a_p z, B_mu r(p)=b_p r in L²(mu). The range of B_mu is finite dimensional and closed. For atomic mu these are exactly the G312 operators. If mu has full support in P, C_mu z=0 iff there is a single rigid r with a_p z+b_p r=0 for every p in P: the minimizing r exists and continuity upgrades almost-everywhere zero to pointwise zero. Consequently ker C_mu is contained in ker C_muN for ANY atomic measure on P. More generally full support is only needed on the common allowed support used in this comparison. A continuum-compatible lift satisfies L_p w=a_p z(w)+b_p r(w) before rigid projection at every p. It is therefore a lift for every discretization; signs of the arbitrary rigid vector can be reversed consistently. For two free parallel plates with slip v1-v2-e1 grad w1-e2 grad w2, v1=e1 grad w1, v2=-e2 grad w2 is an H¹ lift when w in H² and these membrane fields satisfy end constraints. For the completed square include M^-1 D w in the lift. This does not impose the lift on the actual displacement; it is an admissible comparison. In general networks a common lift must satisfy all edge slips simultaneously (cycle compatibility and boundary conditions); it is not automatic.
+
+If mu_j converges weakly to a full-support mu, all three blocks U,V,W converge in norm: each integrand is a norm-continuous compact-valued map on compact P and can be approximated uniformly by a finite partition of unity. The rigid Gram matrices have fixed common kernel ker W_mu contained in ker W_mu_j; on its finite-dimensional complement W_mu is positive definite, so for large j the complement is invertible with uniform lower bound. Hence C_mu_j->C_mu in norm, including the pseudoinverse term. If a,b are Lipschitz and mu_j sufficiently close, the same proof with the resolvent identity on the rigid complement gives
+$$
+\delta_j=\|C_{\mu_j}-C_\mu\|\le c W_1(\mu_j,\mu).\tag{G313}
+$$
+Here W_1 is the transport distance (infimum of expected distance over couplings); use any coupling directly to bound the three block differences. Constants depend on the fixed rigid Gram gap, observation norms and Lipschitz constants, not the discrete rank. Fixed interior translated footprint averages are Lipschitz for membrane H¹ fields (and H² plate slopes): extend to a bounded H¹ extension on a Lipschitz component, then ||v(.+h)-v||_L²<=|h| ||grad v||_L² and Cauchy-Schwarz against the fixed L² footprint. This is not a point-slope estimate. For varying shapes, orientations, boundary clips or nonsmooth stiffness ratios the stated Lipschitz bound must be replaced by the actual observation modulus. On a compact regular d-dimensional support a partition of diameter h=O(N^-1/d) with <=N cells and mass-matched representative points gives W_1<=h, provided this geometric covering bound holds. No restriction on the optimal arrangement is made by constructing one recovery rule.
+
+## 14. Joint resolvent estimate and source regularity (G314; stages 516–517)
+
+For C=C_mu and C_N=C_muN of G313, let Pi be the projection onto (ker C)^perp and z=Pi z(w). This replacement does not alter the discrete observations because ker C subset ker C_N after rigid projection. Define the total hard-continuum to soft-discrete gap, not just the fixed-layout saturation deficit:
+$$
+D_N(t;z)=S_{\infty,\mu}[w]-S_{t,N}[w]
+=\langle z,(I+t C_N)^{-1}z\rangle\ge0.
+$$
+Exactly, D_N=||(I-Pi_N)z||²+<Pi_N z,(I+t C_N)^-1 Pi_N z>. Thus count loss and finite-stiffness loss use the same lifted field and operator. For delta=||C_N-C|| and a=t^-1+delta,
+$$
+\boxed{D_N(t;z)\le 2\langle z,a(C+aI)^{-1}z\rangle.}\tag{G314a}
+$$
+Proof: scalar monotonicity in the regularization parameter gives (I+t C_N)^-1<=a(C_N+aI)^-1. Also C+aI<=C_N+(a+delta)I<=2(C_N+aI); inverse order proves the result. This comparison needs no lower spectral gap, commutativity or fixed rank. For each fixed compatible z in (ker C)^perp the right side tends to zero as a->0 by spectral dominated convergence; uniformly for norm-compact lift families by a finite net and contraction. For source z=C^(alpha/2) h, 0<alpha<=1,
+$$
+\boxed{D_N(t;z)\le 2c_\alpha\|h\|^2(t^{-1}+\delta)^\alpha,\quad
+c_\alpha=\alpha^\alpha(1-\alpha)^{1-\alpha},\quad c_1=1.}\tag{G314b}
+$$
+Proof maximize x^alpha/(1+x) with x=lambda/a. Uniform source norm on a family gives a uniform rate. In particular G313's mass-matched recovery gives O((t^-1+N^-1/d)^alpha), a general sufficient energy bound, NOT a sharp count exponent or an unconditional price rate. No source condition follows from energy-bounded w alone. This is a mechanical use of the classical Tikhonov filter/source condition (background: https://doi.org/10.1080/01630563.2021.2007948); the perturbation comparison is proved above.
+
+## 15. Actual free-edge periodic plate strip: shear compliance symbol (G315; stages 518–519)
+
+Now specialize to a mechanically explicit consequence, not an assumption of G312–G314. Two parallel isotropic Kirchhoff-Love strips periodic in x of length L, y intervals with both longitudinal edges free, one fixed interior common screw row y=y0. Fixed rectangular footprint halfwidth h in x, c in y, 0<h<L/2 and transverse rectangle strictly inside both plates. Independent in-plane fields, free relative translations; periodicity excludes nonperiodic in-plane rotation. Take membrane energy per longitudinal period length (divide physical energy by L), row Fourier inner product (1/L) integral dx, and accordingly stiffness per length. Equivalently multiply all energies and stiffnesses by L to return to total units. Use Fourier wave k_m=2pi m/L. In this application take both directional shear ratios constant positive, absorbed by a fixed invertible diagonal observation scaling (formulas below use unit ratios for readability; general constant ratios conjugate H by that scaling). Let b_y=(2c)^-1 1_[y0-c,y0+c], chi_m=sinc(k_m h), alpha=2h/L in (0,1).
+
+For sheet i with plane-stress membrane Lamé coefficients mu_i=E_i thickness_i/[2(1+nu_i)], lambda_i=E_i thickness_i nu_i/(1-nu_i²), define M_{i,k} from the exact free-edge membrane form
+$$
+M_{i,k}[U,V]=\int_{I_i}\{\lambda_i|ikU+V'|²+2\mu_i(|ikU|²+|V'|²)+\mu_i|U'+ikV|²\}\,dy .
+$$
+Assume elastic positivity mu_i>0, lambda_i+mu_i>0. Let B_i(U,V)=integral b_y (U,V)dy. For m!=0,
+$$
+H_m=\sum_{i=1}^2 B_i M_{i,k_m}^{-1}B_i^*,\qquad
+J_m=\chi_m^2 H_m.\tag{G315a}
+$$
+Incidence signs disappear in this two-sheet compliance sum. This is exact at all nonzero modes, with inverses from the existing free-edge strip Green transfer. H_m positive definite: B_i* injective for nonzero vector, inverse positive. Free relative translations remove the mean row channel, so set J_0=0 in the projected problem (do not treat the raw k=0 Green inverse as invertible).
+
+The principal limit is
+$$
+\boxed{k_m^2 H_m\longrightarrow H_*=\frac1{2c}\sum_{i=1}^2
+\begin{pmatrix}(\lambda_i+2\mu_i)^{-1}&0\\0&\mu_i^{-1}\end{pmatrix}.}\tag{G315b}
+$$
+Proof: periodic strip Korn inequality with lower-order L² term implies M_{i,k}>=C k² I on L² for large |k|, uniformly in k; equivalently apply Korn's second inequality to each Fourier mode and absorb the lower-order term. Thus k² M_{i,k}^{-1} are uniformly bounded. For smooth compactly supported vector phi(y) in the strip, k^-2 M_{i,k} phi->D_i phi in L² with D_i=diag(lambda_i+2mu_i,mu_i), since derivative terms carry at most one power of k. Compact support satisfies the natural free traction conditions; use the differential operator associated with the form. Applying the uniformly bounded rescaled inverse to this convergence gives k² M_{i,k}^{-1} D_i phi->phi. Density of these tests and uniform bound give strong convergence to D_i^-1 on L²; apply to b_y times constant vectors (no smoothness of b_y required). Integral b_y²=1/(2c) yields H_*. This proof retains the actual free edges; no infinite-plane replacement is required for the leading term. By positivity at the finitely many remaining nonzero k, constants 0<c1<=c2<infinity exist such that
+$$
+c_1 |m|^{-2}I\preceq H_m\preceq c_2 |m|^{-2}I,\quad m\ne0.
+$$
+In particular J_m has order |m|^-4 multiplied by sin²(pi alpha m) for the fixed rectangular footprint, including exact zeros. This is the spectrum in row Fourier coordinates, not the full two-dimensional elastic eigenvalue spectrum.
+
+## 16. Exact aliases for discrete row sampling (G316; stage 520)
+
+Let d(x) be the two-vector unaveraged-in-x prescribed slip demand after transverse footprint averaging and completed-square coupling (eccentric slopes retained). Its Fourier coefficients d_m define b_m=chi_m d_m; do not confuse b_m with the rigid map of §13. Suppose d in H¹(periodic row), as holds for a transverse fixed L² average of H¹ membrane field or H² slope. Then b continuous and Fourier series absolutely summable. For the continuum row after rigid projection,
+$$
+S_{\infty,\mathrm{row}}=\sum_{m\ne0:\chi_m\ne0} d_m^*H_m^{-1}d_m,\qquad
+S_{t,\mathrm{row}}=\sum_{m\ne0} b_m^*(t^{-1}I+J_m)^{-1}b_m.
+$$
+The hard series converges by the two-sided bound. Nonzero modes with chi_m=0 are unobserved, not assigned infinite cost; b_m=0 exactly.
+
+For N equally spaced sites x_j=j L/N, weights 1/N, use the discrete Fourier transform with scalar product N^-1 sum. Translation invariance gives block circulant compliance, and Fourier series of the raw covariance gives aliases (absolute convergence of J_m). For residue r modulo N, other than zero,
+$$
+J_{N,r}=\sum_{\ell\in\mathbb Z}J_{r+\ell N},\quad
+b_{N,r}=\sum_{\ell\in\mathbb Z}b_{r+\ell N},\qquad
+\boxed{S_{t,N}=\sum_{r\ne0\bmod N} b_{N,r}^*(t^{-1}I+J_{N,r})^{-1}b_{N,r}.}\tag{G316}
+$$
+The zero residue is removed by relative translations, including all its aliases. If all J in a residue vanish then b sum vanishes, and the term is zero for any t. In hard limit use J_N,r pseudoinverse; b lies in its range. The covariance and b sums include complex conjugacy for real fields; sum all positive/negative frequencies without an extra half. To derive normalization explicitly, a row kernel with coefficients J_m sampled at x_j-x_l, multiplied by 1/N in the operator, acts on e^(2pi i rj/N) by sum J_{r+lN}. Discrete b coefficients follow from the same finite character orthogonality. Thus no missing N factor. This exact expression is for a prescribed regular row, not the unrestricted optimal arrangement.
+
+## 17. Joint upper rates, arithmetic resonance and a sharp fixed-mode correction (G317–G318; stages 521–524)
+
+Define D_N=S_inf,row-S_t,N, nonnegative by G312–G314 (or by Cauchy-Schwarz on each alias block). For low modes 0<|m|<N/2 with chi_m!=0, the alias correction R_m,N=sum_{l!=0}J_(m+lN) obeys 0<=R<=C N^-4 I, using the symbol bound and |sin|<=1. For a demand with only this low mode in its residue the energy gap satisfies
+$$
+b_m^*[J_m^{-1}-(J_m+R_{m,N}+t^{-1}I)^{-1}]b_m
+\le C d_m^*H_m^{-1}d_m\min\left(1,\frac{(t^{-1}+N^{-4})|m|^4}{\sin^2(\pi\alpha m)}\right).
+$$
+Proof: normalize by J_m^(1/2), use I-(I+X)^-1<=min in quadratic norm of I and X for X PSD. For arbitrary d split at |m|<N/2 (boundary/Nyquist and zero-observable modes handled by the high or invisible part). The high part contributes at most its hard energy. D_N is a PSD quadratic form in d (Cauchy-Schwarz on each residue), so sqrt(D_N) obeys the triangle inequality and D_N<=2(D_low+D_high). Thus
+$$
+D_N\le C\sum_{0<|m|<N/2,\ \chi_m\ne0}|m|²|d_m|²
+\min\left(1,\frac{(t^{-1}+N^{-4})|m|^4}{\sin^2(\pi\alpha m)}\right)
++C\sum_{|m|\ge N/2}|m|²|d_m|².\tag{G317a}
+$$
+The mean d is removed; it does not enter either side.
+
+If alpha rational, all nonzero sine values are bounded away from zero. More generally suppose |sin(pi alpha m)|>=c |m|^-kappa on all observable nonzero m (kappa=0 for rational alpha; a Diophantine lower bound for irrationals). For d in H^(1+beta), beta>0, use min(1,x)<=x^gamma, gamma=min(1,beta/(2+kappa)), and the high tail:
+$$
+\boxed{D_N\le C\|d\|_{H^{1+\beta}}²
+[(t^{-1}+N^{-4})^\gamma+N^{-2\beta}].}\tag{G317b}
+$$
+Constants depend on fixed footprint, moduli, row and arithmetic bound, not N,t. This is a sufficient energy bound for the given row/demand; not a statement about all critical fields or optimized buckling price. For the continuum t-only gap the exact criterion for O(t^-1) for this d is
+$$
+\sum_{m\ne0:\chi_m\ne0}\frac{|m|^6 |d_m|²}{\sin²(\pi\alpha m)}<\infty .
+$$
+Indeed t D_cont(t) increases to sum b_m*J_m^-2 b_m, by monotone convergence; the two-sided H_m bounds yield equivalence with the stated series. For irrational alpha without any Diophantine lower bound one cannot deduce a power rate just from arbitrary finite Sobolev regularity. Even a smooth demand can be constructed for a Liouville alpha: select rapidly growing m_j with |sin(pi alpha m_j)|<=m_j^-j², choose d_(±m_j)=m_j^-j e for fixed real vector e, zero otherwise (start j>=3). Every finite Sobolev norm finite; at t_j=m_j^4/sin²(pi alpha m_j), the m_j channel gives D_cont>=c m_j^(2-2j), which dominates t_j^-epsilon for any fixed epsilon>0 along sufficiently large j. This is a smooth prescribed slip-demand example, not a demonstration that the optimized critical field has such arithmetic behavior. Exact resonances for rational alpha are omitted, whereas very small nonzero sine is not omitted.
+
+**G318 (sharp finite harmonic limit).** For fixed nonzero observable m, with N>2|m|, define theta_N={N alpha}. Along any subsequence theta_N->theta, dominated convergence of the alias sum using G315 yields
+$$
+N^4 R_{m,N}\to H_*\,c_m(\theta),\quad
+c_m(\theta)=\frac{L²}{4\pi^4\alpha²}
+\sum_{\ell\ne0}\frac{\sin²(\pi(\alpha m+\ell\theta))}{|\ell|^4}.
+$$
+Equivalently the series is zeta(4)-cos(2pi alpha m) Re Li_4(exp(2pi i theta)), since the odd sine contributions cancel between l and -l. It is strictly positive for observable m for every theta: if all terms vanished, the equations for l=1,2 imply alpha m integer, contrary to observability. Rational alpha with denominator q and N a multiple of q gives c_m=L² zeta(4) sin²(pi alpha m)/(2 pi^4 alpha²). Matrix resolvent expansion at the fixed positive J_m, uniformly for t->infinity and N->infinity along the subsequence:
+$$
+\boxed{
+D_{m,N}(t)=
+t^{-1}\|J_m^{-1}b_m\|²+
+N^{-4}c_m(\theta)\langle J_m^{-1}b_m,H_*J_m^{-1}b_m\rangle
++o(t^{-1}+N^{-4}).}\tag{G318}
+$$
+Proof: J_m+R+t^-1 I inverse = J_m^-1-J_m^-1(R+t^-1 I)J_m^-1+O((||R||+t^-1)²) with fixed constants. For a fixed trigonometric polynomial, all distinct nonzero modes have distinct nonzero residues for large N, so sum these formulas over observable modes; for real demands conjugate pairs are included. The crossover of the shear-energy loss in this class is t of order N^4, not necessarily the crossover of normal opening energy or optimal price. No finite-mode assumption is used for G312–G317, and G318 explicitly restricts only its sharp coefficient to fixed finite Fourier support. In particular it does not contradict the abstract nonadditivity example G311. On unrestricted N for irrational alpha the N^-4 coefficient can oscillate with theta_N; no single constant is asserted.
+
+## 18. Conditional transfer from joint energy to optimized target price (G319; stages 525–526)
+
+Return to arbitrary geometry and common support with a full-support probability mu, continuum-compatible lift for every w, and contact cone independent of membrane field. Use G293 target condensation at the prescribed sigma*. Write A_n,mu[w]=integral g_p(w)² dmu. For K>0 define the hard form F_h(K)=Q0+K A_n,mu+S_inf,mu and soft discrete F_N(K,t)=Q0+K A_n,muN+S_t,N with t=K tau. Assume K_*>0 is a feasible hard threshold for this fixed mu, K_ref>K_* satisfies F_h(K_ref)[w]>=m_ref ||w||² on H_b, m_ref>0, and the comparison is uniform on H_b unit fields:
+$$
+D_N(K_*\tau;z(w))\le e_{N,\tau}\|w\|²,\quad
+|A_{n,\mu_N}[w]-A_{n,\mu}[w]|\le \eta_N\|w\|².
+$$
+The first may follow from G314 with bounded source map on the relevant full space; it is not supplied merely by H² regularity or by G318 on a finite field family. By monotonicity in t and affinity of hard form in K,
+$$
+\boxed{
+K_N(\tau)\le K_*+(K_\mathrm{ref}-K_*)\frac{e_{N,\tau}+K_\mathrm{ref}\eta_N}{m_\mathrm{ref}}
+}\tag{G319}
+$$
+when the fraction <=1 and the recovery has <=N sites. Proof: take K equal to RHS; interpolate hard forms between K_* and K_ref to get margin e+K_ref eta; subtract the uniform soft and normal errors. No prescribed critical mode or active set. If K_* is also the global hard price of G305, subtract its global lower bound to get a two-parameter optimized-price enclosure. Otherwise G319 is only an upper bound using this chosen mu. A full-support hard optimum need not exist; then strict reference mixing and quantitative control of the resulting constants are required. Likewise compactness of a critical set alone does not ensure the uniform form estimate on all w; a stable-complement reduction and uniform near-critical estimates would be an alternative not proved here. The result is a sufficient transfer principle, not the sought universal sharp law.
+
+## 19. Status after G319 (stage 526)
+
+G312–G314 give a common fixed Hilbert-space representation and an exact, geometry-independent count/shear resolvent estimate for compatible lifts. G315–G318 identify the actual periodic free-edge one-row membrane symbol, its rectangular-footprint arithmetic zeros, exact finite-count aliases, sufficient joint regularity-dependent rates, and a sharp correction for fixed finite Fourier demands. G319 states the additional uniform conditions that turn an energy bound into a whole-structure price bound. The model retains simple linear shear and eccentricity. General optimal-location, multiple rows with interacting footprints, variable contact, nonperiodic geometry, sharp force regularity for actual critical fields, and the global sharp joint price law remain open. G315–G318 use a single uniform row only as a mechanical specialization, not as a general design restriction. No new numerical simulations, FE, fitting, or independent proof review; manuscript scope unchanged.
+
