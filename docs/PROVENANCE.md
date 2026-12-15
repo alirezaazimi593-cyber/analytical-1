@@ -333,3 +333,7 @@ G376–G381 derive from G338/G341/G366/G368/G370–G375, diffuse BV level-set lo
 
 G382–G388 derive from G1/G15/G52/G329/G377, direct simplex optimization, Kirchhoff–Love linear offset kinematics, cycle-space compatibility, positive-metric cone projection, Woodbury, compact spectral truncation, Gram pseudoinverse projection, finite active-face Rayleigh stationarity and weak compactness. Cone-constrained eigenvalue background: https://www.sciencedirect.com/science/article/pii/S0024379503005536 ; shell kinematics background https://pmc.ncbi.nlm.nih.gov/articles/PMC7248779/ . The mechanical derivations are explicit in the note. No measured data, FE, fits or independent validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
 
+## Reference Green and explicit spectral-tail continuation from 8f5bbe94ce03214d97c3d832797a5047225ae0b2
+
+G389–G394 derive from G1/G383–G388, compact mean correction, weighted cell orthogonal projections and rectangular cosine Poincare inequality (background https://link.springer.com/article/10.1007/s13324-024-00900-7), constrained first-order virtual work, exact matrix exponential, endpoint energy identity, explicit transverse polynomial test of membrane strain, Parseval and support functions of Gram ellipsoids. SymPy returned integrals 1,6/(5h),12/h^3 for phi,phi²,(phi')² and zero for the signed bending traction identity. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md). No physical numerical Green benchmark, FE or independent validation.
+

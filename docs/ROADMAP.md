@@ -391,3 +391,7 @@ Contact-induced singular normal mass is now dominated by the singular transverse
 
 General spatial normal–shear observations and a positive-reference spectral reduction now cover folded orientations without assuming membrane decoupling. Compute certified full-reference Green matrices and geometric-spectrum tail bounds for the actual reference and folded benchmarks, then apply the two-sided contact/hard spectral and price tests. Retain the fixed-count strict-near-optimum caveat. Multi-copy unilateral singular contact regularity, folded local exposure PDE, actual transition and sharp joint rates remain open.
 
+## After G394 (stage 715)
+
+The periodic full-section reference Green operator now has an exact eight-state transfer/assembly and explicit geometric and Fourier Green-tail bounds; finite spectral tests admit Loewner-safe Gram enclosures. Next evaluate the actual two-plate and folded reference Green matrices with certified arithmetic and derive nonperiodic panel kernels or quantitative non-diagonal support bounds. Preserve the ordered/adaptive limit and actual admissible lower fields. Multi-copy unilateral contact regularity, physical transition and sharp joint count/shear law remain open.
+

@@ -2018,3 +2018,189 @@ This is not equality in general because the augmented design class is larger. Fo
 
 G382 improves the irrational-width singular-contact transfer estimate with an exact algebraic coefficient, but does not close multi-copy unilateral contact regularity. G383 supplies an objective full three-dimensional normal/shear port formulation for arbitrary planar panel orientations and explicit treatment of reference-location transport. G384 gives exact rigid rank with cycles and elementary one/two/three-centroid observability counts; these are not full buckling counts. G385 gives a positive-reference cone spectral theorem with finite-port Woodbury Green inverse. G386 gives a geometry-independent compact geometric-spectrum error bound and an exact finite-contact matrix reduction including redundant hard constraints. G387 supplies two-sided uniform spectral convergence on compact bounded design sets for continuum contact and the actual full hard averaging constraints. G388 supplies certified price brackets and the precise fixed-count upper-convergence caveat. No modal ansatz, parallelism, equal thicknesses or tree assumption is needed for G385–G388 beyond their stated Hilbert/coercivity/compactness/cone assumptions. The full physical Green inverse and eigenvalue tail require evaluation or certification for a specified geometry; there is no elementary solution of all optimal coordinates. The arbitrary-eccentricity multi-copy unilateral structure, folded-wall local exposure PDE, sharp joint count/shear law and actual transition load remain open. No FE, large numerical execution, fitting, experiment or independent mathematical audit; journal manuscript unchanged.
 
+## 85. Compact positive reference corrections and the exact zero harmonic (G389; stages 692–693)
+
+Continue G383–G388 with the original prescribed nonnegative geometric work, fixed homogeneous contact, bounded objective normal/shear observations, and all actual fold/support constraints. A reference correction need not be finite rank: any bounded nonnegative compact form R_0 such that E_0=B+R_0 is coercive is admissible. In its Riesz metric the physical stability form is exactly A-D_s, A=I+S_xi,tau, D_s=R+sG; R represents R_0, not a physical connector. The proof of G385, the compact convergence of G387 and price arguments of G388 hold unchanged. For G386 replace its tail by any certified PSD approximation 0<=D_{s,h}<=D_s<=D_{s,h}+epsilon I. This generalization avoids inverting an indefinite bare operator or discarding relative rigid fields.
+
+For the explicit periodic strip construction below, take rectangular panels T_L times I_i with widths b_i>0, common longitudinal periodicity L, positive elastic membrane and bending energies, and longitudinally invariant linear folds/supports when using the assembled Fourier Green formula. Different orientations, widths, thicknesses, elastic moduli and fixed eccentricities are allowed. The reference two sheets retain both longitudinal edges free and all physical connector footprints strictly interior. Normalize ALL energies, forces and measures consistently by dx/L dy (or multiply all by L for total units). Let bar denote the longitudinal mean, and choose on the independent product of panels
+$$
+\boxed{R_0[u]=\sum_i\int_{I_i}(\rho_i|\bar v_i|^2+\eta_i|\bar w_i|^2)dy,\qquad \rho_i,\eta_i>0.}\tag{G389}
+$$
+The constants have the units needed to convert the squared displacements and transverse integration into the reference energy. The periodic elastic kernel on each panel consists of constant membrane translations and transverse affine functions of y (assuming no extra degeneracy of the positive constitutive law). R_0 is positive on this kernel and compact by Rellich, so the usual finite-kernel gap gives coercivity of E_0 by a normalized weak sequence contradiction. Restriction to any closed compatible subspace preserves this coercivity. This choice is diagonal in longitudinal Fourier modes, adds a local mass term ONLY to the zero harmonic and eliminates its pole. Neither R_0 nor the reference norm changes any actual stability constraint. If working in nonperiodic or other geometries, use a suitable coercive compact correction or the original finite-rank correction; do not assume the periodic kernel description there.
+
+## 86. Explicit geometric-work tail without computing eigenvalues (G390; stages 694–697)
+
+For a collection of rectangular panels (periodic or other closed linear supports, arbitrary spatial orientations), suppose
+$$
+G[u]=\sum_i\int_{\Omega_i}\nabla w_i^*N_i(x,y)\nabla w_i\,dA,\quad
+0\preceq N_i\preceq \bar N_i I,\quad B[u]\ge\sum_i d_i\int_{\Omega_i}|\nabla^2 w_i|_F^2dA,\quad d_i>0.
+$$
+N_i may vary measurably and need not be strictly positive. For isotropic uncoupled KL elasticity d_i=D_i(1-|nu_i|) is a valid bound. A constitutive law with membrane/bending coupling must supply its own positive Hessian bound. These inequalities are the hypotheses for the explicit constants, not new restrictions on the abstract G385 theorem. Use any reference E_0>=B that controls its kernel. The same formulas use normalized dA=dx/L dy in the periodic model. Partition the panel charts into rectangular cells Q with longest side h_Q; no physical cell boundary condition is imposed. On each cell define G_h by projecting the vector N_i^{1/2} grad w_i in L²(Q;R²) onto the at-most-two-dimensional span {N_i^{1/2} c:c constant}. Equivalently, set A_Q=int_Q N_i dA, b_Q(u)=int_Q N_i grad w_i dA. Then
+$$
+\boxed{G_h[u]=\sum_Q b_Q(u)^*A_Q^\dagger b_Q(u),\qquad 0\le G-G_h.}\tag{G390a}
+$$
+The range condition b_Q in ran A_Q follows because A_Q a=0 implies N_i^{1/2}a=0 a.e. This is a true finite-rank positive form, not a Galerkin displacement restriction. To bound its residual, use the unweighted cell mean of grad w as a competing constant in this orthogonal projection. The sharp rectangular mean-zero Poincare constant is h_Q²/pi², by the first nonzero Neumann cosine eigenvalue (or the tensor product of one-dimensional inequalities). Thus
+$$
+0\le G[u]-G_h[u]\le
+\sum_i \frac{\bar N_i}{\pi^2}\max_{Q\subset\Omega_i}h_Q^2
+\int_{\Omega_i}|\nabla^2w_i|_F^2dA.
+$$
+Consequently
+$$
+\boxed{0\preceq G-G_h\preceq\epsilon_g E_0,\qquad
+\epsilon_g=\max_i\frac{\bar N_i h_i^2}{\pi^2 d_i},\qquad
+\lambda_{r+1}(G)\le\epsilon_g,\quad
+r=\sum_Q\operatorname{rank} A_Q.}\tag{G390b}
+$$
+Here h_i is the largest cell side on panel i and lambda is in the E_0 metric. The eigenvalue statement follows by testing on ker G_h of codimension <=r in the min-max principle. For uniaxial fixed-direction resultants rank A_Q<=1 even with a spatially varying magnitude. For constant N_i, G_h is the sum of the exact cell-average gradient forms. If rectangular cell sides are <=h, a panel L_i by b_i needs ceil(L_i/h)ceil(b_i/h) cells; hence r=O(h^-2), the geometric tail is O(1/r) along this construction, with an explicit finite bound for every partition. No assertion of a sharp Weyl coefficient or general membrane-gradient geometric work. On nonrectangular charts a proven cell Poincare constant can replace h_Q/pi; no universal rectangle constant is assumed there.
+
+For the reference correction G389, partition each transverse interval into subintervals of maximum length delta_i. Orthogonally project bar v onto piecewise constants (two coordinates/cell) and bar w onto piecewise affine functions (two scalar coordinates/cell) in L². Let R_{0,h} be the sum of the corresponding squared projected norms times rho_i,eta_i. It is PSD and <=R_0. The mean Poincare inequality bounds the membrane residual by rho_i delta_i²/pi² ||bar v_i'||². For the affine projection use the explicit competitor with derivative mean bar w_i' and with matching mean bar w_i; apply Poincare twice to obtain eta_i delta_i^4/pi^4 ||bar w_i''||². If the zero-mode membrane energy controls a_{0,i}||bar v_i'||², a_{0,i}>0, and the bending energy controls d_i||bar w_i''||² separately (uncoupled reference), then
+$$
+\boxed{\epsilon_R=\max_i\max\left\{\frac{\rho_i\delta_i^2}{\pi^2 a_{0,i}},
+\frac{\eta_i\delta_i^4}{\pi^4 d_i}\right\},\qquad
+0\preceq R_0-R_{0,h}\preceq\epsilon_R E_0.}\tag{G390c}
+$$
+For isotropic membrane elasticity B_m>=a_i||eps v||², a_i=2 min(mu_i,lambda_i+mu_i)>0, one may take a_{0,i}=a_i/2. For other positive coupled forms use an explicitly established simultaneous lower bound for these derivatives or sum separate residual bounds conservatively. The finite-rank D_{s,h}=R_h+sG_h now obeys the G386 tail with epsilon=epsilon_R+s epsilon_g. If using a finite-rank R_0 keep it exactly, epsilon_R=0. Both bounds are independent of the connector stiffness, locations, contact set and actual modal multiplicity. In physical units epsilon is dimensionless after multiplying the geometric tail by s. The sharp rectangle constant follows directly from cosine separation; background https://link.springer.com/article/10.1007/s13324-024-00900-7 .
+
+## 87. Exact eight-state Green transfer for the positive full panel (G391; stages 698–701)
+
+For the G389 periodic class take k=2 pi m/L, all m in Z, with complex Fourier coefficients and real fields obtained by conjugate pairing. Use each panel's local coordinates and displacement state q=(U,V,W,theta)^T, theta=W', where U,V are membrane components and W is the transverse displacement amplitude. Introduce d=(U',V',theta')^T, so q'=F q+L d, F_{34}=1 with other entries zero, L=(e_1,e_2,e_4) in four-dimensional state coordinates. In this section L is a 4-by-3 matrix, not the longitudinal period. The exact mode energy density can be written
+$$
+q^*H q+2\operatorname{Re}(d^*Jq)+d^*K d,\qquad H=H^*,\ K=K^*\succ0.
+$$
+These matrices are obtained by substituting the physical strain vectors in the constitutive law. For isotropic uncoupled plates, the membrane density is
+$$
+\lambda|ikU+V'|^2+2\mu(|ikU|^2+|V'|^2)+\mu|U'+ikV|^2,
+$$
+and bending density is
+$$
+D(|W''|^2+k^4|W|^2-2\nu k^2\operatorname{Re}(W''\bar W)+2(1-\nu)k^2|\theta|^2).
+$$
+Add rho(|U|²+|V|²)+eta|W|² only at k=0. For example K=diag(mu,lambda+2mu,D), J_{13}=0, J_{12}=i k mu, J_{21}=i k lambda, J_{33}=-D nu k², all other J entries zero; H=diag((lambda+2mu)k²,mu k²,Dk^4,2D(1-nu)k²) plus the stated zero-mode terms. Indices start at one. General constant positive anisotropic or coupled constitutive matrices enter the same construction provided K>0. The reference is longitudinally invariant; the geometric work need not be invariant because it is NOT included in the reference inverse. For piecewise transverse coefficients use piecewise propagators and physical continuity/force equilibrium or the stated interface maps.
+
+A general mode load is int(f_q^* q+f_d^* d)dy, plus endpoint evaluation; all work is in the no-half polarized convention. Introduce the conjugate force p with
+$$
+Kd+Jq-f_d=L^*p,\qquad p'=Hq+J^*d-f_q-F^*p.
+$$
+These equations follow from integration by parts with q'=Fq+Ld: the weak internal work minus the applied distributed work is [p^*delta q] at the ends (with conjugation convention equivalently tested in the first argument). Eliminating d gives
+$$
+\boxed{
+\frac{d}{dy}\binom q p=
+\begin{pmatrix}
+F-LK^{-1}J&LK^{-1}L^*\\
+H-J^*K^{-1}J&J^*K^{-1}L^*-F^*
+\end{pmatrix}\binom q p+
+\binom{LK^{-1}f_d}{J^*K^{-1}f_d-f_q}.
+}\tag{G391a}
+$$
+Denote the 8-by-8 matrix by M_k and the forcing by f. The exact propagator and solution on a homogeneous interval are
+$$
+\boxed{z(y)=e^{(y-y_0)M_k}z(y_0)+\int_{y_0}^y e^{(y-t)M_k}f(t)dt,\quad z=(q,p).}\tag{G391b}
+$$
+For bounded variable transverse coefficients and uniformly positive K use the ordered Peano–Baker series of M_k instead: the n-fold ordered integral has norm <=(int||M_k||)^n/n!, giving absolute uniform convergence on a finite interval. Sources in q may be finite measures (in particular a legitimate W point force), giving a jump p^+-p^-=-f_q({y}); derivative-load kernels are retained as L², not illicit point observations. The actual reference force p includes the f_d term as required by weak work. The matrix is Hamiltonian in the complex symplectic pairing: its diagonal blocks are negative adjoints and its off-diagonal blocks Hermitian, ensuring reciprocal work for the homogeneous propagation.
+
+For bending with no derivative forcing, p_4=D(W''-nu k²W), p_3=-D[W'''-(2-nu)k²W']. A free end has p=0. At the left edge the outward traction is -p(a), at the right +p(b); hence a unit left-edge W load requires D[W'''-(2-nu)k²W'](a)=+1, at the right -1, exactly the existing GREEN_FUNCTION.md convention. A unit interior W load gives the positive jump of D W''' equal to one. Symbolic checks using SymPy returned zero for the p_3 identity. There is no use of a simple-root decay basis, so coalescent roots and zero k cause no division by a root difference. Evaluation of large exponential matrices can still be ill-conditioned; exact formulas are not an unconditional floating-point certificate.
+
+## 88. Closed whole-section Green assembly including arbitrary linear folds (G392; stages 702–705)
+
+For each panel/segment at fixed k, let the complete homogeneous transfer be partitioned as
+$$
+\binom{q_b}{p_b}=
+\begin{pmatrix}T_{11}&T_{12}\\T_{21}&T_{22}\end{pmatrix}
+\binom{q_a}{p_a}+\binom{h_q}{h_p},
+$$
+where the last vector is the exact distributed-load propagation from G391. T_{12} is invertible: if q_a=q_b=0 for a homogeneous solution, the positive energy and vanishing endpoint work imply the field is zero, hence p_a=0. This uses the coercive E_0 for each independent panel including k=0, not the indefinite target operator. The ODE determines p from the zero field: L^*p=0 leaves only its third coordinate and the fourth equation forces that coordinate to zero. Thus the four-by-four block is injective and invertible.
+
+Eliminating p_a gives the outward endpoint traction vector t=(-p_a,p_b)^T=K_{\partial} q_{\partial}+h_{\partial}, q_{\partial}=(q_a,q_b)^T, with the exact Dirichlet-to-Neumann matrix and load vector
+$$
+\boxed{
+K_{\partial}=
+\begin{pmatrix}
+T_{12}^{-1}T_{11}&-T_{12}^{-1}\\
+T_{21}-T_{22}T_{12}^{-1}T_{11}&T_{22}T_{12}^{-1}
+\end{pmatrix},\qquad
+h_{\partial}=\binom{T_{12}^{-1}h_q}{h_p-T_{22}T_{12}^{-1}h_q}.}\tag{G392a}
+$$
+K_boundary is Hermitian positive definite for the chosen reference: its quadratic form is exactly the energy of the nonzero homogeneous field with the given endpoints, by virtual work. Reciprocity follows from the energy identity, not post-hoc symmetrization.
+
+Stack all panel endpoints, K_b=blockdiag(K_boundary,i), h_b stacked. Let Q_k be a full-column basis of the endpoint subspace allowed by ALL physical longitudinal fold and support equations at this k. It can be obtained as the nullspace of the actual trace matrix, allowing linear k dependence from axial derivatives and arbitrary constant frame/eccentricity transformations. For instance translations use E_i(U,V)^T+n_i W, and a prescribed dihedral rotation relation uses the corresponding signed slopes about the common tangent. Do not impose equality of all local q components on differently oriented walls unless physically specified. Free independent endpoints have all four coordinates available. If the prescribed boundary force vector is F_b, constrained virtual work gives
+$$
+\boxed{
+q_{\partial}=Q_k(Q_k^*K_bQ_k)^{-1}Q_k^*(F_b-h_b).}\tag{G392b}
+$$
+For a zero-dimensional allowed subspace take q_boundary=0. The matrix inverted is positive definite on the chosen basis. Each interior field follows from G391b and p_a=T12^-1(q_b-T11 q_a-h_q). This is the full section Green response at each Fourier mode, not a finite cross-sectional displacement discretization; every transverse deformation is retained. Arbitrary cycles or branching of the fold graph cause no difficulty as long as the actual linear constraints are consistent. No use of independent edge-gap coordinates is required. End/support conditions that mix longitudinal harmonics are not diagonal in k, so G392b as a separate-mode formula must not be used for them.
+
+The general closed linear constraint reduction is nevertheless exact in any geometry with an evaluable unconstrained positive Green inverse. For the product reference Hilbert space and bounded linear constraint map T, the response to a load f in ker T is the reference-orthogonal projection of the unconstrained response onto ker T. For finite test lists of constraint functionals with Riesz vectors t_a, its Gram formula is exactly G386b with A=I. For a countable dense set of constraint tests, the projections onto the decreasing kernels converge strongly to the projection onto the true kernel: their squared norms decrease, and orthogonal projection identities make the sequence Cauchy. This yields a convergent series/Gram-limit representation for non-diagonal support constraints, but does not itself give a quantitative rate or an explicit nonperiodic physical panel Green kernel. The periodic section formula above is the explicit physical application in this stage, not an assertion that all finite-length end supports have been solved in elementary form.
+
+## 89. Certified Fourier Green tails, including shear (G393; stages 706–710)
+
+Use G389–G392 with uncoupled positive isotropic (or separately bounded) membrane and bending energies, common periodic L and constant longitudinal coefficients and fold constraints. For large nonzero k, B_i>=d_i(||W''||²+2k²||W'||²+k^4||W||²), with d_i as in G390. This implies norm bounds for W and its slopes immediately. We also obtain an explicit membrane L² high-mode bound without requiring a precomputed Korn constant. Write a_i>0 for the lower bound multiplying the squared symmetric strain; then
+$$
+B_{m,i}\ge a_i(\|ikU\|²+\|V'\|²+\tfrac12\|U'+ikV\|²).
+$$
+For |k|b_i>=1 partition the transverse interval into floor(|k|b_i) equal cells of length h with 1/|k|<=h<=2/|k|. On one cell choose phi=6t(h-t)/h³, 0<=t<=h. It is nonnegative, has integral one and vanishes at endpoints. Exact polynomial integration gives ||phi||²=6/(5h), ||phi'||²=12/h³ (checked by SymPy). Put S=U'+ikV. Integration by parts yields ik int phi V=int phi S+int phi' U. Also ||V-int phi V||<=h||V'||, by the fundamental theorem and averaging. Therefore
+$$
+\|V\|\le h\|V'\|+\frac{\sqrt{6/5}}{|k|}\|S\|+\frac{\sqrt{12}}{|k|h}\|U\|.
+$$
+Use (x+y+z)^2<=3(x²+y²+z²), sum cells, and add ||U||² to obtain the explicit conservative bound
+$$
+\boxed{\|v_k\|²\le\frac{37}{a_i k^2}B_{m,i,k},\qquad
+\|\nabla v_k\|²\le\frac{116}{a_i}B_{m,i,k}.}\tag{G393a}
+$$
+For the second bound, ||grad v||²=k²||v||²+||V'||²+||U'||², ||U'||²<=2||S||²+2k²||V||²; constants 37+1+4+74=116 suffice. The constants are not claimed sharp. This controls averaged membrane displacements and, if needed, averaged rotation transport terms from G383. No point H¹ displacement or H² slope is introduced.
+
+For any y in the closed panel interval, the fundamental theorem applied to |W|² gives |W(y)|²<=b_i^-1||W||²+2||W||||W'||. Thus the energy-dual squared norm of a unit W point load in mode k is bounded by
+$$
+\boxed{\mathcal C_{i,k}^{\rm pt}\le
+\frac1{d_i}\left(\frac1{b_i k^4}+\frac{\sqrt2}{|k|^3}\right).}\tag{G393b}
+$$
+This is valid at both free edges too, although installed connectors remain interior. No approximate infinite-plane kernel is used. For a real point load at x_0, its Fourier multiplier has modulus one under dx/L normalization, so the omitted compliance over |m|>M, M>=1, is bounded by
+$$
+\frac{2}{d_i}\left[
+\frac{(L/2\pi)^4}{3b_i M^3}
++\frac{\sqrt2(L/2\pi)^3}{2M^2}\right].\tag{G393c}
+$$
+Here sum_{m>M} m^-p<=M^(1-p)/(p-1). A gap difference at two independent panels has the sum of the two bounds in the product reference; restriction by compatible folds only decreases the dual norm. If multiple point loads act on the same panel, use the squared sum of their dual norms, or a direct matrix bound; do not blindly sum squared norms on the same panel.
+
+For a general load row in the installed-port, contact, geometric-factor or hard-test Gram, retain its exact Fourier coefficients: a linear combination of legitimate W point loads plus distributed kernels multiplying v,W,grad W,grad v in L². For |k|b_i>=1, the squared energy-dual norm of a single distributed term is bounded by its Fourier kernel squared L² norm times the corresponding constant from G393a or
+$$
+\|W\|²\le B_b/(d_i k^4),\quad
+\|\nabla W\|²\le 3 B_b/(2d_i k²).
+$$
+The latter is a safe sum of the separate bounds. Combine multiple terms on a panel by the triangle inequality in the dual norm, or by Cauchy–Schwarz across the separately controlled elastic blocks. Sum independent panel squared bounds before imposing folds. Use M large enough that |k_{M+1}| min b_i>=1. Parseval guarantees summability of the squared L² kernels, so their residual bounds converge to zero, including the averaged rotation term even when no explicit Fourier decay rate is assumed. Actual rectangular footprint coefficients have the explicit sinc factor and cell integrals; the tail of an arbitrary supplied L² kernel must itself be bounded to obtain a numerical certificate. For fixed constant kernel and interval the Fourier coefficient is an elementary exponential integral. For cell-average derivative loads use the very same L² kernel calculation; no derivative of a discontinuous cell indicator needs evaluation as an ordinary function.
+
+For a finite list of load rows B_0, denote the complete uninstalled reference Gram by K=B_0 E_0^{-1}B_0^*, where the inverse is on the compatible panel subspace. The exact Fourier sum K_M over |m|<=M is positive semidefinite and monotone, since the section space is an orthogonal direct sum in this reference. Each mode is obtained by G391–G392. If e_l(M) bounds the squared dual tail of load l by the foregoing formulas, positivity and trace bound imply
+$$
+\boxed{K_M\preceq K\preceq K_M+\Big(\sum_l e_l(M)\Big)I.}\tag{G393d}
+$$
+The statement assumes a fixed dimensional scaling of all load rows (otherwise the identity bound is expressed in the chosen scaled coordinates). The tail bound holds for the compatible folded section by restriction, so no uncoupled approximation is made to the retained modes. The exact Fourier series converges in energy for each load, and K_M converges in finite matrix norm. Installed discrete screws generally break longitudinal invariance; do NOT Fourier-diagonalize their stiffness. Instead include their weighted observations in B_0 and use G394 or G385c after forming the reference Green Gram. Contact also remains globally coupled across harmonics.
+
+## 90. Loewner-safe finite spectral certificates from imperfect Green matrices (G394; stages 711–714)
+
+This is an algebraic extension of G386 applicable to any geometry. Fix a finite list of observation rows on the full reference energy space: W (all installed weighted normal/shear rows, possibly empty in the hard problem except normal rows), D (a factor list of the positive finite-rank D_{s,h}, not the bending rigidity), L_c (finite contact inequalities), and T_h (finite exact hard constraints). Stack them as F. Let K=F F^* in the E_0 metric, i.e. the same uninstalled reference Green Gram as G393. For any finite coordinate vector y, the least E_0 norm squared of a field with Fu=y is y^*K^dagger y if y in ran K, infinity otherwise. This follows by orthogonal projection onto ran F^* and the finite Moore–Penrose formula. The joint observation image of the installed A-unit ball is exactly
+$$
+\boxed{\mathcal E_A(K)=\{y\in\operatorname{ran}K:
+y^*K^\dagger y+\|y_W\|^2\le1\}.}\tag{G394a}
+$$
+The minimizer of the reference energy also minimizes A for fixed y because connector energy depends only on y_W. All quantities are real for physical loads; complex Fourier mode pairing reconstructs the real Gram. The finite truncated spectral index on the finite contact/hard constraints is therefore
+$$
+\boxed{\mathcal V(K)=\max_{y\in\mathcal E_A(K),\ y_{L_c}\ge0,\ y_{T_h}=0}\|y_D\|^2.}\tag{G394b}
+$$
+This is equivalent to G386 but uses a single UNINSTALLED Gram, with no subtraction involving a poorly conditioned inverse of a hard-constraint Gram. It remains a finite polyhedral-cone Rayleigh problem after whitening the range of K and including the positive W cost; the same exact active-face enumeration applies.
+
+If K^-<=K<=K^+ in Loewner order, then their reference observation ellipsoids E(K)={y in ran K:y^*K^dagger y<=1} are nested. Proof: the support function of E(K) in any direction z is sqrt(z^*Kz), and support-function order implies containment of closed convex sets. For installed ellipsoids the same holds: at any fixed y with ||y_W||²<1, test membership of y/sqrt(1-||y_W||²) in the reference ellipsoid; when ||y_W||²=1 only y=0 could have zero reference norm, hence such y is impossible. Intersection with the same finite constraints preserves inclusion. Consequently
+$$
+\boxed{\mathcal V(K^-)\le\mathcal V(K)\le\mathcal V(K^+).}\tag{G394c}
+$$
+In particular take K^-=K_M, K^+=K_M+(sum e_l)I from G393d. This certificate is valid even for singular or redundant observations and does not require estimating the perturbation of a pseudoinverse at a changing rank. For fixed finite lists, the lower matrices have eventually the same range as K (they increase to it, and any persistent missing dimension would contradict positivity of K on its finite range). More quantitatively, when ||K-K_M||<=epsilon and lambda_+(K)>0 is its smallest positive eigenvalue, K_M >= (1-epsilon/lambda_+(K))K for epsilon<lambda_+. Thus scaling any feasible exact coordinate by sqrt(1-epsilon/lambda_+) yields a feasible lower-ellipsoid coordinate, even with installed W and all homogeneous constraints. The lower index converges. The upper ellipsoids converge in the sense needed for the maxima: bounded maximizing y have cluster limits in E(K) by the support function inequalities; to include the W penalty use the equivalent inequalities (z^*y)^2 <= (1-||y_W||²) z^*K^+z for every z, with ||y_W||²<=1. Passing to the limit preserves these and the finite homogeneous contact/hard constraints. The upper index converges as well. At K=0 the same conclusion is immediate. The bounds concern fixed finite test lists; no uniform rank gap across all layouts is presumed.
+
+For the actual continuum cone H and hard space X_t, the finite outer tests give a valid upper certificate
+$$
+\boxed{\mathcal R_{H\cap X_t}(A,D_s)\le \mathcal V(K^+)+\epsilon_R+s\epsilon_g.}\tag{G394d}
+$$
+Use G390 to construct D_{s,h}; for a soft problem omit hard rows and include both normal/shear rows in W. For a hard problem enumerate the actual full averaged shear dictionary, never just the purchased sites. For a true lower bound use genuinely admissible fields as in G387; V(K^-) computed with outer contact tests alone is NOT a lower bound for the continuum-constrained index. It is a lower bound for the finite-test truncated index only. For fixed finite lists increase M, then refine geometric/reference truncation and dense outer contact/hard lists, or choose M adaptively so that the finite upper error is <=1/j at level j. With the G387 lower sequence this gives convergent exact spectral brackets and the G388 price brackets under its stated strictness and count conditions. This is an ordered constructive analytical limit, not a proved uniform simultaneous rate in every index. No discretization of the positive deformation block except the certified Fourier tail, no contact active region predetermined, and all physical linear screw shear channels retained.
+
+## 91. Status after G394 (stage 715)
+
+G389 extends the positive-reference theory to compact corrections and resolves the zero Fourier harmonic without removing relative rigid modes. G390 gives explicit geometry/material bounds on the geometric and periodic reference spectral tails using weighted cell projections, without computing G's eigenfunctions. G391–G392 derive the exact full membrane/bending eight-state Green transfer, the positive endpoint stiffness and arbitrary longitudinally invariant linear fold assembly, including zero mode, different physical orientations and cycles. G393 establishes explicit high-frequency membrane and bending point/average Green bounds; G394 transfers Loewner Gram enclosures to stable finite spectral certificates without unstable pseudoinverse perturbation assumptions. The symbolic polynomial integrals and bending traction identity were checked with SymPy; no full FE, full numerical benchmark, outward-rounded physical Green evaluation or independent audit was performed. General nonperiodic panel kernels and quantitative non-diagonal support approximation, certified numerical evaluation at high exponentials, general unilateral multi-copy contact structure, actual transition loads and sharp joint count/shear laws remain open. Closed form here means exact matrix exponentials, ordered series, finite Gram matrices and rigorous convergent limits; it is not an elementary global optimizer of all screw coordinates. Journal manuscript unchanged.
+

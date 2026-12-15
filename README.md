@@ -400,3 +400,7 @@ G376–G381: diffuse/contact reconstruction and singular-mass domination, unilat
 
 G382–G388: sharpened singular-contact transfer, objective spatial normal–shear ports, exact rigid cycle rank, positive-reference full-cone spectral criterion, uniform compact spectral tail and exact finite-contact Gram reduction, two-sided continuum/hard convergence, and certified optimal-price brackets. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). The physical Green/tail evaluation and general unilateral structure remain open.
 
+## Explicit periodic reference Green and certified tails (G389–G394)
+
+G389–G394: compact positive reference, explicit material/geometry spectral tails, exact eight-state periodic panel Green transfer and folded assembly, certified membrane/bending Fourier tails, and Loewner-safe Green Gram spectral certificates. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). General nonperiodic kernels and certified benchmark evaluation remain open.
+
