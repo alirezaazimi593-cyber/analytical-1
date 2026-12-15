@@ -414,3 +414,7 @@ G412 gives exact finite shear-coordinate elimination and a fixed-normal first-or
 ## After G420 (stage 815)
 
 G417–G420 improve the fixed-layout parallel physical upper rate to O(k_n^-eta/2)+O(k_t^-1), eta>0 via local energy contraction; hard critical fields are differentiable at normal sites and the two-sheet punctured pressure has a weighted moment. Next sharpen the contraction/regularity using actual local equilibrium, determine whether hard pressure has finite mass and normal reactions are bounded, obtain matching coefficients, and extend to averaged normal and inclined/folded ports. Evaluate reference/folded Green and reaction data; G179–G224 recovery, finite placement, row/area transition, count-uniform estimates and independent audit remain open.
+
+## After G425 (stage 820)
+
+G421–G425 isolate the hard-point pressure obstruction and identify the exact directional reaction coefficient when pressure has finite mass. The general load-force integral reduces inverse normal hardening to uniform boundedness of actual soft critical reactions, not merely finite hard pressure. Next establish or refute that boundedness for the full reference plate, control pressure concentration, obtain matching coefficients, and extend to averaged normal and inclined/folded contacts. Actual reference/folded Green/reaction benchmarks, count-uniform estimates, global placement, row/area transition, G179–G224 recovery and independent audit remain open.

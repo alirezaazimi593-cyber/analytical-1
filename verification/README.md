@@ -73,3 +73,7 @@ Run `python verification/continuum_contact_hardening_checks.py` with SymPy and a
 ## Critical-field energy decay continuation
 
 Run `python verification/critical_field_decay_checks.py` with SymPy and assertions enabled for the small exact exponent transfer, slip exponent, recurrence sums and two-dimensional bending scaling checks executed during development. [G417–G420](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; the script neither validates them independently nor evaluates the physical constants.
+
+## Pressure and reaction-rate continuation
+
+Run `python verification/pressure_reaction_rate_checks.py` with SymPy and assertions enabled for weighted directional quotient, signed balance, power derivative and exact scalar cone example. These checks were executed during development. [G421–G425](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; no physical pressure evaluation or independent continuum proof audit is implied.

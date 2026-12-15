@@ -221,3 +221,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G417–G420 (stages 812–815)
 
 [Normal–shear §§118–122](GENERAL_NORMAL_SHEAR_SATURATION.md): feasible scaled affine repair, critical-field local energy decay, positive-power normal hardening upper theorem uniform in shear, improved weighted normal slip/reaction, hard point differentiability and punctured pressure moment. Small exact symbolic checks executed; sharp exponent and physical constants not evaluated.
+
+## G421–G425 (stages 816–820)
+
+[Normal–shear §§123–128](GENERAL_NORMAL_SHEAR_SATURATION.md): compensated hard pressure, infinite-pressure obstruction, exact directional finite-pressure normal/shear coefficient, soft force and pressure-atom limits, general load-force integral and iff inverse-rate criterion/power-law reaction equivalence. Small symbolic checks executed; no finite-mass or matching physical normal upper theorem.

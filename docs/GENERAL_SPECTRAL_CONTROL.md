@@ -1091,3 +1091,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 41. Critical-field decay and physical normal hardening power bound (G417–G420)
 
 [Normal–shear §§118–122](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes scale-invariant feasible affine targets, local energy contraction using actual critical minimization, a positive-power normal upper rate uniform in shear for the stated fixed finite parallel contact class, improved normal slip bound and hard-site differentiability with a punctured pressure moment. It does not assert a sharp modulus or arbitrary folded contact regularity.
+
+## 42. Hard-point reaction and load-force saturation criterion (G421–G425)
+
+[Normal–shear §§123–128](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes compensated pressure at isolated hard normal sites, infinite-pressure obstruction and exact finite-pressure directional coefficient, local soft concentration classification, and a general fixed-layout load-force integral with necessary and sufficient bounded-reaction criterion for inverse hardening and power-asymptotic equivalence. Pressure conclusions require the G420 isolated parallel disk and lift hypotheses; no sharp physical normal upper coefficient is inferred.

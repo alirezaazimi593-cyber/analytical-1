@@ -2873,3 +2873,119 @@ This weighted moment does not prove finite total pressure, an atom at the site, 
 ## 122. Status after G420 (stage 815)
 
 New: scale-invariant local affine repair preserving continuum contact with arbitrary locally positive coupled materials on compatible co-oriented parallel networks; actual critical-field energy contraction and positive-power local decay; a positive-power normal saturation upper theorem uniform in shear, improved weighted normal slip/reaction bound, and hard point differentiability with a punctured contact-pressure moment for the two-sheet disk. The normal exponent is explicitly related to the contraction constants (eta below log(q0)/log(theta)), but those constants and a useful numerical eta have not been evaluated. This is a proof of an upper power rate, not a sharp asymptotic or an exact value of F's leading power. The G417 hypotheses are substantive: fixed finite interior point sites, local common parallel charts and constant compatible contact graphs, prescribed geometric work, actual pure membrane lift and coercivity. No arbitrary inclined contact, averaged normal ports, fold/seam crossing, changing count, design-dependent prestate or global placement optimizer has been solved. G179–G224 recovery, actual reference/folded Green/reaction benchmarks, independent mathematical audit, and sharp normal/joint coefficients remain open. Journal unchanged. Executed small exact algebra checks for exponent transfer, slip exponent, seven recurrence sums and two-dimensional bending scaling; no full regression, FE, physical interval evaluation or experiments.
+
+
+## 123. Compensated pressure and the exact hard-point distribution (G421; stage 816)
+
+Continue G401/G407/G420. Fixed prescribed compact nonnegative G, bounded nonnegative B, weakly closed convex homogeneous contact cone H, fixed finite bounded point-normal and averaged linear shear ports, B+||C_n.||²+||C_t.||²>=c||.||² on H, finite simultaneous hard ceiling d. Use fixed nondimensional length, energy, load and stiffness scales; no common half in the forms. Keep all physical relative rigid modes. For the physical pressure statements assume the local two-sheet disk hypotheses of G420: parallel sheets, an isolated interior normal point p with no other local contacts, positive fixed base point weight a, gap g=w_1-w_2>=0, a pure membrane contact-lineality normal-invisible right inverse J_t for C_t, transverse-gradient G, and the G417–G420 regularity hypotheses. Multiple coincident identical normal rows may be grouped by adding their base weights. Do not treat averaged normal or inclined point-slope rows as point gaps. Both longitudinal edges of the reference sheets remain free and the disks lie strictly inside the overlap.
+
+Let z be any simultaneous hard normalized critical field and define the bounded local functional on compactly supported H² gap tests
+$$
+T(\phi)=Q_d(z,V_\phi-J_t C_t V_\phi),\qquad Q_d=B-dG,
+$$
+where V_phi changes the two transverse fields by (phi/2,-phi/2), leaves membrane fields zero, and vanishes outside the disk. Its shear observation after correction is zero. On the punctured disk T is the positive measure mu of G420c supported on the hard zero gap. Choose a smooth compactly supported cutoff chi, 0<=chi<=1, equal to one near p. Then the following identity holds for every smooth compactly supported test and, by continuity, every H² test in H²_0 of the disk:
+$$
+\boxed{
+T(\phi)=T(\chi)\phi(p)+
+\int_{x\ne p}[\phi(x)-\phi(p)\chi(x)]\,d\mu(x).
+}\tag{G421a}
+$$
+This is an exact compensated-pressure representation, including the case of infinite total pressure near p. To prove convergence, choose s with 1-eta/2<s<1 in G420c. The G408 point continuity estimate bounds |phi(x)-phi(p)| by C||phi||_{H²} rho sqrt(1+log(R/rho)), hence by C_s||phi||_{H²}rho^s near p. Away from p the measure is locally finite. The compensated integral is consequently a bounded linear functional in H². To prove equality, first let a smooth psi satisfy psi(p)=0. For a standard shrinking radial cutoff chi_R equal to one near p and supported in D_R, psi chi_R has bounded H² norm: psi=O(R), grad psi=O(1) and the first and second cutoff derivatives are O(R^-1), O(R^-2) on area O(R²). Its derivatives are supported in shrinking disks, so it converges weakly to zero in H². Thus T(psi chi_R)->0. The remaining test avoids p and T equals the punctured measure there; dominated convergence using the weighted moment proves T(psi)=int psi dmu. Apply this to psi=phi-phi(p)chi and extend by density in H²_0. There are no independent point dipoles in (G421a); the proof does not assign a point value to an arbitrary H² slope. Change of chi leaves the functional invariant.
+
+If mu has finite mass near p, define the signed effective normal reaction
+$$
+\boxed{F_p=\int\chi\,d\mu-T(\chi),\qquad T(\phi)=\int\phi\,d\mu-F_p\phi(p).}\tag{G421b}
+$$
+F_p is independent of the cutoff (difference of two cutoffs vanishes near p). The measure in (G421b) is extended by zero mass at p, a convention that makes F_p unique; adding a pressure atom at p and the same amount to the force would leave T unchanged. The sign is positive for a tensile spring reaction opposing opening in the no-half convention. If mu has infinite mass near p, no finite Radon pressure plus finite scalar point reaction can represent T on the whole disk: restricting such a representation away from p would give exactly mu. This is a genuine distinction between a bounded weak equilibrium functional and finite individual reactions. No finite-mass theorem is claimed here.
+
+## 124. Infinite pressure forces nonclassical normal saturation (G422; stage 817)
+
+For any hard normalized z with infinite punctured pressure mass at even one isolated normal site, take smooth nonnegative bumps phi_R supported in D_R, phi_R(p)=1, phi_R<=1, equal to one on a smaller disk. For small R these are supported where chi=1. By (G421a),
+$$
+T(\phi_R)=T(\chi)-\int(\chi-\phi_R)\,d\mu\longrightarrow-\infty.
+$$
+The divergence follows by Fatou for the nonnegative integrand converging to chi off p, which has infinite integral; each compensated integral is finite. The direction v_R=V_phi_R-J_t C_t V_phi_R lies in H, has zero shear, and only the normal point at p is observed, with squared norm a. For each fixed R use the exact directional trial G411a,b with D=k_n a. No k_t enters its numerator or denominator. Taking first k_n->infinity then R->0 gives
+$$
+\boxed{\lim_{k_n\to\infty} k_n[d-\lambda(k_n,k_t)]=+\infty}
+\tag{G422}
+$$
+uniformly in the sense that the assertion holds along EVERY choice of finite k_t>=1, including k_t->infinity at arbitrary speed, and also if shear is already hard. Indeed for any desired bound choose one fixed R giving the required directional coefficient and then take k_n large; the trial has zero shear. This is a lower obstruction, consistent with the upper power of G419. It does not assert that a real reference hard minimizer has infinite pressure, nor that divergence requires infinite pressure. In particular it excludes the inverse-first-power NORMAL deficit law (even on the hard-shear slice) if such a critical field exists.
+
+## 125. Exact directional reaction coefficient for finite-mass pressure (G423; stage 818)
+
+Assume every installed normal site lies in one of the isolated two-sheet disks of G421, disjoint supports, all local punctured pressures of a given simultaneous hard critical field z have finite mass near their site. Denote the signed forces of (G421b) by F_i and base weights by a_i>0. All gaps at normal sites of an admissible v are nonnegative. Let R_t(z)=J_t*Q_d z on Z_t=ran C_t. Define the coefficient for any positive channel multipliers b_n,b_t by
+$$
+L_z(b_n,b_t)=\sup_{v\in H,\ Cv\ne0}
+\frac{[Q_d(z,v)]_-²}{b_n||C_nv||²+b_t||C_tv||²}.
+$$
+If the observation range is zero take the supremum as zero. Then
+$$
+\boxed{
+L_z(b_n,b_t)=
+\frac{1}{b_n}\sum_i\frac{(F_i^+)²}{a_i}
++\frac{||R_t(z)||²}{b_t}.
+}\tag{G423a}
+$$
+Proof of upper bound: for any v in H first remove its shear observation using the lineality lift, obtaining v0 with unchanged gaps and normal observation. Let g_v be its local gap (unchanged by the pure membrane lift). Subtract the sum of V_(chi_i g_v)-J_t C_t V_(chi_i g_v), with cutoffs equal to one at their site, supported in their disk, 0<=chi_i<=1. The remaining field belongs to H intersect ker C: every affected gap is multiplied by 1-chi_i locally, all other gaps unchanged, all normal rows and shear vanish. Since z is hard-critical, its Q_d pairing with any such hard feasible field is nonnegative by the one-sided z+epsilon direction test. The removed gap increments have nonnegative pressure work by (G421b), which extends to H²_0 tests by boundedness and H² continuity. Thus
+$$
+Q_d(z,v)\ge-\sum_i F_i g_v(p_i)+\langle R_t(z),C_tv\rangle .
+$$
+Weighted Cauchy–Schwarz, using g_v(p_i)>=0, gives the upper bound. For the reverse, prescribe arbitrary nonnegative opening values q_i and arbitrary attainable tangential vector h in Z_t. Choose nonnegative shrinking gap bumps at the sites with heights q_i, correct their shear to zero with J_t and add J_t h. This is in H, has the desired normal and shear observations, and its pressure work tends to zero by finite mass and absence of an atom at p in the punctured measure convention. The pairing tends to -sum F_i q_i+<R_t,h>. The squared negative-part quotient therefore reaches the stated supremum by taking q_i=F_i^+/(b_n a_i), h=-R_t/b_t. If these are all zero the upper bound itself gives zero. This also proves invariance of R_t(z) under changing the normal-invisible contact-lineality lift (the difference is hard-feasible in both signs).
+
+Along a common scale k_n=kappa b_n, k_t=kappa b_t, G411 now gives
+$$
+\boxed{\liminf_{\kappa\to\infty}\kappa[d-\lambda(\kappa b_n,\kappa b_t)]
+\ge\sup_{z\in{\cal Z}_d} L_z(b_n,b_t).}\tag{G423b}
+$$
+For each z with infinite pressure use L_z=infinity by G422. Multiple critical modes are not selected in advance. Even if every z has finite pressure, the supremum need not be finite without a uniform bound. A positive directional coefficient excludes finite endpoint attainment. A zero coefficient does NOT by itself prove a finite endpoint, and the formula is not a matching upper bound on the deficit; it identifies exactly the directional reaction part of G25/G411. A full sharp law still needs uniform repair or control of near-critical directions. The normal term involves positive parts because opening is unilateral; replacing F_i^+ by |F_i| would incorrectly count compressive effective reactions. The shear term uses actual attainable weighted port coordinates, not raw unweighted physical forces.
+
+## 126. Soft force limits and contact-pressure concentration (G424; stage 819)
+
+Use k_n,k_t->infinity (or already hard shear). For attained normalized soft minimizers u_j, coercivity and compact G yield weak subsequences u_j->z with G[z]=1, Cz=0, B[z]=d; indeed installed loads tend to d by G401 and nonnegative B/penalties imply B[u_j]->d, total penalty tends to zero. If B has a gap off a finite-dimensional kernel in the ambient reference space, this also gives strong convergence: B[u_j-z]->0 controls the complementary norm, while weak convergence controls the finite kernel. No strong convergence is needed for the following fixed-test argument.
+
+For the local soft pressures p_j of G413b put f_j=k_{n,j}a g_j(p)>=0. Testing with the shear-corrected direction yields
+$$
+p_j(\phi)=T_j(\phi)+f_j\phi(p),\qquad
+T_j(\phi)=Q_{\lambda_j}(u_j,V_\phi-J_t C_t V_\phi).
+$$
+For already-hard shear the same identity defines the local positive measure by the hard-shear-compatible variations. T_j(phi)->T(phi) on each fixed test, by weak convergence and load convergence. Away from p this implies vague convergence of positive measures to mu: uniform local mass follows by testing a nonnegative cutoff equal to one on the compact set, then smooth approximation. In particular for chi as in G421, liminf p_j(chi)>=int chi dmu by testing smooth cutoffs avoiding p and exhausting the punctured support. Hence
+$$
+\boxed{\liminf_j f_j\ge\max(0,F_p)\quad\text{if }\mu\text{ is finite near }p,\qquad
+f_j\to+\infty\quad\text{if }\mu\text{ has infinite mass near }p.}\tag{G424a}
+$$
+If f_j->f<infinity along a subsequence, the pressure converges locally as a positive measure to
+$$
+\boxed{\mu+(f-F_p)\delta_p,\qquad f-F_p\ge0.}\tag{G424b}
+$$
+In this formula mu carries zero atom at p by convention; finite force ensures finite punctured mass. Proof: convergence on smooth tests gives T+f delta_p, positivity gives the sign of the atom and uniform local mass, and (G421b) gives the displayed measure. Thus even a finite punctured hard pressure does not prove convergence of soft force to F_p: concentration at the site can add an atom. If force is bounded but its limit is not specified, the same statement applies to each cluster subsequence. Neither a uniform bound on all soft normal forces nor the absence of an atom is established by this argument. For a sequence with unbounded f_j and finite mu, cancellation of force and pressure remains possible. All statements are local; no claim that arbitrary folded contact multipliers are positive individual measures is made.
+
+## 127. General exact load-force integral and a necessary and sufficient inverse-rate criterion (G425; stage 820)
+
+This section returns to the general G401 Hilbert cone model, without the isolated-disk hypotheses. Fix finite layout and either hold one multiplier fixed at a positive value (the other may already be hard), or use a common ray kappa b_n,kappa b_t with fixed b_n,b_t>0. Work on the corresponding closed cone with fixed hard equalities. Write L(k)=inf_{H',G=1}(A[u]+k||D u||²), where A includes fixed nonnegative elastic and fixed spring work and D is the variable observation (weighted stack on a ray). Require A+||D.||² coercive on H', compact G and finite hard ceiling d_D. The hard equality is D=0; for normal-only hardening with fixed shear, d_D=d_n(k_t), not necessarily the simultaneous d. For k>=1, minimizers exist and have a uniform reference bound since L<=d_D. Let Z(k) be their set and define r_min²(k),r_max²(k) as the minimum and maximum of ||Du||² on Z(k), attained by weak compactness and finite-rank D. Then
+$$
+\boxed{L'_+(k)=r_{\min}²(k),\qquad L'_-(k)=r_{\max}²(k).}\tag{G425a}
+$$
+For the right derivative use a minimizer at k as an upper trial at k+h, and a minimizer at k+h as a lower trial. Along h downarrow 0 the latter has weak limits in Z(k) because L is locally Lipschitz (uniform observation bound), A weakly lower semicontinuous and D finite rank. Taking limits squeezes the derivative to the minimum. The left derivative follows identically with reversed sign. In particular any selected reaction r²(t) lies between the one-sided derivatives; they agree except at at most countably many t by concavity. The monotone locally Lipschitz L tends to d_D, giving the exact integral
+$$
+\boxed{d_D-L(k)=\int_k^\infty L'(t)\,dt
+=\int_k^\infty\frac{\|f(t)\|²}{t²}\,dt,\qquad f(t)=tD u_t.}\tag{G425b}
+$$
+The squared reaction norm in the integrand is independent of the chosen minimizer almost everywhere. On the exceptional set choose any value (Lebesgue measurable after completion); no mode continuation is required. The integral is an exact identity, not a numerical quadrature prescription.
+
+Consequently
+$$
+\boxed{d_D-L(k)=O(k^{-1})
+\quad\Longleftrightarrow\quad
+\sup_{k\ge k_0,\ u\in Z(k)} k||Du||<\infty.}\tag{G425c}
+$$
+The reverse implication follows immediately by integration. For necessity concavity bounds r_max²(k)<= [L(k)-L(k/2)]/(k/2)<=2[d_D-L(k/2)]/k=O(k^-2) for large k. The same proof is uniform in an external fixed multiplier if coercivity, finite ceiling cap and the assumed rate/reaction constants are uniform in that parameter. This is a criterion for the actual variational critical forces, not just for the reactions of the hard fields. In particular finite pressure in G423 is not sufficient until boundedness of soft normal forces is proved.
+
+More generally if d_D-L(k)~A k^-alpha with A>0, alpha>0, concavity and difference quotients at (1-epsilon)k and (1+epsilon)k squeeze BOTH derivatives to alpha A k^(-alpha-1), by first taking k->infinity for fixed epsilon and then epsilon->0. Thus for every critical minimizer,
+$$
+\boxed{\|kD u_k\|\sim\sqrt{\alpha A}\ k^{(1-\alpha)/2}.}\tag{G425d}
+$$
+Conversely if the reaction norm has this asymptotic almost everywhere with the stated constant, (G425b) and elementary power integration give the original load asymptotic. For alpha=1 this identifies the sharp coefficient as the limiting squared weighted reaction norm; alpha>1 forces reactions to vanish. The finite-endpoint case has zero observations on all minimizers at every interior stiffness above the endpoint. As a check the scalar homogeneous cone x,z>=0 with B=(x-z)²+z², G=z², D=x has d=2, x=1/(1+k), deficit 1/(1+k) and f=k/(1+k), verifying all these relations exactly. It is an abstract example, not a plate calculation.
+
+## 128. Status after G425 (stage 820)
+
+New: exact compensated distribution at isolated hard point, obstruction to inverse normal saturation if punctured pressure has infinite mass, exact directional coefficient with finite pressure including unilateral signs and shear, soft force/pressure concentration classification along hard-limit subsequences, and general load-force integral with iff inverse-rate criterion and power-law reaction equivalence. The pressure identities exploit G420's actual regularity and require the isolated parallel two-sheet local geometry and compatible pure membrane shear lift. The integral and reaction-rate equivalence are general fixed-layout cone results with the stated coercivity and compactness. No universal finite pressure or uniform normal force bound has been proved; no matching upper coefficient is claimed for physical normal contact, no proof of absence of contact concentration, and no numerical exponent/force for the reference. Arbitrary inclined/folded contact, averaged normal ports, count-uniform estimates, global placement, design-dependent prestress and G179–G224 recovery remain open. Journal unchanged. Executed exact SymPy checks for weighted directional optimization, signed point balance, power derivative and the scalar cone example; no full regression, independent continuum audit, FE, physical interval evaluation or experiments.

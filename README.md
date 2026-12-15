@@ -423,3 +423,7 @@ G412–G416 (stage 811): contact-preserving exact finite shear relaxation, unifo
 ## Critical-field decay and positive-power normal hardening (G417–G420)
 
 G417–G420 (stage 815): scale-invariant affine contact repair, minimizing-field local energy contraction, positive-power normal upper rate uniform in shear for compatible coupled parallel panels, improved weighted normal slip/reaction bound, differentiability at hard sites and a punctured two-sheet pressure moment. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Exponent conservative and not numerically evaluated; sharp rates and arbitrary inclined contact remain open.
+
+## Hard-point pressure and load-force saturation criterion (G421–G425)
+
+G421–G425 (stage 820): compensated hard-point pressure distribution, infinite-pressure obstruction, exact finite-pressure directional normal/shear coefficient, soft pressure concentration and general load-force integral with iff inverse-rate criterion. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Finite physical pressure, bounded normal forces and matching upper coefficient remain open.
