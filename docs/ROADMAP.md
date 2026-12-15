@@ -358,3 +358,7 @@ The single permitted periodic row now has a joint optimized-price upper rate inc
 ## After G336 (stage 554)
 
 The full-overlap periodic two-sheet model now has a global placement-independent lower c N^-3 (or stronger c N^-2 with a bounded-density hard submeasure), and the single-row rational-width class has matching count order when tau>=c0 N^4. The shear exponent remains between the proven lower and upper powers when the hard membrane residual is nonzero. Use G333–G335 to estimate actual hard-force effort and number of reserve ports; characterize the hard transverse optimal measure, improve quadrature/normal residual rates and derive sharp joint coefficients. General networks need their own shear-invisible contact variation for G331. No universal additive law is asserted.
+
+## After G342 (stage 564)
+
+Hard normal measure uniqueness is resolved for G330-type multiplier variations; periodic symmetry is intrinsic. For the scalar-decoupling parallel plate class the transverse structure is now row atoms plus L^p area density, with no singular continuous part. Determine whether F on the saturated support generates positive area mass for actual target/geometry, or obtain a nondegenerate finite-row certificate. Derive hard-force recovery over the full shear dictionary even when the normal measure occupies only rows. Generalize exposure equation to coupled/unequal plates and prove port-specific multiplier compatibility for networks. Sharp joint rates and finite-load placement remain open.

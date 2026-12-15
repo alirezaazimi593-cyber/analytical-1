@@ -758,3 +758,130 @@ c(N^{-3}+\tau^{-1})\le K_{N,row}^\star(\tau)-K_{h,row}^\star
 $$
 for sufficiently large N,tau (without R_m>0 keep only N^-3 below). In particular the count-dominated range tau>=c0 N^4 has two-sided Theta(N^-3), not a sharp coefficient. For full-overlap placement no matching upper N^-3 is proved here; the hard measure can have area support or more complicated transverse structure. Remaining decisive tasks are sharp physical force-effort/count estimates in G333, the exact shear exponent, classification of hard optimal transverse measures, and general network local variation compatibility. The formulas contain no fitted constants; bounding constants are mechanical and certificate dependent. No numerical FE, experiments, full regression or independent proof audit was run; the first journal manuscript is unchanged.
 
+## 33. Local hard-gap equilibrium with symmetric eccentricity (G337; stages 555–556)
+
+Retain the full-field model and strict target hypotheses of G329, with frictionless initially touching contact and point normal opening, fixed finite shear footprints, prescribed prestress, and simple diagonal linear normal/shear springs. For this physical specialization take two identical isotropic Kirchhoff–Love strips, periodic x of length L, both longitudinal edges free, overlap D_c=T_L times (0,o), and P=T_L times [epsilon,o-epsilon] with fixed positive clearance. The uncoupled bending/membrane form of the reference is used: the geometric work is longitudinal bending work with prescribed equal compressive stress sigma_*; no membrane geometric work or bending/membrane coupling. Equal eccentricity e_1=e_2=e in the convention s=A_p(v_1-v_2-e_1 grad w_1-e_2 grad w_2). The directional shear ratios may be nonnegative; for the translation symmetry conclusion below they and the footprint law are translation invariant. The local argument is not restricted to one row. Use energies per longitudinal length, area measure dA=dx/L dy, normal stiffness measure xi of total per-length mass K. All distributional differential identities use dA as reference (equivalently multiply the measure equations by L for ordinary dx dy). D_s=Et_s³/[12(1-nu_p²)] is the single-plate bending stiffness, D_r=D_s/2, b=sigma_* t_s/D_s. Do not confuse Poisson ratio nu_p with the hard dual measure nu. The gap g=w_1-w_2 is nonnegative on the closed overlap.
+
+For any hard optimum xi_h and any hard zero-energy field u in H_t, L_h=Q+S_n,xi_h satisfies L_h[u]=0. On the linear hard space X_t, the functional ell(v)=L_h(u,v) is nonnegative whenever Gamma v>=0 (one-sided test u+sv), and annihilates ker Gamma by testing both signs. The global constant relative opening r0 has Gamma r0=1 and is shear invisible, because slopes vanish; it is permitted by the reference free/periodic conditions. As in G324, bound |ell(v)|<=ell(r0)||Gamma v||_infinity, extend the induced positive functional on Gamma(X_t) containing constants to C(closed overlap) by Hahn–Banach preserving norm, and use Riesz representation. There exists a positive finite measure lambda_u such that
+$$
+L_h(u,v)=\int \Gamma v\,d\lambda_u\quad(v\in X_t),\quad
+\lambda_u(D_c^{cl})=L_h(u,r_0),\quad g\,\lambda_u=0.
+$$
+The last assertion follows from v=u and nonnegative gap. On the G329 weak unit-ball hard dual fields, the mass bound is uniform since L_h bounded. No uniqueness of contact pressure or fixed active set is needed. The same construction works for the bilateral case with lambda=0.
+
+For any smooth periodic test psi compactly supported in the open transverse overlap, take delta w_1=psi/2, delta w_2=-psi/2, delta v_i=0. Then delta g=psi and delta s=0 for every footprint, since e_1=e_2 and all slope changes cancel before averaging. Extend by zero to the components, preserving essential conditions and harmless common gauges. Thus the test lies in X_t even when psi has arbitrary sign. In the symmetric plate form the bending virtual work equals the relative form D_r times the isotropic Kirchhoff bilinear form of g and psi on the overlap; integration by parts against interior tests gives D_r Delta²g. The geometric work gives +(sigma_* t_s/2) g_xx in the distributional operator (compression subtracts sigma_* t_s/2 integral g_x psi_x). Normal work gives g xi_h. Consequently
+$$
+\boxed{D_r(\Delta²g+b g_{xx})\,dA+g\,\xi_h=\lambda_u\quad\text{on }D_c.}\tag{G337}
+$$
+The first term denotes a distribution, not an a priori density; the equation implies it is a measure. Reactions at the physical overlap boundary do not enter interior tests. This is an exact equation on the entire open overlap, not an assumption of zero shear in the actual finite-stiffness model. The hard fields and optimal measure still depend on the full shear constraints, component domains and contact. The local decoupling does not imply that the global gap solves a separate boundary value problem independent of the remaining fields.
+
+The same proof applies to unequal constant isotropic plates if D_1,D_2>0, the Poisson ratios may differ (the interior isotropic differential operator is D_i Delta²), prescribed longitudinal membrane forces satisfy N_1/D_1=N_2/D_2=b, and e_1 D_2=e_2 D_1. Use delta w_1=a psi, delta w_2=-(1-a)psi, a=D_2/(D_1+D_2), D_r=D_1D_2/(D_1+D_2). Assume uncoupled membrane/bending forms as above, and an admissible global opening lift for the contact representation. Otherwise the scalar decoupling G337 does not follow; the general uniqueness theorem below does not require these coefficient equalities.
+
+## 34. Uniqueness of the hard optimal normal measure (G338; stage 557)
+
+This result uses G329 and the general local variation mechanism of G330, not the special decoupled equilibrium G337. Let P be compact and the hard optimum attained at positive finite price K_h. Assume the following multiplier-variation property: for a dense linear class of real continuous scalar tests q on P (uniform norm), for every hard critical field u in the support of a common hard dual, there is V_q u in X_t such that u+s V_q u belongs to H_t for all sufficiently small positive and negative s, and
+$$
+g_p(V_q u)=q(p)g_p(u)\quad(p\in P).
+$$
+There is no need for a uniform amplitude bound to prove uniqueness. In G330 for two parallel sheets use arbitrary real smooth q supported in the open overlap, delta w_1=qg/2, delta w_2=-qg/2, delta v_1=e_1 grad delta w_1+e_2 grad delta w_2, delta v_2=0. Then gap=(1+s q)g and all shear changes vanish. Smooth cutoff tests are uniformly dense on compact interior P (polynomial approximation in local coordinates, or periodic smooth approximation and extension). Different elastic moduli, thicknesses, eccentricities, and even nonperiodic domains are allowed if the admissible variations of G330 exist. For a multi-component network the multiplier property must be verified, including cycles and compatibility; it is not presumed.
+
+Let xi_1,xi_2 be any two hard optima. G329 supplies one common dual nu, and for nu-a.e. u both L_1[u]=L_2[u]=0. Differentiate the two nonnegative energy polynomials along the two-sided variation:
+$$
+L_1(u,V_q u)=L_2(u,V_q u)=0.
+$$
+Subtract to eliminate the entire structural form Q:
+$$
+\int q(p)g_p(u)^2\,d(\xi_1-\xi_2)(p)=0.
+$$
+Integrate over nu; the integrand on the left is measurable because it is expressed solely by the bounded observations and q. By complementarity Phi=1 for both xi_1 and xi_2 almost everywhere. Hence
+$$
+\int q\,d(\xi_1-\xi_2)=0.
+$$
+By density and the finiteness of the measures,
+$$
+\boxed{\xi_1=\xi_2.}\tag{G338}
+$$
+For K_h=0 uniqueness of the zero positive measure is immediate. No simple critical eigenvalue, finite dual support, full-support hard measure, positive membrane block, reflection symmetry, or scalar plate equation is required. This also works for an arbitrary target form Q on the energy space provided the hard price, common dual and variation conditions hold. In particular if a symmetry group preserves the full target form, contact, shear kernels and allowed normal dictionary (including cost), it sends the unique hard optimum to itself. In the periodic reference, longitudinal translations therefore enforce xi_h=dx/L times eta(y) for the UNIQUE optimum (not merely the existence of a symmetrized one). Reflection, when an actual symmetry of the full two-sheet geometry and observations, similarly implies a symmetric eta. No conclusion about uniqueness of individual critical modes or finite soft-optimal designs follows.
+
+A quantitative version for arbitrary hard-feasible xi of mass K>=K_h is available under the uniform G330 product bound. Let nu be the hard dual, L_h[u]=0 and q a real smooth cutoff test with ||q||_infty<=1. Write delta=K-K_h, Phi<=1. For nu-a.e. u, the cross work L_xi(u,V_q u)=integral q g_p(u)^2 d(xi-xi_h). Test both signs with common 0<s<=1, integrate and choose the sign of the integral. Since T_p V_q u=0 and g_p(V_q u)=qg_p(u), the integrated quadratic work is bounded above by J=C_0||q||_H²²+K||q||_infty² (use Phi<=1); this also holds for soft feasible xi at any tau. G329 bounds the integrated base energy by delta. Therefore
+$$
+2s\left|\int q\Phi\,d(\xi-\xi_h)\right|\le\delta+s²J,\quad
+\left|\int q\,d(\xi-\xi_h)\right|\le\delta+\inf_{0<s\le1}(\delta/(2s)+sJ/2).
+$$
+The second inequality uses integral (1-Phi) dxi<=delta. For delta<=J the infimum is sqrt(delta J), otherwise it is (delta+J)/2; zero cases by a limit. Thus small excess implies quantitative weak closeness to the unique hard optimum, uniformly in tau, without choosing a layout. The H² multiplier norm and normalization of q are on the physical overlap, not on the space of normal point observations alone. The rate applies to tests, not total variation convergence of atomic layouts to a diffuse optimum.
+
+## 35. Exposure regularity and exact distributional recovery (G339–G340; stages 558–560)
+
+Use the physical scalar-decoupling conditions of G337. Let nu be a common attained hard dual from G329 supported on the weak unit ball; in this section all formulas for its fields are asserted nu-a.e. Work on a compact interior transverse neighborhood of P. Uniform H² bounds for g and bounded total variation of the RHS of G337 imply
+$$
+\|g\|_{W^{3,p}(D')}\le C_p,\quad 1<p<2,\qquad
+\|g\|_{C^{1,\beta}(D')}\le C_\beta,\quad 0<\beta<1
+$$
+on every smaller compact interior substrip D'. To justify: write Delta²g=mu where mu=(lambda_u-g xi_h)/D_r-b g_xx dA is a finite signed measure locally, uniformly bounded by the contact mass estimate, the normal mass and H² norm. Localize the RHS with a smooth cutoff equal to one on a larger interior patch. The two-dimensional biharmonic fundamental solution is |x|² log|x|/(8 pi) for ordinary Lebesgue measure. Its derivatives through order three are locally L^p for p<2 (third derivatives O(1/|x|)); convolution of a finite measure with these truncated kernels has bounded W^{3,p} norm on a fixed patch by Minkowski. The difference between g and this potential is biharmonic on the larger patch; standard interior derivative estimates bound it on the smaller patch by its local L² norm, itself uniformly bounded. Use finitely many charts for the period and compact transverse region. The stated C^{1,beta} follows by taking p sufficiently close to 2 and Sobolev embedding. Second derivatives are also uniformly in every finite L^q by W^{1,p} embedding with p approaching 2. This proves only interior estimates, sufficient because clearance is fixed; no claim at the physical overlap boundary. Background fundamental solution and biharmonic regularity: https://doi.org/10.1007/s10231-021-01178-3 . The following exposure identities are derived directly.
+
+Define full exposure on the overlap by Phi(x,y)=integral g_u(x,y)^2 dnu(u). The hard dual guarantees Phi<=1 on P and Phi=1 xi_h-a.e. Derivative identity (test using smooth compactly supported functions):
+$$
+\begin{aligned}
+\Delta²(g²)&=2g\Delta²g+8\nabla g\cdot\nabla\Delta g+2(\Delta g)^2+4|\nabla²g|_F²,\\
+\Delta²\Phi&=\mathcal F\,dA-\frac{2}{D_r}\Phi\,\xi_h,\\
+\mathcal F(x,y)&=\int[8\nabla g\cdot\nabla\Delta g+2(\Delta g)^2+4|\nabla²g|_F²-2b g g_{xx}]\,d\nu.
+\end{aligned}
+$$
+The first equation is understood in distributions with g Delta²g a well-defined product of a continuous function and a finite measure. Verify it by mollifying g locally (periodic mollification in x), applying the smooth product rule, then using W^{3,p}, C^1 convergence on smaller patches, strong L^{2p} convergence of second derivatives, and weak measure convergence of Delta²g convolved with the mollifier; g times the convolved measure converges distributionally by uniform convergence and uniformly bounded measure mass. The contact contribution cancels exactly since g lambda_u=0. All residual terms are uniformly L^p on compact interior sets for each 1<p<2. Weakly measurable derivative integrands can be realized by smooth local convolutions and strong local L^p limits; integrate using the uniform estimates and finite dual mass. No measurable selection of lambda_u is required: its term has already vanished field by field.
+
+Since Phi xi_h=xi_h on all of P (and xi_h=0 outside),
+$$
+\boxed{\xi_h=\frac{D_r}{2}\big(\mathcal F\,dA-\Delta²\Phi\big)\quad\text{on the open overlap}.}\tag{G339}
+$$
+Here Delta²Phi denotes the distribution represented by a measure with the dA convention, not necessarily an ordinary function. This is an inverse mechanical identity for the optimal measure from a hard dual exposure; it does not calculate the hard dual fields without solving the original constrained problem. It is valid for any common hard dual and any hard optimum and independently yields uniqueness under G337. G338 is more general because it needs neither this PDE nor regularity.
+
+Now periodic translation symmetry gives the unique xi_h=dx/L d eta(y). The hard dual need not itself be translation invariant; average its exposure in x, defining
+$$
+\phi(y)=\int_{\mathcal H_t}\frac1L\int_0^L g_u(x,y)^2 dx\,d\nu(u).
+$$
+Thus phi<=1 on the permitted interval I=[epsilon,o-epsilon], and phi=1 eta-a.e. (hence on S=supp eta by continuity). Let F(y)=L^-1 integral mathcal F(x,y) dx. Periodicity cancels the x derivative terms in the average of Delta²Phi, giving
+$$
+\boxed{\phi^{(4)}=F(y)\,dy-\frac{2}{D_r}\eta,\qquad
+\eta=\frac{D_r}{2}(F\,dy-D\phi''').}\tag{G340a}
+$$
+An equivalent expression, useful for computing transverse forces, is
+$$
+\boxed{
+F(y)=\int_{\mathcal H_t}\frac1L\int_0^L
+[8g_y g_{yyy}+6g_{yy}²-4g_{xx}g_{yy}-2g_{xx}²+2b g_x²]\,dx\,d\nu(u).
+}\tag{G340b}
+$$
+Derive by taking four y derivatives of g², substituting G337 for g_yyyy, and integrating the g g_xxyy, g g_xxxx, g g_xx terms by parts in x. Apply the same mollification proof as above; both expressions agree as L^p functions. In particular F is in L^p on a neighborhood of I for every 1<p<2. A distribution whose fourth derivative is a finite measure on an interval has a representative phi in C², phi'' locally Lipschitz and f=phi''' in BV_loc: integrate the measure once to a BV primitive, then integrate three more times, differing only by a polynomial of degree at most three. The third derivative has one-sided traces and a finite variation measure across the entire closed permitted interval because it lies in the interior overlap. This regularity follows from the mechanical equation even for arbitrary singular contact pressures and arbitrary optimal eta; it is not imposed on eta.
+
+## 36. Intrinsic row/area decomposition: exclusion of singular continuous transverse mass (G341; stages 561–562)
+
+Let S=supp eta subset I, compact. At an interior point y of I in S, phi(y)=1 and phi<=1 locally imply phi'(y)=0, phi''(y)<=0. At every interior accumulation point of S, phi''(y)=0 (use phi'(y_j)=0 along distinct support points and differentiability of phi'). At a point y which is accumulated by S on BOTH sides, one-sided traces f(y+), f(y-) of f=phi''' vanish. Indeed phi'(y+h)=phi'(y)+h phi''(y)+integral_0^h (h-t) f(y+t)dt, with the oriented integral also for h<0. Since phi'=phi''=0 at y, the expansion is phi'(y+h)=f(y+)h²/2+o(h²) for h>0, and analogously f(y-) on the left. Sequences of interior support points with phi'=0 approaching from both sides give the assertion.
+
+All points of S except the bilateral accumulation set are countable: each with a missing one-sided neighborhood is an endpoint of a complementary interval or an isolated point (complement open with countably many components); include the two permitted endpoints. Thus every non-atomic part of eta is concentrated on the bilateral accumulation set, where f is continuous in the precise BV representative and equals zero. Use the standard BV locality property: the diffuse part of Df gives zero total variation to any level set of the precise representative f (Ambrosio, Fusco and Pallara, Functions of Bounded Variation and Free Discontinuity Problems, Proposition 3.92; equivalent consequence of the BV coarea/chain rule). At these points f has no jump, so the whole Df vanishes there as a restricted measure. This property does not say that the derivative vanishes on an arbitrary set where the function is only Lebesgue-a.e. zero. Applying it to (G340a) proves that the non-atomic part of eta is absolutely continuous, with its density determined almost everywhere by the residual F on S. In detail, on the bilateral accumulation set Df=0, and the omitted set is countable and has zero Lebesgue mass; outside S eta=0. At a point y the atom of Df is f(y+)-f(y-), because F dy has none. Therefore
+$$
+\boxed{
+\eta=\rho(y)dy+\sum_j k_j\delta_{y_j},\qquad
+\rho(y)=\frac{D_r}{2}F(y)\mathbf1_S(y)\quad\text{a.e.},\qquad
+k_j=\frac{D_r}{2}\big(f(y_j-)-f(y_j+)\big)>0 .
+}\tag{G341}
+$$
+Here rho>=0 belongs to L^p(I) for every 1<p<2, the distinct y_j are at most countable, and sum k_j+integral rho=K_h. Every atom is an isolated support point or an endpoint of a complementary interval, or a permitted endpoint; it cannot be a bilateral accumulation point of S. Traces at permitted endpoints use the physical interior neighborhood, so the formula applies there too. There is NO singular continuous transverse measure. No initial assumption of a density, finite rows, or regularity of contact pressure was used. The standard BV locality fact can also be checked by the chain rule for clipped scalar functions and coarea; it is not a new result of this research.
+
+For the full optimum this yields a decomposition into longitudinal rows and a true area density:
+$$
+\boxed{d\xi_h=\frac{dx}{L}\rho(y)dy+\sum_j k_j\frac{dx}{L}\delta_{y_j}(dy).}
+$$
+The row weights are per-length stiffness masses in the present convention. Any portion of S with positive length where F>0 a.e. contributes area mass; if S has zero length the measure is purely atomic transversely. An absolutely continuous component need not have an interval as its support, and purely atomic need not mean finitely many rows. These distinctions are important: G341 excludes a Cantor *measure* component, not all possible complicated support sets or countably accumulating rows.
+
+A finite-row sufficient criterion is that all interior support points have strictly negative phi'' and that neither permitted endpoint is an accumulation point of S. Compactness and the preceding accumulation test then imply finiteness. More quantitatively if phi''<=-kappa<0 at every interior support point and L_2 is a Lipschitz constant for phi'' on I, any two interior support points are separated by at least kappa/L_2 (if L_2=0 at most one). Otherwise phi''<0 between them, contradicting phi'=0 at both. Thus at most 1+floor(|I| L_2/kappa) interior rows plus two endpoints; an infinite sequence cannot escape to a permitted endpoint under this uniform separation. This is a diagnostic, not an assertion that the reference satisfies strict curvature for all parameters.
+
+## 37. Consequences for count rates and generalization (G342; stages 563–564)
+
+For G337/G341, if the computed residual gives integral rho>0, then there exists a bounded nonzero area-density submeasure of xi_h (truncate rho at a finite level). Apply G331b with d=2:
+$$
+\boxed{K_{N,\mathrm{overlap}}^\star(\tau)-K_h\ge c N^{-2}\quad\text{if }\int_I\rho>0.}\tag{G342a}
+$$
+If rho=0 and K_h>0, the universal full-overlap lower c N^-3 of G331c still holds; a pure row optimum alone does not establish a matching upper rate. In particular the hard shear space uses observations throughout P, not just the normal-support rows. Even a finite normal row measure may require off-row shear reserve ports for recovery (G333–G335); G328 is not a proof of a matching unrestricted-overlap upper bound. If the hard membrane residual R_m of G332 is nonzero, add a reduced positive c tau^-1 to these lower bounds in the strict joint regime. The actual choice between positive area mass and pure rows for given physical parameters requires solving or certifying the hard fields and F on S. No sharp coefficient, numerical location, finite row count, or sharp shear exponent is claimed from this classification.
+
+The proof of G338 is geometry independent once the multiplier variation is available. For a general multi-component dictionary, a sufficient abstract condition is: for every q from a uniformly dense test class on the PORT dictionary (which may include connector-type labels, not merely coordinates), there exists a two-sided hard-compatible variation scaling each normal observation by q(p). Then the same uniqueness proof applies verbatim. A common spatial multiplier that cannot distinguish multiple connector types proves equality only of the corresponding projected measures, not of each type-specific measure. Graph cycles, component rotations and mixed normal directions may obstruct the full property. The scalar structure G337–G341 is proved for the stated parallel-plate decoupling class; extending it to unequal incompatible eccentricities or general folded networks would require an appropriate coupled exposure equation and a measure-locality analysis. No assumption about a particular optimal mode, equal weights, chosen row geometry, finite harmonic expansion or fixed contact active set was introduced. All results use the simple linear shear law. No FE, full numerical execution, experiments, fitted data or independent proof review were performed. The journal manuscript remains unchanged.
+

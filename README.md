@@ -367,3 +367,7 @@ The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATI
 ## Two-sided hard-price bounds and force recovery (G329–G336)
 
 [Normal–shear §§26–32](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) establishes a hard dual and exact excess identity, unrestricted-overlap periodic count lower bound, finite-shear residual lower bound and general finite-site hard-force recovery with optimal certificate weights. No membrane lift or full-support hard optimum required for recovery; sharp physical joint coefficients remain open.
+
+## Hard optimum uniqueness and intrinsic row/area structure (G337–G342)
+
+[Normal–shear §§33–37](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) proves unique hard normal measure under the shear-invisible multiplier variation, and an exposure-based row/area decomposition without singular continuous transverse mass for the scalar-decoupling periodic parallel-plate class. Positive area mass gives an unrestricted-placement N^-2 lower bound. Actual support and sharp upper rates remain open.

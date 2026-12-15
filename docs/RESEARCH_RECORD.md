@@ -165,3 +165,7 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 ## G329–G336 (stages 542–554)
 
 [Normal–shear §§26–32](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes hard dual attainment and exact excess identity, concentration-based count lower bounds including unrestricted overlap, a finite-shear residual lower bound, approximate hard-force certificates and exact common weight allocation, and quantitative finite-site full-field recovery. Single-row matching count order at sufficiently high shear; sharp global joint law remains open.
+
+## G337–G342 (stages 555–564)
+
+[Normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md) proves local hard-gap equilibrium, general multiplier-based uniqueness and quantitative weak recovery, full exposure measure reconstruction, transverse row/area decomposition excluding singular continuous mass, and the stronger global N^-2 lower when area mass is present. No finite row or actual density claim without solving hard fields.

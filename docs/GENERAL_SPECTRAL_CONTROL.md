@@ -1035,3 +1035,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 27. Two-sided hard-price bounds and force recovery (G329–G336)
 
 [Normal–shear §§26–32](GENERAL_NORMAL_SHEAR_SATURATION.md) gives attained hard duals, an exact excess identity, layout-independent count lower bounds via shear-invisible masks (including c N^-3 on the entire periodic overlap), a finite-shear reaction lower bound, and arbitrary-support full-field hard-force recovery with an exact common reserve allocation. The latter avoids assuming a membrane lift or full-support hard optimum. Sharp physical joint rates remain open.
+
+## 28. Uniqueness and intrinsic hard-measure structure (G337–G342)
+
+[Normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md) proves uniqueness of the hard optimum under the general G330-type multiplier variation (no periodicity or equal plates required), quantitative weak concentration, and a full-overlap exposure equation for the symmetric/compatible parallel-plate class. In the periodic case the transverse measure has only row atoms and an absolutely continuous density in every L^p, 1<p<2; singular continuous mass is excluded by BV locality. The density and row masses follow from the exposure residual and third-derivative jumps. A positive area component enforces a global N^-2 lower bound. Actual support selection and sharp upper rates remain open.

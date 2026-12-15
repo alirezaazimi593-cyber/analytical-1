@@ -300,3 +300,7 @@ G320–G328 derive from G293, G305, G312–G319, positive-form Cauchy–Schwarz,
 ## Hard dual and force recovery from 4dbad6f33370045a4dc6d9a34af2afeb0dfc6488
 
 G329–G336 derive from G1/G2/G52, G305/G306 and G328, weak compactness, shear-invisible product variations, smooth occupied-cell masks, quadratic line tests, bipolar separation and convex perspective minimax. Background references are explicitly distinguished from the derived results. No new fitted data, numerical simulations, experiments or external validation. [Full derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
+
+## Hard-measure uniqueness and structure from d11e623f06b03e9246f0ddbbd80c91341d2d3357
+
+G337–G342 use G329–G331, hard contact reaction extension, exact shear-invisible gap variations, local biharmonic measure regularity, exposure product identity and standard BV diffuse level-set locality (Ambrosio–Fusco–Pallara Prop. 3.92). Fundamental solution background DOI 10.1007/s10231-021-01178-3. New mechanical identities and uniqueness proof are given in [normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md). No measured or fitted parameters, FE or independent verification.
