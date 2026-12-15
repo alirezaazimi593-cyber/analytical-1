@@ -511,3 +511,7 @@ Stages 917–922: physical driven-field energy contraction and positive normal c
 ## Actual-critical projections, exact pressure multipliers and sharp coupled kernel (G528–G532)
 
 Stages 923–927: exact critical-forcing load sandwiches without uniform profile convergence; necessary and sufficient local finite pressure for hard multiplier attainment in compatible patches; sharp full-plane radial defect and improved coupled threshold; conditional sharp joint load coefficient via actual-critical-forcing hard projections; separate reaction convergence via mixed normal-hard projections. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#248-exact-critical-forcing-sandwich-without-uniform-profile-convergence-g528-stage-923) · [Checks](verification/critical_projection_checks.py). Individual physical pressure finiteness remains open.
+
+## Physical pressure-tail / driven-cap equivalence (G533–G536)
+
+Stages 928–931: scale-resolved pressure lower tests, global hard-driven projection upper moduli, necessary and sufficient uniform pressure-tail / driven-cap upper powers (including the finite-mass endpoint), and physical load order bounds through actual-critical-forcing projections with simple shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#254-scale-resolved-lower-bound-for-a-driven-hard-pressure-g533-stage-928) · [Checks](verification/pressure_tail_equivalence_checks.py). Compatible local disks and stated source bounds are required; actual reference exponent remains open.

@@ -265,3 +265,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G528–G532 (stages 923–927)
 
 [Normal–shear §§248–253](GENERAL_NORMAL_SHEAR_SATURATION.md): exact critical-forcing sandwiches, pressure multiplier equivalence, sharp whole-plane kernel, projection-based sharp joint load coefficient and separate reaction limits. Algebra checks executed; physical individual finiteness and divergent sharp laws remain open.
+
+## G533–G536 (stages 928–931)
+
+[Normal–shear §§254–258](GENERAL_NORMAL_SHEAR_SATURATION.md): driven pressure lower/upper estimates, uniform tail-cap equivalence including inverse endpoint, actual-critical projection load rate and uniform necessary critical pressure bound. Exact algebra checks executed; actual physical exponent and sharp divergent coefficient remain open.

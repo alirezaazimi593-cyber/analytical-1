@@ -6275,3 +6275,118 @@ Each limit is along a critical subsequence u_k->z for the corresponding finite s
 ## 253. Scope after G532 (stage 927)
 
 G528 gives exact upper/lower critical-forcing inequalities without uniform driven-profile convergence. G529 identifies exact hard multiplier sets from finite compatible local pressure, including their necessity and minimum-norm finite matrix solution. G530 obtains the sharp whole-plane radial defect and weakens the sufficient coupled finite-pressure contraction threshold. G531 derives the physical sharp coefficient using only individual finite pressure of actual-critical-forcing simultaneous hard projections, with G487b source hypotheses and compatible local/shear lifts; G532 uses additional normal-hard mixed projections to identify both physical reaction limits independently of relative speeds. No unconditional individual pressure finiteness or sharp divergent physical coefficient, actual reference numerical evaluation, moving-layout/count theorem, design-dependent prestress, unrestricted folded contact, independent continuum audit, FE, experiment or journal change. Local symbolic checks and the numerical root of xi tanh xi=1 were executed, not a full regression.
+
+
+## 254. Scale-resolved lower bound for a driven hard pressure (G533; stage 928)
+
+Retain the general G517 driven formulation on the working cone H'=H intersect X, where X contains fixed hard equalities, A0=I_X plus fixed finite port work, and the variable normal group C_n has multiplier k>=1. All norms and Riesz pairings use E0=B+R0 as in G522; the reference correction is not an installed spring. Fixed prescribed G, full mechanically compatible fields, fixed layout, and simple averaged linear two-component shear are retained. In the physical statements below assume the G475/G529 disjoint interior disks with independent continuous H² gap coordinates, all observed at the site by N_i g_i(p_i) with injective N_i, and true compatible compact gap lifts preserving all other contact constraints, with bounded shear correction preserving every fixed shear observation (including hard shear). Local cones may be orthants or the fixed full-dimensional pointed cones of G475 with compatible lifts. Both longitudinal edges of the reference pair stay free. No edge or slope point observation is used.
+
+Let h be the unique normal-hard driven maximizer at b, T=A0 h-b its residual, and mu_i its positive dual punctured pressure on disk i. Let T_i denote the residual on shear-corrected compact gap lifts. Complementarity and the compensated representation of G421/G475 are assumed or obtained by their weighted moment proof; in G522's physical class that moment follows from its local hard energy decay and the annular test of G420. For the more general cone, test an interior cone vector to bound the total variation by a fixed multiple of the positive pairing, as in G475. Choose a fixed nonnegative smooth cutoff chi_i equal to one on B_R0 and supported inside the compatible disk. Let e_i be a fixed interior vector of the local cone, so e_i dot dmu_i controls total variation from below. Put
+$$
+M_i(R)=\int_{R<|x-p_i|<R_0} e_i^T\,d\mu_i,\quad
+\psi_R(x)=(1-|x-p_i|^2/R^2)_+^2.
+$$
+Use the lifted gap increment v_R corresponding to e_i psi_R. Its gap is nonnegative; it lies in H', is invisible to all fixed ports, changes no other normal site, and C_n v_R has squared norm a_i=||N_i e_i||²>0. By scaling and the bounded compatible lift A0[v_R]=||v_R||²<=b_i/R² for a fixed b_i>0. (If additional fixed finite works are present, require invisibility or include a uniform bound on them in b_i.) The compensation identity implies
+$$
+F_R=-T(v_R)=\int (\chi_i-\psi_R)e_i^T d\mu_i-T_i(\chi_i e_i)
+\ge M_i(R)-T_i(\chi_i e_i).
+$$
+All integrals here are compensated, not separate infinite masses. Testing h+t v_R in the driven soft objective and maximizing the exact scalar quadratic over t>=0 yields
+$$
+\boxed{
+J_k(b)-J_\infty(b)\ge
+\frac{(F_R)_+^2}{A_0[v_R]+k a_i}
+\ge \frac{(M_i(R)-T_i(\chi_i e_i))_+^2}{b_i/R^2+k a_i}.}\tag{G533a}
+$$
+No normalization denominator is needed for the driven problem. The optimizing amplitude for the first bound is (F_R)_+/(A0[v_R]+ka_i). The bound also holds for arbitrary finite or hard fixed shear stiffnesses because their work is preserved. The signs use T=A0 h-b. In particular at k=R^-2,
+$$
+\boxed{M_i(R)\le |T_i(\chi_i e_i)|+
+\sqrt{(b_i+a_i)R^{-2}(J_{R^{-2}}(b)-J_\infty(b))}.}\tag{G533b}
+$$
+These are scale-by-scale bounds, valid without a homogeneous tangent or a power law. They are uniform on bounded forcing families with fixed lift and uniformly bounded cutoff residuals. For h hard-normal with arbitrary fixed shear, T_i cutoff work is bounded uniformly by ||h||+||b|| because the cutoff lift has zero shear; scaling stationarity gives ||h||<=||b||. With other exactly hard groups the pairings are taken on X. No proof of individual finite punctured mass is needed.
+
+For a scalar isotropic gap with relative rigidity D_r and weighted displacement split of G426, e_i=1, A0[v_R]=D_r(64 pi/3)/R²+O(1) under the lower-order reference and lift assumptions (no membrane-bending principal cross terms in this coefficient calculation). If M_i(R)~c_mu R^-sigma, 0<sigma<1, the compensated layer integral of G433 gives F_R~c_mu I_sigma R^-sigma with I_sigma=8/[(2-sigma)(4-sigma)]. Setting R=l/sqrt(k) and optimizing l gives the same explicit coefficient as G433b, now for J_k-J_inf rather than the physical Rayleigh quotient:
+$$
+\liminf k^{1-\sigma}(J_k-J_\infty)\ge
+(c_\mu I_\sigma)^2\sigma^\sigma(1-\sigma)^{1-\sigma}
+a_i^{\sigma-1}(64\pi D_r/3)^{-\sigma}.
+$$
+This scalar coefficient is a lower bound from a particular radial trial, not the sharp contact-cell coefficient. G533a itself is valid for the compatible vector class without isotropy.
+
+## 255. Global driven upper bound from the hard pressure alone (G534; stage 929)
+
+Use G533's fixed compatible disks, cutoff lifts and hard driven maximizer h. For an arbitrary feasible soft field w in H', let r=||C_n w||, H0=||w-h|| in E0. Define W(R)>=1 to bound the cutoff residual coefficients, the pressure masses on R/2<|x-p_i| inside the fixed cutoffs, and the weighted inner moments
+int_(s<R/2) (s/R)^gamma d|mu_i| for some fixed 0<gamma<1, summed over the finite sites. Let M(R) bound the absolute hard pointed gap amplitudes on B_R(p_i). This notation M(R) is distinct from the tail M_i(R) in G533. Require the compensated representations (G421/G475); no finite total pressure is assumed. Then
+$$
+\boxed{-T(w-h)\le C W(R)(r+R H_0+M(R)).}\tag{G534a}
+$$
+Proof: T(h)=0 by scaling; subtract from w the lifted cutoff gaps chi_i g_i(w). The remainder is truly hard-normal feasible with the same fixed hard constraints, so T(w)>=sum_i T_i(chi_i g_i(w)). The outer part of each compensated integral is bounded below by -C r W(R) by cone positivity. On B_(R/2), complementarity removes the hard gap itself. Write v=g_i(w-h). Scaled H² affine Poincare and the H²-to-C^gamma embedding on the fixed unit disk give
+|v(x)-v(p_i)-A(x-p_i)|<=C R H0 (|x-p_i|/R)^gamma
+with A the mean gradient on B_R (adjust the affine intercept at p_i). For each unit dual cone direction e and spatial unit direction d, feasibility of g_i(w) at p_i±R d/2 gives |e^T A d|<=C(r/R+M(R)/R+H0), because the hard gap is bounded by M(R) and the pin of w is controlled by r. Thus the negative compensated inner pairing with the unit dual pressure density is bounded by C(r+R H0+M(R))(s/R)^gamma. Integrate and add the bounded point coefficients. This is G475's affine estimate applied to a GLOBAL hard driven projection, not a local affine replacement. No estimate on the sign of the displacement difference itself is assumed.
+
+The soft driven gain relative to h is exactly
+$$
+J(w;k)-J_\infty(b)=-2T(w-h)-A_0[w-h]-k r^2 .
+$$
+Use A0>=I, G534a, and complete the two negative squares. Maximizing over the soft fields proves the general modulus bound
+$$
+\boxed{
+0\le J_k(b)-J_\infty(b)
+\le C_1[(k^{-1}+R^2)W(R)^2+M(R)W(R)].}\tag{G534b}
+$$
+The same proof retaining half of each square bounds the actual driven ||w_k-h||²+k||C_n w_k||² by twice an enlarged right side. All constants are uniform for fixed mechanical data and uniform source/pressure/gap bounds, independent of the fixed shear stiffnesses because the lifts preserve them and A0>=I. This bound requires only the corresponding hard driven projection, not pressure regularity of the soft fields or local replacements, nor a second-order global secant gap.
+
+In the constant-principal physical source class of G479 (or G484d's mixed principal reduction with the corresponding degree -3/-4 L² source estimates), assume bounded hard fields, uniformly bounded lower-order L² sources and cutoff coefficients. If for 0<sigma<1 all punctured pressure tails are O(R^-sigma), the G479 convolution estimate gives full transverse Hessian growth O(R^(1-sigma)), and the affine dyadic argument gives pointed gap growth O(R^(2-sigma)). For the mixed symbol the same Hessian kernel estimate applies to its smooth even positive quartic-effective inverse angular symbol; the lower-order transverse multiplier estimates and homogeneous remainder bounds must be checked as in G484/G487. Choose gamma in (sigma,1), sum dyadic annuli to obtain W(R)=O(R^-sigma). Substituting R=k^-1/2 for sufficiently large k, we obtain
+$$
+\boxed{
+J_k-J_\infty=O(k^{-(1-\sigma)}),\quad
+||w_k-h||=O(k^{-(1-\sigma)/2}),\quad
+||C_n w_k||=O(k^{-(2-\sigma)/2}).}\tag{G534c}
+$$
+The result is an upper order, not an asymptotic equivalent. No assertion at sigma=0 from this convolution argument is made; the finite-mass endpoint uses G529/G517. The hard-normal projection is on the entire compatible domain, even though pressure estimates are local.
+
+## 256. Necessary and sufficient physical driven cap rate (G535; stage 930)
+
+Use G533-G534 on the mixed normal-hard driven family with b in B_S and fixed shear multipliers arbitrarily in [1,infinity], including exact hard shear. Require fixed local geometry and lifts and the constant-principal/source conditions in G534 with UNIFORM bounded lower-order sources. For the scalar uncoupled isotropic physical pair with lower-order reference as in G522, this source boundedness follows from the forcing inequality G522a by representing b via the product square-root factorization of G525: R0 is a finite sum of L² moments and G is bounded transverse-gradient work, so the forcing on transverse tests has bounded L² and divergence-L² data; finite shear residual is bounded by J_t^*(b-h) and hard shear by the same lineality multiplier. In more general mixed systems verify the source hypotheses separately. All hard pressure cutoff coefficients are uniformly bounded because of the shear-corrected tests. Use the compensated representation either from G522/G420 or the tail condition in G475; the converse lower test requires that representation also when the tail bound has not yet been established.
+
+Let T_n(L) be G520's supremum over this family of the normal-only driven gaps. For any 0<alpha<1,
+$$
+\boxed{
+T_n(L)=O(L^{-\alpha})
+\ \Longleftrightarrow\
+\sup_{b,k_t,i}\int_{R<|x-p_i|<R_0}d|\mu_i(b,k_t)|
+=O(R^{-(1-\alpha)}).}\tag{G535a}
+$$
+Necessity follows from G533b and positivity against interior cone vectors. Sufficiency follows from G534c with sigma=1-alpha. This is a two-sided equivalence of UNIFORM upper orders, not an assertion of equality of asymptotic coefficients. If at least one fixed hard projection has a lower tail of order R^{-(1-alpha)} at all small scales, G533a makes T_n(L)=Theta(L^-alpha). Conversely a lower bound on T_n alone does not assert that one fixed field realizes that tail. For the inverse endpoint alpha=1, G533b implies uniform bounded total punctured mass on the inner disks by monotone convergence. Conversely uniform finite mass and bounded cutoff residuals give uniformly bounded normal minimum-norm multipliers by G529 (orthant case; for a general cone choose an interior dual vector sufficiently large to dominate each effective point coefficient, then solve N_i^T f_i for it). Completing the spring squares gives T_n(L)=O(1/L). If one projection has infinite pressure, G517/G529 imply L T_n(L)->infinity. In the orthant case the exact inverse coefficient of T_n is the supremum over b,k_t of the sum in G529c, by monotonicity of L Delta_J and G517. This is finite iff the uniform total mass is finite, not merely iff every member individually has finite mass without uniformity.
+
+With the full compatible shear lift (and product-range property if independently hardening shear subgroups), G520d yields T_n<=T<=T_n+M_S²||J_t||²/L, where M_S=sqrt(||R+SG||). Thus the same upper-order equivalence holds for the total driven cap T for 0<alpha<=1. By G519d, for 0<alpha<1 it is also equivalent to E_*(F)=O(F^{-2alpha/(1-alpha)}). In terms of the physical pressure exponent sigma=1-alpha, the latter exponent is 2(1-sigma)/sigma. This closes an order-level equivalence between local pressure tails, the full-domain driven support and the finite-force dual approximation, without requiring homogeneous contact tips. It does not evaluate sigma or prove a sharp asymptotic for the reference. The exact inverse endpoint coefficient of the TOTAL cap still uses all mixed contexts in G519b, not just normal pressure.
+
+## 257. Direct physical load bound via actual critical-forcing pressure tails (G536; stage 931)
+
+Use the general G528 critical-forcing construction with actual G-normalized u_k, b_k and h_k its SIMULTANEOUS hard projection. Assume the physical compatible disks/lifts of G533-G534 and a normal-invisible contact-lineality shear right inverse J_t, including actual supports. Let T=h_k-b_k. For any feasible w (including any already-hard groups), reduce its shear to zero by w'=w-J_t C_t w. Then w' is in H with unchanged normal gaps and T(w-h_k)=T(w'-h_k)-f_t^T C_t w, where f_t=J_t^*(b_k-h_k) is bounded by M_d||J_t|| using the hard projection residual norm (M_d=sqrt(||D_d||)). In G534a the gap increments are unchanged by the shear correction, so the local affine Poincare estimate uses H0=||w-h_k|| itself, not the energy of w'. The outer hard remainder is shear-free. Therefore
+$$
+-T(w-h_k)\le C W_k(R)(r+R||w-h_k||+M_k(R))+f_t^T C_t w.
+$$
+Expand the exact driven objective around h_k, complete the squares in reference norm, normal and shear work (omit terms for hard groups), and use G528a:
+$$
+\boxed{
+d-\lambda(k_n,k_t)\le
+\frac{j_k}{G[h_k]}
+\left(C_1[(k_n^{-1}+R^2)W_k(R)^2+M_k(R)W_k(R)]
++\frac{||f_t||^2}{k_t}\right).}\tag{G536a}
+$$
+Here j_k=||h_k||² and the prefactor is uniformly bounded near the all-hard corner by the critical compactness in G528. This estimate needs only the actual-critical-forcing simultaneous hard projections (not all b in B_d, and not local replacements). If normal is already hard, the normal term can be omitted: use the exact normal-hard shear shorting G520b. Uniform physical source bounds and a common pressure tail O(R^-sigma), 0<sigma<1, on these projections give, by G479/G534,
+$$
+\boxed{d-\lambda(k_n,k_t)=O(k_n^{-(1-\sigma)}+k_t^{-1}).}\tag{G536b}
+$$
+There is no requirement of pressure finiteness, unique eigenmode, global secant positivity, homogeneous tangent, or fixed ratio of normal/shear stiffness. It is conditional on the actual projection tail and compatible source/lift hypotheses. If at least one global hard G-normalized critical field has a lower tail c R^-sigma at every small radius, G481 supplies a matching lower normal order for all shear stiffnesses. If at least one hard critical field has nonzero J_t^*Q_d z, the fixed shear-lineality trial in G411/G478 gives a positive inverse shear lower order for all normal stiffnesses. The two fields need not be identical for ORDER bounds, since max>=half the sum. Consequently under these two nonzero lower mechanisms and the projection upper hypothesis
+$$
+\boxed{d-\lambda(k_n,k_t)=\Theta(k_n^{-(1-\sigma)}+k_t^{-1}).}\tag{G536c}
+$$
+This differs from G482 in the upper pressure family: simultaneous global driven projections at actual critical forcing, not local affine hard replacements. No equivalence of these hypotheses is claimed. No additive sharp coefficient or mode-selection rule follows from these order bounds.
+
+Conversely if d-lambda(k_n,infinity)=O(k_n^-alpha) for 0<alpha<=1, the pressure tails at ALL simultaneous hard reference-unit critical fields obey the uniform O(1+R^{alpha-1}) bound. To see this use the driven lower test G533a with b=D_d v, J_inf=1, fixed hard shear; its J_k is >=1. By G528c, J_k-1<=(d-lambda) G[w]/J_k, and the driven norm of w is uniformly bounded by M_d, so G[w] uniformly bounded. G533b applies uniformly because the compact hard critical set has bounded reference norm and cutoff residuals. At alpha=1 every hard critical pressure is finite. This converse is a necessary condition on hard CRITICAL fields, not automatically sufficient for the upper bound on actual projections in G536b. The inverse and divergent regimes remain distinct; the G430 local singular example does not show that the global reference realizes either regime.
+
+## 258. Scope after G536 (stage 931)
+
+G533 supplies an explicit scale-resolved driven lower pressure test and its converse tail estimate. G534 provides a global hard-projection upper modulus and field/observation error without local replacement or secant-gap hypotheses. G535 establishes necessary and sufficient uniform driven power bounds in the compatible constant-principal/source class, including the finite-mass inverse endpoint and the dual-radius exponent, with exact shear separation. G536 gives the analogous conditional actual-load upper and matching order using only actual critical-forcing simultaneous projections, plus uniform necessary tail bounds on every hard critical field. No actual physical exponent or sharp divergent coefficient, global tip existence/classification beyond G434, reference numerical constants, individual finite pressure, moving-layout uniformity, inclined/folded local compatibility or design-dependent prestress is settled. Fixed free-edge interior-pin geometry and simple averaged shear unchanged. Small symbolic checks executed, not a continuum solve, full regression, FE, experiment or independent proof audit. Journal manuscript unchanged.

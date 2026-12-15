@@ -117,3 +117,7 @@ Run `python verification/physical_cap_bridge_checks.py` (SymPy, assertions enabl
 ## G528–G532 critical-projection checks
 
 Run `python verification/critical_projection_checks.py` (SymPy, assertions enabled). Checks exact scalar critical-forcing sandwich, redundant orthant multiplier minimum, radial maximum formula and numerical evaluation of the unique scalar root. No continuum contact solve, pressure-finiteness verification or physical benchmark.
+
+## G533–G536 pressure-tail equivalence checks
+
+Run `python verification/pressure_tail_equivalence_checks.py` (SymPy). Checks exact radial bump bending energy, pressure layer integral, Young squares, rate exponents and scalar trial maximum. Does not solve the continuum contact problem or determine the actual reference pressure tail.
