@@ -6390,3 +6390,117 @@ Conversely if d-lambda(k_n,infinity)=O(k_n^-alpha) for 0<alpha<=1, the pressure 
 ## 258. Scope after G536 (stage 931)
 
 G533 supplies an explicit scale-resolved driven lower pressure test and its converse tail estimate. G534 provides a global hard-projection upper modulus and field/observation error without local replacement or secant-gap hypotheses. G535 establishes necessary and sufficient uniform driven power bounds in the compatible constant-principal/source class, including the finite-mass inverse endpoint and the dual-radius exponent, with exact shear separation. G536 gives the analogous conditional actual-load upper and matching order using only actual critical-forcing simultaneous projections, plus uniform necessary tail bounds on every hard critical field. No actual physical exponent or sharp divergent coefficient, global tip existence/classification beyond G434, reference numerical constants, individual finite pressure, moving-layout uniformity, inclined/folded local compatibility or design-dependent prestress is settled. Fixed free-edge interior-pin geometry and simple averaged shear unchanged. Small symbolic checks executed, not a continuum solve, full regression, FE, experiment or independent proof audit. Journal manuscript unchanged.
+
+
+## 259. Truncated-pressure polar certificates with a norm-controlled defect (G537; stage 932)
+
+Retain the general G517 driven setting, with E0 positive, A0>=I on a working subspace X, H'=H intersect X, fixed prescribed G and finite bounded normal and averaged linear shear ports. For the physical statements use G529/G533's independent compatible H² orthant gaps g_i at fixed distinct interior sites, all pinned in the hard-normal problem, C_(n,i)=N_i g_i(p_i), injective N_i, true compatible compact cutoff lifts L_i preserving all other hard and fixed soft observations, including fixed finite or hard shear. Both longitudinal edges of the reference remain free. Let h be the exact hard-normal driven maximizer at b, T=A0 h-b; T(h)=0 and T(w)>=0 on the hard cone. Assume the G421/G475 compensated local pressure identity and complementarity, allowing infinite punctured mass. No constant-principal symbol or pressure-to-gap growth estimate is needed in G537–G539.
+
+Choose fixed cutoffs chi_i in [0,1], equal to one in B_R0 at their sites, with disjoint compatible supports. Write t_i for the vector of T_i(chi_i times coordinate vectors). For 0<R<R0 set (with outer region including the radius R)
+$$
+F_i(R)=\int_{|x-p_i|\ge R}\chi_i(x)\,d\mu_i(x)-t_i,\qquad
+e_R(w)=\sum_i\int_{0<|x-p_i|<R}[g_i(w)(x)-g_i(w)(p_i)]^T\,d\mu_i(x).
+$$
+The finite vector F_i(R) does not assert an attained hard force. The compensated functional e_R is bounded on V and e_R(h)=0 by complementarity and zero hard pin values. For w in H', subtract the lifted gaps chi_i g_i(w). The remainder is actually hard feasible, so T(w)>=sum T_i(chi_i g_i(w)). Splitting the compensated integral at R gives
+$$
+T(w)\ge e_R(w)-\sum_i F_i(R)^T g_i(w)(p_i),
+$$
+because the remaining outer pressure work is nonnegative. Hence for ANY finite forces f_i satisfying N_i^T f_i>=F_i(R),
+$$
+\boxed{p_R=-(T-e_R+\sum_i C_{n,i}^* f_i)\in (H')^\circ,\qquad
+\langle p_R,h\rangle=0.}\tag{G537a}
+$$
+Here e_R and T denote Riesz functionals when used as vectors, and the polar is in X. This constructs a true global polar even for infinite pressure, without representing any other contact residual as a global measure. The minimum-norm f_i is N_i q_i, where q_i>=0 maximizes 2F_i(R)^T q-q^T W_i q, W_i=N_i^T N_i, by G529c; the finite active-set inverses of G495 apply for signed F_i(R) as well.
+
+For any soft trial w, r=C_n w, expand its exact objective relative to h and use G537a. Completing squares in A0 and the port space gives
+$$
+\boxed{\begin{aligned}
+J(w;k)-J_\infty(b)&\le
+k^{-1}\|f\|^2+\|e_R\|_{A_0^{-1}}^2\\
+&\quad-k\|C_nw-f/k\|^2
+-\|w-h+A_0^{-1}e_R\|_{A_0}^2 .
+\end{aligned}}\tag{G537b}
+$$
+All inverse pairings are in X, with ||e_R||_(A0^-1)<=||e_R||_(E0 dual). The identity retains the polar slack as a nonpositive term, so it is valid even if f is not optimal. In particular the dual force-radius defect of G518 at radius ||f|| is at most ||e_R||_(A0^-1)^2, by using the same inequality with the penalty absent and shifted forcing b-C_n^*f. This controls the dual approximation directly, not by inferring a pressure exponent from a fitted field.
+
+In two dimensions the logarithmic point continuity estimate of G408, applied on the fixed interior disks with bounded gap restriction, gives the explicit bound
+$$
+\boxed{\|e_R\|_{E0^*}\le
+C\sum_i\int_{0<s<R}s\sqrt{1+\log(R_0/s)}\,d|\mu_i|,\quad s=|x-p_i|.}\tag{G537c}
+$$
+Use a smaller fixed R0 if needed and absorb fixed length scales in C. The weighted moments used in G421 ensure finiteness and convergence to zero. There is no use of a point slope or an H¹ point displacement. The logarithm is important: replacing the point continuity estimate by a uniform Lipschitz bound for all H² tests would not be justified.
+
+For simultaneous hard normal and shear, use A0=I and the G529 shear lineality lift J_t preserving the local pointed gaps, hence e_R(J_t q)=0. On the full H the same polar formula includes +C_t^* f_t inside the negative sign, with f_t=J_t^*(b-h); this follows by reducing w to w-J_t C_t w and applying the hard-shear polar test there. For arbitrary positive k_n,k_t (or already hard groups, tau=0), the upper support deficit is therefore
+$$
+\boxed{J_{k_n,k_t}(b)-J_{\infty,\infty}(b)
+\le \tau_n\sum_i\|f_i(R)\|^2+\tau_t\|f_t\|^2+\|e_R\|^2,\qquad \tau_j=1/k_j.}\tag{G537d}
+$$
+If normal already hard, the normal terms and e_R can be omitted using G520. When both groups finite, the square remainders for both forces and the full field are retained exactly as in G537b. This is a direct general non-power upper certificate derived from the hard pressure, independent of G534's hard-gap growth term. Constants concern fixed layout and compatible lifts, not shrinking clearance.
+
+## 260. Finite matrix lower certificate on the same pressure truncation (G538; stage 933)
+
+Use G537's actual hard driven projection. For each site choose the compact nonnegative bump psi_i=(1-|x-p_i|²/R_i²)_+² with 0<R_i<R0. Let L_R q be the sum of the compatible zero-shear lifts of psi_i q_i, q_i>=0 componentwise; disjoint supports and compatibility give an admissible one-sided increment. Its normal observation is Nq with N block diagonal in N_i. The Gram matrix H_R=L_R^* A0 L_R is positive semidefinite and ||H_R||<=C/(min R_i)² by rescaling the H² bump and bounded lifts; the true Gram includes all global correction work. G421 compensation gives -T(L_R q)>=sum F_i(R_i)^T q_i because chi_i-psi_i>=0 and the additional inner contribution is nonnegative. Hence
+$$
+\boxed{J_k-J_\infty\ge
+\max_{q\ge0}\left(2 F_R^T q-q^T(H_R+k W)q\right),\quad W=N^TN>0.}\tag{G538a}
+$$
+Every q is an actual feasible displacement increment; the quadratic is not a relaxed contact model. Its finite maximizer is unique and obtained by the same active-set inverses as G529c, now with H_R+kW. For simultaneous soft normal and shear use A0=I, add the increment J_t p for unrestricted p in the shear range Z_t, and define H_(R,t) as the Gram of (L_R,J_t) in E0. The lower certificate becomes
+$$
+\boxed{\max_{q\ge0,\ p\in Z_t}
+\{2F_R^Tq+2f_t^Tp-(q,p)^T[H_{R,t}+\operatorname{diag}(k_n W,k_t I)](q,p)\}.}\tag{G538b}
+$$
+For an already-hard group set its increment to zero. For finite positive multipliers the block matrix is positive definite; eliminate p by the ordinary Schur complement and enumerate the active q coordinates. All cross work is retained. G537d and G538b are explicit upper/lower certificates using the SAME hard projection, pressure tails and finite normal/shear matrices; their values need not coincide. They are not a closed elementary evaluation of h or of its pressure. The different directions of the inequalities require both actual feasible compact gap lifts and the positive polar test.
+
+## 261. Sharp logarithmic pressure law and reaction selection (G539; stage 934)
+
+Consider first a fixed normal-hard driven projection h with fixed background shear (including hard), as in G537. Assume for some p>0 that the vector weighted punctured masses have actual limits
+$$
+\frac{\int_{|x-p_i|\ge R}\chi_i\,d\mu_i}{(\log(1/R))^p}\longrightarrow c_i\ge0,\qquad R\downarrow0 .
+\tag{G539a}
+$$
+All logarithms use fixed dimensionless scales. This is a conditional pressure asymptotic, not an asserted occurrence for plates. In particular these limits bound the tails by O((log(1/R))^p) at every site, including c_i=0. Put ell_k=(log k/2)^p, W_i=N_i^TN_i, q_i^*=argmax_(q>=0)(2c_i^T q-q^TW_iq), f_i^*=N_i q_i^*, L(c)=sum||f_i^*||². The optimum depends continuously on c: add the two strongly monotone quadratic variational inequalities to obtain ||q(c)-q(c')||<=||c-c'||/lambda_min(W_i). Positive scaling multiplies q and f by that scale.
+
+The exact coefficient is
+$$
+\boxed{J_k-J_\infty=\frac{\ell_k^2}{k} L(c)+o(\ell_k^2/k).}\tag{G539b}
+$$
+Proof: take R_-=k^-1/2 (log k)^-2 in G537 and R_+=k^-1/2 log k in G538 (for sufficiently large k both radii are inside the fixed disks). Both log(1/R_±)/(log k/2)->1, hence F_i(R_±)/ell_k->c_i. In G537 the minimum-norm finite force obeys f_i(R_-)/ell_k->f_i^*. The dyadic shells 2^-j R<s<=2^(-j+1)R in G537c give
+$$
+\|e_R\|\le C R(1+\log(1/R))^{p+1/2},
+$$
+by summing a geometrically decaying factor times (1+j)^(p+1/2). The bound follows from outer tail bounds at the inner shell radii, not from a finite total pressure assumption. Consequently ||e_(R_-)||²=o(ell_k²/k). G537b gives the upper coefficient. In G538a test q_i=ell_k q_i^*/k at radius R_+. Its normal gain is (ell_k²/k)[2c_i^Tq_i^*-||N_iq_i^*||²+o(1)], while its Gram work is O(ell_k²/(k(log k)²))=o(ell_k²/k). This proves the lower coefficient. The choice of two logarithmically separated radii avoids the uncontrolled affine logarithm in a single-scale H² bound. The formula holds also for L(c)=0 as a little-o result, not a positive equivalent.
+
+Retaining G537b's squares and using the matching lower coefficient now yields
+$$
+\boxed{\frac{k C_n w_k}{\ell_k}\to (f_i^*)_i,\qquad
+\|w_k-h\|_{A_0}=o(\ell_k/\sqrt{k}).}\tag{G539c}
+$$
+Indeed the upper certificate minus the exact gain is o(ell_k²/k), and ||A0^-1 e_(R_-)||_A0=o(ell_k/sqrt(k)). This is vector reaction selection, not just the norm obtained by differentiating the value. For scalar gaps of weight a_i, the physical unweighted virtual spring force divided by ell_k tends to c_i (since c_i>=0), and L(c)=sum c_i²/a_i. In particular a pressure growing like log(1/R) produces a (log k)^2/k deficit with coefficient sum c_i²/(4a_i), not an O(1/k) law. If any c_i is nonzero the coefficient is positive by injectivity and the positive orthant; the force grows logarithmically instead of as a positive power. These results apply to a fixed hard projection and to families with uniform tail bounds and uniform convergence in G539a at the two chosen radii.
+
+More generally the proof works for a positive divergent common modulus ell(R) if ell(R_±)/ell(k^-1/2)->1, F_i(R_±)/ell(R_±)->c_i and the integral in G537c at R_- is o(ell(k^-1/2)/sqrt(k)); the lower radius must also satisfy kR_+²->infinity. We do not assert these conditions for arbitrary slowly varying functions. For genuinely power-divergent masses the separated radii change the leading coefficient; G539 cannot be used to claim a sharp power contact-cell constant.
+
+For fixed simultaneous hard h with a normal-invisible shear lineality lift, G537d and G538b give the exact joint driven law, with arbitrary relative hardening:
+$$
+\boxed{J_{k_n,k_t}-J_{\infty,\infty}
+=\tau_n\ell_{k_n}^2 L(c)+\tau_t\|J_t^*(b-h)\|^2+
+o(\tau_n\ell_{k_n}^2+\tau_t).}\tag{G539d}
+$$
+To prove the lower bound combine the above normal trial with p=tau_t f_t. The normal increment has reference norm O(ell_k/(sqrt(k) log k)); the shear increment has norm O(tau_t). Their combined quadratic work is o(tau_n ell_k²+tau_t), by the squared triangle inequality. The normal lift is shear-free and the shear lift normal-invisible, so the spring works are exact and separate. If a group is exactly hard omit its increment and coefficient (define tau_n ell²=0 at infinity). The upper bound has precisely the same two coefficients. This does not assert that maximization over different hard critical fields distributes over the two terms.
+
+## 262. Sharp conditional physical logarithmic branch without global uniform driven profiles (G540; stage 935)
+
+Retain G528's general critical-forcing identities, joint cone coercivity and finite positive hard ceiling d, and G537's compatible physical cutoff and shear lineality lifts. Prescribed G, fixed layout and the complete reference energy space remain. Let Z be the strongly compact set of G-normalized simultaneous hard critical fields z (B[z]=d, G[z]=1). Define c_i(z) by G539a for the residual Q_d z, Q_d=B-dG, at the local compatible shear-corrected gap tests. Assume these limits exist with a common p>0, and c_i(z) are continuous on Z (zero components permitted). Let L_n(z)=sum||N_i q_i^*(c_i(z))||² and L_t(z)=||J_t^*Q_d z||².
+
+For the physical upper bound impose only the following actual-projection hypothesis, not a profile on all virtual forcings: for every actual critical sequence u_k->z strongly as all groups harden, the simultaneous hard driven projections h_k at the G528 forcing b_k have compensated pressures uniformly bounded by C(1+log(1/R))^p at all small radii, with uniformly bounded cutoff residuals, and their truncated F_i(R_-(k_n))/ell_(k_n)->c_i(z)/||z|| when k_n finite. The factor ||z|| is the E0 reference norm of the G-normalized z, since b_k->D_d z/||z|| and h_k->z/||z||. The constants may be obtained separately along each convergent sequence; no global constant is required for the subsequence proof. When normal is already hard only the shear bound is required. These are scale-resolved convergence assumptions on actual projection pressures; strong convergence in energy alone is NOT claimed to give them.
+
+Put s_n=k_n^-1 (log k_n/2)^(2p) for finite k_n tending to infinity and s_n=0 for hard normal; s_t=1/k_t. The exact conditional global law is
+$$
+\boxed{d-\lambda(k_n,k_t)=\max_{z\in Z}[s_n L_n(z)+s_t L_t(z)]+o(s_n+s_t).}\tag{G540a}
+$$
+For the upper bound, along any actual critical convergent subsequence apply G537d at R_-(k_n) with the projection pressure assumption, then G528a. Its prefactor j_k/G[h_k]->||z||²; shear force J_t^*(b_k-h_k)->-J_t^*Q_d z/||z||. The resulting upper bound is s_n L_n(z)+s_t L_t(z)+o(s_n+s_t). For the lower bound fix any z in Z, v=z/||z|| and b_*=D_d v. Its hard driven residual is Q_d z/||z|| and the coefficients scale by 1/||z||². Apply G539d at this fixed b_* and G528c, whose geometric factor tends to ||z||². Along any subsequence with s_n/(s_n+s_t)->theta, maximize the lower coefficient over compact Z; the actual critical upper bound proves equality with that maximum, and compactness/contradiction proves the full arbitrary-relative-speed assertion. If both groups already hard the deficit is zero. Every actual strong critical cluster along such a ratio subsequence must maximize theta L_n+(1-theta)L_t; no claim that all tied maximizers are attained.
+
+For one scalar gap per site and c_i(z)>=0 the normal coefficient is sum c_i(z)²/a_i. If both mechanisms have positive maxima, their competition is on the scale k_t asymptotic in order to k_n/(log k_n/2)^(2p), with actual coefficients and mode competition governing the constant. In contrast to the finite-pressure inverse and power-divergent branches, this conditional law supplies a precise non-power coefficient and retains exact simple linear shear. No proof of logarithmic pressure occurrence or of the actual-projection scale hypothesis in the free-edge reference is given. It is not a classification of every possible singularity.
+
+## 263. Scope after G540 (stage 935)
+
+G537 constructs global true truncated-pressure polar certificates even for infinite punctured mass, controls the dual residual directly in H² dual, and retains exact normal and shear force squares. G538 gives a compatible finite quadratic lower certificate from the same pressure data. G539 proves sharp logarithmic driven asymptotics and vector reaction selection, including joint independent linear shear. G540 transfers the logarithmic coefficient to actual physical load and competing modes under stated scale-resolved projection pressure hypotheses, without a uniform profile on the full forcing ellipsoid. The actual reference pressure regime, power-divergent sharp cell coefficient, pressure profile convergence, local homogeneous blow-up existence, moving layout/count and general folded/inclined compatibility remain open; no claim that logarithmic divergence occurs in this reference. Fixed prescribed stress, free longitudinal edges and strictly interior pins retained. Small exact algebra checks executed; no independent continuum audit, FE, experiment, full regression or journal manuscript change.

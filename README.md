@@ -515,3 +515,7 @@ Stages 923–927: exact critical-forcing load sandwiches without uniform profile
 ## Physical pressure-tail / driven-cap equivalence (G533–G536)
 
 Stages 928–931: scale-resolved pressure lower tests, global hard-driven projection upper moduli, necessary and sufficient uniform pressure-tail / driven-cap upper powers (including the finite-mass endpoint), and physical load order bounds through actual-critical-forcing projections with simple shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#254-scale-resolved-lower-bound-for-a-driven-hard-pressure-g533-stage-928) · [Checks](verification/pressure_tail_equivalence_checks.py). Compatible local disks and stated source bounds are required; actual reference exponent remains open.
+
+## Truncated pressure certificates and sharp logarithmic branch (G537–G540)
+
+Stages 932–935: true polar certificates with compensated-pressure norm defect, compatible finite matrix lower certificates, sharp conditional logarithmic driven deficit and force selection, and physical load/mode transfer with arbitrary independent linear shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#259-truncated-pressure-polar-certificates-with-a-norm-controlled-defect-g537-stage-932) · [Checks](verification/truncated_pressure_checks.py). No actual reference logarithmic pressure occurrence is asserted.

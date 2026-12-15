@@ -121,3 +121,7 @@ Run `python verification/critical_projection_checks.py` (SymPy, assertions enabl
 ## G533–G536 pressure-tail equivalence checks
 
 Run `python verification/pressure_tail_equivalence_checks.py` (SymPy). Checks exact radial bump bending energy, pressure layer integral, Young squares, rate exponents and scalar trial maximum. Does not solve the continuum contact problem or determine the actual reference pressure tail.
+
+## G537–G540 truncated-pressure identities
+
+Run `python verification/truncated_pressure_checks.py` (SymPy, assertions enabled). Checks exact square completion, redundant orthant projection, coupled quadratic trial maximum and logarithmically shifted scale limits. Not a continuum solve or proof of pressure occurrence/profile convergence.

@@ -269,3 +269,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G533–G536 (stages 928–931)
 
 [Normal–shear §§254–258](GENERAL_NORMAL_SHEAR_SATURATION.md): driven pressure lower/upper estimates, uniform tail-cap equivalence including inverse endpoint, actual-critical projection load rate and uniform necessary critical pressure bound. Exact algebra checks executed; actual physical exponent and sharp divergent coefficient remain open.
+
+## G537–G540 (stages 932–935)
+
+[Normal–shear §§259–263](GENERAL_NORMAL_SHEAR_SATURATION.md): truncated-pressure polar and finite lower certificates, sharp conditional logarithmic driven coefficient and vector force selection, physical joint load transfer and mode selection. Algebra checks executed; reference pressure class, actual projection profile convergence and power-divergent sharp cell coefficient remain open.
