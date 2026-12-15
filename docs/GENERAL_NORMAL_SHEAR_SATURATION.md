@@ -1183,3 +1183,192 @@ The limit may be a permitted endpoint, still interior to the physical overlap. T
 
 The general full-field continuous price now has exact finite-increment comparisons and a Hadamard directional sensitivity formula for simultaneous load and simple linear shear parameters, including nonsimple critical fields, multiple optimal designs and changes in contact. Convex load law, inverse frontier slopes, shear elasticity bounds and an explicit nonconvex-shear example delimit what is universally true. Hard-limit dual compactness yields vanishing relative dual shear work, and, under multiplier identification, an O(price excess) TV diameter bound for soft optima. The scalar-decoupling physical class has full-load weak design stability, C² exposure compactness, upper semicontinuity of area mass and a necessary degenerate-exposure condition for a row-to-area transition. No general assertion of a finite transition load, monotonic area mass, or actual nondegeneracy at the benchmark parameters. The count-constrained problem, sharp shear and count coefficients, and coupled exposure equations for general folded geometries remain open. These are exact analytical identities and variational characterizations, not an elementary evaluation of arbitrary optimal coordinates. No FE, full numerical run, fitting, experiment or independent mathematical audit was performed; journal manuscript unchanged.
 
+## 50. Force identifiability at finite shear (G356–G357; stages 597–600)
+
+Retain G343's continuous finite-shear problem on the full mechanical energy space, strict reference, common attained dual nu and the G330-type two-sided shear-invisible normal multiplier property. Let tau>0, with directional nonnegative ratios r_j, T_j=sqrt(r_j) s_j. For the two co-oriented parallel plates, use the same uncoupled frictionless normal contact, relative opening g=w1-w2, and averaged slip
+$$
+s_j(p)=\mathcal A_p(v_{1j}-v_{2j}-e_1\partial_jw_1-e_2\partial_jw_2).
+$$
+The fixed, normalized footprint is a translation of one integrable compactly supported kernel a, for each direction if desired (the same kernel is used in the displayed formulas). The support of every footprint is contained in the common open overlap, with positive clearance, as in the reference rectangular footprint c<epsilon. Use the actual component domains and boundary conditions; arbitrary smooth membrane variations supported on the common overlap are admissible and contact-invisible. No point evaluation of H¹ membrane displacement or H² slope is used. All force measures below use the no-half energy convention; if tau=0 G338's normal argument alone proves uniqueness in this class.
+
+Let xi_1,xi_2 be continuous soft optima at this tau, delta=xi_1-xi_2. Every common dual critical u is zero-energy for both, so two-sided pure membrane variations in component j of plate 1 give, after subtracting stationarity,
+$$
+\int r_j(p)s_j(u,p)\mathcal A_p v\,d\delta(p)=0
+\quad (v\in C_c^\infty(D_c)).
+$$
+Define the finite signed measure f_{j,u}=r_j s_j(u,.) delta (ratios bounded; averaged slip is continuous on P and bounded by the energy norm). The force difference is the adjoint average, which is convolution with the reflected footprint if A_p v=int a(x-p)v(x)dx. Equivalently choose a as the actual force-spreading kernel, then the following notation has no reflection ambiguity:
+$$
+\boxed{\mathcal A^*f_{j,u}=a*f_{j,u}=0.}\tag{G356}
+$$
+For the symmetric rectangle the reflection is immaterial. Testing on the overlap gives the equality on the entire plane or periodic cylinder by support clearance. No regularity of the actual contact reaction is needed for this stationarity test. For a forest of co-oriented plates on a common patch with all participating footprints compactly contained in it, the same statement holds edge by edge: choose the vector of membrane variations via a constant right inverse of A^T to isolate each edge (G344). Other affected contact edges must be included in the graph; no claim for an arbitrary folded graph is made.
+
+**G357 (injective force transfer gives unconditional soft uniqueness within this kinematic class).** Suppose convolution on finite signed port measures is injective, for each active direction. Then f_{j,u}=0 for nu-a.e. u. Multiply by the bounded slip s_j(u,.) and integrate over nu to get Phi_t delta=0. In detail for every continuous port test q, integral q r_j s_j² ddelta=0 for the common full-measure family of u; integrate using boundedness and measurability of the observations. Together with G343, Phi_n delta=0 and (Phi_n+tau Phi_t) delta=delta by complementary saturation, hence
+$$
+\boxed{\xi_1=\xi_2.}\tag{G357}
+$$
+There is no requirement of positive normal coverage on the saturated set. Vanishing ratios cause no difficulty: their force and exposure vanish, and only active directions need the injectivity argument.
+
+For compactly supported nonperiodic footprints in R² with nonzero integral, convolution is injective on finite signed measures. Its Fourier transform is real analytic and not identically zero, so the set of nonzeros is dense; the continuous Fourier transform of f must be zero there and hence everywhere. Fourier uniqueness for finite measures gives f=0. For a normalized rectangle this is immediate from the product of sinc functions. Thus on nonperiodic two parallel plates (or the stated forest patches with independent tests and bounded compactly supported footprints), the continuous finite-tau optimum is unique whenever the previous strict/reference and multiplier hypotheses hold. No special elastic constants or preassigned row pattern. This proves uniqueness of stiffness measure, not of the critical fields or of a fixed-count discrete optimum. For nonperiodic plates the full finite footprint must lie in the common overlap; if truncated by physical boundaries or position dependent the injectivity proof must be redone.
+
+For a periodic x cylinder with period L and rectangular half-widths h,c, use the Fourier series in x and ordinary Fourier transform in y. Put alpha=2h/L in (0,1). At longitudinal frequency m the multiplier is chi_m sinc(c k_y), where chi_m=sin(pi alpha m)/(pi alpha m), chi_0=1. If alpha is irrational, chi_m never vanishes; transverse convolution is injective for each m by continuity across the isolated sinc zeros. This proves full continuous soft uniqueness in the periodic reference for irrational alpha. The proof is qualitative and is not a lower bound on the Fourier multipliers (small divisors can be arbitrarily severe).
+
+## 51. Rational widths and intrinsic uniqueness in the translation-invariant class (G358; stages 601–602)
+
+Keep the periodic cylinder, same rectangular footprint, translation invariant geometry, energy, contact, directional ratios (may depend on y) and port dictionary. Convexity and averaging any continuous optimum over longitudinal translations supply at least one optimal measure xi=dx/L eta(dy). For two such optima delta=dx/L delta_eta(dy). Even when alpha=p/q in lowest terms is rational, the G356 force difference has Fourier measure at m equal to r_j(y) (s_j)_m(y) delta_eta(dy), with normalization dx/L. Since s_j is itself obtained by averaging with the same footprint, (s_j)_m=0 for every invisible m in q Z minus {0}, identically at all allowed y. At all other m the force transfer multiplier chi_m is nonzero and G356 implies the Fourier measure is zero by transverse injectivity. All modes of the force difference therefore vanish, including the initially invisible ones. By G357's exposure argument:
+$$
+\boxed{\text{There is exactly one translation-invariant continuous soft optimum for every fixed }0<\alpha<1.}\tag{G358a}
+$$
+This is not a proof that all soft optima at rational width are invariant. It removes any ambiguity in the transverse distribution obtained by averaging an arbitrary optimum. At irrational width G357 already gives full uniqueness and hence invariance by symmetry.
+
+More generally at rational width, for arbitrary two optima the G356 force measure f_{j,u} has longitudinal Fourier modes supported only on nonzero multiples of q. Equivalently it is invariant under translation by L/q and its x-averaged transverse measure vanishes. The equivalence follows from uniqueness of Fourier coefficients of finite measures on the cylinder; the transverse sinc zeros do not permit additional null measures. Thus any remaining difference must satisfy both
+$$
+\boxed{\Phi_n\delta=0,\quad
+r_j s_j(u,.)\delta\ \text{is }L/q\text{-translation invariant with zero longitudinal mean}
+\quad(\nu\text{-a.e. }u).}\tag{G358b}
+$$
+This is a necessary restriction, not a sufficient stability certificate or proof of actual nonuniqueness. Its force condition is exact for the transfer nullspace. Together with G353 it separates arithmetic invisibility of the footprint from mechanical nonuniqueness. A different footprint must be analyzed via its actual transform; no arithmetic requirement is placed on the basic model itself.
+
+## 52. Exact gap equations for unequal plates with finite shear, and removal of the prestress proportionality restriction (G359–G360; stages 603–607)
+
+Consider two constant isotropic Kirchhoff–Love parallel plates, possibly unequal D_i>0, Poisson ratios, in-plane moduli, longitudinal prestress resultants N_i, and signed eccentricities e_i in the slip convention above. Bending and membrane forms are uncoupled and geometric work is the prescribed longitudinal bending work -N_i int w_{i,x} psi_x on each component; no membrane geometric work or additional bending-membrane coupling in this specialization. The geometry may be nonperiodic for local equations; use a common area measure dA=dx/L dy in the periodic case, ordinary area otherwise, and normalize the footprint so int a(x-p)dA(x)=1. The mechanical coefficient N_i includes the chosen target load. All contact is initially touching frictionless; assume a globally admissible constant relative opening r0 with gap 1 (as in the free-longitudinal-edge reference), which is shear invisible. For arbitrary finite tau, use the G337 positive functional extension on the full space (not just X_t) to obtain a positive finite lambda_u with
+$$
+L_{\xi,\tau}(u,v)=\int\Gamma v\,d\lambda_u,\qquad
+g\lambda_u=0,\qquad \lambda_u(D_c^{cl})=L_{\xi,\tau}(u,r_0).
+$$
+This holds for the common dual zero-energy fields of a finite-shear optimum. The total mass bound is uniform for bounded-energy fields, bounded stiffness mass and finite tau in a bounded interval. Bilateral contact has lambda=0. No unique multiplier is asserted.
+
+Define the distributed shear force per area
+$$
+R_j(x)=\tau\int_P a(x-p) r_j(p)s_j(u,p)\,d\xi(p).
+$$
+For the fixed normalized rectangle a is bounded and BV. Thus R in L^infty, and div R a finite signed measure on the overlap; TV is bounded by tau times K, the fixed footprint BV norm and the energy bound. The same statements hold for other fixed bounded BV kernels. No uniform hard-limit bound follows solely from these estimates. For each smooth interior test on a single plate bending field, keeping membrane variation zero, the shear virtual work is -e_i int R dot grad psi, hence contributes +e_i div R to the distributional equation. Normal spring work has opposite signs on the two plates. Writing a vector equation as measures (differential terms are distributions with reference dA), obtain
+$$
+\begin{aligned}
+(D_1\Delta^2 w_1+N_1w_{1,xx})dA+g\xi+e_1\operatorname{div}R&=\lambda_u,\\
+(D_2\Delta^2 w_2+N_2w_{2,xx})dA-g\xi+e_2\operatorname{div}R&=-\lambda_u.
+\end{aligned}
+$$
+Here div R denotes the measure distribution with the same dA normalization. This follows directly from the interior isotropic plate operator, independent of Poisson ratio except through D_i. Both equations apply on the open overlap only; no new physical boundary conditions are imposed. Define
+$$
+D_r=(D_1^{-1}+D_2^{-1})^{-1},\quad b_i=N_i/D_i,\quad
+H_u=b_1 w_{1,xx}-b_2 w_{2,xx},\quad
+\gamma=D_r(e_1/D_1-e_2/D_2).
+$$
+Multiply the equations by D_r/D_i and subtract:
+$$
+\boxed{D_r(\Delta^2g+H_u)dA+g\xi+\gamma\operatorname{div}R=\lambda_u.}\tag{G359a}
+$$
+All signs follow from the stipulated slip convention. This is the exact finite-shear coupled gap equation for arbitrary e_i and N_i. H_u is L², not necessarily a multiple of g_xx. In particular the equation remains scalar in its leading normal operator despite unequal plate moduli. By the local fundamental-solution argument of G339, both individual w_i and g are uniformly W^{3,p}_loc, 1<p<2, on bounded finite parameter ranges: the right sides for Delta²w_i are finite measures plus L² densities; the proof uses fixed interior clearance. The constants may grow with tau. Let Phi_n=int g² dnu as in G343, and define
+$$
+\mathcal F_u=8\nabla g\cdot\nabla\Delta g+2(\Delta g)^2+4|\nabla^2g|_F²-2gH_u,\qquad
+\mathcal F=\int \mathcal F_u d\nu .
+$$
+Then F is locally in L^p, 1<p<2. Multiply (G359a) by g and use the G339 product rule justified by mollification and measure regularity, and g lambda_u=0. This gives the exact weighted reconstruction:
+$$
+\boxed{\Phi_n\,\xi=\frac{D_r}{2}(\mathcal F\,dA-\Delta^2\Phi_n)-\gamma\int g\,\operatorname{div}R_u\,d\nu(u).}\tag{G359b}
+$$
+The force measure term is well defined (uniform TV on the bounded finite parameter range, bounded continuous g, and weak measurability by integration against smooth tests and the force representation). The contact pressure has canceled. At finite tau, Phi_n xi is NOT generally xi: only Phi_n+tau Phi_t=1 on the optimal support. In particular one may not apply G341's hard saturated-set proof to Phi_n at finite tau. The extra force term can be singular for a rectangular footprint. This reconstruction is exact conditional on the full dual fields, not a solution of those fields by themselves.
+
+**G360 (hard structural extension without proportional prestress).** In the hard problem, no finite shear multiplier is presumed. If the eccentricities satisfy e_1 D_2=e_2 D_1, keep the G337 variation delta w_1=D_r psi/D_1, delta w_2=-D_r psi/D_2, delta v_i=0, which preserves all shear observations exactly, and use the hard contact measure extension on X_t. Without imposing any relationship between N_1 and N_2, it gives
+$$
+\boxed{D_r(\Delta^2 g+H_u)dA+g\xi_h=\lambda_u.}\tag{G360a}
+$$
+H_u in L² is sufficient for every local gap regularity and exposure product step of G339. In particular with F defined above, hard complementarity Phi xi_h=xi_h gives the same exact reconstruction xi_h=D_r/2(F dA-Delta²Phi). No proportional prestress assumption remains. In the periodic class, longitudinal averaging gives D^4 phi=Fbar dy-2 eta/D_r exactly as in G340. The explicit residual from integrating by parts in x becomes
+$$
+\boxed{\bar F(y)=\int\frac1L\int_0^L[8g_y g_{yyy}+6g_{yy}^2-4g_{xx}g_{yy}-2g_{xx}^2
++2g_x(b_1 w_{1,x}-b_2 w_{2,x})]dx\,d\nu(u).}\tag{G360b}
+$$
+The x integrals involving the individual w_i are legitimate using H² and periodicity; only g needs the stronger local regularity. Thus G341's no-singular-continuous transverse mass theorem, G345 residual-sign diagnostics, and G347–G348/G354–G355 exposure compactness and transition tests hold with this changed residual under their remaining hypotheses, with N_i varying boundedly and continuously with the target where appropriate. In particular all unequal thickness/material and unequal longitudinal resultant cases with stiffness-proportional eccentricity are covered; equal plates with arbitrary unequal prescribed longitudinal stresses and equal eccentricity are included. The actual hard price may depend on the full shear constraint even when its local gap equation contains no explicit R.
+
+For nonproportional eccentricity in the hard problem, (G359a) would require a justified hard force representation with adequate measure regularity. The norm closure in G333 is not such a representation. Neither this result nor the finite-tau equation supplies an unqualified hard G341 for arbitrary eccentricities; do not pass the finite-tau measure bound to infinity without additional control. General folded networks require new kinematics.
+
+## 53. Exact transverse obstacle reconstruction (G361; stages 608–610)
+
+Work in the hard periodic class G337 or G360 where D^4 phi=Fbar dy-(2/D_r)eta, phi<=1 on I, and eta supported on {phi=1}. To avoid conflict with plate notation write f=Fbar. Fix an interval J=[a,b] subset I and the actual four traces phi(a),phi'(a),phi(b),phi'(b). All tests are on the EXPOSURE, not plate edge conditions. Prescribe these traces and regard f in L^p, p>1, as given data from the actual mechanical fields. Let C be the closed convex set of H²(J) functions v<=1 with those traces. It is nonempty since phi is in it. Put
+$$
+\mathscr E(v)=\frac12\int_J |v''|²dy-\int_J f v\,dy .
+$$
+For any feasible v, difference z=v-phi is in H²_0(J), so weak integration by parts against the measure equation gives
+$$
+\mathscr E(v)-\mathscr E(\phi)=\frac12\int_J |z''|²dy-\int_{(a,b)} z\,d\mu,\qquad \mu=2\eta/D_r .
+$$
+Since z<=0 on the support of mu, both terms nonnegative. Equality only for z=0 by its traces. Therefore
+$$
+\boxed{\phi=\operatorname*{argmin}_{v\in C}\mathscr E(v).}\tag{G361a}
+$$
+This proves a strictly convex scalar inverse reconstruction, no assumed row count or contact pressure regularity. It is exact with frozen actual f and traces; the mechanical system still has to supply them self-consistently. Atoms at a,b are not determined by this local problem (their traces are determined by exterior fields). All measure equations here are on (a,b).
+
+Translate to [0,l], l=b-a. Let H be the cubic Hermite polynomial with the four traces. The Green kernel of the inverse fourth derivative on H²_0 is symmetric, for 0<=x<=z<=l given by
+$$
+\boxed{G_l(x,z)=\frac{x^2(l-z)^2[3lz-(l+2z)x]}{6l^3},\qquad
+G_l(z,z)=\frac{z^3(l-z)^3}{3l^3}.}\tag{G361b}
+$$
+The kernel is positive on the open square, as 3lz-(l+2z)x>=2z(l-z)>0 when x<=z. At the diagonal G,G_x,G_xx are continuous and the right minus left G_xxx is one, and the kernel and first derivative vanish at endpoints. These identities were verified by symbolic differentiation (SymPy), so no numerical beam approximation or external positivity theorem is needed. Let phi_f=H+int G_l f. Then
+$$
+\boxed{\phi(x)=\phi_f(x)-\int_{(0,l)} G_l(x,z)d\mu(z).}\tag{G361c}
+$$
+For any finite positive candidate mu, if this expression is <=1 and equals one mu-a.e., it solves G361a by the same energy identity and hence is the unique exposure and interior reaction. Thus this is an exact necessary and sufficient Green certificate for a proposed interior row/area measure, not merely a necessary stationarity condition. The matrix G_l(z_i,z_j) for distinct interior points is positive definite: it is the Gram matrix of the Riesz representatives of independent point evaluations in H²_0 with inner product int v''w''. Hence for a proposed finite row set, weights alpha_i are exactly the solution of G alpha=phi_f(z_i)-1; additionally require alpha>=0 and global upper-obstacle inequality, including stationarity at interior saturation. No finite row assumption is used in G361a.
+
+## 54. Necessary and sufficient area nucleation test in a positive-residual region (G362; stages 611–613)
+
+Assume in G361 that both endpoint exposure values are strictly below one and f>0 a.e. on J; endpoint slopes may be arbitrary compatible traces. From G345, any two interior saturated points force the interval between them to saturate, since f>=0. Therefore the saturation set is empty, a singleton or a closed interval in the interior of J. If it is a nondegenerate interval, its interior reaction is f dy (in the mu=2 eta/D_r convention), so it has positive area mass. No atom in the interior of that plateau; atoms can occur at its endpoints.
+
+If phi_f<=1 everywhere, mu=0 solves G361a and there is no interior normal mass, even if phi_f touches the obstacle. Otherwise mu is nonzero (by G361c). Define
+$$
+h(z)=\frac{(\phi_f(z)-1)_+}{\sqrt{G_l(z,z)}}\quad(0<z<l),\qquad
+H_*=\max h>0.
+$$
+Extend by zero at endpoints, possible because endpoint values <1. A singleton reaction at z would have alpha=(phi_f(z)-1)/G_l(z,z)>0 and must satisfy phi_f(x)-1<=alpha G_l(x,z) for all x. Cauchy–Schwarz in the clamped energy space gives G_l(x,z)<=sqrt(G_l(x,x)G_l(z,z)), strictly for distinct interior x,z since evaluations are independent. Thus a feasible singleton z MUST be a maximizer of h, and moreover the unique maximizer. Conversely if that candidate satisfies the full inequality it is exactly the unique reconstructed solution by G361. This yields a complete scalar classification for these data:
+$$
+\boxed{
+\begin{array}{ll}
+\max\phi_f\le1:&\mu=0;\\
+H_*>0,\ \exists z\in\operatorname{argmax}h:\ 
+\phi_f(x)-1\le\frac{\phi_f(z)-1}{G_l(z,z)}G_l(x,z)\ \forall x:
+&\mu=\frac{\phi_f(z)-1}{G_l(z,z)}\delta_z;\\
+\text{otherwise}:&\mu\text{ has positive absolutely continuous mass on an interval}.
+\end{array}}\tag{G362a}
+$$
+The row stiffness is D_r/2 times the stated alpha. In particular two distinct global positive maximizers of h are SUFFICIENT for a nondegenerate area plateau. Another sufficient test (for any candidate maximizer; exclude every maximizer if several) follows by evaluating the second derivative of the proposed row exposure. Since
+$$
+G_{l,xx}(z,z)=-2z²(l-z)²/l³,
+$$
+the proposed row would have curvature
+$$
+\boxed{\phi_{\rm row}''(z)=\phi_f''(z)+\frac{2\alpha z²(l-z)²}{l³}.}\tag{G362b}
+$$
+If positive, that candidate cannot satisfy the upper obstacle; for a unique maximizer, this forces area. Nonpositive curvature alone is not sufficient for a global row certificate. These criteria depend on f and the mechanical boundary traces, not just on local degeneracy phi''=0. They supply a sufficient area mechanism missing from G355 without presuming that f>0 everywhere in an actual structure. They do not by themselves determine the load s_tr, because f and traces change with the hard mechanical solution.
+
+## 55. Elementary exact row-to-area threshold for a scalar exposure cell (G363; stages 614–616)
+
+As an analytic check and an explicit local transition law, solve G361 on [-ell,ell] with constant positive residual f and symmetric traces phi(+-ell)=1-a, phi'(+-ell)=0, a>0. These are GIVEN exposure traces and residual, not physical clamped plates or an assertion that arbitrary mechanical fields generate constant residual. Write beta=f ell^4/a. Because the unique scalar solution is even, use y=|x|.
+
+If beta<=24, free exposure phi=1-a+f(ell²-x²)^2/24 is feasible; mu=0. If 24<beta<=72, take a point reaction at x=0 with alpha=f ell-24a/ell³. On 0<=y<=ell,
+$$
+\boxed{\phi(y)=1+\tfrac12 c y²-\tfrac{\alpha}{12}y³+\tfrac{f}{24}y⁴,\quad
+c=f\ell²/12-6a/\ell²,\quad \mu=\alpha\delta_0.}\tag{G363a}
+$$
+Check: phi(0)=1, slope zero; jump in third derivative at zero is -alpha; phi'(ell)=0, phi(ell)=1-a. Here alpha>0 and c<=0. On y>0 the derivative is y(c-alpha y/4+f y²/6), whose quadratic factor is convex and has endpoints c<=0, 0, hence is <=0. Thus phi<=1, proving the certificate, including beta=72 where the center curvature vanishes. At beta=24 alpha=0 and the free solution touches. No area mass at either threshold.
+
+For beta>72, put d=(72a/f)^(1/4)<ell and r=ell-d. Then
+$$
+\boxed{
+\begin{aligned}
+\phi(y)&=1 &&(0\le y\le r),\\
+\phi(y)&=1-\frac{fd}{18}(y-r)^3+\frac f{24}(y-r)^4 &&(r<y\le\ell),\\
+\mu&=f\mathbf 1_{(-r,r)}dx+\frac{fd}{3}(\delta_{-r}+\delta_r).
+\end{aligned}}\tag{G363b}
+$$
+On the outer interval, phi'=(f/6)(y-r)²(y-r-d)<=0, and phi(ell)=1-fd⁴/72=1-a, phi'(ell)=0. At r the first two derivatives agree with the plateau, while the third derivative jumps down by fd/3, and the reflected endpoint has the same jump. Inside the plateau phi''''=0, so mu density f exactly. All conditions of G361 are satisfied, hence uniqueness proves these formulas without presupposing the solution's structure. At beta down to 72 the two atoms coalesce into the G363a atom alpha=2 f ell/3, and the plateau shrinks to zero. Normal stiffness mass is D_r/2 times mu. The exact thresholds and area mass are
+$$
+\boxed{
+f_{\rm first}=24a/\ell^4,\qquad f_{\rm area}=72a/\ell^4,\qquad
+K_{\rm area}=D_r f[\ell-(72a/f)^{1/4}]_+ .
+}\tag{G363c}
+$$
+At the area threshold the center is a degenerate but still atomic solution, explicitly illustrating why G355 is necessary rather than sufficient. With a and ell fixed, near f_area from above, r=ell(f-f_area)/(4 f_area)+o(f-f_area), so K_area=(D_r ell/4)(f-f_area)+o(f-f_area). This is an exact scalar obstacle-cell law, not a universal mechanical transition coefficient or a numerical benchmark. The formula uses the no-half convention and mu=2 eta/D_r. No prediction of f or a from unspecified plate parameters is made.
+
+## 56. Scope after G363 (stage 617)
+
+G356–G358 close continuous soft uniqueness for nonperiodic fixed-footprint two-plate/compatible forest configurations and the irrational rectangular periodic reference, and uniqueness of the translation-invariant soft design for every width. They use both normal and shear information, not a normal coverage assumption. Rational full uniqueness remains open; force nullspace constraints are necessary. G359 gives the full finite-tau unequal-plate gap and normal-weighted reconstruction with the actual distributed shear force. G360 removes the proportional prestress hypothesis of G337's hard structure, while preserving stiffness-proportional eccentricity. G361–G362 solve the local exposure reconstruction and classify area nucleation for positive residual with strictly unsaturated endpoint traces by an exact Green certificate. G363 solves a symmetric constant-residual cell in elementary closed form. The actual reference residual/sign/traces must still be determined from the whole mechanical problem; no physical transition load follows from the cell thresholds alone. Sharp count/shear rates and a hard measure-regularity theorem for arbitrary eccentricities remain open. The only new computation was symbolic checking of the clamped Green kernel's diagonal jumps and endpoint traces; no FE, full numerical execution, fitted parameters, experiment or independent mathematical review. Journal manuscript unchanged.
+

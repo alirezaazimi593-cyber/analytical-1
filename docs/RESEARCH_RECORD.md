@@ -178,3 +178,7 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 
 G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). No physical transition value or sharp count law yet.
 
+## G356–G363 (stages 597–617)
+
+G356–G363: exact finite-shear force identification and continuous uniqueness (nonperiodic and irrational rectangular periodic; invariant optimum for every width), unequal-plate finite-shear gap reconstruction, removal of hard proportional-prestress restriction, exact exposure obstacle Green certificate, necessary/sufficient positive-residual area test, and elementary symmetric constant-residual transition cell. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). Symbolic Green verification only; physical transition and sharp joint rates remain open.
+

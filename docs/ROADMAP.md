@@ -371,3 +371,7 @@ Finite-tau continuous normal-weighted identification and pointwise network multi
 
 Continuous full-field sensitivities and transition degeneracy are now established. Next obtain actual hard onset/finite-load exposures from the complete mechanical operator, certify or exclude degenerate saturation for specified parameters, and determine sufficient area-nucleation conditions. Extend coupled exposure regularity beyond scalar decoupling, and estimate sharp full-dictionary force effort and count recovery. Do not infer convexity in shear, monotonic area mass or a single irreversible transition. Finite-count sharp placement remains separate.
 
+## After G363 (stage 617)
+
+Continuous finite-shear uniqueness is now proved under force-transfer injectivity and invariant periodic uniqueness for all rectangular widths. Hard structure extends to unequal prestresses with stiffness-proportional eccentricities. The transverse exposure obstacle has an exact Green certificate and positive-residual area criterion; the constant-residual cell gives thresholds 24a/ell^4 and 72a/ell^4, not actual plate loads. Next compute/certify the mechanical residual and boundary traces, treat rational-width noninvariant uniqueness, and derive hard force regularity for incompatible eccentricities and full-dictionary sharp count/shear recovery. Do not equate scalar exposure thresholds with physical transition loads.
+

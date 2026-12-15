@@ -313,3 +313,7 @@ G343–G348 derive from G1/G329/G330/G338–G342, two-sided critical-field stati
 
 G349–G355 derive from G329/G338/G341/G343/G346–G348, the saddle inequalities, weak compactness, minimax, normalized dual representatives, the hard excess identity and local measure-load regularity. General parametric saddle-envelope background: https://www.sciencedirect.com/science/article/abs/pii/S0022053121001265 ; the mechanical derivative proof is self-contained. No fitted data, FE, experiments or independent review. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
 
+## Force identification and exposure obstacle continuation from 7a2fc554ac7df87a8562346c807c1494c75bec44
+
+G356–G363 derive from G329/G337–G345/G353–G355, two-sided membrane stationarity, Fourier uniqueness of finite measures, exact plate virtual work with BV footprints, local measure regularity and a scalar clamped-energy obstacle certificate. The explicit Green function was derived from cubic pieces and verified with SymPy (jumps [0,0,0,1], zero endpoint value and slope). The constant-residual cell follows from quartic polynomials and reaction jumps. No external positivity result needed, fitted data or physical validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
+

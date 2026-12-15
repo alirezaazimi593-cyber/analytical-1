@@ -1048,3 +1048,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 
 G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. See [Normal–shear §§44–49](GENERAL_NORMAL_SHEAR_SATURATION.md). No finite-count derivative or universal transition load is asserted.
 
+## 31. Force identification and exact exposure obstacle reconstruction (G356–G363)
+
+G356–G363: exact finite-shear force identification and continuous uniqueness (nonperiodic and irrational rectangular periodic; invariant optimum for every width), unequal-plate finite-shear gap reconstruction, removal of hard proportional-prestress restriction, exact exposure obstacle Green certificate, necessary/sufficient positive-residual area test, and elementary symmetric constant-residual transition cell. See [Normal–shear §§50–56](GENERAL_NORMAL_SHEAR_SATURATION.md). No universal physical transition load or hard arbitrary-eccentricity structure is claimed.
+

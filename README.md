@@ -380,3 +380,7 @@ The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATI
 
 G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). No universal transition load or finite-count sharp rate claimed.
 
+## Force identification and exact exposure obstacle reconstruction (G356–G363)
+
+G356–G363: exact finite-shear force identification and continuous uniqueness (nonperiodic and irrational rectangular periodic; invariant optimum for every width), unequal-plate finite-shear gap reconstruction, removal of hard proportional-prestress restriction, exact exposure obstacle Green certificate, necessary/sufficient positive-residual area test, and elementary symmetric constant-residual transition cell. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual physical transition and sharp joint law remain open.
+
