@@ -2730,3 +2730,146 @@ The assumptions for this strengthened version are the locally proportional uncou
 ## 117. Status after G416 (stage 811)
 
 New: exact finite shear-coordinate relaxation with a contact-preserving G-null lift; sharp first-order shear coefficient at fixed normal stiffness; uniform weighted shear reaction bound and local positive-pressure equilibrium; weighted Hardy and strain contraction estimates; extension of the point-normal repair to arbitrary nonproportional membrane/bending coupled materials on parallel local contact graphs; stronger logarithmic-logarithmic upper bound there, and inverse squared logarithmic upper bound for the proportional nonnegative-gap pair. All actual normal point positions remain interior and shear uses fixed finite footprints. G412 and G413 are general operator results under their stated lift/coercivity hypotheses, not a proof of those hypotheses for every folded network. The new normal estimates do not settle the sharp physical saturation rate, individual hard pressure/normal reaction regularity, averaged normal ports, inclined contact or arbitrary seam repairs. No uniformity as count increases, actual reference/folded Green computation, finite-location optimizer or sharp joint count/shear law. G179–G224 remain missing. Journal unchanged. Small exact symbolic checks of the new cutoff, energy inequality identity, angular algebra and shear elimination were actually executed in this session; no full regression, FE, independent continuum audit, experiment or external proof build.
+
+
+## 118. Scale-invariant compatible affine repair for coupled parallel panels (G417; stage 812)
+
+The bounded-sublevel repairs G415–G416 do not exploit the minimizing property of critical fields. The following continuation does so and obtains a positive-power normal hardening upper bound, not a sharp asymptotic. Keep the full G401/G407 model: fixed prescribed compact nonnegative G, bounded nonnegative B, homogeneous convex closed contact cone, fixed finite interior normal point rows and fixed L² footprint-averaged linear shear rows, positive normal base weights, common gauges removed only when justified, B+||C_n.||²+||C_t.||²>=c||.||² on H, finite simultaneous hard ceiling d. Use fixed nondimensional length, stiffness and field units. Assume G is bounded transverse-gradient work and the G407 right inverse J_t is purely membrane, normal-invisible and contact-lineality preserving. This is the actual range test, not a generic assertion for folded panels. For d=0 all critical loads are zero and the deficit results are trivial.
+
+In a local disk centered at a normal site p, allow any finite set of co-oriented parallel panels, arbitrary positive bounded measurable membrane/bending tensors including cross terms, and a constant local contact graph of inequalities w_i-w_j>=0. Require that all panels affected by any local contact or point row contain the disk and that compactly supported changes there satisfy actual supports; no crossing of a physical edge, different local chart, or folded seam. At a shared site group all normal point rows, including redundant ones. Distinct sites have disjoint fixed outer disks of a common radius R0<=1, possible by positive clearance and finite count. Use actual normal point differences (not a positive-area normal average); the reference two plates satisfy these geometric requirements, subject to the stated shear-lift and coercivity checks. Both longitudinal edges remain free. None of these hypotheses specifies the critical mode, active contact set or equality of materials.
+
+For a normalized field u of bounded reference norm write r=||C_nu||. On a disk of radius R<=R0, rescale y=(x-p)/R, V_i(y)=v_i(p+Ry), W_i(y)=w_i(p+Ry)/R. In 2D, the integrated squared symmetric gradient of V and squared Hessian of W on the unit disk equal those of v and w on the physical disk. Let E_p(R) denote the actual sum of local elastic energies B_i over these disks on the participating panels. Uniform constitutive lower and upper bounds identify E_p(R) with the summed squared strain norms, with constants independent of R.
+
+Construct affine targets on the unit disk as follows. For each W_i choose an affine approximant through its value at zero and with slope equal to its mean gradient. The remainder has H² and sup norm <=C||Hess W_i|| by the fixed-domain Poincare inequalities and H² point continuity (first subtract an affine with mean-zero remainder and mean-zero gradient, then subtract its remaining value at zero). Let q_i=W_i(0). The center vector q satisfies the local gap inequalities and the violations of hard normal point equalities are O(r/R), because the finite positive base weights are fixed. By the finite polyhedral error bound proved in G403 there is c satisfying the local gap inequalities and hard normal equalities with ||q-c||<=C r/R. Next choose slopes b_i close to the initial affine slopes so that the targets a_i(y)=c_i+b_i dot y satisfy the local contact inequalities throughout the square [-1/2,1/2]^2. It suffices to impose the inequalities at its four vertices, which lie inside the unit disk. At the initial slopes and corrected center c the violations are bounded by C(sqrt(E_p(R))+r/R), since the actual W_i are feasible and their affine approximation errors are bounded in sup norm. The slope system with fixed c is feasible (zero slopes work). The finite linear inequality error bound has a constant depending on its fixed coefficient matrix, not on the right-hand side determined by c; the active-generator proof of G403 gives exactly this uniformity. Thus slopes can be corrected by at most C(sqrt(E_p(R))+r/R), and
+$$
+\|W_i-a_i\|_{H²}\le C(\sqrt{E_p(R)}+r/R),\qquad
+|(W_i-a_i)(0)|\le Cr/R.
+\tag{G417a}
+$$
+This order of choosing centers and slopes is essential: a center error merely O(sqrt(E_p(R))) would not suffice in the weighted commutator estimate. For each V_i choose an in-plane infinitesimal rigid displacement ell_i (translation plus skew linear part) with ||V_i-ell_i||_{H¹}<=C||sym grad V_i||. This is Korn's inequality modulo the rigid motions on the fixed unit disk; its constant is fixed, not evaluated here. The affine targets and rigid displacements have zero physical bending and membrane strain respectively. They are only proof variations, not imposed modes of the structure.
+
+Use G414's seventh-order polynomial P and double-log cutoff chi on the unit disk with t=log(1/|y|), T=2, U=2 exp(J), J>=1 fixed, chi=P(log(t/T)/J) on T<t<U, zero for t<=T, one for t>=U. Put theta=exp(-U), so the core is |y|<=theta and the support is inside the above square. On the disk define
+$$
+V_i'=(1-\chi)V_i+\chi\ell_i,\qquad
+W_i'=(1-\chi)W_i+\chi a_i.
+\tag{G417b}
+$$
+Transform back to physical fields and leave them unchanged outside. All gaps are convex interpolations of feasible gaps; all normal point rows at p vanish; other sites are untouched. This uses the actual continuum inequalities everywhere, not sampling them. The slope constraints at the four vertices concern only the auxiliary AFFINE target and guarantee its feasibility throughout its support; they are not a discretization of the physical contact field.
+
+In the scaled strain vector the principal term is (1-chi) times the original strain. The membrane error is -sym((V_i-ell_i) tensor grad chi); the bending error is -2 sym(grad chi tensor grad(W_i-a_i))-(W_i-a_i) Hess chi. Apply G414a,c to the scaled remainders with their center values subtracted in the bending estimate, and G417a. The weighted squared errors integrate to at most
+$$
+C J^{-2} E_p(R)+C_J r²/R².
+$$
+Indeed the center mismatch contributes a constant times (r/R)² times the finite integral of |Hess chi|²/chi, bounded for each fixed U; all remaining terms are controlled by the unit-disk weighted Hardy inequalities and G417a. The coefficient C of J^-2 E_p(R) is independent of J. Here and below C_J may grow as J grows; no uniformity in theta->0 is claimed. Convex energy contraction G414b, applied to each entire coupled strain vector, gives
+$$
+\boxed{B[u']-B[u]\le -E_p(\theta R)+C J^{-2}E_p(R)+C_J r²/R².}\tag{G417c}
+$$
+The negative core term has coefficient one, since the target strain is zero there. This is valid for nonproportional, anisotropic and coupled elastic tensors; there is no need to decouple gap and mean energies.
+
+Because the cutoff is fixed in the unit coordinates, G417a also bounds the scaled H¹/H² changes by C_J(sqrt(E_p(R))+r/R). On returning to the physical disk the membrane L² and bending H¹ changes satisfy
+$$
+\|\Delta v\|_{L²}+\|\Delta w\|_{H¹}\le C_J R(\sqrt{E_p(R)}+r/R)\le C_J(R+r)
+\tag{G417d}
+$$
+on the bounded energy sublevel, R<=1. For R>=r the full H¹/H² norms of the repaired fields are uniformly bounded (constant may depend on J), by the same scaling estimates. Restore the ORIGINAL shear observation by adding J_t(C_tu-C_tu'), a purely membrane direction. This keeps all normal rows and all contact feasible, and its norm is O(C_J(R+r)) by the fixed L² footprint observation estimate on the lower-order changes. The additional B change is at most C_J(R+r) on these bounded fields, including membrane/bending cross terms. G changes by at most C_J(R+r) since it uses transverse gradients. Therefore the final repaired field h obeys
+$$
+\boxed{
+C_th=C_tu,\quad C_nh\text{ is }C_nu\text{ with the rows at }p\text{ zeroed},\quad
+B[h]-B[u]\le-E_p(\theta R)+C J^{-2}E_p(R)+C_J(r²/R²+R+r),\quad
+|G[h]-G[u]|\le C_J(R+r).
+}\tag{G417e}
+$$
+For R>=r these estimates are uniform in R and both stiffness multipliers for a fixed layout. If r=0 all positive R<=R0 are allowed. The shear correction may be global but its cost is included, not assumed zero. No point evaluation of membrane or slope was used.
+
+## 119. Local energy decay of actual critical fields (G418; stage 813)
+
+Use G417 on an attained normalized critical field of the finite-stiffness cone problem with k_n,k_t>=1. Existence and uniform boundedness follow from G401 compact G and coercivity. The same proof applies to the problem already hard in shear with k_n>=1, or to the simultaneous hard critical problem (then r=0). Denote its load by s<=d. The corresponding target form is nonnegative on its entire feasible cone, so the repaired h of G417e satisfies the unnormalized inequality E_installed[h]>=s G[h], even if G[h]=0. The shear energy is unchanged (or its equality preserved); the normal energy at p is removed and other rows unchanged. In the simultaneous hard problem all hard equalities stay satisfied. Subtract the critical identity at u. Choose J once sufficiently large so C/J²<=q0=1/2, and use r<=R<=1 to absorb R+r into C R. Then
+$$
+\boxed{E_p(\theta R)\le q_0 E_p(R)+C_*(R+r²/R²),\qquad r\le R\le R_0.}\tag{G418a}
+$$
+For the soft problem the nonnegative removed normal penalty could be retained on the left; it is dropped here. This inequality uses stationarity in the form of global cone minimization, not merely a bounded H² sublevel. C_* depends on the fixed theta, material bounds, local graphs, lift and global energy bounds but not on R,r,k_n,k_t. If r=0 it applies at every positive radius.
+
+Take R_j=theta^j R0 and choose any fixed
+$$
+0<\eta<\min\{1,\ \log(q_0)/\log(\theta)\}.
+$$
+The range is nonempty since 0<theta,q0<1. Then q0<theta^eta. Iterating (G418a) yields, for R_j>=r (and all j when r=0),
+$$
+\boxed{E_p(R_j)\le C(R_j^\eta+r²/R_j²).}\tag{G418b}
+$$
+Proof: the initial term q0^j E_p(R0)<=C R_j^eta. Bound each R_l by a constant times R_l^eta and sum the geometric series with ratio q0/theta^eta<1. The second forcing has sum r² R_{j-1}^-2 sum_{m=0}^{j-1}(q0 theta²)^m <=C r²/R_j². For j=0 increase C. Monotonicity of the nonnegative local energy and adjacent-radius comparison extend the estimate to all r<=R<=R0, with fixed multiplicative constants (use the next larger lattice radius). The estimate is for actual critical fields, not every normalized field defining the modulus F. A positive exponent is established by this constructive argument, but the extremely conservative choice of theta need not yield an engineering-useful numerical exponent. No numerical value of the underlying constants or eta for the reference is claimed.
+
+For simultaneous hard minimizers, (G418b) gives the genuine uniform local elastic energy decay O(R^eta) at every installed point. This is a new regularity result based on the full coupled energy and continuum contact, without a pressure regularity assumption.
+
+## 120. A positive-power normal hardening theorem uniform in shear (G419; stage 814)
+
+Let d_n(k_t) be the critical load with all normal rows hard and finite shear multiplier k_t. For a finite-stiffness critical minimizer u with r=||C_nu||, r<=sqrt(d/k_n). If r=0 it is a hard-normal admissible trial, hence lambda=d_n(k_t). Otherwise for sufficiently large k_n take a lattice radius R comparable to r^{2/(2+eta)} at every site; it lies between r and R0 for sufficiently small r. By (G418b),
+$$
+E_p(R)+r²/R²+R\le C r^\beta,\qquad
+\beta=\frac{2\eta}{2+\eta}\in(0,1).
+$$
+Repair all the finitely many disjoint disks by G417b with that radius, then restore the original shear observations with one J_t correction. The sum of the lower-order changes is O(R+r) with a fixed-layout constant; the full fields before the lift remain bounded as in G417. All normal rows are zero, all contact inequalities are satisfied, and shear work is unchanged exactly. The total B increase is at most C r^beta by G417c and (G418b); the G change is O(R+r)=O(r^beta). The repaired h is an admissible hard-normal trial; d_n(k_t) G[h]<=B[h]+k_t||C_th||². Since d_n(k_t)<=d, subtracting the original critical energy gives the crucial stronger estimate
+$$
+\boxed{0\le d_n(k_t)-\lambda(k_n,k_t)
+\le A r^\beta-k_n r².}\tag{G419a}
+$$
+This holds uniformly for k_t>=1, sufficiently large k_n, fixed layout. It also holds with d replacing d_n and d_t(k_n) replacing lambda for critical fields with shear already hard, by the same proof (the lift restores zero shear). No need to bound the normal reactions first. For r=0 use the exact equality case.
+
+Maximize the right side over r>=0 by the elementary scalar calculation of G402. With alpha=beta/(2-beta)=eta/2 and A_n=A(1-beta/2)(A beta/2)^alpha,
+$$
+\boxed{
+0\le d_n(k_t)-\lambda(k_n,k_t)\le A_n k_n^{-\eta/2},\qquad
+0\le d-d_t(k_n)\le A_n k_n^{-\eta/2}.
+}\tag{G419b}
+$$
+Increase the common A if needed to cover both problems. Finally combine with G407c:
+$$
+\boxed{
+0\le d-\lambda(k_n,k_t)
+\le A_n k_n^{-\eta/2}+\frac{A_t²}{4k_t}.
+}\tag{G419c}
+$$
+Both multipliers may tend to infinity at arbitrary relative speeds. This supersedes the conservative logarithmic upper bounds G415–G416 for the local parallel class of G417, including nonproportional coupled tensors and compatible finite local contact graphs. It is an upper rate, not an asymptotic equality, a sharp exponent, or a claim that F(r) itself obeys this power bound on every bounded field. The energy-decay argument needs actual minimization. A scalar upper modulus for F could instead be recovered for its concave majorant using G402b and the common-multiplier consequence, but the resulting exponent is an upper estimate, not the exact behavior of the original modulus.
+
+An improved uniform bound for the weighted normal slips and reactions follows from nonnegativity in (G419a):
+$$
+\boxed{\|C_nu\|=r\le (A/k_n)^{(2+\eta)/4},\qquad
+\|k_n C_nu\|\le A^{(2+\eta)/4}k_n^{(2-\eta)/4}.}\tag{G419d}
+$$
+The reaction bound may still grow; no uniform normal force bound or exact asymptotic is proved. Actual physical forces include the base weights. G413 still gives O(1) weighted shear reactions under the lift condition. Constants and eta depend on the layout and local interior clearances; no uniform count limit or shrinking-footprint result follows.
+
+## 121. Differentiability at hard normal sites and a contact-pressure moment (G420; stage 815)
+
+For a simultaneous hard critical field z, G418b implies each participating transverse field has int_{D_R}|Hess w_i|²<=C R^eta. Apply the scaled affine Poincare estimate of G417a, now without a contact slope projection: with b_i(R) the average gradient on D_R,
+$$
+\sup_{D_R}|w_i(x)-w_i(p)-b_i(R)\cdot(x-p)|\le C R^{1+\eta/2}.
+$$
+The gradient Poincare estimate gives ||grad w_i-b_i(R)||_{L²(D_R)}<=C R^{1+\eta/2}. Thus |b_i(R/2)-b_i(R)|<=C R^{eta/2} by averaging over the smaller disk. Summing dyadically, b_i(R) converges to b_i^* and |b_i(R)-b_i^*|<=C R^{eta/2} (intermediate radii by comparable-disk averaging). Therefore
+$$
+\boxed{|w_i(x)-w_i(p)-b_i^*\cdot(x-p)|\le C |x-p|^{1+\eta/2}.}\tag{G420a}
+$$
+This proves actual differentiability at the hard point for critical fields; it does not assert continuous gradients on a neighborhood or bounded point slopes for arbitrary H² fields. For a contacting pair with g=w_i-w_j>=0 and g(p)=0, the derivative of g at its interior minimum is zero. Consequently
+$$
+\boxed{0\le g(x)\le C |x-p|^{1+\eta/2}.}\tag{G420b}
+$$
+No prescribed order of contact or assumed active region has entered the argument. This is an upper vanishing order, not an exact local expansion with a nonzero leading term.
+
+For a two-sheet disk with no other contacts, define the hard gap pressure distribution on the punctured disk by
+$$
+p_h(\varphi)=Q_d(z,V_\varphi-J_tC_tV_\varphi),
+$$
+where V_varphi has transverse increments (varphi/2,-varphi/2) and zero membrane increment, and varphi is a smooth compactly supported test away from the hard point and other sites. The correction preserves normal rows, removes shear observation and is contact-lineality preserving. A nonnegative varphi is a hard-feasible one-sided increment, so p_h is positive, hence a positive Radon measure locally on the punctured disk. On g>0 both variation signs are feasible; the measure is supported on g=0 there. This defines the pressure through the actual hard-compatible weak equilibrium; it does not assume a finite pressure measure across the hard point.
+
+For an annulus R/2<=|x-p|<=R in the fixed disk, choose a nonnegative test equal to one on the annulus, supported in R/4<|x-p|<2R, with H² norm <=C/R and H¹ norm <=C for R<=1 (ordinary rescaled smooth radial cutoff). Then G418b with r=0 bounds the local elastic pairing by C R^{eta/2-1}; the geometric pairing is bounded by the global gradient norm and the test H¹ norm. The J_t correction has bounded norm by the L² footprint estimate, hence its pairing is O(1). Positivity gives
+$$
+p_h(\{R/2\le |x-p|\le R\})\le C R^{\eta/2-1}.
+$$
+Summing dyadic annuli establishes
+$$
+\boxed{\int_{0<|x-p|<R_0/2}|x-p|^s\,dp_h(x)<\infty\qquad(s>1-\eta/2).}\tag{G420c}
+$$
+This weighted moment does not prove finite total pressure, an atom at the site, or a bounded normal reaction. No equality with the limit of soft pressures on the entire disk is asserted. For a multi-copy contact network the individual pair pressure requires its own compatible variation or multiplier representation; the punctured pressure conclusion here is only for the two-sheet disk.
+
+## 122. Status after G420 (stage 815)
+
+New: scale-invariant local affine repair preserving continuum contact with arbitrary locally positive coupled materials on compatible co-oriented parallel networks; actual critical-field energy contraction and positive-power local decay; a positive-power normal saturation upper theorem uniform in shear, improved weighted normal slip/reaction bound, and hard point differentiability with a punctured contact-pressure moment for the two-sheet disk. The normal exponent is explicitly related to the contraction constants (eta below log(q0)/log(theta)), but those constants and a useful numerical eta have not been evaluated. This is a proof of an upper power rate, not a sharp asymptotic or an exact value of F's leading power. The G417 hypotheses are substantive: fixed finite interior point sites, local common parallel charts and constant compatible contact graphs, prescribed geometric work, actual pure membrane lift and coercivity. No arbitrary inclined contact, averaged normal ports, fold/seam crossing, changing count, design-dependent prestate or global placement optimizer has been solved. G179–G224 recovery, actual reference/folded Green/reaction benchmarks, independent mathematical audit, and sharp normal/joint coefficients remain open. Journal unchanged. Executed small exact algebra checks for exponent transfer, slip exponent, seven recurrence sums and two-dimensional bending scaling; no full regression, FE, physical interval evaluation or experiments.

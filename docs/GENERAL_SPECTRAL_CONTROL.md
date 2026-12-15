@@ -1087,3 +1087,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 40. Exact shear relaxation and stronger physical contact repair (G412–G416)
 
 [Normal–shear §§112–117](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes exact finite shear-coordinate relaxation under a G-null lineality lift, uniform shear reaction and local pressure balance, weighted Hardy and whole-strain contraction, and stronger normal point repair bounds. The coupled parallel class needs no proportional material tensors; the stronger inverse squared logarithmic bound uses the proportional pair and nonnegative gap. Neither is asserted sharp or layout-uniform.
+
+## 41. Critical-field decay and physical normal hardening power bound (G417–G420)
+
+[Normal–shear §§118–122](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes scale-invariant feasible affine targets, local energy contraction using actual critical minimization, a positive-power normal upper rate uniform in shear for the stated fixed finite parallel contact class, improved normal slip bound and hard-site differentiability with a punctured pressure moment. It does not assert a sharp modulus or arbitrary folded contact regularity.

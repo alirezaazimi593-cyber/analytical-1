@@ -217,3 +217,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G412–G416 (stages 807–811)
 
 [Normal–shear §§112–117](GENERAL_NORMAL_SHEAR_SATURATION.md): exact shear-coordinate relaxation, fixed-normal sharp coefficient (if nonzero), uniform weighted shear reaction, local pressure equilibrium, weighted Hardy and strain contraction, coupled parallel point repair, positivity-based angular estimate and improved normal upper bounds. Small exact algebra checks executed; sharp physical normal coefficient, arbitrary inclined contact and physical benchmark evaluation remain open.
+
+## G417–G420 (stages 812–815)
+
+[Normal–shear §§118–122](GENERAL_NORMAL_SHEAR_SATURATION.md): feasible scaled affine repair, critical-field local energy decay, positive-power normal hardening upper theorem uniform in shear, improved weighted normal slip/reaction, hard point differentiability and punctured pressure moment. Small exact symbolic checks executed; sharp exponent and physical constants not evaluated.

@@ -410,3 +410,7 @@ The G407 lift separates the regular shear penalty from the normal contact obstru
 ## After G416 (stage 811)
 
 G412 gives exact finite shear-coordinate elimination and a fixed-normal first-order coefficient. G413 bounds weighted shear forces uniformly in normal hardening and identifies local pressure/point-force cancellation. G414–G416 improve the normal repair to O((log log k_n)^-2) for locally compatible coupled parallel panels and O((log k_n)^-2) for the proportional pair. Next control hard normal reactions and local regularity by the actual equilibrium, determine matching rates, and examine averaged normal ports, inclined/folded contact and count-uniform estimates. Actual reference/folded Green benchmarks, G179–G224, finite placement, row/area transition and independent validation remain open.
+
+## After G420 (stage 815)
+
+G417–G420 improve the fixed-layout parallel physical upper rate to O(k_n^-eta/2)+O(k_t^-1), eta>0 via local energy contraction; hard critical fields are differentiable at normal sites and the two-sheet punctured pressure has a weighted moment. Next sharpen the contraction/regularity using actual local equilibrium, determine whether hard pressure has finite mass and normal reactions are bounded, obtain matching coefficients, and extend to averaged normal and inclined/folded ports. Evaluate reference/folded Green and reaction data; G179–G224 recovery, finite placement, row/area transition, count-uniform estimates and independent audit remain open.

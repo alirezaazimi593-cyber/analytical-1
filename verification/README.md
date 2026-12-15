@@ -69,3 +69,7 @@ Run `python verification/point_contact_repair_checks.py` with SymPy and assertio
 ## Whole-field contraction and shear relaxation
 
 Run `python verification/continuum_contact_hardening_checks.py` with SymPy and assertions enabled for the cutoff, convex energy identity, angular Hessian algebra and finite shear elimination/reaction checks. These were executed in the development session. [G412–G416](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; the script does not independently validate them or evaluate a physical normal rate.
+
+## Critical-field energy decay continuation
+
+Run `python verification/critical_field_decay_checks.py` with SymPy and assertions enabled for the small exact exponent transfer, slip exponent, recurrence sums and two-dimensional bending scaling checks executed during development. [G417–G420](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; the script neither validates them independently nor evaluates the physical constants.

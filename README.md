@@ -419,3 +419,7 @@ G407–G411 (stage 806): general lineality/range shear lift, inverse shear upper
 ## Exact shear relaxation and stronger physical contact repair (G412–G416)
 
 G412–G416 (stage 811): contact-preserving exact finite shear relaxation, uniform shear reaction control, local pressure balance, weighted Hardy/strain contraction and stronger physical point-normal repair bounds. Nonproportional and coupled parallel panels admit an inverse squared double-log upper bound; the proportional pair admits an inverse squared log upper bound. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp physical normal rates and general inclined contact remain open.
+
+## Critical-field decay and positive-power normal hardening (G417–G420)
+
+G417–G420 (stage 815): scale-invariant affine contact repair, minimizing-field local energy contraction, positive-power normal upper rate uniform in shear for compatible coupled parallel panels, improved weighted normal slip/reaction bound, differentiability at hard sites and a punctured two-sheet pressure moment. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Exponent conservative and not numerically evaluated; sharp rates and arbitrary inclined contact remain open.
