@@ -3540,3 +3540,197 @@ Even uniform positive B and a compact continuous family of ports do not suffice.
 ## 150. Status after G443 (stage 838)
 
 G439 gives an exact force-coordinate projection criterion for full cone stability at all targets, including poles and arbitrary independent linear normal/shear stiffnesses, and a hard-limit force infimum that need not attain. G440 replaces soft critical-mode reaction estimates by an equivalent static approximate force-certificate criterion, with explicit order conversion. G441 characterizes different channel exponents uniformly in their relative speeds and supplies a structure/count-uniform criterion under stated uniform energy and static bounds. G442 proves uniform absolute contact/spectral refinement over the complete stiffness orthant, including hard channels, for a fixed layout. G443 proves why this uniformity cannot be inferred for moving layouts. These results do not depend on a homogeneous contact-tip assumption, nor solve the actual static modulus, global optimal layout, sharp mixed coefficient or physical count-uniform bounds. G434–G436 remain conditional local-to-global results. No universal elementary closed form for arbitrary contact is claimed. The small exact algebra checks in the accompanying script were executed; no full regression, FE, independent continuum audit, or reference/folded benchmark evaluation. The journal scope is unchanged.
+
+
+## 151. Exact optimized joint-budget dual for a common screw distribution (G444; stage 839)
+
+Return to G1/G439 in the full compatible Hilbert space V, using a fixed positive reference norm E0. B is bounded nonnegative with a gap off its finite-dimensional kernel, G compact nonnegative and prescribed, H a weakly closed convex homogeneous contact cone. P is a nonempty compact metric permitted port dictionary. For j=1,...,m, C_{j,p}:V->R^{r_j} are bounded norm-continuous finite observations, with fixed finite m. They include the legitimate normal point or footprint gap and simple linear averaged tangential slips, with actual eccentricities and any fixed base square-root channel weights. Pad zero channels where necessary. Reference longitudinal edges remain free and actual sites strictly interior. Use consistently scaled stiffness/energy/length units and no common half in the forms. No prescribed mode, active contact set, row pattern, or membrane elimination is used.
+
+For a probability measure nu on P put S_{j,nu}[u]=int |C_{j,p}u|² dnu(p). The main design model has COMMON site weights: total nonnegative group budgets K=(K_j) buy the energy B+sum K_j S_{j,nu}. Thus at each site its group strengths are in the prescribed total-budget ratios. Define
+$$
+\Lambda_N(K)=\sup_{\nu:\#\operatorname{supp}\nu\le N}\inf_{u\in H,G[u]=1}
+(B[u]+\sum_j K_j S_{j,\nu}[u]),
+$$
+and Lambda_infty without the count constraint. This models total group budgets, NOT a per-screw multiplier held fixed when count changes. Because springs are nonnegative, spending all of a common budget vector is admissible and never reduces the load. Independent group measures are a separate optional design class; they can share a union of sites, but their weights need not be proportional. Assume a finite simultaneous dictionary ceiling d and observability H intersect ker B intersect X={0}, where X=intersection_{p,j} ker C_{j,p}, after legitimate common gauges only. Then
+$$
+d=\min_{u\in H\cap X,G[u]=1}B[u].
+$$
+Coercivity on H intersect X follows by the finite-kernel gap and weak compactness, so the minimum exists. Nonnegative loads are bounded above by d. If d=0 every load is zero; below consider d>0.
+
+For finite lists U=(u_i) in H, let b_U=sum B[u_i], g_U=sum G[u_i], h_{j,U}(p)=sum_i|C_{j,p}u_i|². The exact optimized dual is
+$$
+\boxed{\Lambda_\infty(K)=\inf_{U:g_U=1}
+\{b_U+\max_{p\in P}\sum_j K_j h_{j,U}(p)\}.}\tag{G444a}
+$$
+The dual infimum need not attain at a finite list. The primal optimum exists: probabilities on compact P are weakly compact, and the infimum over fields is upper semicontinuous in nu. This also applies to the count-constrained set of probabilities, which is compact by parametrizing at most N sites with zero weights and coincidences permitted.
+
+Proof: sum the stability inequalities on each list to obtain the upper bound. If a target s is not achievable, the closed field-test constraints on the compact probability space have empty intersection. Some finite collection has empty intersection. The compact convex set of its achievable spring-work vectors is disjoint from the translated positive orthant of required works. Strict separation gives nonnegative weights on tests, absorbed by multiplying each field by the square root of its weight. The resulting list has b_U+max_p sum_j K_j h_{j,U}(p)<s g_U because the supremum of a continuous linear integral over probabilities is its maximum over P. Since b_U and the spring terms are nonnegative, g_U>0 for s>0; normalize the list by g_U^(-1/2). Let s decrease to the actual optimized load. This proves equality without a minimax exchange over nonconvex individual eigenfields. The case s<=0 is automatic by B>=0.
+
+If instead group measures nu_j are independently optimized over probabilities, exactly the same proof gives
+$$
+\boxed{\Lambda_{\rm ind}(K)=\inf_{U:g_U=1}
+\{b_U+\sum_j K_j\max_P h_{j,U}\}.}\tag{G444b}
+$$
+The common distribution is retained in G444a; replacing its max of sum by sum of maxima is generally wrong. For example B=I on R², G=I, P={p1,p2}; only C_{n,p1}(x,y)=x and C_{t,p2}(x,y)=y are nonzero. Independent budgets K,L>0 give load 1+min(K,L), while common weights (a,1-a) give 1+min(Ka,L(1-a)), with optimum a=L/(K+L) and load 1+KL/(K+L). This example illustrates the budget distinction only (its dictionary hard ceiling is infinite, so it is not used in the subsequent finite-ceiling theorem).
+
+Existence of a fixed finite anchor probability nu_0 and positive a_j with B+sum a_j S_{j,nu_0}>=c||.||² on H follows from the kernel assumption: choose finitely many observations whose kernels have intersection X on ker B (finite dimension), include their sites in one probability with positive weights, and use the finite-kernel gap contradiction. Equivalently a full-support probability gives coercivity. Fix such an anchor with N_0 sites. A full-support probability nu_* exists by assigning positive summable masses to a countable dense subset of compact metric P. B+sum S_{j,nu_*} is coercive on H by the same argument. As min_j K_j->infinity, normalized minimizers for this fixed nu_* are bounded, each S_{j,nu_*} tends to zero, and weak limits satisfy all dictionary observations by continuity in p, compact G and positivity. Thus Lambda_infty(K)->d. No uniformity of arbitrary moving hard layouts is claimed.
+
+## 152. A static mixture modulus and exact optimized separate saturation orders (G445; stage 840)
+
+Continue G444. For r in the nonnegative orthant define the squared-observation mixture modulus
+$$
+D(r)=\sup\{d-b_U:g_U=1,\ \max_{p\in P}h_{j,U}(p)\le r_j\ (j=1,...,m)\}.
+$$
+Include arbitrary finite list lengths. This is a joint function of the budgets' dual observation variables, not a local hard-field reaction norm. A dictionary-hard normalized trial gives D>=0, D(0)=0; also D<=d. It is nondecreasing coordinatewise and concave: concatenate lists scaled by square roots of a convex combination, and use max of sum <= sum of maxima. Supremum attainment is not required.
+
+Put Delta_ind=d-Lambda_ind and Delta_infty=d-Lambda_infty. Then
+$$
+\boxed{\begin{aligned}
+\Delta_{\rm ind}(K)&=\sup_{r\ge0}\{D(r)-\sum_j K_j r_j\},\\
+\Delta_{\rm ind}(K)&\le\Delta_\infty(K)
+\le\Delta_{\rm ind}(K/m).
+\end{aligned}}\tag{G445a}
+$$
+The first equality follows from the actual maxima of a list for one direction and nearly maximizing lists under the caps r_j for the other. The inequalities follow for every list from (1/m)sum_j K_j max h_j <= max_p sum_j K_j h_j(p) <= sum_j K_j max h_j, because h_j>=0. Here K/m scales every group by 1/m, not the number of sites. In particular D(r)->0 as max r_j->0 by testing the first formula at arbitrarily large common K and using G444 convergence. The inequalities are not equality in general; G444's common-weight formula is the exact one.
+
+For prescribed exponents alpha_j>0 put b_j=alpha_j/(1+alpha_j), which lie in (0,1). The following two conditions are equivalent:
+$$
+\boxed{\begin{aligned}
+&d-\Lambda_\infty(K)=O(\sum_j K_j^{-\alpha_j})
+\quad\text{uniformly for }K_j\ge1,\\
+&D(r)\le\sum_j L_j r_j^{b_j}\quad(r_j\ge0)
+\quad\text{for finite constants }L_j.
+\end{aligned}}\tag{G445b}
+$$
+The same equivalence holds for the independent design optimum. Proof of necessity: from G445a, D(r)<=Delta_infty(K)+sum K_j r_j. Independently minimize each A_j K_j^-alpha_j+K_j r_j over K_j>=1, using K_j=(alpha_j A_j/r_j)^(1/(1+alpha_j)) for small r_j>0. The coefficient is (1+alpha_j)alpha_j^(-alpha_j/(1+alpha_j)) A_j^(1/(1+alpha_j)); at r_j=0 send K_j to infinity. If any r_j exceeds its fixed positive cutoff, D<=d is already controlled by that power. For sufficiency, use G445a and maximize each L_j r_j^b_j-(K_j/m)r_j explicitly; the maximum is
+$$
+L_j(1-b_j)(m L_j b_j/K_j)^{b_j/(1-b_j)}
+$$
+(with zero for L_j=0). This gives the asserted separate rates for all relative budget speeds; the proof for independent design omits m. No restriction alpha<=1 is needed for this scalar equivalence. No existence of a power, sharp coefficient, or additivity of leading coefficients is presumed. Importantly, the static bound is on mixtures under a COMMON maximum over p within each group; separately maximizing each field's observation does not yield this theorem. This is a design-level counterpart of the fixed-layout G441.
+
+## 153. Mass-preserving transport with an exact quadratic error (G446; stage 841)
+
+For a cover of P by m_h sets with representative points at distance <=h from every assigned point, choose a Borel partition and map T_h to those representatives. For any probability nu let nu_h=(T_h)_#nu, with exactly the cell masses at the chosen sites. This single map preserves common screw weights for ALL channel groups. Put
+$$
+\omega_j(h)=\sup_{\operatorname{dist}(p,q)\le h}\|C_{j,p}-C_{j,q}\|_{V\to R^{r_j}}.
+$$
+These moduli tend to zero. In the fixed reference metric, Minkowski's inequality in L²(nu) gives
+$$
+\left|\sqrt{S_{j,\nu}[u]}-\sqrt{S_{j,\nu_h}[u]}\right|
+\le\omega_j(h)\|u\|.
+\tag{G446a}
+$$
+This is sharper in stiffness dependence than directly subtracting quadratic observation forms. For positive t_j<q_j, complete a scalar square (x,y>=0):
+$$
+q_j x²+\frac{t_j q_j}{q_j-t_j}y²-t_j(x+y)²
+=\frac{((q_j-t_j)x-t_j y)^2}{q_j-t_j}.
+$$
+Substitute x=sqrt(S_{j,nu_h}), y=omega_j(h)||u|| and use G446a:
+$$
+\boxed{t_j S_{j,\nu}[u]\le q_j S_{j,\nu_h}[u]
++\frac{t_j q_j}{q_j-t_j}\omega_j(h)^2\|u\|².}\tag{G446b}
+$$
+Zero t_j gives zero error; zero omega allows equality q_j=t_j. The coefficient is sharp for this scalar information alone. All bounds hold uniformly in nu, contact, and number of occupied sites, without a lower singular value of the port Gram matrix.
+
+For G385's positive-reference index let e=sum_j t_j q_j/(q_j-t_j) omega_j². Since A_{q,nu_h}>=I, (G446b) gives A_{t,nu}<=A_{q,nu_h}+e I<=(1+e)A_{q,nu_h}. Hence at EVERY target s>=0,
+$$
+\boxed{\mathcal R_H(A_{q,\nu_h},D_s)
+\le(1+e)\mathcal R_H(A_{t,\nu},D_s).}\tag{G446c}
+$$
+No hard inverse or spectral gap of the installed observation stack is used. Interchanging nu and nu_h gives the reverse comparison with interchanged softened/installed budgets by G446a. This is a constructive comparison, not the false uniform moving-hard-layout assertion G443; a softened comparison budget is essential.
+
+## 154. Joint optimized count/stiffness recovery with an explicit finite-budget bound (G447; stage 842)
+
+Use the fixed finite anchor nu_0,a_j,c,N_0 from G444. Take K_j>0 and reserve a common fraction theta in (0,1) with theta K_j>=a_j for all j. Set q_j=(1-theta)K_j, choose 0<t_j<q_j, and let nu be a relaxed optimizer at t. Form the at-most-(N_0+m_h)-site probability
+$$
+\nu_{\rm rec}=\theta\nu_0+(1-\theta)\nu_h.
+$$
+It is an admissible common-weight screw installation, spending exactly K_j in group j. All positions are in P, no boundary installation is added. Define e as in G446b. The installed physical energy E_rec=B+sum K_j S_{j,nu_rec} controls c||u||² on H by the anchor and positivity. By G446b,
+$$
+B+\sum t_j S_{j,\nu}\le E_{\rm rec}+e\|u\|²
+\le(1+e/c)E_{\rm rec}\quad\text{on }H.
+$$
+Test all normalized fields and take the infimum. For N>=N_0+m_h:
+$$
+\boxed{\frac{\Lambda_\infty(t)}{1+e/c}
+\le\Lambda_N(K)\le\Lambda_\infty(K)\le d.}\tag{G447a}
+$$
+This holds at finite budgets even with multiple modes and continuum unilateral contact. The relaxed optimizer could be replaced by a nearly optimal distribution; no optimizer structure is assumed. The anchor supplies uniform control of relative rigid modes without deleting them. In the independent-group variant use a common grid for all transported measures and their separate masses, and the same anchor in every group; the argument remains valid. Do not mix the independent optimum with the common-weight recovery class.
+
+For K_j>=2a_j use theta=1/2, q_j=K_j/2 and t_j<=K_j/4, so e<=2sum t_j omega_j². Writing Delta_N=d-Lambda_N yields
+$$
+\boxed{0\le\Delta_N(K)\le\Delta_\infty(t)
++\frac{2d}{c}\sum_j t_j\omega_j(h)^2.}\tag{G447b}
+$$
+Indeed d-Lambda_infty(t)/(1+e/c) <= Delta_infty(t)+de/c. The first term is the exact relaxed finite-budget loss; the second is a constructive count loss. All limits and optimization are over full fields. This is an upper bound, not a decomposition into sharp asymptotic contributions.
+
+In particular, let N->infinity and min K_j->infinity with arbitrary relative speeds. Take h=h_N->0 sufficiently slowly that m_h<=N-N_0, and choose t_j=min(K_j/4,1/omega_j(h)) with the second entry infinite if omega_j=0. For sufficiently large parameters t_j>=1; t_j->infinity and t_j omega_j²<=omega_j->0. G444 and G447b give the full joint optimized ceiling limit
+$$
+\boxed{\lim_{N\to\infty,\ \min_j K_j\to\infty}\Lambda_N(K)=d.}\tag{G447c}
+$$
+This is a quantitative recovery route through G447b, not a uniform convergence statement for every moving layout. It uses no continuity of finite-layout hard ceilings, and no exchange of a hard limit with a count-constrained maximum. It does not assert attainment of d at finite count or finite budget.
+
+If a static mixture estimate of G445 proves Delta_infty(t)<=sum A_j t_j^-alpha_j with A_j>0, alpha_j>0 for t_j>=1, define W_j=2d omega_j(h)²/c. For sufficiently small h and sufficiently large budgets select the explicit comparison stiffness
+$$
+t_j=\min\{K_j/4,(\alpha_j A_j/W_j)^{1/(1+\alpha_j)}\},
+$$
+using infinity for W_j=0. The latter unconstrained minimizer follows by differentiating A_j t^-alpha_j+W_j t, a strictly convex function for t>0. On t_j<=that minimizer the error satisfies W_j t_j<=alpha_j A_j t_j^-alpha_j. Consequently
+$$
+\boxed{\Delta_N(K)\le
+\sum_j(1+\alpha_j)A_j
+\left[(4/K_j)^{\alpha_j}+
+(W_j/(\alpha_j A_j))^{\alpha_j/(1+\alpha_j)}\right].}\tag{G447d}
+$$
+This uses max(x,y)<=x+y after evaluating t_j^-alpha_j; a slightly tighter bound replaces the plus inside brackets by max. All constants are explicit once the static mixture bound and anchor are known. No sharp general power of N or physical alpha_j is inferred from G447 alone. The bound is valid for unequal total normal/shear budgets, and specializes to fixed positive ratios without changing the linear shear law.
+
+## 155. Closed physical transport moduli and dimension-dependent count bound (G448; stage 843)
+
+This application evaluates the observation modulus in G446, not the still unknown physical mixture modulus of G445. Consider a finite collection of plate components with bounded H² extensions of transverse fields and H¹ extensions of membrane fields into R² in their material charts (e.g. rectangles or regular extension domains); fixed positive interior clearance; fixed translated finite L² footprints within each chart; and a fixed positive reference norm controlling these Sobolev norms. Compare positions in the same chart/port family, with fixed connector frame, base weights and eccentricities there. A finite union of compact such families is covered separately. Arbitrary norm-continuous other port geometries still satisfy G446-G447 with their actual moduli. No contact topology or global mode is assumed.
+
+For w in H²(R²) use the unitary two-dimensional Fourier normalization w(x)=(2pi)^-1 int exp(i x.xi) hat w(xi) dxi, and norm squared int (1+|xi|²)²|hat w|². For 0<h<=1 and |x-y|<=h, Cauchy-Schwarz, |exp(i xi.(x-y))-1|<=min(2,h|xi|), and polar integration give
+$$
+\begin{aligned}
+|w(x)-w(y)|²
+&\le \frac{\|w\|_{H²}²}{2\pi}
+\left[h²\int_0^{1/h}\frac{r³}{(1+r²)^2}dr+
+4\int_{1/h}^\infty\frac{r}{(1+r²)^2}dr\right]\\
+&=\frac{\|w\|_{H²}²}{2\pi}
+\left[\frac{h²}{2}\left(\log(1+h^{-2})+
+\frac1{1+h^{-2}}-1\right)+\frac2{1+h^{-2}}\right]\\
+&\le\frac{\|w\|_{H²}² h²}{2\pi}
+\left[\frac12\log(1+h^{-2})+2\right].
+\end{aligned}\tag{G448a}
+$$
+A fixed nondimensional length unit is understood in h and the logarithm. This avoids an arbitrary Hölder exponent strictly below one, without asserting a point slope bound. The normal gap is a linear combination of legitimate point transverse observations on the adjoining plates in parallel gap charts. By extension and the triangle inequality, a bound with the actual extension, coordinate and base-weight constants follows:
+$$
+\omega_n(h)^2\le L_n^2 h²(1+\log(1/h)).
+$$
+Normal observations mixing a point H¹ membrane field are not covered and are not admissible without regularization; averaged normals can use the next estimate.
+
+For a fixed L² averaging kernel phi with unit integral, any H¹ scalar/vector field v satisfies
+$$
+|\mathcal A_{p+h}v-\mathcal A_p v|
+\le\|\phi\|_2\|v(\cdot+h)-v\|_2
+\le\|\phi\|_2 |h|\|\nabla v\|_2 .
+$$
+The last inequality follows by integration of the directional derivative along segments for smooth fields and density in H¹ (extensions allow all translates). Apply to membrane fields and to gradients of H² transverse fields. Thus the actual bounded averaged slip including signed fixed eccentricities has
+$$
+\boxed{\omega_t(h)\le L_t h,\qquad
+\omega_n(h)\le L_n h\sqrt{1+\log(1/h)}.}\tag{G448b}
+$$
+This comparison is on the full elastic space and independent of contact. The constants include extension and norm-equivalence factors, footprint L² norm, eccentricity, chart geometry and fixed weights; they are not evaluated for arbitrary folded panels. If footprint sizes shrink or weights/frames vary, the actual modulus and constants must be reassessed.
+
+Suppose a compact permitted set has covers with m_h<=C_P h^{-d_P}, d_P>0 (e.g. fixed finite smooth rows with d_P=1, or regular planar allowed regions with d_P=2). Choose h proportional to (N-N_0)^(-1/d_P), with covering constant large enough and N sufficiently large. Whenever the actual static mixture estimate in G445 supplies normal/shear exponents alpha_n,alpha_t, G447d and G448b give the conditional explicit count-budget upper law, writing n=N-N_0:
+$$
+\boxed{\begin{aligned}
+d-\Lambda_N(K_n,K_t)=O\big(&K_n^{-\alpha_n}+K_t^{-\alpha_t}\\
+&+ n^{-2\alpha_n/[d_P(1+\alpha_n)]}
+(1+\log n)^{\alpha_n/(1+\alpha_n)}\\
+&+ n^{-2\alpha_t/[d_P(1+\alpha_t)]}\big).
+\end{aligned}}\tag{G448c}
+$$
+It holds for the chosen recovery (hence the optimized value) at arbitrary relative count/budget speeds. It is conservative and not the sharp row N^-3 or area N^-2 stiffness-price law at a fixed target in the journal model. Here the quantity is a load deficit to the simultaneous dictionary-hard ceiling. Neither a power for the actual physical mixture modulus, a matching lower count bound, nor a sharp common crossover coefficient is proved. The general theorems G444-G447 require only bounded norm-continuous port families, not the specific application charts used to evaluate G448.
+
+## 156. Status after G448 (stage 843)
+
+G444 gives the exact common-weight optimized budget dual (with the independent-group comparison distinguished), G445 gives a static mixture criterion for arbitrary separate optimized saturation orders, G446 proves a uniform mass-preserving quadratic transport estimate, G447 gives constructive two-sided optimized count/budget brackets and a joint ceiling recovery with explicit softened comparison strengths, and G448 evaluates the physical normal-point and simple averaged-shear transport moduli and conditional count powers. This bypasses the moving-layout obstruction G443 by constructing one admissible recovery rather than asserting uniformity of every moving hard layout. No local blow-up shape, prescribed active set, or fixed mode is needed for the general results. Actual static mixture bounds for physical structures, sharp joint rate and coefficient, global finite-count optimal coordinates, anisotropic contact-tip classification, design-dependent prestress, G179-G224 recovery, reference/folded benchmark values and independent continuum audit remain open. The journal scope is unchanged. The accompanying exact small symbolic checks were executed; no full regression, FE or experiment was performed.

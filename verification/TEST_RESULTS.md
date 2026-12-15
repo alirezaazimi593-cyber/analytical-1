@@ -74,3 +74,7 @@ Executed python verification/contact_tip_classification_checks.py (SymPy) on the
 ## General force-certificate continuation (G439–G443)
 
 Executed python general_force_certificate_checks.py with SymPy on the exact script added in this revision (Git blob SHA a13649f73d7f77a61891ace6c68d917ca708a359). Output: force duality, load/index, exponent conversion, moving-layout obstruction: PASS. Checks cover two coupled-port complementarity cases, an exact bilateral load and index, the rational exponent identities and the moving-port counterexample. These are not continuum proof verification or a physical benchmark. No full regression, FE or experiments.
+
+## Joint transport-budget continuation (G444–G448)
+
+Executed python /tmp/transport_budget_checks.py with SymPy, on exactly the contents of verification/transport_budget_checks.py (Git blob SHA 005bd5ce100aeaead2fd02e0381213404cb43d72). Initial symbolic assertion for a positive-base power identity failed to simplify; after applying positive-base power denesting the final output was: transport square, scalar balance, mixed budget, Fourier integral: PASS. Checks are algebra only, not a continuum proof audit or physical benchmark. No full regression, FE or experiment.

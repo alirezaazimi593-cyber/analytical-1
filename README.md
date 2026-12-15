@@ -443,3 +443,7 @@ G434–G438 (stage 833): a single-ray, 3/2 classification for all nonzero homoge
 ## General force-space certificates and hard-contact refinement (G439–G443)
 
 G439–G443 (stage 838): exact force-coordinate cone stability, static approximate force-radius and separate normal/shear saturation order equivalences, family-uniform criteria, uniform contact/spectral refinement over all stiffnesses for a fixed layout and an exact moving-layout obstruction. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual physical static modulus, sharp global mixed coefficient and layout/count uniformity remain open.
+
+## Optimized joint budgets and constructive count recovery (G444–G448)
+
+G444–G448 (stage 843): common-weight optimized normal/shear budget dual, static mixture rate equivalence, quadratic transport error, explicit count/budget recovery bounds and arbitrary-speed joint ceiling limit, plus closed normal-point and averaged-shear observation moduli. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp physical mixture powers and joint coefficients remain open.
