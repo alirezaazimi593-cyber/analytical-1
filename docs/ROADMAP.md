@@ -375,3 +375,7 @@ Continuous full-field sensitivities and transition degeneracy are now establishe
 
 Continuous finite-shear uniqueness is now proved under force-transfer injectivity and invariant periodic uniqueness for all rectangular widths. Hard structure extends to unequal prestresses with stiffness-proportional eccentricities. The transverse exposure obstacle has an exact Green certificate and positive-residual area criterion; the constant-residual cell gives thresholds 24a/ell^4 and 72a/ell^4, not actual plate loads. Next compute/certify the mechanical residual and boundary traces, treat rational-width noninvariant uniqueness, and derive hard force regularity for incompatible eccentricities and full-dictionary sharp count/shear recovery. Do not equate scalar exposure thresholds with physical transition loads.
 
+## After G369 (stage 635)
+
+Exact hard reaction and coupled gap equations no longer require proportional eccentricity. The remaining structural obstruction is regularity of Delta div(unaveraged slip) under the ORIGINAL full averaged hard dictionary; do not equate averaged with pointwise zero slip. Use G365–G368 to investigate finite-footprint compatibility and measure regularity on the permitted interval, then recover actual mechanical residual/traces, physical transition and sharp count/shear laws. Folded networks need separate kinematics. G369 provides strong convergence of bounded quadratic dual work for limit arguments.
+

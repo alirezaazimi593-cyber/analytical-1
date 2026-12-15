@@ -317,3 +317,7 @@ G349–G355 derive from G329/G338/G341/G343/G346–G348, the saddle inequalities
 
 G356–G363 derive from G329/G337–G345/G353–G355, two-sided membrane stationarity, Fourier uniqueness of finite measures, exact plate virtual work with BV footprints, local measure regularity and a scalar clamped-energy obstacle certificate. The explicit Green function was derived from cubic pieces and verified with SymPy (jumps [0,0,0,1], zero endpoint value and slope). The constant-residual cell follows from quartic polynomials and reaction jumps. No external positivity result needed, fitted data or physical validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
 
+## Hard reaction and network continuation from cfb04b3ecc00c7bdef4e4582ceeb62e87e8cb08f
+
+G364–G369 derive from G329/G337–G344/G352/G359–G360, exact pointwise shear-invisible virtual work, isotropic membrane divergence, logarithmic measure potentials, weak product identities, finite-dimensional incidence projections, Sherman–Morrison/Woodbury, and the dual energy equality with compact geometric work. SymPy returned zero for the single-edge inverse-matrix agreement and 1D product-rule difference; positive denominator factored explicitly. No FE, fitted data or independent validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
+

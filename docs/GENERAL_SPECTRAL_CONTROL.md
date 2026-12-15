@@ -1052,3 +1052,7 @@ G349–G355: exact continuous-price finite increments and joint directional sens
 
 G356–G363: exact finite-shear force identification and continuous uniqueness (nonperiodic and irrational rectangular periodic; invariant optimum for every width), unequal-plate finite-shear gap reconstruction, removal of hard proportional-prestress restriction, exact exposure obstacle Green certificate, necessary/sufficient positive-residual area test, and elementary symmetric constant-residual transition cell. See [Normal–shear §§50–56](GENERAL_NORMAL_SHEAR_SATURATION.md). No universal physical transition load or hard arbitrary-eccentricity structure is claimed.
 
+## 32. Hard distributed reactions and network effective rigidity (G364–G369)
+
+G364–G369: exact hard distributed reaction without proportional eccentricity, corrected-moment regularity and weak exposure reconstruction, closed effective rigidity and slip-divergence criterion, coupled co-oriented network matrix elimination, and strong quadratic dual convergence. See [Normal–shear §§57–63](GENERAL_NORMAL_SHEAR_SATURATION.md). Stronger row/area regularity for the actual averaged hard dictionary remains open.
+

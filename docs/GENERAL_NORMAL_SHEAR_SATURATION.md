@@ -1372,3 +1372,165 @@ At the area threshold the center is a degenerate but still atomic solution, expl
 
 G356–G358 close continuous soft uniqueness for nonperiodic fixed-footprint two-plate/compatible forest configurations and the irrational rectangular periodic reference, and uniqueness of the translation-invariant soft design for every width. They use both normal and shear information, not a normal coverage assumption. Rational full uniqueness remains open; force nullspace constraints are necessary. G359 gives the full finite-tau unequal-plate gap and normal-weighted reconstruction with the actual distributed shear force. G360 removes the proportional prestress hypothesis of G337's hard structure, while preserving stiffness-proportional eccentricity. G361–G362 solve the local exposure reconstruction and classify area nucleation for positive residual with strictly unsaturated endpoint traces by an exact Green certificate. G363 solves a symmetric constant-residual cell in elementary closed form. The actual reference residual/sign/traces must still be determined from the whole mechanical problem; no physical transition load follows from the cell thresholds alone. Sharp count/shear rates and a hard measure-regularity theorem for arbitrary eccentricities remain open. The only new computation was symbolic checking of the clamped Green kernel's diagonal jumps and endpoint traces; no FE, full numerical execution, fitted parameters, experiment or independent mathematical review. Journal manuscript unchanged.
 
+## 57. Distributional hard shear reaction without proportional eccentricities (G364; stages 618–620)
+
+Retain the full model G329/G359 and the simple linear normal and averaged tangential spring law. In the following local specialization the plates are constant isotropic Kirchhoff–Love parallel sheets, possibly unequal D_i>0, membrane Lamé stiffnesses lambda_i,mu_i (mu_i>0, lambda_i+mu_i>0), arbitrary signed eccentricities e_i in the established convention, and independent prescribed longitudinal resultant N_i. Use uncoupled bending and membrane elasticity; the geometric work is longitudinal bending work. Write C_i=lambda_i+2mu_i>0 (plane-stress extensional longitudinal modulus, including thickness), Sigma_i=2mu_i eps(v_i)+lambda_i div(v_i) I. The reference remains periodic in x with both longitudinal edges free and P strictly interior, with actual finite footprints contained in the overlap. The local equations also hold nonperiodically. Use dA=dx/L dy in the periodic reference, ordinary area otherwise, and all distributional differential operators relative to this convention. We retain the global admissible constant relative opening lift of G337; no assumption that the hard shear constraints force unaveraged slip to vanish is made. For simplicity in writing vector hard constraints both directional ratios are strictly positive; with missing channels the same local virtual work proof applies to the active subspace, but the two-direction scalar simplification in G367 uses both channels.
+
+For a soft critical field, pure membrane variations give on the common open overlap
+$$
+R_\tau=\operatorname{div}\Sigma_1=-\operatorname{div}\Sigma_2.
+$$
+This equals the force spreading of G359. In particular for every compact interior subdomain O,
+$$
+\|R_\tau\|_{H^{-1}(O)}\le C\|v_1\|_{H^1(O)}
+$$
+independently of tau, even though its total variation as a measure may grow. This is a bound on the DISTRIBUTED reaction, not on the individual port force measure prior to spreading.
+
+For a hard critical field u of L_h=Q+S_n,xi_h, use the positive contact functional extension of G337 on the hard linear space X_t to obtain a finite positive lambda with L_h(u,z)=int Gamma z d lambda for z in X_t and g lambda=0. Its mass is uniformly bounded for unit-ball hard dual fields, since the constant opening lift is fixed and normal mass bounded. Pure common membrane variations delta v1=delta v2 with compact support belong to X_t, so div(Sigma1+Sigma2)=0. Define
+$$
+\boxed{R_h=\operatorname{div}\Sigma_1=-\operatorname{div}\Sigma_2\in H^{-1}_{loc}.}\tag{G364a}
+$$
+This definition does not require the range of the averaging operator to be closed, or an exact bounded port-force multiplier. On a patch outside the union of footprint supports, independent membrane tests are hard-compatible and imply R_h=0 there. More generally all pure membrane variations whose averaged relative slip is zero have zero work against R_h.
+
+To obtain the bending equations, use arbitrary compact interior psi in plate 1 and take delta w1=psi, delta w2=0, delta v1=e1 grad psi, delta v2=0. This has delta t=0 before averaging, so lies in X_t. Membrane work is -e1<R_h,grad psi>=e1<div R_h,psi>. For plate 2 take delta w2=psi, delta w1=0, delta v1=e2 grad psi, delta v2=0; again delta t=0. Contact gives opposite signs. Consequently
+$$
+\boxed{
+\begin{aligned}
+D_1\Delta^2 w_1+N_1w_{1,xx}+e_1\operatorname{div}R_h&=f,\\
+D_2\Delta^2 w_2+N_2w_{2,xx}+e_2\operatorname{div}R_h&=-f,\qquad f=\lambda-g\xi_h .
+\end{aligned}}\tag{G364b}
+$$
+Here and below measures are identified with distributions relative to dA. All tests are interior; no artificial physical end conditions are imposed. Formula (G359a) therefore holds in the hard problem for arbitrary eccentricity, IN DISTRIBUTIONS, with R_h in place of the finite-tau force. Its highest-order shear term is only H^-2 a priori. This removes the eccentricity proportionality restriction for the exact equations, not for the stronger uncorrected gap regularity claimed in G360. For soft critical fields converging weakly in V to a hard field the distributed forces converge distributionally to the same R_h by the membrane stress identity, independently of whether the unsmeared port forces converge.
+
+## 58. Corrected bending moments and uniform interior regularity (G365; stages 621–622)
+
+Put d_i=div v_i, l_i=N_i w_{i,xx}, D_r=(D_1^-1+D_2^-1)^-1, H_u=l_1/D_1-l_2/D_2, gamma=D_r(e_1/D_1-e_2/D_2). Isotropic membrane equilibrium gives div R_h=C_1 Delta d_1=-C_2 Delta d_2. Define
+$$
+m_1=D_1\Delta w_1+e_1 C_1 d_1,\quad
+m_2=D_2\Delta w_2+e_2 C_1 d_1,\quad h=C_1d_1+C_2d_2 .
+$$
+These are L² functions. Direct substitution in G364 gives the three second-order equations
+$$
+\boxed{\Delta m_1=f-l_1,\quad\Delta m_2=-f-l_2,\quad\Delta h=0.}\tag{G365a}
+$$
+In particular the corrected relative moment m_g=D_r Delta g+gamma C_1 d_1=D_r(m_1/D_1-m_2/D_2) satisfies
+$$
+\boxed{\Delta m_g=f-D_r H_u.}\tag{G365b}
+$$
+These equations also hold for soft fields with xi and lambda at finite tau and R_tau instead of R_h. The L² bounds for m_i and h and measure bounds of the RHS are uniform for unit-ball critical fields, bounded masses and bounded load parameters, independently of tau: the opening lift has no shear work. The logarithmic fundamental solution of the Laplacian in two dimensions has first derivative O(1/r). Localize the finite measure RHS and convolve with this kernel; on a smaller compact interior patch the difference is harmonic, with its derivatives bounded by its local L² norm. Minkowski gives uniform W^{1,p}_loc bounds for m_i and m_g for every 1<p<2, and h is smooth inside the overlap. This is a genuine regularity result even with arbitrary eccentricity and arbitrary finite footprint. It is NOT a uniform W^{3,p} bound for g itself, since Delta g differs from m_g/D_r by an L² membrane divergence. The standard fundamental-solution argument is the second-order counterpart of the measure-load regularity used in G339 (background: https://link.springer.com/article/10.1007/s10231-021-01178-3).
+
+## 59. Weak exposure reconstruction for arbitrary eccentricity (G366; stages 623–625)
+
+For the hard optimum let nu be an attained bounded-mass common dual of G329 and Phi=int g² dnu. For each relevant field put a=gamma C_1/D_r. The identity of G365 reads Delta(Delta g+a d_1)=(lambda-g xi_h)/D_r-H_u. Use compactly supported H² product tests q g; this is legitimate because H² in dimension two is an algebra, g is continuous and the RHS is a finite measure. In distributions the following identities hold for g in H², d_1 in L²:
+$$
+\begin{aligned}
+\Delta^2(g^2)-2g\Delta^2g&=8\operatorname{div}(\nabla g\,\Delta g)-6(\Delta g)^2+4|\nabla^2g|_F^2,\\
+g\Delta d_1&=\Delta(gd_1)-2\operatorname{div}(d_1\nabla g)+d_1\Delta g.
+\end{aligned}
+$$
+Here products with H^-2 distributions mean testing against g q, not multiplication by a discontinuous coefficient. Verify by smoothing locally in H² and L², using H²->C^0, H¹->L^r for finite r, and convergence of the quadratic products in L¹. These formulas use no third derivative of g as an ordinary function. Multiply the moment equation by 2g and use contact complementarity g lambda=0 and hard dual saturation Phi xi_h=xi_h. Define
+$$
+M= \Phi_{\,\Delta} +2a\int gd_1d\nu,\quad \Phi_{\,\Delta}:=\Delta\Phi,\qquad
+J=\int(8\nabla g\,\Delta g+4a d_1\nabla g)d\nu,
+$$
+$$
+F_0=\int[-6(\Delta g)^2+4|\nabla^2g|_F^2-2a d_1\Delta g-2g H_u]d\nu .
+$$
+Then M is L² locally, J is L^p locally for 1<p<2, and F_0 is L¹, by the uniform energy bound on dual fields and finite dual mass. Derivative integrands are measurable using local convolution and strong Sobolev limits. The exact weak reconstruction is
+$$
+\boxed{\xi_h=\frac{D_r}{2}\left(F_0\,dA+\operatorname{div}J-\Delta M\right).}\tag{G366a}
+$$
+No measurable selection of contact pressure is needed after its contribution cancels field by field. For finite tau the same formula gives Phi_n xi on the left instead of xi_h, using the corresponding soft dual and corrected moments; do not replace Phi_n xi by xi in the soft case.
+
+For the periodic reference (arbitrary unequal plates and eccentricities, invariant dictionary), hard uniqueness G338 and symmetry imply xi_h=dx/L eta(dy). Let angle brackets denote longitudinal average, phi=<Phi>, m=phi''+2a<int g d_1 dnu>, j=<J_y>, f_0=<F_0>. All are defined on an interior neighborhood of the allowed interval I. Averaging G366a over x gives
+$$
+D^2m=Dj+f_0dy-2\eta/D_r.
+$$
+Since f_0dy-2eta/D_r is a finite measure, the distribution m'-j has a BV representative b_0, obtained by taking a primitive of that measure and adding a constant. In particular m is W^{1,p} locally. We get
+$$
+\boxed{\eta=\frac{D_r}{2}(f_0dy-Db_0),\qquad b_0=m'-j.}\tag{G366b}
+$$
+The mass at any permitted y_j is exactly D_r/2 [b_0(y_j-)-b_0(y_j+)], with traces taken in the larger physical interior neighborhood. This is a closed distributional inverse law and corrected flux jump formula for arbitrary eccentricity. It does NOT show that the diffuse derivative of b_0 vanishes on saturated sets: when a is nonzero, b_0 is not simply phi'''. Thus the G341 exclusion of singular continuous mass cannot be silently extended from this equation. For a=0, the stronger G339 regularity recovers the old classical exposure identity (the divergence form is equivalent to it).
+
+## 60. Exact slip-divergence reduction and effective relative bending rigidity (G367; stages 626–628)
+
+Continue G364–G365, for both active shear directions. Set q=div t=d_1-d_2-e_1 Delta w_1-e_2 Delta w_2 in L². This is the divergence of the UNAVERAGED relative slip, not the discrete or averaged slip. Define
+$$
+S=1/C_1+1/C_2+e_1^2/D_1+e_2^2/D_2,\quad \zeta=e_1/D_1-e_2/D_2,\quad
+\theta=1-D_r\zeta^2/S .
+$$
+From the definitions of m_i and h, eliminate Delta w_i and d_2 to get the exact algebraic identity
+$$
+C_1d_1=S^{-1}(q+h/C_2+e_1m_1/D_1+e_2m_2/D_2).
+$$
+Applying Delta and G365a yields
+$$
+\boxed{\operatorname{div}R_h=S^{-1}(\Delta q+\zeta f-e_1l_1/D_1-e_2l_2/D_2).}\tag{G367a}
+$$
+This holds also at finite tau with soft f. The hard averaged-slip constraint by itself does not imply q=0. Substitution into the exact relative gap equation gives
+$$
+\boxed{
+D_{\rm eff}\Delta^2g+\frac{D_rH_u-\gamma S^{-1}(e_1l_1/D_1+e_2l_2/D_2)}{\theta}
++\frac{\gamma}{S\theta}\Delta q=f,\qquad
+D_{\rm eff}=\frac{D_r}{\theta}.}\tag{G367b}
+$$
+Here gamma=D_r zeta. Weighted Cauchy–Schwarz gives D_r zeta²<=e_1²/D_1+e_2²/D_2<S, so theta>0. Equivalently, with c=(1,-1)^T, e=(e_1,e_2)^T, D=diag(D_i) and C_rel=(1/C_1+1/C_2)^-1, Sherman–Morrison yields
+$$
+\boxed{D_{\rm eff}=\left[c^T(D+C_{\rm rel}ee^T)^{-1}c\right]^{-1}\ge D_r.}\tag{G367c}
+$$
+Equality holds precisely when zeta=0. The matrix agreement and positive denominator were checked symbolically with SymPy: S/D_eff=(1/C_1+1/C_2)(1/D_1+1/D_2)+(e_1+e_2)^2/(D_1D_2). This corrected rigidity is the coefficient after separating the unaveraged slip-divergence term; it is not the assertion that every finite-footprint hard problem is equivalent to replacing D_r by D_eff in the earlier scalar model. Units: D_i has bending-force-length units, C_i extensional force/length, e_i length, S length/force, theta dimensionless.
+
+A useful sufficient regularity theorem follows. If Delta q is locally L^p for some p>1 (in particular if q=0 or harmonic on the neighborhood), G367b has a finite measure RHS and lower-order L²+L^p density. The biharmonic potential argument of G339 gives g in W^{3,r}_loc for every 1<r<2; then the G339 product formula applies with D_eff and lower-order residual
+$$
+H_{\rm eff}=[D_rH_u-\gamma S^{-1}(e_1l_1/D_1+e_2l_2/D_2)+\gamma S^{-1}\Delta q]/D_r .
+$$
+Indeed G367b becomes D_eff(Delta²g+H_eff)=f. With uniform bounds on Delta q over the unit-ball dual fields, the residual exposure is L^r for 1<r<min(2,p); contact cancels and hard dual saturation again gives xi_h=D_eff/2(F_eff dA-Delta²Phi), where F_eff=integral [8 grad g dot grad Delta g+2(Delta g)²+4|Hess g|²-2g H_eff] dnu. Longitudinal averaging and G341 then give the row/area decomposition with no singular continuous transverse mass, without proportional eccentricities, UNDER this additional local slip-divergence regularity. The pointwise-hard model is one sufficient case, but is a different stronger constraint than the original finite-footprint hard model. No point observations of H¹ or slopes are introduced into the finite connector model. Establishing the sufficient regularity on the entire permitted interval for the original full averaged hard dictionary remains open.
+
+## 61. Multi-component closed matrix elimination (G368; stages 629–632)
+
+Use the co-oriented parallel graph kinematics of G344 on a common open physical patch, all affected normal contact interfaces included. Constant incidence A (n by m), eccentricity matrix E (n by m), diagonal positive D=diag(D_i), C=diag(C_i), l_i=N_i w_{i,xx}, g=A^T w, t^(j)=A^T v^(j)-E^T partial_j w, d_i=div v_i and q=A^T d-E^T Delta w=div t componentwise. Both shear directions are active on each edge considered. Define f=lambda-g xi edgewise (a separate positive normal measure per labelled edge, and componentwise contact complementarity). Assume the hard critical contact functional admits the indicated finite edge reaction measures on X_t; this follows from the positive extension of G337 if an admissible hard-compatible global constant strictly positive edge-opening lift exists, or take bilateral lambda=0. For cycles a positive opening lift need not exist, so the contact representation is an explicit hypothesis. The local equations are valid without a particular arrangement of normal support or simple critical mode.
+
+For finite shear the edge-spread force vectors R_e and r_e=div R_e are actual distributions, and
+$$
+D\Delta^2 w+l+E r=A f,\qquad C\Delta d=A r.
+$$
+For hard critical fields the scalar force-divergence vector r can be constructed WITHOUT a bounded port multiplier. Let P_c=I-A^T(AA^T)^dagger A. Contact-invisible local membrane tests with A^T delta v=0 imply div Sigma in ran A; put R_0=A^dagger div Sigma (vector of spatial vector distributions), r_0=div R_0=A^dagger C Delta d. For any smooth compactly supported delta w taking values in W_c=ker(P_c E^T), use delta v^(j)=(A^T)^dagger E^T partial_j delta w (G344); the combined variation lies in X_t. Its stationarity after subtracting contact implies that b=A f-l-D Delta²w-E r_0 annihilates W_c. Thus b takes values distributionally in W_c^perp=ran(E P_c). Set r=r_0+(E P_c)^dagger b; the second term lies in ker A by the minimum norm property. Both displayed equations then hold on the patch. This constructs only a divergence distribution on cyclic edges, not an exact port-force multiplier. On a forest P_c=0 and the full distributed membrane force R_0 is uniquely determined by membrane equilibrium and is H^-1 locally with an energy bound. Any ambiguity in r is in ker A intersect ker E and has no virtual work in these equations.
+
+Taking Delta q and eliminating Delta²w gives
+$$
+S_m r=\Delta q+E^TD^{-1}(A f-l),\qquad S_m=A^TC^{-1}A+E^TD^{-1}E.
+$$
+S_m is symmetric positive semidefinite, ker S_m=ker A intersect ker E. Its right side lies in its range by the already proved equilibrium (also by testing against its kernel). All expressions are distributional; the constant Moore–Penrose inverse acts on the finite edge coordinates. Consequently
+$$
+\boxed{\begin{aligned}
+r&=S_m^\dagger[\Delta q+E^TD^{-1}(A f-l)]\pmod{\ker S_m},\\
+\Delta^2g&=J_m f-A^TD^{-1}(I-E S_m^\dagger E^TD^{-1})l-A^TD^{-1}E S_m^\dagger\Delta q,\\
+J_m&=A^TD^{-1}A-A^TD^{-1}E S_m^\dagger E^TD^{-1}A .
+\end{aligned}}\tag{G368a}
+$$
+For proof of positivity put U=(D^-1/2 E; C^-1/2 A) and V=(D^-1/2 A;0), vertically stacked. S_m=U^TU, and
+$$
+\boxed{J_m=V^T(I-U(U^TU)^\dagger U^T)V\succeq0.}\tag{G368b}
+$$
+For a forest, ker A={0} and J_m is positive definite: if Vx=Uy, then Ay=0 so y=0, then Ax=0 so x=0. In this case the effective rigidity matrix is J_m^-1. It can equivalently be written, by Woodbury,
+$$
+J_m=A^T[D+E(A^TC^{-1}A)^{-1}E^T]^{-1}A .
+$$
+For a single edge, A=(1,-1)^T, E=(e_1,e_2)^T, this reduces exactly to 1/D_eff in G367c. For cycles the exact possible kernel is {x: exists y with Ay=0 and Ax=Ey}; in particular ker A is contained in ker J_m. One must not invert J_m on the full edge space in that case. Normal contact measures, actual averaged-slip constraints and boundary conditions remain part of the global problem; the matrix identity is an exact local coupled elimination, not a claim that edge gaps are independent or that the pointwise constraint q=0 follows from hard averaging. Arbitrary folded normals and different physical patches require their own compatible kinematics; no scalar forest theorem is applied to them.
+
+## 62. General hard-dual strong quadratic convergence (G369; stages 633–634)
+
+Return to the geometry-independent model of G1/G352. Use the elastic gap and finite-dimensional kernel: E=B+P_0 is a coercive bounded quadratic norm equivalent to V, with P_0 the squared Hilbert norm on ker B (or any fixed finite-rank positive form controlling the kernel). Let tau_j tend to infinity at a fixed strictly attainable target, and choose bounded-mass optimal soft duals nu_j on the weak unit ball with weak measure limit nu_h. G352 makes nu_h a hard optimum. The compactness of G gives integral G dnu_j -> integral G dnu_h. Because the dual objectives are exactly K(s,tau_j)=s integral G dnu_j-integral B dnu_j and tend to K_h(s), we obtain
+$$
+\boxed{\int E[u]\,d\nu_j\longrightarrow\int E[u]\,d\nu_h.}\tag{G369a}
+$$
+The P_0 part converges by finite rank. This upgrades mere weak field-measure convergence in a useful way. Choose an E-orthonormal Hilbert basis and the first M E-orthogonal projection P_M. Each finite projection energy integral converges by weak continuity of finitely many linear functionals. Subtract it from (G369a), and then let M->infinity:
+$$
+\lim_{M\to\infty}\limsup_{j\to\infty}\int\|(I-P_M)u\|_E^2d\nu_j=0.
+$$
+Consequently for EVERY bounded bilinear form Q_b on V, integral Q_b[u]dnu_j -> integral Q_b[u]dnu_h: approximate by Q_b[P_M u], use Cauchy–Schwarz with the uniformly bounded energy integral and the tail estimate, then pass the finite-dimensional limit. Equivalently the positive second-moment operators in the E Hilbert space converge in trace norm: truncate to P_M, estimate the off-diagonal trace norms by the square root of the product of diagonal trace masses (factor the positive covariance through its square root), and bound the tail block by its trace. This proves convergence of bounded quadratic mechanical work including membrane and bending strains; no strong convergence of individual mode representatives, fixed contact set, or uniqueness of hard dual is presumed. The statement applies along every weakly convergent bounded-mass dual subsequence, and the distance of these covariances to the hard optimal covariance set tends to zero by compactness. In particular products in G366 integrated against a smooth spatial test are bounded bilinear forms on V, and their integrals converge to the hard corrected exposure identity. For terms involving the normal measure use uniform convergence of the normal exposure in G352 and weak convergence of optimal primal measures; the product measures Phi_n,j xi_j converge weakly to Phi_h xi_h=xi_h on each joint cluster sequence. This justifies the soft-to-hard passage in G366 without a uniform measure bound on R_tau. It does not imply trace-norm convergence of arbitrary unbounded derivative observables or individual port reactions.
+
+## 63. Scope after G369 (stage 635)
+
+The proportional-eccentricity restriction is now removed for the exact hard distributional equilibrium of two plates. G364–G366 supply an energy-controlled distributed force, uniform corrected-moment regularity and a weak exposure reconstruction with an exact jump formula. G367 identifies the precise additional quantity Delta div(unaveraged slip) that prevents the stronger scalar structure theorem from following automatically, and gives effective rigidity and a sufficient regularity criterion for the arbitrary-eccentricity hard row/area decomposition. G368 extends the exact coupled local equations to co-oriented networks using incidence/eccentricity matrices and a pseudoinverse; contact representation and admissible local variations are essential. G369 establishes general strong convergence of quadratic dual work and justifies passing the weak reconstruction to the hard limit. The original finite-footprint hard constraint is retained; the pointwise-hard special case is distinguished, not substituted. The regularity of unaveraged slip divergence for the actual full overlap, finite physical transition load, sharp joint count/shear recovery, and folded geometry extension remain open. Symbolic algebra checked the single-edge effective rigidity and the one-dimensional product-rule specialization; no FE, full numerical run, fitted parameters, experiments or independent proof audit. Journal manuscript unchanged.
+
