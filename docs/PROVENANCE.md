@@ -304,3 +304,7 @@ G329–G336 derive from G1/G2/G52, G305/G306 and G328, weak compactness, shear-i
 ## Hard-measure uniqueness and structure from d11e623f06b03e9246f0ddbbd80c91341d2d3357
 
 G337–G342 use G329–G331, hard contact reaction extension, exact shear-invisible gap variations, local biharmonic measure regularity, exposure product identity and standard BV diffuse level-set locality (Ambrosio–Fusco–Pallara Prop. 3.92). Fundamental solution background DOI 10.1007/s10231-021-01178-3. New mechanical identities and uniqueness proof are given in [normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md). No measured or fitted parameters, FE or independent verification.
+
+## Finite shear, network and onset continuation from 99f46d9e036ab9759f007beade0a3137b56f096b
+
+G343–G348 derive from G1/G329/G330/G338–G342, two-sided critical-field stationarity, finite-dimensional incidence/cycle projections, the transverse measure equation tested by a clamped exposure defect, Rolle/concavity, and weak compactness of parametric hard duals with the existing local measure regularity. The support-sign proof is self-contained and does not import a beam Green theorem. [Full derivations](GENERAL_NORMAL_SHEAR_SATURATION.md). No new measurements, fitted parameters, FE or independent validation.

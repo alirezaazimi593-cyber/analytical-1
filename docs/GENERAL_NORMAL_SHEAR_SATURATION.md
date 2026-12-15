@@ -885,3 +885,154 @@ If rho=0 and K_h>0, the universal full-overlap lower c N^-3 of G331c still holds
 
 The proof of G338 is geometry independent once the multiplier variation is available. For a general multi-component dictionary, a sufficient abstract condition is: for every q from a uniformly dense test class on the PORT dictionary (which may include connector-type labels, not merely coordinates), there exists a two-sided hard-compatible variation scaling each normal observation by q(p). Then the same uniqueness proof applies verbatim. A common spatial multiplier that cannot distinguish multiple connector types proves equality only of the corresponding projected measures, not of each type-specific measure. Graph cycles, component rotations and mixed normal directions may obstruct the full property. The scalar structure G337–G341 is proved for the stated parallel-plate decoupling class; extending it to unequal incompatible eccentricities or general folded networks would require an appropriate coupled exposure equation and a measure-locality analysis. No assumption about a particular optimal mode, equal weights, chosen row geometry, finite harmonic expansion or fixed contact active set was introduced. All results use the simple linear shear law. No FE, full numerical execution, experiments, fitted data or independent proof review were performed. The journal manuscript remains unchanged.
 
+## 38. Finite-shear continuous optimal measure: normal identification (G343; stages 565–567)
+
+Use G1 and G329's compactness assumptions on the full energy space V, fixed target Q=B-sigma_*G, compact port dictionary P, bounded norm-continuous point normal openings g_p and bounded averaged shear observations T_p including fixed directional ratios. Fix finite tau>=0 for which there is a finite strictly coercive reference on the original homogeneous cone H (for tau>=tau0 the reference of G329 works). Minimize normal stiffness mass over ALL finite positive measures, without a count constraint:
+$$
+K_\infty(\tau)=\min_{\xi\ge0}\{\xi(P): L_{\xi,\tau}=Q+\int(g_p^*g_p+\tau T_p^*T_p)d\xi\ge0\text{ on }H\}.
+$$
+The minimum exists by bounded-mass weak measure compactness. The G329 dual proof applied to the combined observation on H gives an attained positive finite measure nu_tau on the weak unit ball, with
+$$
+\Phi_n(p)=\int g_p(u)^2d\nu_\tau,\qquad
+\Phi_t(p)=\int\|T_pu\|^2d\nu_\tau,\qquad
+\Psi=\Phi_n+\tau\Phi_t\le1,\qquad -\int Q[u]d\nu_\tau=K_\infty(\tau).
+$$
+The two exposure functions are continuous, by the common energy bound and norm continuity. Any two optima xi_1,xi_2 share this certificate, so L_i[u]=0 nu_tau-a.e. and Psi=1 xi_i-a.e. The same exact excess identity as G329 holds with Psi in place of Phi and K_infty(tau) in place of K_h, for every feasible xi of mass K.
+
+Assume that for every real q in a uniformly dense linear class of continuous port tests, and every relevant critical u, a two-sided feasible variation V_q u exists with g_p(V_q u)=q(p)g_p(u) and T_p V_q u=0 at EVERY port. Here u need not be hard-compatible. For two parallel plates the G330 local product variation has these properties even for soft fields: gap scales by (1+s q), whereas the existing slip remains unchanged (its increment vanishes before averaging). The cutoff is supported inside the physical overlap and the kinematic variations must be admissible. No equal thickness, equal eccentricity or periodicity is needed.
+
+Differentiate each nonnegative L_i[u+s V_q u] at zero. Subtract; shear cross work is zero, giving integral q g_p(u)^2 d(xi_1-xi_2)=0. Integrate over nu_tau and use density:
+$$
+\boxed{\Phi_n\,\xi_1=\Phi_n\,\xi_2.}\tag{G343}
+$$
+The measures coincide on {Phi_n>0}: restrict to {Phi_n>=1/j} and divide by the bounded positive weight, then take the increasing union. Any difference is supported on the closed pure-shear saturated set {Phi_n=0,Psi=1}. If that set is empty, or consists of a single port (total mass is fixed), the continuous optimum is unique. This is sufficient, not necessary: there can be further shear identification on that set. It is not a uniqueness claim for the nonconvex N-atom optimization. At tau=0 the set is empty automatically. At zero optimum mass the positive zero measure is unique.
+
+Quantitative version: for any feasible xi, delta=K-K_infty(tau), use the product bound of G330 and ||q||_infty<=1. Integrated quadratic work of V_q u is bounded above by J=C_0||q||_H²²+K||q||_infty², since Phi_n<=1 and shear increment is zero; take C_0 positive and large enough. Subtract critical stationarity at xi_* and test both signs with 0<s<=1. The excess identity bounds the integrated base work by delta. Therefore
+$$
+\left|\int q\Phi_n\,d(\xi-\xi_*)\right|
+\le\inf_{0<s\le1}(\delta/(2s)+sJ/2)
+=\begin{cases}\sqrt{\delta J},&\delta\le J,\\(\delta+J)/2,&\delta>J,\end{cases}
+$$
+with the zero cases by a limit. This is a weighted weak identification estimate, not total variation convergence. The constants may depend on the fixed tau and its certificate; no uniform soft-to-hard rate is inferred.
+
+## 39. Exact local network compatibility for portwise multipliers (G344; stages 568–570)
+
+This is a generalization of G330/G338/G343 for co-oriented parallel components, not a replacement of the separate folded-section mechanics. On a common open physical patch U in which all the participating components have admissible compactly supported variations, let n plates have m oriented interfaces. Include ALL local normal contact constraints that would be affected, even if an edge is not purchased; a non-purchasable edge may have q_e=0. The constant incidence matrix A is n by m, columns having +1 and -1 at the two endpoints. Let E be the constant n by m matrix of signed eccentricity coefficients in the convention
+$$
+g=A^T w,\qquad s^{(j)}=A^T v^{(j)}-E^T\partial_j w,\quad j=1,2 .
+$$
+The physical shear observation is any of the specified bounded averages of these slips; preserving the pointwise slip increments preserves all such observations. Local gap constraints are homogeneous with the oriented g_e>=0 where contact applies. All plate transverse variables are expressed in the same normal direction; this model does not cover arbitrary rotated normals without deriving new kinematics. Keep H² bending and H¹ membrane fields. Let
+$$
+P_c=I-A^T(AA^T)^\dagger A,\quad
+W_c=\ker(P_c E^T),\quad
+\mathcal G=A^T W_c\subset\mathbb R^m .
+$$
+P_c projects orthogonally onto the cycle space ker A, and (A^T)^dagger is the Moore–Penrose inverse. Define L:W_c->G by Lw=A^Tw, using Euclidean norms on these fixed finite-dimensional subspaces.
+
+For a prescribed compactly supported increment d(x) in H²(U;R^m), there exist compactly supported full-field changes delta w,delta v with delta g=d and delta s=0 pointwise if and only if d(x) belongs to G almost everywhere. For necessity, delta s=0 gives P_c E^T partial_j delta w=0 for both j, so P_c E^T delta w is constant on each connected patch; compact support makes it zero (each component used has a nonempty outside region). Thus delta w lies in W_c and d=A^T delta w. For sufficiency, use the constant minimum Euclidean norm right inverse of L on G:
+$$
+\boxed{\delta w=L^\dagger d,\qquad
+\delta v^{(j)}=(A^T)^\dagger E^T\partial_j\delta w.}\tag{G344a}
+$$
+Because delta w is in W_c, each E^T partial_j delta w belongs to ran A^T. Therefore the slip cancellation is exact. All fields have the required H²/H¹ regularity and compact support. This is the exact criterion for the specified stronger POINTWISE local cancellation, not necessity for mere cancellation of averaged observations (the latter may allow more variations). Essential end constraints or additional contact outside the common patch must still be checked; compact support is used to avoid them.
+
+For a forest, rank A=m, P_c=0 and G=R^m. Thus arbitrary edgewise multipliers q_e in smooth compactly supported test classes are allowed: take d_e=q_e g_e. The new gaps are (1+s q_e)g_e, feasible for sufficiently small positive and negative s. H² is an algebra in two dimensions, so the local variations have the product norm bounds used in G330. If the allowed port sets are compact interior to such a common patch (or covered by finitely many compatible local patches with independent smooth test cutoffs), these tests are dense for every labelled edge dictionary. Consequently G338 gives uniqueness of the hard normal measure on each labelled interface of this forest, with arbitrary moduli, eccentricities, normal and shear ratios and finite footprints as above. G343 gives weighted identification for finite tau on each interface. No equality of the actual displacements of the plates is assumed.
+
+For cyclic graphs an individual edge e can be tested independently whenever its coordinate vector e_e belongs to G; use d=q_e g_e e_e. Hence the hard optimal measures coincide on each such edge, even if other edges cannot be identified by this method; the soft analogue identifies Phi_n,e xi_e. If e_e is in G then e_e must be in ran A^T, which holds exactly for bridge edges (an edge in a cycle has a cycle vector with nonzero e component; a bridge has zero component in every circulation, by the cut balance). Eccentricity compatibility may exclude some bridges from G; forest edges are all included. More generally any prescribed multiplier vector q with diag(g(x))q(x) in G for each relevant field admits (G344a). Thus cycles create explicit kinematic restrictions, rather than just a loss in an abstract estimate. This theorem does not assert that uniqueness is impossible on cyclic edges; alternative averaged-slip or coupled variations may identify them.
+
+## 40. Exact support diagnostics from the transverse exposure equation (G345; stages 571–573)
+
+Use G337–G341's scalar-decoupling periodic physical class, equal plates and equal eccentricity or the stated proportional unequal-plate conditions, with contact and all interior overlap positions allowed. Write I=[a,b] for the fixed positive-clearance transverse interval, phi<=1, eta supported in S subset {phi=1}, phi in C², phi''' in BV, and
+$$
+D^4\phi=F(y)dy-\frac{2}{D_r}\eta,\quad F\in L^p(I),\ 1<p<2 .
+$$
+Use the distributional derivative notation D^4, not the plate modulus. On an interval [l,r] subset I whose endpoints are saturated and have phi'(l)=phi'(r)=0 (automatic for interior saturation), the function h=phi-1 satisfies clamped endpoint values h=h'=0. Testing the measure equation on the open interval by h gives the exact identity
+$$
+\boxed{\int_l^r|\phi''|²dy=\int_l^r F(y)(\phi(y)-1)dy.}\tag{G345a}
+$$
+Justification: h is H²_0(l,r); approximate by smooth compactly supported functions in H², hence uniformly, so integration against the finite derivative measure converges. The normal measure term is zero since h eta=0. Endpoint atoms give no work. This is a scalar exposure test, not a physical clamped boundary assumption on either plate.
+
+If F>=0 a.e. on [l,r], then the RHS is nonpositive. It follows that phi''=0 there, and the clamped conditions give phi identically 1. The exposure equation then gives eta=(D_r/2)F dy on the OPEN interval. In particular if F is positive on a set of positive length between two such saturated points, positive area mass is forced, and no row atom is inside that interval. The same conclusion excludes a gap with phi<1 anywhere between the endpoints. Conversely an unsaturated interval between two stationary saturated points requires integral F(1-phi)<0, so F must be negative on a subset of positive length. This is a necessary sign test for separated saturation components; it is not a claim that any sign-changing F produces two rows.
+
+A complementary finite-row criterion: if F<0 a.e. throughout an interval J subset I, then D²(phi'')=F dy-(2/D_r)eta is a strictly negative measure on every nonempty open subinterval of J. Hence the continuous phi'' is strictly concave there. It cannot have three distinct zeros (strict concavity makes the middle value strictly above the secant). If there are r interior saturation points in J and e saturated endpoints of J (e<=2), the derivative phi' has at least r+(r+e-1) distinct zeros by Rolle between consecutive saturated points and stationarity at interiors. A second Rolle gives at least 2r+e-2 distinct zeros of phi'' when this number is positive. Therefore
+$$
+\boxed{2r+e\le4.}\tag{G345b}
+$$
+If infinitely many interior points existed, select any three to contradict the same bound. The endpoint count applies to closed J, with phi'' continuous up to endpoints; all Rolle zeros lie in its interior. In particular on the full I with F<0 a.e., the hard measure is purely row-atomic, with at most two interior rows and at most three rows total (three requires both endpoints and one interior). The area density formula of G341 also directly gives rho=0. With F only nonpositive one cannot assert strict concavity or this counting bound. Neither sign of F is automatic from compression, positivity of shear stiffness or elastic moduli; F includes competing terms in G340b.
+
+These are complementary, analytical sufficient diagnostics from the actual equilibrium residual. For a known exposure one can also compute the exact area mass by global balance:
+$$
+\boxed{K_{\rm area}=\frac{D_r}{2}\int_S F(y)dy
+=K_h-\frac{D_r}{2}\sum_{y\in I}(\phi'''(y-)-\phi'''(y+)).}\tag{G345c}
+$$
+The sum is over positive-mass atoms (equivalently all nonzero jumps on I), convergent by BV and G341. At allowed endpoints use traces from the physical interior neighborhood. This is a necessary and sufficient area/non-area diagnostic given the hard certificate, not an elementary formula for that certificate from geometric parameters alone.
+
+## 41. General exact onset derivative and limiting normal design (G346; stages 574–576)
+
+Return to the full-field hard problem of G305/G329, arbitrary geometry and hard space H_t independent of the load parameter s, prescribed G>=0 compact, and normal observations independent of s. Define the hard-shear-only onset load
+$$
+s_0=\inf_{u\in H_t,G[u]=1}B[u],
+$$
+assumed finite and nonnegative, with a nonempty normalization set. Here s denotes the stress/load parameter, not slip. Assume a finite strict reference at some s_1>s_0 on H_t (the full strict reference of G329 at s_1 suffices). Its normal measure xi_ref has mass K_ref and hard margin c_ref>0 in the chosen energy norm. All hypotheses of G329 for the hard problem hold uniformly for s in [s_0,s_1]. Write Q_0=B-s_0G>=0 on H_t and K_h(s) for the hard normal optimum at s. Then K_h(s_0)=0, K_h(s_0+d)>0 for d>0 by the definition of s_0, and
+$$
+0<K_h(s_0+d)\le \frac{d}{s_1-s_0}K_{\rm ref}\quad(0<d\le s_1-s_0)
+$$
+by interpolating Q_0 and the strict reference form at s_1. Define the entire hard-free zero set C_0={u in H_t: Q_0[u]=0}, retaining any mechanically admissible neutral modes. Define the onset dual constant
+$$
+J_0=\sup_{\nu\ge0,\ \operatorname{supp}\nu\subset C_0\cap\{\|u\|\le1\},\
+\int g_p(u)^2d\nu\le1\ \forall p}
+\int G[u]d\nu .
+$$
+Use finite positive Radon measures on the weak unit ball; by homogeneous rescaling this is also a supremum over arbitrary finite lists/energy-normalized dual fields when restricted to finite lists for the lower bound. We do not require finite-list attainment. The strict reference on C_0 gives c_ref||u||²+(s_1-s_0)G[u]<=S_n,ref[u], hence J_0<=K_ref/(s_1-s_0). For each d choose the attained G329 dual nu_d with total mass <=K_ref/c_ref, obtainable by using norm-one atoms in the approximating finite lists before taking their weak measure limit. Then
+$$
+K_h(s_0+d)=d\int G[u]d\nu_d-\int Q_0[u]d\nu_d .
+$$
+Every feasible onset dual nu gives K_h(s_0+d)>=d integral G dnu by weak duality. Conversely, along any d->0 sequence extract a weak measure limit of nu_d in the weak compact metrizable unit ball of H_t. Norm-continuous bounded observations preserve all constraints; G is weakly continuous on the ball. The identity above and K_h>=0 imply integral Q_0 dnu_d<=d integral G dnu_d->0. Weak lower semicontinuity of Q_0 (compact G, B>=0), and Q_0>=0 on H_t, show the limit nu_0 is concentrated on C_0. Thus limsup K_h/d<=integral G dnu_0<=J_0; the opposite inequality was already shown. In particular the onset dual maximum is attained by such a limit and every cluster limit of these bounded-mass optimal duals is onset optimal. Consequently
+$$
+\boxed{K_h(s_0+d)=d J_0+o(d),\qquad d\downarrow0.}\tag{G346a}
+$$
+This is an exact right derivative, independent of modal simplicity or unchanged contact. Its value is an optimization over hard-free critical fields, not an elementary number for arbitrary geometry. A nonzero G-critical field exists under the finite-kernel gap and strict reference, or the result is still valid as a slope formula without separately asserting positivity of J_0.
+
+Moreover set zeta_d=xi_h(s_0+d)/d. Its mass is bounded by K_ref/(s_1-s_0), and every weak measure cluster point zeta_0 satisfies
+$$
+\int g_p(u)^2d\zeta_0(p)\ge G[u]\quad(u\in C_0),
+\qquad \zeta_0(P)=J_0 .
+$$
+This follows by applying hard feasibility to each fixed u in C_0 before dividing by d. Every positive measure zeta satisfying these onset inequalities has mass at least J_0 by weak duality with every onset dual. Hence zeta_0 is an optimizer of the exact onset primal:
+$$
+\boxed{J_0=\min_{\zeta\ge0}\{\zeta(P):\int g_p(u)^2d\zeta\ge G[u]\ \forall u\in C_0\}.}\tag{G346b}
+$$
+This proves the onset primal-dual equality and attainment directly by the parametric limit, including the unilateral cone. If its minimizer is unique the entire normalized hard design converges to it; uniqueness of xi_h at positive d does NOT by itself imply uniqueness of the onset minimizer. No assertion about a fixed finite number of screws is made at this step.
+
+## 42. Near-onset finite-row theorem from free-hard exposures (G347–G348; stages 577–580)
+
+Use the scalar-decoupling periodic class G337–G341 with the assumptions of G346 (strict reference at a fixed higher target), and let phi_d be the transverse exposure of one bounded-mass optimal hard dual nu_d at s_0+d. The normal mass is O(d) by G346. The uniform energy bound on the weak unit ball, the opening lift of G337 and the contact extension give a uniform bound on reaction measure mass for all its critical fields as d decreases. The coefficients of Q_s are uniformly bounded in this interval. The G339 interior potential estimate therefore gives uniform W^{3,p} gap bounds on a fixed neighborhood of the entire allowed interval I, and G340 gives
+$$
+\|F_d\|_{L^p(I')}\le C_p,\qquad
+|D^4\phi_d|(I')\le C
+$$
+on a slightly larger compact interior interval I', for each fixed 1<p<2. Together with a uniform sup bound on phi_d there, this implies a uniform Lipschitz bound on phi_d'' on I: integrate the finite measure four times to obtain a uniformly bounded C² primitive with Lipschitz second derivative on I', up to a cubic polynomial. The polynomial coefficients are bounded by the sup bound on the difference on a fixed positive-length interval (finite-dimensional norm equivalence). Thus phi_d are precompact in C²(I). Any subsequence of duals weakly converging to an onset optimizer nu_0 has
+$$
+\boxed{\phi_d\longrightarrow\phi_0\text{ in }C²(I),\qquad
+\phi_0(y)=\int\frac1L\int_0^L g_u(x,y)^2 dx\,d\nu_0(u).}\tag{G347}
+$$
+To identify the limit, the g observation is finite-rank and weakly continuous on the unit ball, uniformly equicontinuous in position by operator norm continuity; finite nets in the compact allowed dictionary therefore give uniform convergence of the unaveraged exposure, hence of its x average. C² precompactness then gives the asserted stronger convergence along the dual-convergent subsequence. No Fourier truncation, smooth contact pressure or simple eigenvalue is assumed. The same conclusion for a fixed onset certificate can only be used if it is the actual subsequential limit or all possible limiting exposures have the stated property.
+
+**G348 (structural onset test).** Suppose every possible bounded-mass optimal onset exposure limit has at most M saturated transverse points (where phi_0=1), each of which satisfies one of the following nondegeneracy tests:
+- interior point: phi_0''<0;
+- left endpoint: phi_0'<0, or phi_0'=0 and phi_0''<0;
+- right endpoint: phi_0'>0, or phi_0'=0 and phi_0''<0.
+
+A sufficient way to verify the hypothesis is that all onset dual optimizers in the bounded-mass class have these properties, or that their transverse exposure is unique and passes the test. Then for all sufficiently small positive d the unique full-overlap hard normal design is supported on at most M longitudinal rows; in particular it has no area component. Proof: if not, choose a contradicting sequence d->0, extract an onset dual limit by G346 and C² convergence by G347. Choose disjoint small neighborhoods of its finite saturated set. By continuity and compactness the complement has a strict exposure gap, so phi_d<1 there for large indices. Near an interior maximum or endpoint with zero slope and negative curvature, phi_d''<0 uniformly on that neighborhood. A strictly concave function bounded above by 1 cannot have two points of equality (its value between them would exceed 1). Near an endpoint with nonzero slope the derivative retains its strict sign, so only the endpoint can saturate. Each neighborhood can therefore support at most one row. Since eta_d is supported in the saturated set, the contradicting sequence is impossible. The argument also shows any surviving row near a nondegenerate maximum converges to that maximum along the sequence; no positive mass at every candidate is asserted. For a unique limiting exposure with finite saturated set, the normalized onset primal zeta_0 of G346 is supported on those candidate rows: pair its feasibility with the onset dual, integrate to get equality and saturation, or use support localization. In the periodic model, average in x to write its row weights; translation invariance of the positive-d unique measures already gives this structure for cluster limits.
+
+With a specified limiting exposure having candidates y_1,...,y_M, the normalized leading row weights solve exactly
+$$
+\min_{a_j\ge0}\sum_j a_j,\qquad
+\sum_j a_j\,\frac1L\int_0^L g_u(x,y_j)^2dx\ge G[u]\quad(u\in C_0),
+$$
+and the minimum is J_0. This is a finite set of unknown weights but still potentially infinitely many field inequalities. In the bilateral case with a finite-dimensional hard-free kernel, choose a basis and it becomes one finite positive-semidefinite matrix inequality; for unilateral contact do not replace its cone by the linear span. If that row-weight problem has a unique solution and the limiting exposure is unique, the leading normalized row masses converge to those weights (zero weights may disappear). A nonzero endpoint slope forces the corresponding candidate row to stay at the allowed endpoint if it is used, never at the physical free edge. This is a way to decide row structure from the hard-free onset problem rather than from a prescribed finite-load arrangement. It does not prove that actual onset exposures for every reference geometry satisfy the curvature/sign test, nor does it determine the transition load at which area mass first appears.
+
+## 43. Scope and remaining work (stage 581)
+
+G343 extends identification to finite shear for continuous design, conditional on normal coverage for full uniqueness. G344 supplies an exact pointwise local shear-compatibility criterion for co-oriented parallel networks, with independent portwise multipliers and hard uniqueness for forests, and explicit restrictions on cyclic edges. It does not apply directly to folded-section kinematics. G345 gives residual-sign support diagnostics (including a finite-row bound for a strictly negative residual); G346 proves the exact hard onset price derivative and onset design optimization for arbitrary geometry; G347–G348 turn nondegenerate limiting exposures into a rigorous finite-row theorem near onset in the physical scalar-decoupling class. The latter does not assume the finite-load design is a row design. Actual onset exposures, sign/curvature verification for specified benchmark parameters, positive area regime at finite load, the sharp joint shear/count exponent and full-overlap upper count recovery remain open. The general theory still uses a fixed prestress, homogeneous contact and bounded finite-footprint linear shear, not design-dependent prestress or frictional nonlinear slip. These are analytical identities, certificates and conditional structure theorems, not a universal elementary evaluation of arbitrary optimal geometry. No FE, full numerical run, fitted data, experimental or independent proof validation; journal manuscript unchanged.
+

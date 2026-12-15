@@ -169,3 +169,7 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 ## G337–G342 (stages 555–564)
 
 [Normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md) proves local hard-gap equilibrium, general multiplier-based uniqueness and quantitative weak recovery, full exposure measure reconstruction, transverse row/area decomposition excluding singular continuous mass, and the stronger global N^-2 lower when area mass is present. No finite row or actual density claim without solving hard fields.
+
+## G343–G348 (stages 565–581)
+
+[Normal–shear §§38–43](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes finite-shear weighted identification, exact co-oriented network local compatibility and forest uniqueness, transverse sign diagnostics, exact hard onset derivative and limiting normal measure, C² exposure convergence and a conditional near-onset finite-row theorem. Actual parameter-specific sign/curvature and sharp joint law remain open.

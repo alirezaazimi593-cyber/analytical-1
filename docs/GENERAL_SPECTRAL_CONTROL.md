@@ -1039,3 +1039,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 28. Uniqueness and intrinsic hard-measure structure (G337–G342)
 
 [Normal–shear §§33–37](GENERAL_NORMAL_SHEAR_SATURATION.md) proves uniqueness of the hard optimum under the general G330-type multiplier variation (no periodicity or equal plates required), quantitative weak concentration, and a full-overlap exposure equation for the symmetric/compatible parallel-plate class. In the periodic case the transverse measure has only row atoms and an absolutely continuous density in every L^p, 1<p<2; singular continuous mass is excluded by BV locality. The density and row masses follow from the exposure residual and third-derivative jumps. A positive area component enforces a global N^-2 lower bound. Actual support selection and sharp upper rates remain open.
+
+## 29. Finite-shear identification, network compatibility and onset structure (G343–G348)
+
+[Normal–shear §§38–43](GENERAL_NORMAL_SHEAR_SATURATION.md) proves finite-shear normal-weighted identification, an exact pointwise multiplier compatibility test for co-oriented parallel networks (all independent edge multipliers on forests), residual-sign transverse support diagnostics, the general hard onset price derivative and limiting design optimization, and a conditional finite-row theorem near onset from nondegenerate free-hard dual exposures. No prescribed critical mode or row arrangement. Actual physical sign and curvature verification and sharp joint rates remain open.

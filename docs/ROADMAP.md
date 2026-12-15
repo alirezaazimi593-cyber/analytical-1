@@ -362,3 +362,7 @@ The full-overlap periodic two-sheet model now has a global placement-independent
 ## After G342 (stage 564)
 
 Hard normal measure uniqueness is resolved for G330-type multiplier variations; periodic symmetry is intrinsic. For the scalar-decoupling parallel plate class the transverse structure is now row atoms plus L^p area density, with no singular continuous part. Determine whether F on the saturated support generates positive area mass for actual target/geometry, or obtain a nondegenerate finite-row certificate. Derive hard-force recovery over the full shear dictionary even when the normal measure occupies only rows. Generalize exposure equation to coupled/unequal plates and prove port-specific multiplier compatibility for networks. Sharp joint rates and finite-load placement remain open.
+
+## After G348 (stage 581)
+
+Finite-tau continuous normal-weighted identification and pointwise network multiplier compatibility are now available. For the scalar-decoupling periodic class G345 supplies sufficient residual-sign diagnostics and G348 gives finite rows near onset if all possible limiting onset exposures pass nondegeneracy. Compute/certify the hard-free onset dual exposure for the actual reference parameters (including full shear dictionary), check curvature and F sign, and identify finite-load transitions to area support. Extend coupled exposure regularity to incompatible eccentricities/folded networks and estimate actual force recovery and sharp joint rates. No claim that the nondegeneracy/sign conditions are automatic.
