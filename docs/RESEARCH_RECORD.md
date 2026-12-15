@@ -261,3 +261,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G522–G527 (stages 917–922)
 
 [Normal–shear §§241–247](GENERAL_NORMAL_SHEAR_SATURATION.md): lower-order driven energy contraction, positive physical normal cap, joint cap/count and dual-radius estimates, general near-active moving-forcing load conversion, uniform-profile coefficient and exact competing-mode counterexample. Exact algebra checks executed; sharp physical profile and physical constant evaluation remain open.
+
+## G528–G532 (stages 923–927)
+
+[Normal–shear §§248–253](GENERAL_NORMAL_SHEAR_SATURATION.md): exact critical-forcing sandwiches, pressure multiplier equivalence, sharp whole-plane kernel, projection-based sharp joint load coefficient and separate reaction limits. Algebra checks executed; physical individual finiteness and divergent sharp laws remain open.

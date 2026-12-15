@@ -6158,3 +6158,120 @@ Thus the leading index-excess coefficients are 1/2 and 1/3, respectively; for su
 ## 247. Scope after G527 (stage 922)
 
 G522–G524 establish a conservative positive-power driven cap for the G417 fixed compatible parallel local contact class, with a lower-order reference correction and a checked normal-invisible linear shear lift. They supply a cap, a conditional explicit numerical list-size estimate in terms of proved constants, and a uniform dual-defect upper order. G525 gives a general moving-forcing, near-active ratio conversion with relative first-order error without assuming a unique mode or a power law. G526 identifies the sharp physical load coefficient from a uniform driven profile (in particular a continuous finite hard multiplier coefficient); G527 shows why geometric normalization changes mode selection. Actual sharp normal driven profile, individual pressure finiteness and numerical values of all physical constants are not proved. The general folded/inclined contact problem, moving layouts/count and design-dependent prestress remain separate. No independent continuum audit, FE, experiments, full regression or journal theorem change. Exact algebraic checks executed locally.
+
+
+## 248. Exact critical-forcing sandwich without uniform profile convergence (G528; stage 923)
+
+Retain the abstract fixed-layout G401/G525 model: full compatible real Hilbert space V, E0=B+R0 coercive, B=I-R>=0 in E0 Riesz coordinates, R,G compact nonnegative, G prescribed, closed convex homogeneous H, finite bounded weighted normal and simple averaged two-component linear shear observations C_j. Joint cone coercivity holds with c>0 and simultaneous hard ceiling d is finite positive. All works use the no-common-half convention. Allow independent k_j>=1 or infinity with exact hard compression; put tau_j=1/k_j (zero for infinity). No pressure, lift or modal simplicity assumption is used in this section.
+
+For ANY normalized actual critical field u_k, G[u_k]=1, put s=lambda(k), a=A_k[u_k]=s+R[u_k]>0, b=D_s u_k/sqrt(a), v=u_k/sqrt(a). Hard rows in A_k are interpreted on the corresponding subspace. Since D_s[u_k]=a, b belongs to B_s: take z=D_s^(1/2)u_k/sqrt(a) in its unit ball. Stability implies J_k(b)<=1 and testing v gives 1. By strict concavity v is the unique driven maximizer. This is exact, not a choice of a continuation of the critical mode.
+
+Let h=Pi_(H intersect ker C)b in E0 and j=J_inf(b)=||h||². Its scaling stationarity is <b,h>=j. Since b in B_s, j²<=D_s[h]. Since h is hard, D_d[h]<=||h||²=j. Consequently whenever G[h]>0,
+$$
+\boxed{(d-s)G[h]\le j(1-j),\quad
+0\le d-s\le\frac{j(1-j)}{G[h]}.}\tag{G528a}
+$$
+For any attained simultaneous hard driven multiplier f=(f_j), defined by b-h-sum C_j^*f_j in H^circ with zero work on h, completing the spring squares gives J_k(b)-J_inf(b)<=sum tau_j||f_j||² (hard groups give zero on their constrained trials). Thus
+$$
+\boxed{d-\lambda(k)\le \frac{j}{G[h]}\sum_j\tau_j\|f_j\|^2.}\tag{G528b}
+$$
+This is a certificate based ONLY on the hard projection of actual critical forcing, not on all b in B_d.
+
+For the converse lower estimate take ANY reference-unit simultaneous hard critical v_* with D_d[v_*]=1, b_*=D_d v_* in B_d, and w the driven soft maximizer at b_* (including mixed hard rows). Its J=J_k(b_*)=A_k[w]=<b_*,w>>=1. By Cauchy Schwarz D_d[w]>=J², while stability at s gives D_d[w]-A_k[w]<=(d-s)G[w]. Hence, for G[w]>0,
+$$
+\boxed{d-\lambda(k)\ge \frac{J(J-1)}{G[w]}.}\tag{G528c}
+$$
+As all stiffnesses harden, G401 compactness yields a strongly convergent subsequence of every actual normalized critical sequence: weak limits have G=1 and B>=d; B[u_k]<=s<=d, compact R and convergence of B give convergence of reference norms, hence strong convergence and vanishing spring work. Along it u_k->z, G[z]=1, B[z]=d. Thus a->||z||², b->D_d v_* with v_*=z/||z||, h->v_* by nonexpansiveness, j->1 and G[h]->1/||z||²>0. In (G528c), w->v_* by strong concavity and hard convergence (G525). This proves that the geometric prefactors are asymptotically exact along critical subsequences. No uniform continuity of the hard multiplier profile on the entire forcing ellipsoid is needed to use these sandwiches. In particular an unattained hard multiplier at any active b_* forces k(d-lambda(k)) to diverge on the common positive weighted ray by G517b and G528c. This is not the claim that arbitrary inactive forcing multipliers must be bounded for an inverse physical law.
+
+## 249. Exact local pressure to hard-multiplier identification (G529; stage 924)
+
+Now add explicit mechanical local compatibility hypotheses. At finitely many distinct strictly interior sites p_i, let g_i be independent continuous H² normal gap coordinates in a local orthant, with all components hard pinned to zero and C_(n,i)=N_i g_i(p_i), N_i injective on the gap coordinates. Scalar gaps and redundant weighted copies of a scalar pin are included. In disjoint interior disks assume the bounded local lift of arbitrary compactly supported H² gap increments exists, changes no other affected gap inequalities except by the stated gap increment, preserves supports and other normal sites, and can be corrected to have zero averaged shear by a fixed bounded normal-invisible contact-lineality right inverse J_t. This is the compatible parallel scalar pair or the independent compatible orthant patch of G486/G493; it is not automatic at folds or inclined/sloping gaps. The full shear range is Z_t=ran C_t; compress redundant coordinates to that range. The pure membrane lift when available is one realization. Keep both free longitudinal edges of the reference pair. No unaveraged H¹ displacement or H² slope point observation is used.
+
+Fix b and a hard-normal driven solution h, with other spring works absorbed in A0 and any fixed hard shear equalities in X. The residual on the working cone H'=H intersect X is T=A0 h-b, with T(h)=0 and T(w)>=0 for every hard-normal feasible w. Let L_i phi be the compatible local gap lift with zero shear. Define T_i(phi)=<T,L_i phi>. Away from p_i, T_i is a positive vector Radon measure mu_i on the punctured disk, with each component supported on the corresponding zero gap: nonnegative variations with zero pin value give positivity; variations of either sign supported where that gap is positive give zero. If every component has finite punctured mass on an inner cutoff disk, then
+$$
+T_i(\phi)=\int\phi^T\,d\mu_i-F_i^T\phi(p_i)
+\tag{G529a}
+$$
+there. Indeed the finite measure is a bounded H² dual by the 2D embedding; the difference distribution is supported at the point. Such a distribution is a finite sum of delta derivatives, and membership in H^-2 in dimension two excludes all positive-order derivatives (localize and use the divergent high-frequency integral of |xi|^(2l)/(1+|xi|²)^2 for degree l>=1). Thus only a point value remains. Equivalently F_i=int chi dmu_i-T_i(chi) componentwise for a fixed cutoff equal to one near the point. Under G485's scalar principal/source hypotheses F_i>=0 for a scalar gap; the vector signs need not be positive.
+
+The EXACT normal multiplier set in the working space is
+$$
+\boxed{\mathcal F_n(b)=\prod_i\{f_i:N_i^T f_i\ge F_i\}.}\tag{G529b}
+$$
+In particular it is nonempty iff all local punctured pressures are finite, under the stated local lift and cutoff compatibility. Necessity: if a hard multiplier exists, the residual T_i+(N_i^Tf_i)^T delta_p is positive on every nonnegative local test by the ambient polar condition; hence a positive measure on the whole disk, locally finite. Its punctured part is mu_i and its atom is N_i^Tf_i-F_i>=0. For sufficiency take any w in H' and subtract sum_i L_i(chi_i g_i(w)) using disjoint nonnegative cutoffs equal to one near their pins and supported in the disks of (G529a). The repaired field is actually hard-normal feasible: each affected gap becomes (1-chi_i)g_i(w), all other inequalities unchanged, all fixed hard shear preserved. Thus T(w)>=sum_i T_i(chi_i g_i(w))>=-sum_i F_i^T g_i(w)(p_i). Since these values are nonnegative, (G529b) gives T(w)+sum_i f_i^T C_(n,i)w>=0. Orthogonality on h follows from its hard observations and T(h)=0. This proves exact sufficiency globally without assuming any attained ambient pressure measure outside the disks.
+
+For simultaneous hard normal and shear with A0=I, first work on X=ker C_t. The shear multiplier on Z_t is uniquely f_t=J_t^*(b-h), as follows by testing both signs of the contact-lineality lift. Conversely any w in H can be reduced to w-J_t C_t w in H intersect X, so every product normal multiplier of (G529b), together with this f_t, gives a valid ambient hard multiplier. Redundant shear force components orthogonal to Z_t may be omitted. For a soft shear baseline A0=I+C_t^*K_t C_t the same normal-only formula holds on H; the actual virtual shear force K_t C_t h=J_t^*(b-h) for scalar group stiffness (or with K_t compressed to Z_t). Neither argument uses G[J_t p]=0.
+
+Let W_i=N_i^T N_i>0 and define q_i>=0 by the unique quadratic maximum of 2F_i^T q-q^T W_i q. The active-set expression of G495 applies. Its conditions W_i q_i-F_i>=0 and q_i^T(W_i q_i-F_i)=0 prove that f_i^*=N_i q_i is the unique minimum-norm element of (G529b): for every feasible f, <f_i^*,f-f_i^*>=q_i^T(N_i^Tf-W_iq_i)>=0. Thus
+$$
+\boxed{\min_{f_i:N_i^Tf_i\ge F_i}\|f_i\|^2
+=\|N_i q_i\|^2=2F_i^T q_i-q_i^T W_i q_i.}\tag{G529c}
+$$
+The coefficient is explicitly finite-dimensional, including redundant rows. For one scalar with base weight a_i>0 and F_i>=0 it is F_i²/a_i. The local F_i scales linearly with positive scaling of the residual. For scalar group multipliers with common normal and common shear stiffness, the same minimum-norm hard multiplier simultaneously minimizes the two group squared norms, because the product normal constraints and fixed shear value separate. This is an exact equivalence between finite local pressure and virtual multiplier attainment, not proof of individual finiteness.
+
+## 250. Sharp full-plane radial kernel and improved coupled pressure criterion (G530; stage 925)
+
+Improve G492b, retaining E(X)=M |X|² log|X| and the source hypotheses of G493. The full-plane isotropic radial defect J(e,Y) has the EXACT range
+$$
+\boxed{-\xi_*\le J(e,Y)\le \xi_*,\quad
+\xi_*\tanh\xi_*=1,\quad \xi_*>0.}\tag{G530a}
+$$
+Proof: a=|Y|²,b=|e-Y|², |e|=1. Swapping a,b reverses J; reduce to b>=a>0 and write t=sqrt(b/a)>=1. Then
+J=log t+a[t²-1-(1+t²)log t].
+The coefficient of a is nonpositive since tanh(log t)<=log t. The triangle inequality gives a>=1/(1+t)² with equality when Y is on the segment from 0 to e, at distance 1/(1+t) from 0. Thus for each t the maximum is (t-1)/(t+1)+2t log t/(t+1)². With x=(log t)/2 this is H(x)=tanh x+x sech² x. Its derivative is 2 sech² x(1-x tanh x), and x tanh x increases strictly from 0 to infinity. At the unique critical x=xi_*, H(x)=x. Endpoint values t=1 and t=infinity are 0 and 1, and Y=0,e give the continuous limits ±1. The maximum and minimum are attained; no restriction to radial fields is made. The exterior sharp constant theta_*=e/2-1 of G492 is unchanged.
+
+Consequently replace the signed off-diagonal coefficients in G493 by
+$$
+\boxed{\gamma^*_{jl}=\begin{cases}\xi_*-1,&M_{jl}\ge0,\\
+1+\xi_*,&M_{jl}<0.\end{cases}}\tag{G530b}
+$$
+Use the strict weighted row test (1-theta_*) M_jj w_j>sum_(l!=j) gamma^*_(jl)|M_jl|w_l. The G493 proof remains valid with one explicit modification: to obtain (MF)_j>0 at a maximum mass ratio, bound only NEGATIVE off-diagonal entries from below (positive contributions can be dropped), because gamma^* for positive entries is now less than one. The strict row test implies M_jj w_j>sum_(M_jl<0)|M_jl|w_l, as gamma^* negative exceeds one. The same argument yields (Mv)_j>0 for the maximal concentration ratio in G493. The nearest-contact identity then uses the sharp exterior diagonal factor and G530b on all cross terms. All uniform mass, nonconcentration and strong-limit closure conclusions of G493 follow under this weaker sufficient test. It is still conditional on individual finite punctured pressures and the G487b source estimates. The equivalence to a nonnegative matrix spectral radius less than one is unchanged.
+
+For the three-sheet successive-gap stack of G494 with equal outer rigidity D_o and middle D_m, the improved exact sufficient threshold is
+$$
+\boxed{D_m/D_o>\frac{1+\xi_*}{2-\mathrm e/2}-1
+\simeq 2.4323905038.}\tag{G530c}
+$$
+The former sufficient threshold 3/(2-e/2)-1 was about 3.6812163. The new number is exact for this improved row test, not a necessary threshold of the physical finite-pressure branch. It also holds under a common elliptic-square metric after the same fixed linear coordinate change. No new uniformity in moving layouts or constitutive degeneracy follows.
+
+## 251. Sharp physical coefficient from actual critical hard projections only (G531; stage 926)
+
+Use G528–G529, and at each fixed site either the scalar G488/G489 contraction class or the vector G493 with the improved G530 test. Assume the constant-principal and lower-order local source conditions of those results, including the strong-precompact-source little-o radial defect of G487b along convergent actual critical forcing sequences and their hard projections. For instance in the uncoupled isotropic scalar pair with G transverse-gradient work and the G522 lower-order reference moments, b_k=D_s u_k/sqrt(a_k) corresponds to a lower-order variational forcing R0(u_k,.)+sG(u_k,.) divided by sqrt(a_k); its L² source data are strongly precompact when u_k converges strongly. The fixed footprint shear correction contributes lower-order data; its force is bounded and converges by J_t stationarity. For general mixed principal operators check G484/G487b separately. No source precompactness is asserted for the whole arbitrary ellipsoid B_d.
+
+Take one common normal multiplier k_n and one common stacked shear multiplier k_t, with arbitrary relative speeds to infinity, permitting exact hard slices. For every sufficiently hard actual critical normalized field form b_k and its simultaneous hard driven projection h_k exactly as in G528. The ONLY new pressure finiteness hypothesis in this theorem is individual finite punctured mass of these h_k on the fixed local cutoff disks (for all such actual critical choices); no finiteness of all driven forcings or local affine hard replacements of G495 is imposed. This is a different conditional route and does not establish that the hypothesis is true for the reference plates.
+
+For a convergent actual critical subsequence with limit z, let v_*=z/||z||. Then h_k->v_* and b_k->D_d v_* strongly by G528. G488/G493/G530 imply uniform pressure mass bounds and F_i(h_k,b_k)->F_i(v_*,D_d v_*); the limit is itself finite. The shear multiplier converges to J_t^*(D_d v_*-v_*). By G529 the minimum squared force norms of these projections are therefore bounded, and continuous along these convergent sequences. Compactness/contradiction gives a uniform bound on all such actual projections, so G528b gives delta=d-lambda=O(tau_n+tau_t). On the diagonal all hard critical fields v must have finite pressure: otherwise G529 implies no exact hard multiplier at b=D_d v and G517b/G528c contradict the diagonal inverse bound. All hard critical fields form a strongly compact reference-unit set, and the same source hypotheses give pressure/force continuity there by G488/G493/G530.
+
+Use G-normalized hard z in Z={z in H intersect ker C:G[z]=1,B[z]=d}. Define Q_d=B-dG, F_i(z) from the residual Q_d z (the negative of D_d z-z), with the positive pressure minus point-force sign of G529a, and
+$$
+L_n(z)=\sum_i\|N_i q_i^*(F_i(z))\|^2,\qquad
+L_t(z)=\|J_t^*Q_d z\|^2 .
+$$
+Positive scaling of residuals multiplies both coefficients by the squared scale; in particular G[v_*]^-1 converts them to their G-normalized values. From G528b along each actual critical subsequence,
+delta<=tau_n L_n(z)+tau_t L_t(z)+o(tau_n+tau_t).
+For the reverse bound use any fixed reference-unit hard v with b_*=D_d v, J_inf=1. Take nonnegative compatible local bump lifts of q_i^*(F_i(v)) with pin values fixed and shrinking supports, corrected to have zero shear, and add the lineality direction J_t f_t with f_t=J_t^*(b_*-v). The driven trial is v+tau_n times the sum of the bump lifts +tau_t J_t f_t; it is feasible, including when one compliance is zero. Its gain is
+tau_n [sum_i (2F_i^T q_i-||N_i q_i||²)-2 sum_i int bump_i^T dmu_i]+tau_t||f_t||²-O((tau_n+tau_t)^2).
+Here the quadratic remainder is for FIXED supports and follows by completing the original reference and spring quadratic; all shear and other pin observations are exactly preserved by the lifts. First take the stiffness limit, then shrink the supports so the finite atomless punctured pressure contribution tends to zero. G528c transfers this bound to the actual load with the correct G normalization. Along any subsequence of compliance ratios converging in [0,1], maximize over the strongly compact Z, and compare with the upper bound at the actual cluster. Thus
+$$
+\boxed{d-\lambda(k_n,k_t)=
+\max_{z\in Z}\{\tau_n L_n(z)+\tau_t L_t(z)\}
++o(\tau_n+\tau_t).}\tag{G531}
+$$
+This reproduces the sharp physical coefficient of G495 by a genuinely different sufficient hypothesis: finite pressures of actual-critical-forcing hard projections, rather than finite pressures of all actual-target local affine replacements or uniform continuity of all driven profiles (G526). It covers multiple modes and arbitrary relative hardening speeds. It also gives the same necessary leading-order mode selection as G491: every actual cluster maximizes the weighted sum at its limiting compliance ratio; tied modes need not all occur. No equality of the two different finiteness hypotheses is asserted. The hard projections are global strongly convex driven contact problems with the Green construction of G514, not elementary evaluations.
+
+## 252. Separate physical reaction convergence via normal-hard mixed projections (G532; stage 927)
+
+Retain G531 and additionally require individual finite punctured pressure for the unique NORMAL-HARD driven projections h_(n,k) at the SAME actual forcing b_k and actual shear multiplier k_t (including exact hard shear), whenever k_n is finite. This is only needed for the separate normal reaction limit, not for G531. Use the same source hypotheses for these mixed projections. Along a convergent actual sequence as in G531, strong convergence of these projections to v_* follows from hardening convergence and strong concavity (G513/G525), since b_k->D_d v_*; the shear lift gives uniformly bounded virtual shear force J_t^*(b_k-h_(n,k)) for finite shear and the same hard multiplier on Z_t when hard. Thus their finite normal multiplier minimum f_(n,k)^* from G529 converges to f_n^*(D_d v_*) by G488/G493/G530 and continuity of the finite strictly convex quadratic projection of G529c. For the latter, coercivity of W_i bounds q_i and comparison of the two variational inequalities gives Lipschitz dependence on F_i.
+
+The actual driven field v_k=u_k/sqrt(a_k) has normal virtual force f_(n,k)=k_n C_n v_k. Apply G517a with the current shear work included in A0, using the hard-normal minimum multiplier as a trial. It gives ||f_(n,k)||<=||f_(n,k)^*||, uniformly even if k_t hardens much faster or much slower. Any cluster of these finite-dimensional forces belongs to the simultaneous hard normal multiplier set in the fixed shear-hard working space: for every w in H intersect ker C_t, pass to the limit in the soft polar inequality
+<b_k-v_k-C_n^*f_(n,k),w><=0.
+The finite shear residual vanishes on such tests, and the inequality also holds when shear is already hard by compressed optimality. Orthogonality at v_* follows from <D_d v_*-v_*,v_*>=0 and the hard observations. By the upper norm bound and uniqueness of the minimum-norm hard normal force, every cluster equals f_n^*(D_d v_*). The physical G-normalized force is sqrt(a_k) times the virtual one. Therefore
+$$
+\boxed{k_n C_(n,i) u_k\longrightarrow N_i q_i^*(F_i(z)),
+\qquad k_t C_t u_k\longrightarrow-J_t^*Q_d z.}\tag{G532}
+$$
+Each limit is along a critical subsequence u_k->z for the corresponding finite stiffness. The shear limit follows directly from two-sided lift stationarity at the actual driven solution (and is the same hard reaction when shear is exactly hard); it does not require the additional mixed-normal finiteness assumption. No division of a joint asymptotic error by the smaller compliance is made. For scalar base weight a_i, the unweighted normal spring reaction k_n a_i g_i(u_k)(p_i) tends to F_i(z), using F_i>=0. The normal force law is a new projection-based conditional proof, not a proof that the physical reference has finite pressure. The vector pressure may still have atom defects as in G496; no unconditional absence of soft pressure concentration is inferred.
+
+## 253. Scope after G532 (stage 927)
+
+G528 gives exact upper/lower critical-forcing inequalities without uniform driven-profile convergence. G529 identifies exact hard multiplier sets from finite compatible local pressure, including their necessity and minimum-norm finite matrix solution. G530 obtains the sharp whole-plane radial defect and weakens the sufficient coupled finite-pressure contraction threshold. G531 derives the physical sharp coefficient using only individual finite pressure of actual-critical-forcing simultaneous hard projections, with G487b source hypotheses and compatible local/shear lifts; G532 uses additional normal-hard mixed projections to identify both physical reaction limits independently of relative speeds. No unconditional individual pressure finiteness or sharp divergent physical coefficient, actual reference numerical evaluation, moving-layout/count theorem, design-dependent prestress, unrestricted folded contact, independent continuum audit, FE, experiment or journal change. Local symbolic checks and the numerical root of xi tanh xi=1 were executed, not a full regression.

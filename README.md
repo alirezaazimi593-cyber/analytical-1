@@ -507,3 +507,7 @@ Stages 912–916: exact hard multiplier inverse coefficient, reciprocal force-ra
 ## Physical driven cap and sharp spectral-to-load conversion (G522–G527)
 
 Stages 917–922: physical driven-field energy contraction and positive normal cap rate, explicit joint cap/count and dual defect bound, general near-active moving-forcing load conversion, sharp uniform-profile coefficient, and a competing-mode example showing different index and physical load selectors. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#241-physical-driven-field-energy-contraction-under-lower-order-forcing-g522-stage-917) · [Exact checks](verification/physical_cap_bridge_checks.py). Fixed compatible parallel disks and a checked linear shear lift are required for the physical cap; the conversion is general. Sharp physical profile remains open.
+
+## Actual-critical projections, exact pressure multipliers and sharp coupled kernel (G528–G532)
+
+Stages 923–927: exact critical-forcing load sandwiches without uniform profile convergence; necessary and sufficient local finite pressure for hard multiplier attainment in compatible patches; sharp full-plane radial defect and improved coupled threshold; conditional sharp joint load coefficient via actual-critical-forcing hard projections; separate reaction convergence via mixed normal-hard projections. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#248-exact-critical-forcing-sandwich-without-uniform-profile-convergence-g528-stage-923) · [Checks](verification/critical_projection_checks.py). Individual physical pressure finiteness remains open.

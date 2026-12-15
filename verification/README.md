@@ -113,3 +113,7 @@ Run `python verification/driven_cap_checks.py` (SymPy, assertions enabled). Chec
 ## G522–G527 physical-cap and load-bridge identities
 
 Run `python verification/physical_cap_bridge_checks.py` (SymPy, assertions enabled). Checks Young absorption, normal scalar optimum/exponent, reciprocal force-radius coefficient, and exact two-block index and physical load selection. Not a continuum contact solver, numerical physical specimen evaluation or independent proof of the local repair hypotheses.
+
+## G528–G532 critical-projection checks
+
+Run `python verification/critical_projection_checks.py` (SymPy, assertions enabled). Checks exact scalar critical-forcing sandwich, redundant orthant multiplier minimum, radial maximum formula and numerical evaluation of the unique scalar root. No continuum contact solve, pressure-finiteness verification or physical benchmark.
