@@ -78,3 +78,7 @@ Executed python general_force_certificate_checks.py with SymPy on the exact scri
 ## Joint transport-budget continuation (G444–G448)
 
 Executed python /tmp/transport_budget_checks.py with SymPy, on exactly the contents of verification/transport_budget_checks.py (Git blob SHA 005bd5ce100aeaead2fd02e0381213404cb43d72). Initial symbolic assertion for a positive-base power identity failed to simplify; after applying positive-base power denesting the final output was: transport square, scalar balance, mixed budget, Fourier integral: PASS. Checks are algebra only, not a continuum proof audit or physical benchmark. No full regression, FE or experiment.
+
+## Ceiling-count continuation (G449–G454)
+
+Executed python /tmp/ceiling_checks.py with SymPy on exactly the script contents added as verification/ceiling_count_checks.py (Git blob SHA d9b4c67cae56c86a3078162a2e739db170b348af). The initial direct integral-to-Bessel simplification assertion failed to simplify; replaced by exact substitution and Bessel differential identities. Final output: Bessel kernel, scalar relaxation, allocation, packing and variance identities: PASS. No complete regression, FE, physical benchmark or independent continuum audit. These checks are algebraic only; the integral representation and all continuum arguments are proved separately in the text.

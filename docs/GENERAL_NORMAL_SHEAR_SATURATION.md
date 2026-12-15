@@ -3734,3 +3734,173 @@ It holds for the chosen recovery (hence the optimized value) at arbitrary relati
 ## 156. Status after G448 (stage 843)
 
 G444 gives the exact common-weight optimized budget dual (with the independent-group comparison distinguished), G445 gives a static mixture criterion for arbitrary separate optimized saturation orders, G446 proves a uniform mass-preserving quadratic transport estimate, G447 gives constructive two-sided optimized count/budget brackets and a joint ceiling recovery with explicit softened comparison strengths, and G448 evaluates the physical normal-point and simple averaged-shear transport moduli and conditional count powers. This bypasses the moving-layout obstruction G443 by constructing one admissible recovery rather than asserting uniformity of every moving hard layout. No local blow-up shape, prescribed active set, or fixed mode is needed for the general results. Actual static mixture bounds for physical structures, sharp joint rate and coefficient, global finite-count optimal coordinates, anisotropic contact-tip classification, design-dependent prestress, G179-G224 recovery, reference/folded benchmark values and independent continuum audit remain open. The journal scope is unchanged. The accompanying exact small symbolic checks were executed; no full regression, FE or experiment was performed.
+
+
+## 157. Exact physical observation increments and their sharp orders (G449; stage 844)
+
+Keep G448's full plate domains and legitimate linear screw observations, with fixed finite averaging footprints for shear and point transverse opening for normal channels. The following exact constants first concern the standard whole-plane Sobolev reference norms; they are NOT automatically the elastic Green compliance of a finite supported panel. Use a fixed nondimensional length unit, unitary two-dimensional Fourier transform with inverse factor (2pi)^-1, and H^s norm squared int (1+|xi|²)^s |hat w|² dxi.
+
+For a scalar normal point observation, the H²-dual Gram is the translation-invariant kernel
+$$
+K(x)=\frac1{(2\pi)^2}\int_{\mathbb R²}\frac{e^{i x\cdot\xi}}{(1+|\xi|²)^2}d\xi
+=\frac1{4\pi}\int_0^\infty e^{-t-|x|²/(4t)}dt.
+$$
+The second equality follows from (1+r²)^-2=int_0^infty t exp[-t(1+r²)]dt, absolute integrability of the combined Gaussian integral, and the two-dimensional Fourier Gaussian. In particular K(0)=1/(4pi). For h=|x|>0 substitute t=(h/2)e^v in the last integral; its odd sinh contribution vanishes and the even integral is h int_0^infty exp(-h cosh v)cosh v dv=h K_1(h), where K_1 is the modified Bessel function of the second kind. Hence the exact difference norm is
+$$
+\boxed{\|\delta_x-\delta_y\|_{(H²)^*}²=
+\frac{1-h K_1(h)}{2\pi},\quad h=|x-y|.}\tag{G449a}
+$$
+The logarithmic coefficient can also be proved directly without a special-function expansion. Indeed the integral for 1-h K_1(h) is int_0^infty e^-t(1-exp[-h²/(4t)])dt. On 0<t<h² the integral is O(h²); on h²<t<1 replace 1-exp[-h²/(4t)] by h²/(4t) with error bounded by C h^4/t², whose integral is O(h²); replacing e^-t by one on that interval costs O(h²). On t>1 the integral is O(h²). Thus
+$$
+\boxed{\|\delta_x-\delta_y\|_{(H²)^*}²
+=\frac{h²}{4\pi}\log(1/h)+O(h²).}\tag{G449b}
+$$
+This both verifies and sharpens the order in G448a. For points in a fixed interior disk of a finite plate whose energy reference norm is equivalent to H² (including any other components), use the exact whole-plane Riesz representer of the difference, divided by its norm, and multiply by a smooth cutoff equal to one on the disk and supported in the interior. Multiplication has bounded H² norm independent of h and preserves the two point values. Place this scalar field on a transverse component with a nonzero normal observation, all other unconstrained fields zero, whenever compactly supported such variations are compatible with the supports/folds. It gives the matching lower order, up to fixed constants, on that ambient space. The upper order follows by extension. This is a sharp local observation NORM order; no sharp transport error of an optimal measure, contact-restricted observation norm, or global buckling rate follows from it alone.
+
+For a fixed nonzero real L² footprint phi, scalar H¹ averaging A_p v=int phi(x-p)v(x)dx (normalized integral one when it is a physical average), Plancherel gives
+$$
+\|A_{p+h e}-A_p\|_{(H¹)^*}²
+=\int_{\mathbb R²}\frac{4\sin²(h\xi\cdot e/2)}{1+|\xi|²}|\hat\phi(\xi)|²d\xi ,
+$$
+for unit e. By dominated convergence after division by h², using (xi.e)²/(1+|xi|²)<=1,
+$$
+\boxed{\lim_{h\downarrow0}h^{-2}\|A_{p+h e}-A_p\|_{(H¹)^*}²
+=\int\frac{(\xi\cdot e)^2}{1+|\xi|²}|\hat\phi(\xi)|²d\xi>0.}\tag{G449c}
+$$
+The strict sign holds because a nonzero L² Fourier transform cannot be supported on a line of zero area. The vector shear observation includes independent membrane fields and averaged H² slopes with fixed signed eccentricities; its upper Lipschitz estimate remains G448b, and a nonzero independently admissible membrane channel on an interior footprint gives a lower order h by the same cutoff argument (or a smooth compact test with a nonzero averaged directional derivative). No point slope or point H¹ evaluation is introduced. Varying footprints, frame or coupled kinematic restrictions need their own moduli. These exact whole-plane expressions can be used as reference bounds or consistency checks on the physical Green functions, but do not replace their boundary conditions.
+
+## 158. Deterministic stratified operator cubature and improved fixed-budget count error (G450; stage 845)
+
+Return to G444's general compact norm-continuous finite-port dictionary, arbitrary weakly closed convex homogeneous contact cone, fixed prescribed G, and finite dictionary ceiling d. Use common probability site weights and total group budgets t_j. Define the positive finite-rank operator A_t(p)=sum_j t_j C_{j,p}^* C_{j,p} in the fixed energy reference metric, and its Hilbert-Schmidt modulus delta_t(h)=sup_{dist(p,q)<=h}||A_t(p)-A_t(q)||_HS. All integrals are Bochner integrals in the real Hilbert space of self-adjoint Hilbert-Schmidt operators. If M_j=sup_p||C_{j,p}|| and the output dimension is r_j, then
+$$
+\delta_t(h)\le \sum_j 2t_j M_j\sqrt{r_j}\,\omega_j(h).
+\tag{G450a}
+$$
+This follows by subtracting C* C and bounding the two products in Hilbert-Schmidt norm; C_p-C_q has rank <=r_j. No pointwise derivative of the normal observation is assumed.
+
+Partition P into at most m_h cells of diameter <=2h as in G446. For an arbitrary probability nu, let w_i be the positive cell masses and let mu_i be its conditional probability on each cell. For an integer n>=1 use n_i=ceil(n w_i) representatives in that cell, each with weight w_i/n_i. The total count is <=n+m_h; repetitions may be grouped. There exists an atomic probability nu_q of that count, preserving every cell's mass, such that
+$$
+\boxed{
+\left\|\int A_t\,d\nu_q-\int A_t\,d\nu\right\|_{\rm op}
+\le\left\|\int A_t\,d(\nu_q-\nu)\right\|_{\rm HS}
+\le\frac{\delta_t(2h)}{\sqrt{2n}}.}\tag{G450b}
+$$
+Proof: independent samples from each conditional measure have zero mean centered operator increment; the variance in a Hilbert space is half the mean squared distance between two independent copies. Hence the expected squared norm of the total error is at most sum_i (w_i²/n_i) delta_t(2h)²/2<=delta_t(2h)²/(2n). A deterministic construction is also available: choose the representatives sequentially, with current accumulated centered error E, by minimizing ||E+(w_i/n_i)(A_t(p)-mean_i)||_HS² on the compact support of mu_i. Its conditional expectation equals ||E||_HS²+(w_i/n_i)² variance_i, so the minimizing choice never exceeds this increment. Sum the inequalities. Cell supports may lie in cell closures; assign the representatives to their originating cell for the mass statement (if cells are not closed the selected location can be on a common boundary). All representatives belong to P and remain at the stated diameter from the conditional support. Thus this is a deterministic existence/selection rule using only the actual port Green Gram inner products, not a random numerical approximation. The local minimization over a general compact set is not claimed elementary. For instance the inner products of rank-one or vector port products are computed by traces of products of the cross-port Gram matrices C_{j,p} C_{l,q}^*.
+
+For fixed budgets K and a relaxed optimizer nu whose installed physical form E_nu=B+int A_K dnu is coercive on H with constant c_K>0 (automatic if B itself is coercive there), take t=K in G450b. Put e=delta_K(2h)/sqrt(2n). The recovered form is >=(1-e/c_K)E_nu on H, so
+$$
+\boxed{0\le\Lambda_\infty(K)-\Lambda_{n+m_h}(K)
+\le \Lambda_\infty(K)e/c_K.}\tag{G450c}
+$$
+Use the trivial upper bound d if the displayed estimate is larger. If no such optimizer coercivity is known, the anchor construction below is the applicable version. For m_h<=C_P h^-d_P, choose n and m_h each of order N/2. Under G448's physical moduli this gives, at fixed budgets and coercive relaxed optimum, an absolute optimal load loss upper bound of order
+$$
+N^{-1/2-1/d_P}(K_n\sqrt{1+\log N}+K_t)/c_K
+$$
+times fixed bounded load and observation constants. This is an upper order and not the sharp fixed-target discretization law of the journal.
+
+More generally retain the anchor of G447 with theta K_j>=a_j and t_j<q_j=(1-theta)K_j. Apply G450b to a relaxed optimizer at t; install the common probability theta nu_0+(1-theta)nu_q. Because q_j>=t_j and the anchor controls c||u||², the relaxed physical energy at t is <=(1+e/c) times the recovered energy at K, with e=delta_t(2h)/sqrt(2n). Thus, for N>=N_0+n+m_h,
+$$
+\boxed{\Lambda_N(K)\ge\frac{\Lambda_\infty(t)}{1+e/c}.}\tag{G450d}
+$$
+This may be combined by taking the better of this construction and G447's separate transport construction, not by assuming that one layout achieves both independent error estimates. With theta=1/2,t_j<=K_j/4, the former has e<=sum t_j W_j, where W_j=2M_j sqrt(r_j) omega_j(2h)/sqrt(2n). The elementary optimization of G447d now applies with the coefficient d W_j/c. For a two-dimensional allowed set (h of order N^-1/2), the normal count term for a relaxed exponent alpha_n>0 becomes
+$$
+O(N^{-\alpha_n/(1+\alpha_n)}
+(1+\log N)^{\alpha_n/[2(1+\alpha_n)]}),
+$$
+improving the logarithmic factor in G448c; the shear power is unchanged. For d_P>2 the algebraic count power from this construction is (1/2+1/d_P)alpha_j/(1+alpha_j); for d_P<2 the earlier squared transport may give the better power. The relaxed exponents still have to be proved mechanically. No rank independence of the installed stack or uniform hard-layout continuity is required.
+
+## 159. General dictionary-hard virtual-work lower bound (G451; stage 846)
+
+Use G444 with d finite, positive, and a normalized actual dictionary-hard critical field z in H intersect X, G[z]=1, B[z]=d. Q_d=B-dG in the chosen full reference norm. For any v in H (or any increment with z+s v in H for every sufficiently small s>=0), let q=(-Q_d(z,v))_+. Suppose q>0 and let A>0 bound Q_d[v]+S[v] from above for a proposed installed energy S. With v in H the entire ray is feasible by convexity. For the local increment version choose s small enough, or reduce q to ensure it. Since every dictionary port annihilates z, the Rayleigh deficit of z+s v is exactly
+$$
+\frac{2qs-s²(Q_d[v]+S[v])}{G[z+s v]}.
+$$
+Choose s=q/A. The numerator is >=q²/A>0, which also ensures G[z+s v]>0 (B+S>=0). Cauchy-Schwarz for G gives G[z+s v]<=(1+s sqrt(G[v]))². Therefore
+$$
+\boxed{d-\lambda_S\ge
+\frac{q²/A}{(1+q\sqrt{G[v]}/A)^2}.}\tag{G451a}
+$$
+This is a full-field lower bound including normalization, not merely a negative target-work test. One can use q_0 in (0,q] in place of q throughout by choosing s=q_0/A.
+
+For the common probability model of G444 a single upper bound works for EVERY layout of any count:
+$$
+A=B[v]+\max_{p\in P}\sum_j K_j |C_{j,p}v|².
+$$
+If necessary enlarge it by any positive number. On a positive ray K_j=k b_j, b_j>0, put M_b(v)=max_p sum b_j|C_{j,p}v|². When q>0, M_b(v)>0: otherwise z+t v is hard feasible and Q_d would be negative for sufficiently small t. Thus
+$$
+\boxed{\liminf_{k\to\infty} k(d-\Lambda_{N(k)}(k b))
+\ge\sup_{z,v: q>0}\frac{q²}{M_b(v)}.}\tag{G451b}
+$$
+The supremum is over dictionary-hard normalized critical z and v in H; an empty supremum is zero. It applies for arbitrary count including infinity, and infinite supremum is allowed. Proof take the limit for each fixed test before taking the supremum. In particular if a destabilizing hard virtual work exists, no finite-budget design attains d and no rate faster than inverse common stiffness is possible. If v is invisible to all other groups, the same bound holds in terms of just the remaining budget, regardless of the other groups' sizes or hard constraints. This is the optimized load counterpart of one-sided reaction price tests such as G25; absence of such a test does not by itself prove finite attainment or a sharp inverse coefficient. All hard modes are allowed, no assumed multiplicity or active contact set. This lower estimate uses only admissible increments; one cannot substitute an arbitrary signed normal gap at a closed contact.
+
+## 160. Layout-independent count obstruction from actual hard reaction work (G452; stage 847)
+
+The following specialization connects the general lower bound to physical plate observations. It is conditional on a nonzero destabilizing work of an ACTUAL dictionary-hard global field, not on a prescribed modal shape. Let a compact regular patch of dimension d_P=1 or 2 in the permitted interior dictionary contain at least 2N mutually disjoint material-chart disks of radius h=c_* N^-1/d_P for all sufficiently large N. For a row this follows by equally spaced centers on a positive-length regular arc (or a straight chart interval); for an area use an interior square grid. The patch and its disk neighborhood must admit compactly supported nonnegative gap increments V_phi preserving all other contact/support constraints and exactly invisible to ALL shear channels of the dictionary. For an isolated parallel pair, with no competing ports/contact on the local neighborhood except those of this pair, take delta w_1=phi/2, delta w_2=-phi/2, delta v_1=e_1 grad(delta w_1)+e_2 grad(delta w_2), delta v_2=0. This cancels the actual unaveraged slip, hence every fixed footprint average, before stiffness is applied. These fields are in H²/H¹, compactly supported and gap-nonnegative for phi>=0. A different compatible local lift can be used with the same estimates. The normal observation is legitimate point gap with support in the disk. If other normal ports see these increments, exclude their locations from the support as well; the theorem assumes the same count controls these physical point locations in the patch. It does NOT apply to an arbitrary inclined/folded network without checking this compatibility.
+
+Suppose a normalized actual simultaneous dictionary-hard global field z satisfies on this patch
+$$
+-Q_d(z,V_\phi)\ge q_* \int\phi\,d\sigma \quad(\phi\ge0,\ \phi\text{ smooth compactly supported in the neighborhood}),
+\tag{G452a}
+$$
+where q_*>0 and sigma is the row length or area measure on the patch (a positive density bounded below would also suffice). This sign is an additional physical reaction condition. It is not asserted for all hard fields. In particular, in the identical uncoupled equal-prestress/equal-eccentricity scalar gap equation, a hard gap identically zero on an open area gives zero local gap work there for the shear-free symmetric gap increment, so this condition need not hold on an area. Other mechanisms, edges, or a coupled operator require actual evaluation.
+
+For any layout of at most N screws at least N of the disjoint disks have no normal site; take N such disks. Use a fixed smooth nonnegative unit bump, supported strictly inside each disk and bounded below on its half-radius disk, and sum the corresponding physical increments v. The row or area mass of each bump is >=c h^d_P for regular centers. All normal point observations of the installation vanish, and all shear observations vanish exactly by the compatible lift. The sum is feasible, because supports are disjoint and each adds nonnegative gap. The bounded positive elastic constitutive tensors and rescaling of the full Hessian and membrane gradient give
+$$
+q=-Q_d(z,v)\ge c_1 N h^{d_P}\ge q_0>0,\quad
+B[v]\le C_b N h^{-2},\quad
+G[v]\le C_g N h^{-2}.
+$$
+For the last bound use bounded G and a fixed energy reference norm controlling the H²/H¹ norms; sharper transverse-gradient G work is not needed. All constants are independent of layout and count. Take A=C_A N h^-2 large enough to control B[v], and choose s=q_0/A in G451a, with q_0 the fixed lower work bound. Then s sqrt(G[v])<=C h/sqrt(N), so the normalization factor is bounded uniformly and tends to one. Hence for ALL nonnegative normal and shear stiffnesses, including hard equalities at these installed points,
+$$
+\boxed{d-\Lambda_N(K_n,K_t)\ge c_*' N^{-(1+2/d_P)}.}\tag{G452b}
+$$
+For the hard installed problems apply the same trial directly (it satisfies those hard equalities); taking sup over layouts does not alter the bound. In particular the dictionary ceiling cannot be attained by any finite layout when (G452a) holds: for any finite layout a positive-radius empty patch disk supplies a strictly negative hard target direction. The same proof with one bump suffices for small N where the packing formula was only asymptotic. For d_P=1 this is N^-3; for d_P=2 it is N^-2, now for the CEILING LOAD deficit rather than the fixed-target stiffness price of G331 and the journal.
+
+Since each gap increment is shear invisible, a fixed bump with (G452a) and positive max normal visibility also gives the G451 inverse-budget lower bound, uniformly in any shear stiffness. Combining the two lower bounds using max(a,b)>=(a+b)/2 gives
+$$
+\boxed{d-\Lambda_N(K_n,K_t)\ge
+c_2 N^{-(1+2/d_P)}+c_3 K_n^{-1}}
+\tag{G452c}
+$$
+for sufficiently large N,K_n, uniformly in K_t (including its hard limit). If a separate shear-sensitive normal-invisible destabilizing admissible increment exists, the corresponding c_4 K_t^-1 can be added after reducing constants. No such increment is assumed universally. These are lower orders with unknown physical constants, not matching upper bounds or sharp coefficients, and do not establish that the negative reaction condition occurs in the actual reference.
+
+## 161. Exact optimized finite-ceiling counterexample with no universal positive power (G453; stage 848)
+
+A general theorem cannot prescribe positive count and budget powers from compact norm-continuity, even Lipschitz continuity, finite hard ceiling and linear normal/shear alone. This is an abstract Hilbert-space example, NOT a plate realization. Let V=R plus ell², u=(x,y), H=V (or the convex halfspace x>=0), G=x², B=b x²+sum_i (y_i-a_i x)² with b>0 and positive nonincreasing a_i such that sum a_i²<infinity. B is bounded and coercive since x is controlled by b x² and y by the shifted square and x. G is rank one. On compact P={0} union {p_i=1/i:i>=1}, give each nonzero site the two bounded linear channels
+$$
+C_{n,p_i}u=i^{-2}y_i,\quad C_{t,p_i}u=i^{-2}y_i,
+$$
+both zero at 0. Redundancy of the two channels is allowed by the general theory; both budgets contribute nontrivially. If desired append a zero second tangential channel. For i<j the norm difference of either observation is <=sqrt(2)i^-2 while |p_i-p_j|>=1/[i(i+1)]>=i^-2/2; the difference at zero is i^-2<=p_i. Thus the dictionary is Lipschitz even in a one-dimensional compact spatial metric. The common hard space has y=0 and the finite ceiling is d=b+sum a_i². The same fixed-field normalization is used throughout.
+
+Let k=K_n+K_t>0, s_i=k i^-4 and nu_i be the common probability weights. Minimizing each y_i at x=1 gives exactly y_i=a_i/(1+s_i nu_i), so the optimized deficit is
+$$
+\boxed{d-\Lambda_N(K_n,K_t)=
+\min_{\nu_i\ge0,\ \sum\nu_i\le1,\ \#\{i:\nu_i>0\}\le N}
+\sum_{i\ge1}\frac{a_i²}{1+s_i\nu_i}.}\tag{G453a}
+$$
+Unused probability may be placed at zero but an optimum for N>=1,k>0 spends it at nonzero sites (strict gain). The selected sites can be the first m integers, m<=N: replacing a selected higher index by a smaller unselected index cannot decrease a_i² s_i nu/(1+s_i nu), since both a_i and s_i are nonincreasing. Optimize on the first N sites. Strict concavity of that gain in each active weight and the elementary derivative equality give
+$$
+H_m=\frac{1+\sum_{i=1}^{m}s_i^{-1}}
+{\sum_{i=1}^{m}a_i/\sqrt{s_i}},\qquad
+\nu_i=H_m a_i/\sqrt{s_i}-1/s_i\quad(i<=m).
+$$
+Take the active m with H_m a_m sqrt(s_m)>1, and if m<N additionally H_m a_{m+1} sqrt(s_{m+1})<=1. At a zero weight delete it. Existence for finite N follows from compact simplex maximization; the derivative conditions certify global optimality by the concavity tangent bound. For N=infinity the unique positive multiplier is obtained from sum_i(H a_i/sqrt(s_i)-1/s_i)_+=1; at each finite H only finitely many terms are positive since a_i sqrt(s_i)->0, the sum is continuous increasing once positive and unbounded. The same tangent bound certifies the unrestricted optimum. The exact piecewise closed solution is
+$$
+\boxed{d-\Lambda_N=\sum_{i>m}a_i²+
+\frac{(\sum_{i=1}^{m}a_i/\sqrt{s_i})²}{1+\sum_{i=1}^{m}1/s_i}.}\tag{G453b}
+$$
+This is not a fitted asymptotic. At fixed count, the unobserved sum is >=sum_{i>N}a_i² for any layout; the first N sites with equal weights realize that lower limit as k->infinity. Thus
+$$
+\boxed{\lim_{k\to\infty}(d-\Lambda_N)=\sum_{i>N}a_i².}\tag{G453c}
+$$
+No finite count attains d even at hard installed stiffness. In particular take a_i²=1/[(i+1)(log(i+1))²], which is positive nonincreasing and summable. Integral comparison gives the tail asymptotic 1/log N, so there is no general positive count power even for the Lipschitz dictionary. For the relaxed budget problem, for i>=ceil(k^(1/4)), s_i<=1 and nu_i<=1, so the deficit is at least half the tail, of order 1/log k. Conversely take m=floor(k^(1/10)) and equal weights on the first m; their individual denominator is >=1+k/m^5 and the rest is the tail. Hence
+$$
+\boxed{d-\Lambda_\infty(K_n,K_t)=\Theta(1/\log(K_n+K_t))\quad(K_n+K_t\to\infty).}\tag{G453d}
+$$
+The arbitrary joint limit of G447c is consistent with this example, while ANY general unconditional positive separate powers are excluded. Both the exact count tail and the budget rate can be further slowed by choosing slower summable decreasing tails, e.g. additional iterated logarithms. This is a precise obstruction to the requested universal power law on the abstract class; it does not disprove physical plate-specific exponents derived from stronger continuum regularity.
+
+## 162. Scope and consolidated consequences (G454; stage 849)
+
+G449 evaluates exact whole-plane reference observation increments (including normal logarithmic coefficient and averaged shear directional limit). G450 gives deterministic common-weight stratified operator cubature and an improved finite-budget/count upper estimate, requiring optimizer coercivity for the direct fixed-budget result or a separate anchor for joint recovery. G451 obtains an exact one-sided global Rayleigh lower estimate, uniform in layout, and a hard-work obstruction to faster-than-inverse common hardening. G452 converts an actual negative hard-gap work density plus a compatible local shear-free lift into row/area ceiling-load count lower orders and an inverse normal-budget lower bound. This is a conditional mechanical application; its sign condition is NOT established for the reference. G453 proves, by an exact optimized finite-ceiling linear normal/shear example with Lipschitz observations, that neither count nor budget powers can be specified from the general assumptions alone.
+
+The combined upper and lower bounds do not match unconditionally. The actual physical mixture modulus, existence or exclusion of the required hard virtual-work density, sharp coefficients, homogeneous blow-up existence, uniformity for arbitrary folds/footprints, design-dependent prestress, G179-G224 recovery, actual reference/folded numerical Green/reaction benchmarks and independent continuum audit remain open. No change to the journal theorem scope. The accompanying small algebra script was executed; its initial direct symbolic integral-to-Bessel simplification did not reduce to zero, then a symbolic Bessel differential identity and exact substitution identity replaced that unsupported simplification. The analytic integral representation above is proved directly. No full regression, FE or experiment was performed.

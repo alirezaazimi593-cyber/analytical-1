@@ -447,3 +447,7 @@ G439–G443 (stage 838): exact force-coordinate cone stability, static approxima
 ## Optimized joint budgets and constructive count recovery (G444–G448)
 
 G444–G448 (stage 843): common-weight optimized normal/shear budget dual, static mixture rate equivalence, quadratic transport error, explicit count/budget recovery bounds and arbitrary-speed joint ceiling limit, plus closed normal-point and averaged-shear observation moduli. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp physical mixture powers and joint coefficients remain open.
+
+## Sharp reference moduli, count lower bounds and rate obstruction (G449–G454)
+
+G449–G454 (stage 849): exact standard point and averaged shear observation increments, deterministic stratified count recovery, general hard-work load lower bound, conditional physical row/area count and normal budget lower bounds, and an exact finite-ceiling Lipschitz example without positive universal count/budget powers. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Physical hard reaction sign and sharp matching rates remain open.
