@@ -237,3 +237,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G492–G496 (stages 887–891)
 
 [Normal–shear §§205–210](GENERAL_NORMAL_SHEAR_SATURATION.md): exact sharp exterior radial defect; common elliptic-square metric; strict signed vector coupling criterion and three-sheet realization; sharp conditional full normal–shear coefficient, separate force convergence and limiting contact atom defect. Individually finite actual replacements remain a hypothesis; exact algebraic checks executed, not continuum validation.
+
+## G497–G501 (stages 892–896)
+
+[Normal–shear §§211–216](GENERAL_NORMAL_SHEAR_SATURATION.md): sharp raw scalar modulus inversion, multichannel force sensitivity and anisotropic profile, exposed release surface, exact abstract zero-hard-normal-force curvature mechanism with linear shear, second-order geometric upper criterion. Algebraic checks executed; physical pressure and metric regularity remain open.

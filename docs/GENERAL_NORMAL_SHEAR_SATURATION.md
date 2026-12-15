@@ -5259,3 +5259,147 @@ If \(\theta=(1/k_n)/(1/k_n+1/k_t)\) has a limit, the actual cluster z must maxim
 ## 210. Scope after G496 (stage 891)
 
 G492 evaluates the sharp exterior constant and extends it to every common elliptic-square metric. G493 gives a sufficient signed spectral-radius condition for uniform vector finite-pressure bounds, nonconcentration and closure; G494 gives a coupled three-sheet realization. G495–G496 transfer the result to the complete normal/shear spectral coefficient and separate force limits, exposing the vector contact atom defect. Remaining: individual finiteness of actual reference replacements, general vector systems outside the strict coupling test (including equal-sheet chains), general anisotropic quartic kernels without a common elliptic-square metric, sharp divergent-pressure rates, varying-count uniformity, design-dependent prestress, actual reference/folded benchmark evaluation, G179–G224 recovery and independent continuum review. No journal theorem is changed. The algebraic checks do not validate continuum regularity or the actual reference branch.
+
+
+## 211. Sharp converse and upper coefficient of the general saturation law (G497; stage 892)
+
+Retain G401's full compatible energy space V, weakly closed homogeneous cone H, bounded nonnegative B, compact prescribed nonnegative G, bounded finite normal and averaged linear shear observations C, and B+||C.||² coercive on H. The finite positive hard ceiling d is attained. All units are consistently scaled and forms use the no-common-half convention. C can include any fixed positive weights on both channels, or be restricted to a hard slice. No pressure measure, contact regularity, lift or simple mode is required. Set Delta(k)=d-lambda(k), and use the raw monotone modulus F(r) in G401 (not its concave majorant).
+
+For any alpha>0, beta=2alpha/(1+alpha), the following equivalence includes the exact constants:
+$$
+\boxed{\Delta(k)\sim A k^{-\alpha}\quad\Longleftrightarrow\quad
+F(r)\sim a r^\beta,\qquad
+a=\frac{(1+\alpha)A}{(\alpha A)^{\alpha/(1+\alpha)}}.}\tag{G497a}
+$$
+Here A>0, a>0. The forward modulus-to-deficit direction and inverse constant are G402. For the NEW converse use G425a: by concavity of lambda and comparison of secants at (1±epsilon)k, every normalized critical u_k satisfies
+$$
+r_k^2=\|Cu_k\|^2\sim\alpha A k^{-\alpha-1}
+$$
+uniformly over the choices of u_k (first take k to infinity, then epsilon to zero). The exact identity F(r_k)=Delta(k)+k r_k² follows from G401b and the critical field itself. For arbitrary small r>0 choose k=(alpha A/r²)^(1/(alpha+1)). Then r_k/r->1. More precisely the critical observations at (1+epsilon)k and (1-epsilon)k bracket r for sufficiently small r. Monotonicity of F and F(r_k)~(1+alpha)A k^-alpha squeeze F(r)/r^beta to the stated a on letting epsilon decrease to zero. This proves the converse for the RAW modulus even when it is not concave. No differentiability of lambda or contact itinerary is assumed.
+
+Without assuming any asymptotic equivalent there is also the exact upper coefficient identity, including zero and infinity:
+$$
+\boxed{
+\limsup_{k\to\infty}k^\alpha\Delta(k)
+=(1-\beta/2)(\beta/2)^{\beta/(2-\beta)}
+\left[\limsup_{r\downarrow0}F(r)/r^\beta\right]^{2/(2-\beta)}.}\tag{G497b}
+$$
+For the upper bound use G402's localization r<=sqrt(d/k) and any strict finite upper power bound near zero. For the lower bound choose any positive a strictly below the modulus limsup and a sequence r_j down to zero with F(r_j)>=a r_j^beta. Set k_j=(a beta/2)r_j^(beta-2); evaluation in G401b gives exactly the claimed constant with a. Let a increase to the limsup (or to infinity). The zero and infinite cases follow by the same one-sided arguments. This is a sharp static coefficient criterion for all positive exponents, including faster than inverse saturation; it is not a claim that a positive power or a limit must exist. G406's logarithmic example remains valid.
+
+## 212. General multichannel force sensitivity and anisotropic hardening (G498; stage 893)
+
+Continue G401 with m independent positive stiffness parameters (normal and two linear shear groups, or any fixed grouping), C their stack, joint hard ceiling d, and k_j>0. Let Z(k) be the full set of G-normalized minimizers. Write x_j(u)=||C_j u||² and Delta(k)=d-lambda(k). Local uniform bounds on the minimizers follow from min(1,k_1,...,k_m)>0 and joint coercivity; weak limits of near minimizers at convergent positive k are minimizing fields by compact G, finite observations and lower semicontinuity of B. For every real vector h, for sufficiently small positive epsilon with k+epsilon h positive, comparison of minimizing trials at the two parameter points yields
+$$
+\lambda'(k;h)=\min_{u\in Z(k)}h\cdot x(u),\qquad
+\partial\Delta(k)=\operatorname{conv}\{-x(u):u\in Z(k)\}.\tag{G498a}
+$$
+The derivative is right directional; the subdifferential is the convex subdifferential on the open positive orthant. Indeed the first formula follows by the same two trial inequalities as G425, now in direction h of either sign. The derivative of the convex Delta is the support of its subdifferential, so separation and compactness of the observation image prove the second equality. The individual -x(u) are subgradients directly from the affine trial bound. This does not assert that every convex mixture is an actual field.
+
+Now let positive a_j and delta be arbitrary scaling exponents. Suppose the following FINITE pointwise limit exists on the entire open positive orthant:
+$$
+P(b)=\lim_{t\to\infty}t^\delta\Delta(t^{a_1}b_1,\ldots,t^{a_m}b_m).\tag{G498b}
+$$
+There is no prescribed relation between the hardening speeds; this is a conditional asymptotic profile theorem, not an assumption of power behavior for every cone. P is nonnegative, convex, coordinatewise nonincreasing, continuous on the open orthant and locally uniformly approached. For the latter, finite convex pointwise limits on an open finite-dimensional convex set are locally uniform; alternatively monotonicity in each coordinate brackets the functions on compact boxes by finitely many grid vertices and continuity of the convex limit controls the mesh error. Substitution t'=ct gives the exact weighted homogeneity
+$$
+P(c^{a_1}b_1,\ldots,c^{a_m}b_m)=c^{-\delta}P(b).
+$$
+At every differentiability point b, apply the subgradient inequality to b±epsilon e_j for the scaled convex functions and pass to the limit at fixed epsilon, then epsilon down to zero. For EVERY selected actual critical u_t,
+$$
+\boxed{t^{\delta+a_j}\|C_j u_t\|^2\longrightarrow-\partial_jP(b),\qquad
+t^{\delta-a_j}\|k_j C_j u_t\|^2\longrightarrow-b_j^2\partial_jP(b).}\tag{G498c}
+$$
+The limits are uniform over the critical choices by the same squeeze. These are weighted channel force norms, not vector signs or component directions. At nondifferentiability points the scaled observation vectors are bounded by fixed coordinate secants and every cluster of their negatives lies in partial P(b). This is an inclusion only, not realization of every subgradient. Differentiating weighted homogeneity, or testing the subgradient inequality in the two directions of the smooth weighted scaling curve, yields for any v in partial P(b):
+$$
+\boxed{\sum_j a_j b_j(-v_j)=\delta P(b).}\tag{G498d}
+$$
+Thus the weighted sum of scaled actual channel works has this same limit even at a nonsmooth modal switch. For a common scaling a_j=1, this reduces to Euler's relation for a homogeneous deficit coefficient of degree -delta. No shear lift or local pressure condition is needed for these sensitivity statements.
+
+## 213. Inverse multichannel release surface and exposed directions (G499; stage 894)
+
+Let x>=0 denote SQUARED channel observations and define f(x)=max(d-B[u]) on H,G=1 with ||C_j u||²<=x_j, using joint hard fields as feasible zero-observation trials. Compactness and monotonicity are as in G401/G406. Then Delta(k)=sup_x(f(x)-k dot x) for k>=0 (for zero parameters use sup or inf without demanding attainment). The exact smallest closed coordinatewise nondecreasing concave majorant of f is
+$$
+\widehat f(x)=\inf_{k>0}[\Delta(k)+k\cdot x].\tag{G499a}
+$$
+Proof: affine majorants with nonnegative slopes follow from separation of the closed convex hull of the downward hypograph on the positive orthant, equivalently Fenchel biconjugacy of the negative function extended by +infinity outside the orthant. Any finite-slope majorant on the unbounded orthant must have nonnegative coefficients since f>=0. Slopes zero in some coordinates can be approximated by adding epsilon to every coordinate: Delta(k+epsilon 1)->Delta(k) by a fixed near-maximizing trial and monotonicity. The formula is valid on boundary points by the same closed-hypograph argument. It characterizes what all stiffness-response data identify, not the entire nonconvex f.
+
+Under G498b, define x_t(q)_j=t^(-delta-a_j) q_j for q_j>0. Then
+$$
+\boxed{\lim_{t\to\infty}t^\delta\widehat f(x_t(q))
+=\inf_{b>0}[P(b)+b\cdot q].}\tag{G499b}
+$$
+Upper bound: test fixed b. For the lower bound select near-minimizing b_t>0 of t^delta Delta(t^a b_t)+b_t dot q. Its components are bounded because each q_j>0 and Delta>=0, and a fixed b gives a bounded upper trial. Replace each b_{t,j} by max(b_{t,j},epsilon), decreasing the deficit part and increasing the linear part by at most epsilon sum q_j. Now the argument lies in a fixed compact subset of the open orthant; local uniform convergence in G498 gives the lower bound by the right side minus epsilon sum q_j. Let epsilon decrease to zero. No bound on the location of the minimizing b away from zero is assumed. For q with zero components this compactness argument does not establish the limit.
+
+There is additional RAW, rather than concavified, identification. At a differentiability point b of P, set q=-grad P(b). For any actual minimizer at t^a b, its squared observations x(u_t) satisfy t^(delta+a_j)x_j(u_t)->q_j. Moreover exact equality f(x(u_t))=Delta(t^a b)+(t^a b) dot x(u_t) holds, so the scaled raw value tends to P(b)+b dot q. If all q_j>0 this yields the fixed-direction result
+$$
+\boxed{\lim_{t\to\infty}t^\delta f(x_t(q))=P(b)+b\cdot q.}\tag{G499c}
+$$
+For the upper bound use the supporting stiffness t^a b. For the lower bound choose a critical field at (ct)^a b with fixed c>1. Each of its observations is eventually below x_t(q) by strict positivity of q and a_j+delta>0; its scaled raw value tends to c^-delta[P(b)+b dot q]. Let c decrease to one. This removes the concavification at exposed positive observation directions, without assuming a convex attainable energy surface. At zero-gradient coordinates only the moving-observation statement was proved. G497 supplies a complete scalar converse; the multichannel surface may still be unrecoverable at nonexposed directions.
+
+## 214. Exact curvature-driven release with zero hard normal reaction (G500; stage 895)
+
+The directional lower estimates G411/G423 and the finite-pressure sufficient result G495 must not be reversed without proof. Here is a counterexample to any unrestricted global coefficient based ONLY on the hard critical reactions, even with one unique hard mode, bounded (indeed zero) hard normal reaction and an exactly eliminable active linear shear spring. This is a finite-dimensional abstract cone, not a physical plate contact solution.
+
+For p>1 let V=R^4 with coordinates (x,y,z,h) and
+$$
+H=\{z>0,\ x\ge |y|^p/z^{p-1},\ h\in R\}^{\rm closure},\quad
+B=x^2+y^2+2z^2+h^2-2zh,\quad G=y^2+z^2,\quad
+C_nu=x,\quad C_tu=h.
+$$
+H is the closed perspective epigraph cone of the convex power |y|^p, times a free shear direction. Its z=0 slice has y=0,x>=0. B is positive definite (B=x²+y²+z²+(h-z)²); G is nonnegative. The simultaneous hard normalized field is uniquely u_*=(0,0,1,0); d=2. Its residual Q_d u_*=(0,0,0,-1), so the normal hard directional coefficient on the hard-shear cone vanishes, with exact hard shear force 1. The shear right inverse is the h-coordinate, contact-lineality and G-null. No contact pressure regularity claim is involved in this example.
+
+Minimize exactly over h=z/(1+k_t), and x=z|y/z|^p (z>0 on G=1). Put r=(y/z)²>=0, K=1+k_n, a_t=k_t/(1+k_t). The complete quotient gives
+$$
+\boxed{d-\lambda(k_n,k_t)=\frac1{1+k_t}+
+\max_{r\ge0}\frac{a_t r-Kr^p}{1+r}.}\tag{G500a}
+$$
+On the shear-hard slice use a_t=1 and zero first term. For positive k_t the unique maximizing r>0 solves
+$$
+a_t=K[p r^{p-1}+(p-1)r^p],\qquad
+d-\lambda=\frac1{1+k_t}+(p-1)K r^p.\tag{G500b}
+$$
+The derivative sign follows from strict increase of the bracket from zero to infinity; the identity follows by substitution. For integer p the unique positive root is algebraic; the formula is exact for any real p>1 as a monotone scalar characteristic equation. Since a_t lies in [1/2,1] for k_t>=1, uniformly in this entire range,
+$$
+r=(a_t/(pK))^{1/(p-1)}(1+O(K^{-1/(p-1)})).
+$$
+Consequently as both stiffnesses grow independently,
+$$
+\boxed{d-\lambda(k_n,k_t)=k_t^{-1}
++(p-1)p^{-p/(p-1)} k_n^{-1/(p-1)}
++o(k_t^{-1}+k_n^{-1/(p-1)}).}\tag{G500c}
+$$
+On the shear-hard slice the normal rate alone is k_n^-1/(p-1). For p=2 the exact leading coefficient is 1/4 despite the ZERO hard normal reaction. For p>2 the rate is slower than inverse; for 1<p<2 it is faster than inverse but never reaches the ceiling at any finite normal stiffness. These facts do not contradict G404 (the cone is nonpolyhedral) or G495 (its special local replacement hypotheses are absent).
+
+Actual spring forces satisfy
+$$
+k_n x=\frac{k_n r^{p/2}}{\sqrt{1+r}}
+\sim p^{-p/[2(p-1)]} k_n^{(p-2)/[2(p-1)]},\qquad
+k_t h=\frac{k_t}{(1+k_t)\sqrt{1+r}}\to1
+$$
+as both grow, with identical normal asymptotics if shear is hard. In particular p=2 gives normal force limit 1/2, and p>2 gives an unbounded actual normal force despite a zero hard normal directional coefficient. The mechanism is quadratic negative work in a tangent direction y that can be approached only through a higher-order positive opening x. It demonstrates why one cannot deduce actual soft force bounds, sharp inverse coefficients or finite attainment just from hard critical stationarity, even when there is no multiplicity or shear ambiguity.
+
+## 215. Second-order geometric criterion for the zero-directional-release branch (G501; stage 896)
+
+Work in the general G401 model, possibly with shear already hard and B including fixed nonnegative springs. Assume additionally B is coercive modulo finite rank on the ambient Hilbert space, as in G476. This gives strong compactness of the hard critical set Z and strong subsequential convergence to Z for normalized improving fields with r=||Cu||->0: weak limits are hard with G=1, B<=d, hence B=d at the limit and the B-energies converge; adding the finite-rank stabilization gives norm convergence. Require the following zero-directional-release condition (not automatic from hard stationarity):
+$$
+Q_d(z,v)\ge0\quad(z\in Z,\ v\in H).
+$$
+It holds for G500 on the hard-shear slice, where Q_d z=0. For every normalized feasible field u choose a nearest z in the compact Z; by Q_d[z]=0, expansion gives
+$$
+d-B[u]=-2Q_d(z,u-z)-Q_d[u-z]
+\le \|Q_d\|\operatorname{dist}(u,Z)^2.\tag{G501a}
+$$
+The first term is nonpositive by the stated condition. More precisely the right side can use the negative part of the secant quadratic rather than its operator norm. This is a static second-order energy estimate; it does not require positivity of Q_d on all secants.
+
+Suppose only for IMPROVING fields (B[u]<d) with sufficiently small r one can prove the metric estimate dist(u,Z)<=L r^gamma, gamma>0. Then F(r)<=||Q_d|| L² r^(2gamma) for sufficiently small r (use the actual observation of each maximizing field). For 0<gamma<1, G402 gives the explicit bound
+$$
+\boxed{\Delta(k)\le
+A(1-\gamma)(A\gamma)^{\gamma/(1-\gamma)}
+ k^{-\gamma/(1-\gamma)}\quad\text{for sufficiently large }k,\quad A=\|Q_d\|L^2.}\tag{G501b}
+$$
+For gamma>=1 G401c gives a finite exact endpoint (F=O(r²) near zero and bounded globally). If A=0 the directional assumption itself implies no improving fields. These conclusions are conditional on the metric estimate; it is not inferred from compactness alone.
+
+Sharpness of the exponent relation: G500 on the hard-shear slice has r_port=x and an improving field with y/z=v, x/z=|v|^p. Its distance to u_* is of order |v| (as v->0), and any nearby normalized field satisfies |y|<=x^(1/p) z^((p-1)/p) and z=sqrt(1-y²), while h=0. Thus on the improving set dist(u,Z)<=L x^(1/p) near x=0, and no higher power holds on this example. The exact law G500c has exponent 1/(p-1)=gamma/(1-gamma). This demonstrates that a second-order geometric mechanism can control the rate even when every first-order hard normal reaction vanishes. For the actual physical plate cone, proving a sharp metric estimate (or a sharper signed secant energy estimate) remains a separate task. No universal metric exponent is asserted.
+
+## 216. Scope after G501 (stage 896)
+
+G497 proves the sharp converse for raw scalar release moduli, and exact upper coefficients without assuming existence of a power asymptote. G498 gives full multichannel directional sensitivity, anisotropic profile force norms and weighted Euler work even at switches. G499 identifies the inverse scaled concave surface and raw exposed positive directions. G500 establishes an exact zero-hard-normal-reaction curvature-release obstruction, with active simple shear, and G501 supplies a static sufficient second-order geometric criterion with sharp abstract exponent. These apply to the full-domain cone formulation with fixed prescribed stress and fixed bounded observations; the example is not a physical plate. No proof of individual finite reference pressure, arbitrary vector pressure contraction, physical metric exponent, sharp divergent reference coefficient, unrestricted count/placement or design-dependent prestress is given. No journal theorem changed. The exact algebraic checks were executed; they do not certify the continuum hypotheses. 

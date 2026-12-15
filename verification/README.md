@@ -89,3 +89,7 @@ Run `python verification/crack_contact_checks.py` with SymPy and assertions enab
 ## G492–G496 vector-pressure identities
 
 Run from repository root: `python verification/vector_pressure_checks.py` (SymPy, assertions enabled). Checks the radial algebra, extremum identity, a rational strict coupling example and the cone-force square/atom defect. Does not solve contact equilibrium or verify individual pressure finiteness.
+
+## G497–G501 inverse saturation identities
+
+Run from repository root: `python verification/saturation_inverse_checks.py` (SymPy, assertions enabled). Checks exponent identities, anisotropic Euler work, exact stationary release, positive elasticity and hard normal/shear residual. No continuum contact or full regression is performed.

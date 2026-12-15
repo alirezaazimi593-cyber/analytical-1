@@ -483,3 +483,7 @@ Stage 886: strict logarithmic-kernel radial bound, automatic uniform mass and no
 ## Sharp radial constant and coupled vector contact (G492–G496)
 
 Stages 887–891: sharp exterior radial defect e/2-1, common elliptic metric, sufficient signed coupling spectral-radius criterion for finite vector pressure nonconcentration, a three-sheet material threshold, conditional sharp full-domain normal/shear saturation and actual force limits with a vector contact atom defect. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#205-sharp-radial-contraction-and-a-common-elliptic-metric-g492-stage-887) · [Exact identity checks](verification/vector_pressure_checks.py). Individual finite pressure of actual replacements and unrestricted coupled vector contact remain open.
+
+## Sharp inverse saturation and curvature-driven release (G497–G501)
+
+Stages 892–896: sharp raw scalar modulus converse and limsup coefficient; general multichannel force sensitivity and anisotropic hardening profiles; inverse scaled release surfaces at exposed directions; exact zero-hard-normal-reaction counterexample with active linear shear; second-order geometric criterion. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#211-sharp-converse-and-upper-coefficient-of-the-general-saturation-law-g497-stage-892) · [Exact checks](verification/saturation_inverse_checks.py). No unconditional physical exponent or reference finite-pressure assertion.
