@@ -333,3 +333,12 @@ The historical entries above record the assumptions and bounds at earlier stages
 - [D27–D29](SHARP_AREA_DISCRETENESS.md) expand admissible density zeros. The borderline pure power, arbitrary flat ends, infinite components, spare maximizing levels and mixed higher-order terms are not settled in general.
 - [U66](FINITE_PITCH_CONTACT.md) reaches $8e^{-31/20}$. A sharp transition, the full family of optimal patterns and general finite-count remainders are still unproved.
 - The two C26 terminal load intervals and the independent review and validation issues above remain unchanged.
+
+
+## General continuation after stage 501 (G304)
+
+1. Recover missing G179–G224 original text and proof assumptions, especially the uniform recovery and unrestricted-placement lower bounds used by G232. The current reconstruction deliberately leaves this gap.
+2. Determine the sharp coupled conic normal–eccentric shear cell constant (the rate in G281 is resolved for its homogeneous rectangle class); prove localization with variable contact and free boundaries, and the multiple-field common-cell minimax.
+3. Verify the conditions for G290 on full physical models, particularly rectangular rather than smooth shear footprints, degenerate exposures and nonperiodic/free edges. Retain existing scalar reference proofs and P3/P7 independent planar bounds.
+4. For G293–G304, study the actual periodic port rank and spectrum of J_N=T_N M^-1 T_N*, including footprint resonances and relative rigid modes. Obtain uniform force-weighted resolvent estimates and optimize placement/weights before claiming a joint N and shear limit. Fixed-layout G304 and fixed-ratio count laws do not imply additivity of their corrections.
+5. Evaluate exact finite-load four/six-site coordinates with full normal–shear Green operators; G291/G52/G53 and G298–G302 are exact certificates, not a solved nonconvex placement problem. Independent mathematical and physical validation remains required.

@@ -139,3 +139,13 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 ## Unrestricted low counts and end recovery
 
 [Paper 1 §§8.66–8.68](../manuscripts/optimal-connector-placement.md) remove row balance for counts three and four, bound the remaining five-site advantage, and solve the balanced five-identical problem with free heights. A squared opening improves the rigid enclosure. D25–D26 and U65 extend the alias and staggered regimes. [Roadmap](ROADMAP.md) retains the unresolved cases.
+
+
+## General analytical continuation (through stage 501)
+
+- G55–G178, through stage 291: [recovered derivation record](GENERAL_SPECTRAL_CONTROL_EARLY_CONTINUATION.md). Onset coefficients, sparse force/price duality, arbitrary-component Green matrices, row aliases, critical slices and conic normal cells. Exact historical wording is not available.
+- G179–G224, stages 292–370: missing exact transcript; not invented.
+- G225–G292, stages 371–483: [consolidated derivation record](GENERAL_SPECTRAL_CONTROL_CONTINUATION.md). Global infinitesimal stiffness transfer, dimension/order, homogeneous shear and conic cells, scalar localization, conditional surface price, and finite-site minimax criterion.
+- G293–G304, stages 484–501: [exact normal–shear reduction](GENERAL_NORMAL_SHEAR_SATURATION.md). Membrane inverse reduced to the port compliance, spectral channel saturation, finite-price criterion, and limit/first correction at infinite shear. The joint count/shear limit is open.
+
+These are separate research extensions of the G54 baseline; no narrow reference result is silently generalized. [Audit](AUDIT.md) records the distinction between exact, conditional, and unresolved statements.

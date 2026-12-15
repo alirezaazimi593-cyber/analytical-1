@@ -279,3 +279,8 @@ The derivations use §§17–20 of [finite placement](FINITE_LOAD_PLACEMENT.md),
 ## From 040eb5162031d60d5a7b511e25b6c968cb0eb43a
 
 A small constrained eigenvalue search suggested the F43 rational witness. The proof uses only the stated rational coordinates, directed shape evaluations and positive pivots, independently of search convergence. The upper bound uses F41. D27–D29 modify the D18 tree. U66 uses the U33 quadratic kernel and U65 ray estimates. See [benchmarks](BENCHMARKS.md) for the runs. No measurements or FE data were introduced.
+
+
+## Research conversation integration through stage 501
+
+Base commit 83917fdd177d8d6a74265a2aa3339c7c43a6299f (the G54 / journal Theorem 13 baseline). Source is the retained project conversation “تکمیل نظریه عمومی”, repeated requests to keep shear linear and derive general analytical/closed-form results. [Early G55–G178](GENERAL_SPECTRAL_CONTROL_EARLY_CONTINUATION.md) is a thematic reconstruction using retained formulas and summaries, not original verbatim text. A targeted retrieval did not recover G179–G224 or their exact proofs. [Later G225–G292](GENERAL_SPECTRAL_CONTROL_CONTINUATION.md) and [G293–G304](GENERAL_NORMAL_SHEAR_SATURATION.md) consolidate the accessible detailed messages, including hypotheses and open problems. The supplied G54 text corroborates the baseline but does not fill the gap. Conversation identifiers remain distinct from journal theorem numbers. Existing P8–P12 are the source of the externally conditional triangular constant. No new third-party proof verification, FE, measurements or fitted data were used. See the claim ledger for explicit scope corrections.

@@ -341,3 +341,13 @@ At fixed clearance on the symmetric stable onset branch the governing count rati
 ## First paper updates
 
 [Sections 8.66–8.68](manuscripts/optimal-connector-placement.md) and [F37–F42](docs/FINITE_LOAD_PLACEMENT.md) solve the unrestricted three- and four-site leading problems. Five identical screws in a shifted triangle and an extreme pair beat both all-middle and all-extreme layouts. The five-site optimum with variable strengths is exact outside a central median strip. See [C26](docs/AREA_CERTIFICATES.md), [D25–D26](docs/SHARP_AREA_DISCRETENESS.md), [U65](docs/FINITE_PITCH_CONTACT.md) and the [current scope](docs/ROADMAP.md) for the continuous, equal-count and pitch results.
+
+
+## General theory continuation: recovered stages through 501
+
+The analytical continuation beyond G54 is indexed in [the general theory](docs/GENERAL_SPECTRAL_CONTROL.md#23-research-continuation-through-stage-501). It contains:
+- [G55–G178](docs/GENERAL_SPECTRAL_CONTROL_EARLY_CONTINUATION.md): onset Schur reduction, second-order count costs, dual and directional tests, full-strip Green matrices, force aliasing, and conic contact cells (reconstructed from the retained record).
+- [G225–G292](docs/GENERAL_SPECTRAL_CONTROL_CONTINUATION.md): global stiffness repair, dimension/order law, sharp scalar localization, directional shear reduction, contact compatibility, and exact finite-count reciprocal price.
+- [G293–G304](docs/GENERAL_NORMAL_SHEAR_SATURATION.md): exact membrane elimination, spectral saturation, graph rank, algebraic price and necessary/sufficient finite-price test.
+
+The exact source sequence G179–G224 was not recovered. These are research documents, not unconditionally proved extensions of the published-paper scope. See [audit](docs/AUDIT.md), [provenance](docs/PROVENANCE.md) and [roadmap](docs/ROADMAP.md) for hypotheses, corrections and open problems. The planar constant uses the existing pinned external Gaussian theorem; the fixed-layout shear result does not depend on it.
