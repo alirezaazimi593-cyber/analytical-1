@@ -360,3 +360,7 @@ G417–G420 derive from G401/G403/G407/G413–G416, two-dimensional scaling, fix
 ## Hard-point pressure and reaction-rate continuation from a8baceec01b4ac1fdb9fb4078cce98daf91daeb6
 
 G421–G425 derive from G401/G408/G411/G413/G420, compensated positive measures with weighted moments, bounded shrinking test sequences, one-sided hard critical variations and weighted Cauchy–Schwarz, weak convergence of positive distributions, concave value-function difference quotients and integration. Executed exact SymPy checks for weighted directional optimum, signed balance, power derivative and scalar cone reaction example; [script](../verification/pressure_reaction_rate_checks.py). No empirical input, physical numerical benchmark, full FE, full regression or independent continuum audit. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md).
+
+## Local Green and joint selection continuation from 5af4fbd98c67a717da969461f28cb1b7e8acb622
+
+G426–G429 derive from G401/G412/G421–G425, two-dimensional biharmonic fundamental solution (flux checked explicitly), local Taylor remainders for finite atomless measures and L² divergence sources, positivity and complementarity, finite resolvent bounds, weak compactness and scalar constrained-profile maximization. Executed [green_joint_checks.py](../verification/green_joint_checks.py) with SymPy: biharmonic flux and sign, resolvent error and competing-branch envelope all passed. No empirical input, physical numerical benchmark, full FE, full regression or independent continuum audit. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md).

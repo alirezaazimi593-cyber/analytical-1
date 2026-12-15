@@ -225,3 +225,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G421–G425 (stages 816–820)
 
 [Normal–shear §§123–128](GENERAL_NORMAL_SHEAR_SATURATION.md): compensated hard pressure, infinite-pressure obstruction, exact directional finite-pressure normal/shear coefficient, soft force and pressure-atom limits, general load-force integral and iff inverse-rate criterion/power-law reaction equivalence. Small symbolic checks executed; no finite-mass or matching physical normal upper theorem.
+
+## G426–G429 (stages 821–824)
+
+[Normal–shear §§129–133](GENERAL_NORMAL_SHEAR_SATURATION.md): local finite-pressure logarithmic Green expansion, force sign and isolation, fixed-soft atom exclusion and conditional no-concentration, general uniform shear correction and near-critical competition profile, constant-hard-reaction additive criterion and exact nonadditivity example. Small symbolic checks executed; no finite hard pressure or sharp physical normal coefficient theorem.

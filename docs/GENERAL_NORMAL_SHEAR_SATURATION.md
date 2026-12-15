@@ -2989,3 +2989,103 @@ Conversely if the reaction norm has this asymptotic almost everywhere with the s
 ## 128. Status after G425 (stage 820)
 
 New: exact compensated distribution at isolated hard point, obstruction to inverse normal saturation if punctured pressure has infinite mass, exact directional coefficient with finite pressure including unilateral signs and shear, soft force/pressure concentration classification along hard-limit subsequences, and general load-force integral with iff inverse-rate criterion and power-law reaction equivalence. The pressure identities exploit G420's actual regularity and require the isolated parallel two-sheet local geometry and compatible pure membrane shear lift. The integral and reaction-rate equivalence are general fixed-layout cone results with the stated coercivity and compactness. No universal finite pressure or uniform normal force bound has been proved; no matching upper coefficient is claimed for physical normal contact, no proof of absence of contact concentration, and no numerical exponent/force for the reference. Arbitrary inclined/folded contact, averaged normal ports, count-uniform estimates, global placement, design-dependent prestress and G179–G224 recovery remain open. Journal unchanged. Executed exact SymPy checks for weighted directional optimization, signed point balance, power derivative and the scalar cone example; no full regression, independent continuum audit, FE, physical interval evaluation or experiments.
+
+
+## 129. Local biharmonic singularity lemma with finite pressure and averaged shear (G426; stage 821)
+
+Continue G401/G407/G412/G421–G425 with fixed prescribed compact nonnegative G, bounded nonnegative B, a closed convex homogeneous contact cone H, fixed finite bounded point-normal and averaged linear shear ports, B+||C_n.||²+||C_t.||²>=c||.||² on H, and finite simultaneous hard ceiling d. Use fixed nondimensional length, energy, observation and stiffness scales and the no-common-half convention. Keep legitimate relative rigid modes; both reference longitudinal edges remain free, and physical connectors have positive clearance. The next two sections concern an isolated interior normal point in a parallel two-sheet disk as in G421, with an actual pure membrane shear lift J_t and G given by bounded transverse-gradient work. Assume in that disk constant isotropic uncoupled bending tensors with possibly unequal D_1,D_2>0 (the Poisson ratios may differ), and no local membrane/bending constitutive cross terms. No symmetry of the mode or contact set is assumed. The general coupled parallel energy estimates G417–G420 do not require these extra local constitutive hypotheses, but the explicit scalar singularity below does.
+
+Put D_r=(D_1^-1+D_2^-1)^-1. For a test gap phi use transverse variations (D_r phi/D_1,-D_r phi/D_2), which produce gap phi, and correct the shear by -J_t C_t of that variation. The difference from the half-gap variation of G421 is a common transverse change plus its shear correction, hence a two-sided hard-feasible direction with zero Q_d pairing at a hard critical field. The same holds for soft critical fields with the corresponding installed target form. Compact support and constant isotropic bending give the distributional bending pairing D_r Delta²g: int Hess w:Hess phi=int Delta w Delta phi for these tests, independently of Poisson ratio. The geometric pairing and the shear correction term are bounded functionals of grad phi representable by L² vector kernels (fixed averaged slopes and bounded prestress). Thus locally
+$$
+D_r\Delta^2g=\nu+\operatorname{div}b,\qquad b\in L²,\tag{G426a}
+$$
+where for finite hard punctured pressure nu=mu-F_p delta_p in the zero-atom convention of G421, and for finite stiffness nu=p_soft-f_p delta_p with f_p=k_n a g(p). In the hard equation assume finite punctured mass near p; in the soft equation pressure is locally finite by G413/G424 at each fixed stiffness. This equation also covers the hard-shear slice. No uniform bound on the measure or normal force is asserted here. For a soft pressure at an ordinary contact point away from installed points the point-force term is absent.
+
+We give a local expansion applicable to ANY scalar H² field g satisfying (G426a) with a locally finite signed measure nu and b in L². At an interior center p write nu=A delta_p+nu_0 with nu_0({p})=0 (finite signed total variation locally). Then
+$$
+\boxed{g(p+x)=g(p)+\nabla g(p)\cdot x+\frac{A}{8\pi D_r}|x|²\log|x|+o(|x|²|\log|x||).}\tag{G426b}
+$$
+The gradient in this assertion is an actual derivative of the equilibrium field, not a bounded point observation on arbitrary H². All remainders are uniform in the direction of x for this fixed field. To prove the formula translate p to zero, localize the RHS by a smooth cutoff equal to one on a smaller disk, and use the fundamental solution Phi(x)=|x|² log|x|/(8 pi). Away from zero Delta Phi=(log|x|+1)/(2 pi), and its flux on a circle equals one, so Delta²Phi=delta_0. Subtract the convolution potentials of the localized measure and vector-divergence source divided by D_r. The difference is biharmonic on the smaller disk and smooth by the constant-coefficient interior elliptic regularity (equivalently apply the harmonic Weyl lemma twice locally). Its first-order Taylor remainder is O(|x|²).
+
+Phi and its first derivative are continuous locally, and thus the finite measure convolution is C¹ there. For r=|x|, its first-order Taylor kernel remainder is bounded by C r²(1+|log r|) uniformly in |y|<=2r by scaling (including y=0), and by C r²(1+|log|y||) for 2r<|y| in the fixed bounded support by Taylor on the segment. For nu_0 split at any fixed small radius epsilon, bound the near part by C r²(1+|log r|)|nu_0|(D_epsilon), and the outer part by C_epsilon r² |nu_0|(support) when r<epsilon/2. Divide by r²|log r|, let r->0 and then epsilon->0, using zero atom. This proves the claimed little-o for the atomless measure, with no density assumption.
+
+For the divergence source the potential is a sum of first derivatives of Phi convolved with localized L² kernels. Its derivative exists continuously since D²Phi is locally L² and translations are continuous in L² (use a fixed larger smooth kernel truncation, which adds only smooth terms on the local patch). For the first-order Taylor remainder of K=grad Phi, the L² norm in |y|<=2r is O(r²): scaling K(ru)=r K(u)+(r log r)u/(4 pi) shows the linear logarithmic part cancels exactly in the Taylor remainder, leaving r times a unit-scale remainder whose L² norm is uniformly bounded in unit directions by local square integrability of K and grad K. Area scaling supplies the second r. On 2r<|y| in a fixed bounded disk, |D²K(y)|<=C/|y|, so Taylor bounds the remainder pointwise by C r²/|y| and its L² norm by C r² sqrt(1+|log r|). Cauchy–Schwarz gives o(r²|log r|) for the full divergence potential. This proves G426b, with the point atom as the only coefficient at the stated logarithmic order. Fixed nondimensional length inside the logarithm is understood; changing it only adds a quadratic term absorbed in the remainder. No uniform asymptotic in stiffness follows from this fixed-field expansion.
+
+## 130. Sign, contact isolation and absence of soft pressure atoms (G427; stage 822)
+
+Under G426's local assumptions, let z be a simultaneous hard critical field with finite punctured pressure at the site. Since g(p)=0 and g>=0, the derivative of g at p vanishes. Use A=-F_p in (G426b):
+$$
+\boxed{g(p+x)=\frac{F_p}{8\pi D_r}|x|²\log(1/|x|)+o(|x|²\log(1/|x|)).}\tag{G427a}
+$$
+It follows that F_p>=0. If F_p>0, g is strictly positive in a whole sufficiently small punctured disk, hence mu vanishes there by its support property. Conversely if the punctured pressure has nonzero mass in every neighborhood of p and is finite near p, then F_p=0. Zero F_p alone does not imply non-isolation; the next order of the gap is not classified. This replaces F_p^+ by F_p in G423 for the stated locally isotropic finite-pressure class. For nonproportional anisotropy or local constitutive coupling retain G423's positive part until a suitable fundamental-solution theorem is proved.
+
+For each finite-stiffness soft critical field under these local material hypotheses, the positive contact pressure has no atom at any interior contact point in the disk. If the point is not an installed site, its measure atom would have A>0 in G426b, while g=0 and grad g=0 at that point. The negative leading logarithmic term would violate g>=0. At an installed site with g(p)>0 pressure vanishes locally by continuity; at an installed site with g(p)=0 its normal spring force is zero, so a positive pressure atom would give the same contradiction. Thus the absence of atoms holds at fixed stiffness (also for finite normal stiffness and already-hard shear), not for weak limits. A sequence of atomless measures can concentrate and create an atom, exactly as allowed by G424.
+
+One sufficient no-concentration condition is available without a regularity claim: if p_j are soft pressures converging off p as in G424 and there is a uniform local vanishing mass modulus lim_{R downarrow0} sup_j p_j(D_R(p))=0 (discarding any finite initial segment is harmless for a sequence of atomless soft measures), then their limit has no atom at p and f_j->F_p. To see boundedness first use a fixed small disk with uniformly bounded mass and a nonnegative test chi supported there, chi(p)=1; the fixed-test force identity of G424 bounds f_j. Every cluster then has f-F_p as atom coefficient, forced to zero by the mass modulus, hence convergence. A fixed neighborhood free of soft contact for all sufficiently large j is an immediate sufficient condition. Hard gap isolation from G427a is NOT sufficient to assert this uniform neighborhood or modulus for the soft sequence; shrinking contact rings or sets are not excluded by fixed-field convergence. Nor do G426–G427 prove finite punctured pressure at an arbitrary hard site. This is the remaining normal-force obstruction of G425 in this material class.
+
+## 131. Uniform joint shear correction without prescribing a normal rate (G428; stage 823)
+
+Return to the general G401/G412 model, with any number/orientation of panels and bounded finite vector ports. The only extra lift assumptions are precisely those in G412: J_t maps Z_t=ran C_t into (H intersect -H) intersect ker C_n intersect ker G. It need not be a pure membrane lift if these abstract conditions hold. Neither a local pressure representation, homogeneous material, proportional stiffness, finite number of contact tests nor an assumed single critical mode is needed for this section. Fixed layout and prescribed G are essential. Put
+$$
+{\cal X}=\{h\in H\cap\ker C_t:G[h]=1\},\quad
+E_n[h]=B[h]+k_n||C_nh||²,\quad
+S[h]=||J_t^*Bh||².
+$$
+Write d_t(k_n)=inf_X E_n, Delta_n(k_n)=d-d_t(k_n), tau=1/k_t. As in G412 let M=J_t*BJ_t>=0 on the actual attainable shear range. Exact elimination gives
+$$
+d-\lambda(k_n,k_t)=\sup_{h\in{\cal X}}
+\{d-E_n[h]+\langle R(h),(M+k_t I)^{-1}R(h)\rangle\},\quad R(h)=J_t^*Bh.
+$$
+For k_n>=1, E_n[h]>=c||h||² on X, so S[h]<=K E_n[h] for K=||J_t*B||²/c. For k_t>2K (if K=0 all shear corrections vanish) the reduced energy and the approximate E_n-tau S are at least E_n/2. Their infima are <=d by testing any simultaneous hard minimizer; attained minimizers have E_n<=2d (or use near-minimizers E_n<=2(d+1)). Existence of the approximate minimizer follows by weak compactness, compact G and finite rank R. The exact reduced minimizer also follows from G412 or the original cone problem. On these bounded sublevels the resolvent error is at most 2(d+1)K||M|| tau². Comparison at the two respective minimizers therefore proves
+$$
+\boxed{
+d-\lambda(k_n,k_t)=
+\sup_{h\in{\cal X}}\{d-E_n[h]+\tau S[h]\}+O(\tau²),
+}\tag{G428a}
+$$
+with an absolute remainder uniform in ALL k_n>=1, even diverging arbitrarily faster or slower than k_t. In fact the exact value is no larger than the approximate supremum since (M+k_t I)^-1<=tau I; the error bound gives the other side. This is not a finite-mode truncation: all h retain the complete field and physical contact cone.
+
+Let Z_d be all simultaneous hard normalized minimizers, and S_min,S_max the minimum and maximum of S on Z_d. Both exist because Z_d is weakly compact and R finite rank. For any sequence k_n,k_t->infinity, any sequence of exact or approximate reduced minimizers has bounded E_n<=d+O(tau), hence all weak cluster points are in Z_d, since C_n tends to zero and G normalization is compact. Similarly any sequence of minimizers of E_n on X for k_n->infinity has all weak cluster points in Z_d. Therefore the limsup of S on the former sequences is <=S_max and the liminf of S on the latter is >=S_min. Evaluating G428a at E_n-minimizers and at the approximate reduced minimizers respectively, and separately testing a hard field attaining S_max, yields
+$$
+\boxed{
+\max\{\Delta_n+\tau(S_{\min}-o(1)),\ \tau S_{\max}-O(\tau²)\}
+\le d-\lambda(k_n,k_t)
+\le \Delta_n+\tau(S_{\max}+o(1)).
+}\tag{G428b}
+$$
+The little-o terms are uniform in the joint sense: they vanish along every sequence with min(k_n,k_t)->infinity (otherwise a violating sequence contradicts the compactness argument). The lower term involving Delta_n can also be intersected with the trivial lower bound Delta_n. This sharp first-order shear envelope relative to the UNKNOWN exact normal-only deficit does not assume any normal power rate. If the shear-only scale is negligible, tau=o(Delta_n) with Delta_n>0, then the joint deficit is asymptotic to Delta_n. If Delta_n=o(tau) and S_max>0, then the joint deficit is asymptotic to tau S_max. If S_max=0 the shear correction is o(tau); no nonzero equivalent is claimed.
+
+In particular, if S has a common value S_* on the entire hard critical set (e.g. a single hard line with both signs admissible, or a singleton), the envelope collapses to the uniform joint expansion
+$$
+\boxed{d-\lambda(k_n,k_t)=\Delta_n(k_n)+S_*/k_t+o(k_t^{-1}).}\tag{G428c}
+$$
+This is a sufficient mode-independent coefficient condition, not an assumed property of the reference. It is valid at arbitrary relative hardening speeds, without a prior normal expansion and even when S_*=0 (additive error statement). The coefficient is invariant under allowed G-null lifts on Z_d by the hard two-sided stationarity argument of G412. G425 continues to characterize inverse normal hardening by the actual normal forces; nothing here bounds them.
+
+## 132. Exact joint competition profile and failure of universal additivity (G429; stage 824)
+
+Under G428 define the scaled normal excess e(h)=k_t(E_n[h]-d_t(k_n))>=0 and the profile
+$$
+P_{n,t}(a)=\max_{h\in{\cal X},\, e(h)\le a} S[h],\qquad a\ge0.
+$$
+The set is nonempty (E_n minimizer) and weakly compact for fixed a,k_n,k_t, and the maximum is attained by finite-rank continuity. It includes all critical and near-critical fields, not just the minimizers of E_n. The scalar identity
+$$
+\sup_{h\in{\cal X}}\{S[h]-e(h)\}=\sup_{a\ge0}\{P_{n,t}(a)-a\}
+$$
+follows by choosing a=e(h) for one direction and a maximizing field with e<=a for the other. Using S[h]<=K E_n[h]<=K(d+a/k_t), for k_t>2K the right side is bounded above by Kd-a/2, while a=0 gives a nonnegative value. Thus the scalar supremum can be restricted to 0<=a<=2Kd (if Kd=0 the deficit is purely normal). Consequently
+$$
+\boxed{
+d-\lambda(k_n,k_t)=\Delta_n(k_n)+\frac1{k_t}
+\max_{0\le a\le2Kd}(P_{n,t}(a)-a)+O(k_t^{-2}).
+}\tag{G429a}
+$$
+The maximum exists because the joint field supremum is attained for the approximate reduced problem, or by upper semicontinuity of the profile on a compact interval via weak compactness. This formula gives an exact first-order competition selector even when the hard critical set is multiple and the normal deficit has no known rate. The profile is still a full-field variational quantity; it is not claimed to be an elementary function or a solved global layout optimizer. If it converges uniformly to P on the stated compact interval along a specified joint scaling, the first-order shear correction coefficient converges to max(P(a)-a); no uniform profile convergence is presumed.
+
+A finite-dimensional exact counterexample to universal additivity (distinct from a physical plate realization): take two independent pairs (x_1,z_1),(x_2,z_2), H=R^4, B=sum_i[(x_i-z_i)²+z_i²], G=z_1²+z_2², C_n=x_1, C_t=x_2. Alternatively impose x_1,z_1>=0; the minimizers with x_1=z_1/(1+k_n)>=0 remain available and the shear lift is unchanged. All hypotheses of G428 hold; J_t adds x_2, is G-null, and the simultaneous hard ceiling is 2. Minimizing x_i gives exactly
+$$
+\lambda(k_n,k_t)=2-\max\{(1+k_n)^{-1},(1+k_t)^{-1}\}.
+$$
+Here Delta_n=(1+k_n)^-1 and S_min=0,S_max=1 on the normalized hard set z_1²+z_2²=1 (with the stated signs if unilateral). The two separate maxima cannot be added: for k_n=k_t=k, the true leading coefficient is 1, not 2. This is consistent with the bilateral matrix selection G405 and explains why knowledge of a normal-only rate and a shear-only coefficient does not, in general, determine an additive joint law. A single common hard coefficient or an actual near-critical selector is needed.
+
+## 133. Status after G429 (stage 824)
+
+New: local isotropic finite-measure biharmonic expansion with the exact logarithmic point-force coefficient and averaged shear/lower-order L² divergence remainder; sign of finite hard effective normal force, contact isolation when positive, absence of pressure atoms at finite stiffness in those interior disks, and a sufficient no-concentration criterion. General G-null shear-lift result: uniform reciprocal-shear expansion and bounds relative to the exact normal-only deficit at arbitrary joint speeds, additive expansion if the hard critical set has constant squared shear reaction, and a bounded scalar competition profile with an exact counterexample to universal additivity. The local point expansion requires finite punctured hard pressure and constant isotropic uncoupled bending in the disk; unequal rigidities and Poisson ratios allowed. It does NOT prove finite hard pressure, uniform soft force bounds, absence of limiting concentration or a sharp normal rate for the reference. G428–G429 retain arbitrary contact cones under the stated fixed-layout lift/coercivity hypotheses; normal-only optimization and the competition profile are not elementary closed forms. Averaged normal and arbitrary inclined/folded contact, layout/count-uniform bounds, actual reference/folded Green/reaction benchmarks, global placement, design-dependent prestress and G179–G224 recovery remain open. Journal unchanged. Small exact SymPy checks actually executed for biharmonic flux and sign, resolvent error and competing-branch envelope. No full regression, independent continuum audit, FE, physical interval evaluation or experiments.

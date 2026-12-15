@@ -427,3 +427,7 @@ G417–G420 (stage 815): scale-invariant affine contact repair, minimizing-field
 ## Hard-point pressure and load-force saturation criterion (G421–G425)
 
 G421–G425 (stage 820): compensated hard-point pressure distribution, infinite-pressure obstruction, exact finite-pressure directional normal/shear coefficient, soft pressure concentration and general load-force integral with iff inverse-rate criterion. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Finite physical pressure, bounded normal forces and matching upper coefficient remain open.
+
+## Local Green singularity and uniform joint shear selection (G426–G429)
+
+G426–G429 (stage 824): exact local logarithmic point-force expansion for finite pressure and isotropic interior disks, hard force sign/contact isolation, no atoms at finite stiffness, conditional no-concentration, and general uniform joint shear correction relative to the exact normal deficit, with bounded competition profile. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Finite hard pressure and sharp normal saturation remain open.

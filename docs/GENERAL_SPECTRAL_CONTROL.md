@@ -1095,3 +1095,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 42. Hard-point reaction and load-force saturation criterion (G421–G425)
 
 [Normal–shear §§123–128](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes compensated pressure at isolated hard normal sites, infinite-pressure obstruction and exact finite-pressure directional coefficient, local soft concentration classification, and a general fixed-layout load-force integral with necessary and sufficient bounded-reaction criterion for inverse hardening and power-asymptotic equivalence. Pressure conclusions require the G420 isolated parallel disk and lift hypotheses; no sharp physical normal upper coefficient is inferred.
+
+## 43. Local Green singularity and joint shear correction (G426–G429)
+
+[Normal–shear §§129–133](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes the finite-pressure isotropic local logarithmic coefficient including averaged shear, nonnegative hard force and isolated positive-force contact, fixed-soft atom exclusion, and uniform joint shear correction relative to the exact normal-only deficit under the G412 lift. Constant hard squared shear reaction yields a joint additive expansion; otherwise the near-critical profile selects the coefficient. No unconditional physical normal rate or no-concentration claim.

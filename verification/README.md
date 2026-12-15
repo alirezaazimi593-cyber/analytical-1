@@ -77,3 +77,7 @@ Run `python verification/critical_field_decay_checks.py` with SymPy and assertio
 ## Pressure and reaction-rate continuation
 
 Run `python verification/pressure_reaction_rate_checks.py` with SymPy and assertions enabled for weighted directional quotient, signed balance, power derivative and exact scalar cone example. These checks were executed during development. [G421–G425](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; no physical pressure evaluation or independent continuum proof audit is implied.
+
+## Local Green and joint selection continuation
+
+Run `python verification/green_joint_checks.py` with SymPy and assertions enabled for the small exact biharmonic flux/sign, resolvent error and competing-branch envelope checks executed during development. [G426–G429](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives the analytic proofs; no physical pressure or rate evaluation is implied.
