@@ -3985,9 +3985,9 @@ and both tend to zero. Consequently the principal anisotropic bending symbol, no
 
 ## 165. Cone-valued reaction measures and the matrix Mellin contact pencil (G457; stage 852)
 
-Let K\subset\mathbb R^q be a closed, pointed, full-dimensional convex contact cone after restriction to its span and removal of lineality gauges. The compatible gap satisfies g(x)\in K. The polar reaction is a K^*-valued distribution. For every k\in K, the scalar distribution \langle k,\mu\rangle is positive; every positive distribution is a Radon measure. Choosing q linearly independent vectors in K therefore shows that
+Let E=\operatorname{ran}L be the compatible gap space from G455 and set K_E=K\cap E. Work in E; assume K_E is pointed and has nonempty relative interior after quotienting any lineality gauges. Write K_E^* for its dual cone in E. The compatible gap satisfies g(x)\in K_E. The polar reaction is a K^*-valued distribution. For every k\in K, the scalar distribution \langle k,\mu\rangle is positive; every positive distribution is a Radon measure. Choosing dim(E) linearly independent vectors in K_E therefore shows that
 $$
-\boxed{\mu\in\mathcal M_{\rm loc}(\mathbb R^2;K^*),\qquad
+\boxed{\mu\in\mathcal M_{\rm loc}(\mathbb R^2;K_E^*),\qquad
 \langle g,\mu\rangle=0,\qquad
 \operatorname{supp}\mu\subset\{x:g(x)\in\partial K\}.}\tag{G457a}
 $$
@@ -4002,7 +4002,7 @@ The rescaled positive measures have locally bounded mass on compact punctured an
 $$
 \boxed{\mathbb P_{\rm eff}(D)h=\mu_0
 \quad\hbox{on }\mathbb R^2\setminus\{0\},\quad
-\mu_0\in\mathcal M_{\rm loc}(K^*),\quad
+\mu_0\in\mathcal M_{\rm loc}(K_E^*),\quad
 h\in K,\quad\langle h,\mu_0\rangle=0.}\tag{G457b}
 $$
 
@@ -4130,7 +4130,7 @@ $$
 T_P(V)=\frac98\int_0^\infty
 \frac{V(s,0)-V(0,0)}{s^{3/2}}\,ds.}\tag{G459c}
 $$
-The integral converges for compactly supported H^2 tests by the two-dimensional point-increment estimate. The subtraction is essential; (G459b) is a positive Radon measure only away from the origin.
+The integral converges for compactly supported H^2 tests by the two-dimensional point-increment estimate. The subtraction is essential; (G459b) is a positive Radon measure only away from the origin. The compensated formula is the unique homogeneous extension of degree -5/2: two extensions differ by a distribution supported at the origin, whose homogeneous degrees are -2-j for integers j\ge0, never -5/2.
 
 This is an exact anisotropic orthotropic contact-tip solution with positive reaction, not an isotropic example in rescaled notation. It establishes that the 3/2 single-ray profile survives at least this genuinely distinct-factor orthotropic tensor, while its angular shape and pressure coefficient change. It does not establish that every positive quartic has a positive one-ray profile; the admissibility inequalities in G458 must be checked for the chosen tensor.
 
