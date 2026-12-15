@@ -487,3 +487,7 @@ Stages 887–891: sharp exterior radial defect e/2-1, common elliptic metric, su
 ## Sharp inverse saturation and curvature-driven release (G497–G501)
 
 Stages 892–896: sharp raw scalar modulus converse and limsup coefficient; general multichannel force sensitivity and anisotropic hardening profiles; inverse scaled release surfaces at exposed directions; exact zero-hard-normal-reaction counterexample with active linear shear; second-order geometric criterion. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#211-sharp-converse-and-upper-coefficient-of-the-general-saturation-law-g497-stage-892) · [Exact checks](verification/saturation_inverse_checks.py). No unconditional physical exponent or reference finite-pressure assertion.
+
+## Physical metric obstruction and uniform contact resolution (G502–G506)
+
+Stages 897–901: a physical plate-gap example with vanishing pin opening but nonvanishing energy-distance to hard contact; sharp affine-cancelled O(h) sampling modulus; pressure-independent stiffness relaxation and cap; uniform contact-load rate h^min(1,2alpha/(1+alpha)) from an established normal-tail power; sufficient relative resolution schedule. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#217-sharp-scale-obstruction-to-energy-norm-contact-repair-g502-stage-897) · [Exact checks](verification/contact_resolution_checks.py). Fixed layout and a shear-invisible uniform opening direction are required for the quantitative load estimates. Contact-test count is not screw count.

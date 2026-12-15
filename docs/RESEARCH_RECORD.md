@@ -241,3 +241,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G497–G501 (stages 892–896)
 
 [Normal–shear §§211–216](GENERAL_NORMAL_SHEAR_SATURATION.md): sharp raw scalar modulus inversion, multichannel force sensitivity and anisotropic profile, exposed release surface, exact abstract zero-hard-normal-force curvature mechanism with linear shear, second-order geometric upper criterion. Algebraic checks executed; physical pressure and metric regularity remain open.
+
+## G502–G506 (stages 897–901)
+
+[Normal–shear §§217–222](GENERAL_NORMAL_SHEAR_SATURATION.md): physical bounded-field metric obstruction, sharp contact interpolation modulus, normal stiffness relaxation with exact shear preservation, uniform quantitative refinement from a known normal-tail bound, and relative coefficient resolution. Exact algebra checks executed. Actual physical exponent and finite-pressure branch remain open.

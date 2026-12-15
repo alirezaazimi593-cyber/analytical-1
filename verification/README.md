@@ -93,3 +93,7 @@ Run from repository root: `python verification/vector_pressure_checks.py` (SymPy
 ## G497–G501 inverse saturation identities
 
 Run from repository root: `python verification/saturation_inverse_checks.py` (SymPy, assertions enabled). Checks exponent identities, anisotropic Euler work, exact stationary release, positive elasticity and hard normal/shear residual. No continuum contact or full regression is performed.
+
+## G502–G506 contact-resolution identities
+
+Run from repository root: `python verification/contact_resolution_checks.py` (SymPy, assertions enabled). Checks the exact radial Hessian work, its scaling, the stiffness-relaxation Young square, cap and relative exponents, and affine reproduction. It does not solve contact equilibrium, establish a numerical mesh error constant, or run FE/full regression.

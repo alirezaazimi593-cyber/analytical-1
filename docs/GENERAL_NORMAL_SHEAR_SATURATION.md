@@ -5403,3 +5403,138 @@ Sharpness of the exponent relation: G500 on the hard-shear slice has r_port=x an
 ## 216. Scope after G501 (stage 896)
 
 G497 proves the sharp converse for raw scalar release moduli, and exact upper coefficients without assuming existence of a power asymptote. G498 gives full multichannel directional sensitivity, anisotropic profile force norms and weighted Euler work even at switches. G499 identifies the inverse scaled concave surface and raw exposed positive directions. G500 establishes an exact zero-hard-normal-reaction curvature-release obstruction, with active simple shear, and G501 supplies a static sufficient second-order geometric criterion with sharp abstract exponent. These apply to the full-domain cone formulation with fixed prescribed stress and fixed bounded observations; the example is not a physical plate. No proof of individual finite reference pressure, arbitrary vector pressure contraction, physical metric exponent, sharp divergent reference coefficient, unrestricted count/placement or design-dependent prestress is given. No journal theorem changed. The exact algebraic checks were executed; they do not certify the continuum hypotheses. 
+
+
+## 217. Sharp scale obstruction to energy-norm contact repair (G502; stage 897)
+
+This result distinguishes metric regularity on all bounded fields from the actual minimizing-field estimates in G417–G419 and G501. Use a physical scalar normal gap on an interior two-sheet disk with no other local contact, a strictly interior pin p, and H² transverse fields. The same local argument applies to an independently compatible scalar gap in a larger network. Lengths and amplitudes below are in fixed dimensionless scales; R is a proof-variation radius, not a change of the actual screw footprint or edge clearance.
+
+For a nonnegative compact H² bump on the unit disk take
+$$
+\phi(\xi)=(1-|\xi|^2)^3\quad(|\xi|\le1),\qquad \phi=0\quad(|\xi|>1).
+$$
+The value and first derivative match zero at the boundary. For q>0 and R sufficiently small set g=q phi((x-p)/R). Its pin value is q and the exact Hessian work is
+$$
+\int |D^2g|_F^2=\frac{q^2}{R^2}\,2\pi\int_0^1
+s[(\phi''(s))^2+(\phi'(s)/s)^2]\,ds
+=\frac{96\pi}{5}\frac{q^2}{R^2}.\tag{G502a}
+$$
+For any H² field v on B_(2R)(p), affine cancellation, the H² embedding into continuous functions on the unit disk, and Poincare modulo affine functions give
+$$
+|v(p)-(v(p+Re_1)+v(p-Re_1))/2|
+\le C R\|D^2v\|_{L^2(B_{2R})}.
+$$
+Indeed after x=p+R y, the left functional kills affine functions and is bounded on H²(B_2); subtract the affine function with mean value and mean gradient of the scaled field and apply Poincare twice. The scaled Hessian norm is R times the original norm. If h is any nonnegative hard gap with h(p)=0, apply this inequality to v=g-h. The center value is q and the two endpoint values are <=0. Hence
+$$
+\boxed{c q/R\le
+\inf_{h\ge0,\ h(p)=0}\|D^2(g-h)\|_{L^2(B_{2R})}
+\le \sqrt{96\pi/5}\,q/R.}\tag{G502b}
+$$
+The upper bound uses h=0. The constants do not depend on q,R; no assumption of radial repair is made. The scaling exponent of this local repair cost is sharp, not the lower numerical constant.
+
+Set q=R. Then g(p)->0, its H² norms stay bounded (its H¹ norm tends to zero), but its distance to the nonnegative pinned gap cone in H² does not tend to zero. Thus **no uniform vanishing metric modulus**, not even a logarithmic one, exists on arbitrary bounded H² feasible gaps. In particular one cannot infer G403a merely from physical positivity and continuity of point evaluation.
+
+For the physical two-sheet realization, add the opposite half-bumps to the two transverse fields on an interior disk. Outside it nothing is changed; both longitudinal free edges remain free. The normal rows at the other distinct pins are unchanged. Under G407's pure membrane shear lift, restore the original averaged linear shear by a correction whose norm tends to zero (the raw H¹ transverse difference tends to zero). A fixed admissible hard base with zero gap on the disk and positive G-work, if available, yields G-normalized examples by positive rescaling: the shrinking bumps are bounded and weakly zero in H² and the geometric form is compact. The bound from below applies to the full compatible energy norm since the gap map to H² is bounded, and to every hard trial irrespective of its shear. The examples have bounded energy; they are NOT proved to lie in the improving sublevel B<d, or to be buckling minimizers. Hence this result does not refute G403a or G501's hypotheses on a restricted improving set, or G419's one-sided minimizing-field repair. It identifies why a uniform strong repair on the entire bounded physical class is the wrong general route.
+
+## 218. Sharp affine-cancelled contact sampling modulus (G503; stage 898)
+
+Use the complete plate contact domain, partitioned into conforming shape-regular triangles of maximum diameter h. Rectangular overlap domains admit such meshes without moving their boundaries. This is a contact-test discretization only: the fields remain in the full H² energy space, not a finite element trial space. Contact at vertices is an outer approximation; no finite vertex list is assumed equivalent to actual contact. For vector gaps take a finite number of fixed contact patches each with compatible continuous H² gap coordinates and a fixed closed convex cone K (in its own compatible finite-dimensional gap space). On a triangle T let I_T g be the affine interpolant of its three vertex values. Then
+$$
+\boxed{\|g-I_Tg\|_{L^\infty(T)}\le C h_T
+\|D^2g\|_{L^2(T)}.}\tag{G503a}
+$$
+On the reference triangle, point evaluation and the affine interpolation operator are bounded from H² to C^0. Their difference kills every affine function. Subtract an affine approximation and use Poincare modulo affine functions; under the shape-regular affine pullback the Hessian norm on the reference triangle is bounded by C h_T times the physical one (dimension two). This proves (G503a) componentwise, with a fixed finite-dimensional constant for vector gaps. If all sampled values lie in K, I_Tg lies in K by convexity, so dist(g(x),K)<=C h_T||D²g|| on T. In particular for a scalar nonnegative gap,
+$$
+\boxed{\|(g)_-\|_{L^\infty(\Omega_{\rm contact})}
+\le C h\|D^2g\|_{L^2(\Omega_{\rm contact})}.}\tag{G503b}
+$$
+The usual critical H² point-difference logarithm of G408 is absent because the affine part is reproduced exactly. This bound is sharp in its power on bounded H² fields: on a quasiuniform shape-regular mesh choose an interior triangle with an inscribed disk of radius R comparable to h, and insert the NEGATIVE bump -R phi((x-p)/R) from G502. Every vertex sees zero, the Hessian norm stays fixed, and the maximum negative gap is R. No claim that this example minimizes a sampled buckling quotient is made.
+
+For later uniform coercivity, let H_h consist of the full compatible fields satisfying the finite contact samples, with any already-fixed continuous equality constraints retained. Assume the G401 cone coercivity and ambient elastic coercivity modulo finite rank, namely B+||C.||²+||R_f.||²>=c_0||.||² on the linear space, R_f finite rank; C is the stack of the fixed normal and shear observations. Then B+||C.||² is uniformly coercive on H_h for sufficiently small h. Otherwise take unit u_h with both works tending to zero, pass to a weak cluster limit, and use (G503a) and bounded gap H² norms: at each contact point the gap tends weakly in its finite coordinates and has distance O(h) to K. Thus the limit belongs to H and has zero elastic/port work, hence is zero. The finite-rank R_f converges to zero, contradicting ambient coercivity. No nested mesh sequence is necessary. This proof is for fixed observation maps and fixed patch geometry.
+
+## 219. Exact stiffness-relaxation inequality for contact approximation (G504; stage 899)
+
+Retain G401, G442, G503 and the fixed physical layout. The full elastic/geometric forms are B>=0 and compact prescribed G>=0, the finite positive simultaneous hard ceiling d is attained, and the sample cones are as in G503. Normal work is k||C_nu||², where C_n includes positive square-root base weights; all simple linear averaged tangential groups may have arbitrary independent finite multipliers >=1 or be exactly hard. Denote their vector of multipliers collectively by t. Let lambda(k,t) and lambda_h(k,t) be the true and sampled-contact critical loads, respectively, using exactly the same full domain and normal/shear observations, with infinity meaning an exact kernel constraint. Both use G[u]=1. In addition assume there is a fixed admissible linear-space opening direction v such that every scalar gap of v is >=1 on its contact patch, or for a vector cone K its gap has distance >=1 to the complement in the compatible coordinate space. Also require C_t v=0 for the full stack of tangential groups. This is a uniform opening-direction assumption, not automatic for clamped supports, conflicting contact cycles or arbitrary folded networks. In the parallel frictionless reference with admissible relative constant transverse translation, take that opening translation: its slopes and membrane displacement increments are zero, so averaged linear shear is unchanged. If necessary use a contact-lineality shear lift of G407 to remove its shear observation without changing any gap. No boundary condition is changed to obtain this direction. If the actual supports forbid it the quantitative theorem below does not apply; G442's absolute convergence remains valid.
+
+The sampled normalized minimizers have energy <=d by an actual hard trial, and a uniform energy-space bound from G503 for k>=1 and all t>=1, including infinite groups. Hence there is a fixed C_g such that each sampled field can be repaired to true contact by w=u+epsilon_h v, epsilon_h=C_g h, using (G503a); for vector gaps a ball of radius epsilon_h about epsilon_h g(v) is contained in K and K is closed under addition. The same repair exactly preserves every tangential observation, including all hard tangential constraints. It need not preserve the normal pin equalities; this is the reason we relax only the normal stiffness and subsequently cap it. We have |G[w]-1|+|B[w]-B[u]|<=C epsilon_h uniformly, and G[w]>0 for small h. A direct Young square gives, for 0<theta<=1/2, k'=(1-theta)k,
+$$
+k'\|a+b\|^2\le k\|a\|^2+
+\frac{k(1-\theta)}{\theta}\|b\|^2,\qquad
+k\|a\|^2+\frac{k(1-\theta)}{\theta}\|b\|^2-k'\|a+b\|^2
+=\frac{k}{\theta}\|\theta a-(1-\theta)b\|^2.
+$$
+Apply this to a=C_nu, b=epsilon_h C_nv. Test w at the true target lambda(k',t) (equivalently normalize by sqrt(G[w])). Subtract the exact sampled energy and use lambda(k',t)<=d to bound the normalization difference. The tangential spring energies are unchanged even if some t multipliers are arbitrarily large. Thus for every finite k>=1,
+$$
+\boxed{
+0\le e_h(k,t):=\lambda(k,t)-\lambda_h(k,t)
+\le \lambda(k,t)-\lambda((1-\theta)k,t)
++C h+C k h^2/\theta .}\tag{G504a}
+$$
+Constants depend on fixed observation weights, physical geometry and v, not k,t,h. No pressure measure or critical-mode regularity is used. For comparison a direct same-k repair gives e_h<=C(h+h sqrt(k)+kh²) from sqrt(k)||C_nu||<=sqrt(d). This estimate by itself is insufficient as k tends to infinity.
+
+Define d_n(t)=lambda(infinity,t) and the uniform normal-tail modulus
+$$
+\omega(L)=\sup_{t\in[1,\infty]^m}\{d_n(t)-\lambda(L,t)\},\quad L>0 .
+$$
+It is finite, nonincreasing, and tends to zero: continuity of the true loads on the compactified tangential parameter orthant for L>=1, including d_n, follows from G442's compactness proof; monotone convergence in L is uniform there by Dini's theorem. This uses fixed layout and joint coercivity, not a rate or a pressure hypothesis. For all finite k>=1, concavity of lambda in k yields the explicit finite-difference estimate
+$$
+\lambda(k,t)-\lambda((1-\theta)k,t)
+\le \frac{2\theta}{1-\theta}\omega((1-\theta)k/2)
+\le4\theta\omega(k/4).
+$$
+Indeed the left derivative at k' is bounded by the secant from k'/2 to k'; that secant is at most 2[d_n(t)-lambda(k'/2,t)]/k'. For k/4<1 the modulus is still well-defined and bounded by d. Hence
+$$
+\boxed{e_h(k,t)\le C h+
+\inf_{0<\theta\le1/2}
+[4\theta\omega(k/4)+Ckh^2/\theta].}\tag{G504b}
+$$
+For k>=L>=1, including k=infinity, monotonicity of the sampled problem and the true ceiling give
+$$
+\boxed{e_h(k,t)\le e_h(L,t)+\omega(L).}\tag{G504c}
+$$
+These inequalities supply an error certificate in terms of any proved upper modulus omega, power or non-power, for all normal and tangential stiffnesses. In particular an arbitrary growing cap L(h) with h sqrt(L)->0, for example h^-1, gives uniform convergence from the same-k bound plus omega(L). No minimax interchange or assumed contact pressure is involved.
+
+## 220. Optimized joint hardening/contact resolution law (G505; stage 900)
+
+In G504 suppose a proved uniform normal-only bound is omega(L)<=A L^-alpha for L>=1, alpha>0. In the fixed physical parallel-panel class with G407/G417/G419, alpha=eta/2>0 is already available from minimizing-field energy contraction, including shear-hard limits; it is not claimed sharp. The new contact approximation result is
+$$
+\boxed{
+\sup_{\substack{k\in[1,\infty]\\t\in[1,\infty]^m}}
+|\lambda(k,t)-\lambda_h(k,t)|
+\le C_* h^{\min(1,\,2\alpha/(1+\alpha))}.}\tag{G505a}
+$$
+For proof extend A so the bound on omega(k/4) holds for k>=1. Put L_h=(1/(2h))^{2/(1+alpha)} (h<1/2). For 1<=k<=L_h choose theta=h k^{(1+alpha)/2}<=1/2. The two terms in G504b are each at most a constant times h k^{(1-alpha)/2}, hence
+$$
+\boxed{e_h(k,t)\le C[h+h k^{(1-\alpha)/2}]\qquad(1\le k\le L_h).}\tag{G505b}
+$$
+If alpha<=1 the largest contribution is at L_h and is O(h^{2alpha/(1+alpha)}); if alpha>1 it is O(h). For k>=L_h use G504c and omega(L_h)<=A (2h)^{2alpha/(1+alpha)}. This proves G505a including exact hard normal and hard shear and arbitrary independent tangential stiffness speeds. A different multiplicative constant in L_h only changes C_*. These estimates exploit concavity and a stiffness-relaxed repair, not a uniform H² repair contradicted by G502.
+
+For the previously proved physical alpha=eta/2 (0<eta<1), this is the explicit exponent
+$$
+\boxed{\sup_{k,t}e_h(k,t)\le C_* h^{2\eta/(2+\eta)}.}\tag{G505c}
+$$
+No assumption that the individual hard replacement pressures are finite has entered. The theorem is for the physical sampling patches, fixed finite interior pins, an admissible uniform opening direction and the G419 hypotheses (or a separately proved uniform omega). It supplies a conservative rigorous convergence rate, not a sharp physical asymptotic coefficient, and does not imply uniformity over changing observation maps, shrinking clearances, or arbitrary supports. Constants are analytical estimates, not evaluated reference-specimen numbers.
+
+## 221. Relative accuracy of saturation coefficients and noncommuting contact limits (G506; stage 901)
+
+Let d_h=lambda_h(infinity,infinity) use exactly the same hard normal and shear observations. For any k,t the difference between the physical and sampled deficits obeys
+$$
+(d-\lambda(k,t))-(d_h-\lambda_h(k,t))
+=e_h(\infty,\infty)-e_h(k,t).
+$$
+Both errors are nonnegative and bounded by G505a. Therefore
+$$
+\boxed{|(d-\lambda(k,t))-(d_h-\lambda_h(k,t))|
+\le C_* h^{\min(1,\,2\alpha/(1+\alpha))}.}\tag{G506a}
+$$
+The constant does not need a factor two. This also holds for d_n(t) and its sampled counterpart using e_h(infinity,t). For 0<alpha<=1 and a true normal deficit equivalent A_* k^-alpha with A_*>0, a sufficient coupled resolution schedule is
+$$
+\boxed{h=o(k^{-(1+\alpha)/2}).}\tag{G506b}
+$$
+Indeed the uniform absolute error divided by k^-alpha tends to zero. For alpha>1 the sufficient schedule from G505a is h=o(k^-alpha). More generally along arbitrary joint stiffness paths with true positive deficit of scale a(k,t), require h^{min(1,2alpha/(1+alpha))}=o(a(k,t)). This preserves a proven sharp joint coefficient with no constraint on relative shear speed beyond that scale. For the physical conservative upper exponent eta/2, the guaranteed absolute error is o(k^-eta/2) when h=o(k^{-(2+eta)/4}); this does not guarantee relative accuracy if the actual deficit is smaller. These are sufficient, not necessary, mesh/count conditions. A quasiuniform 2D contact mesh has O(h^-2) vertices for a fixed patch, so the first sufficient schedule can be implemented with vertex count growing faster than k^{1+alpha}. This is a count of CONTACT TESTS, not actual screws.
+
+For each fixed finite contact mesh the cone is polyhedral, so G404's inverse-power or finite-endpoint dichotomy applies on a common stiffness ray provided its ambient installed coercivity hypothesis holds. If the actual continuum deficit on that ray has exponent in (0,1), then the fixed-mesh scaled deficit k^alpha(d_h-lambda_h(k)) tends to zero for every such mesh, whereas refining contact first at each k and then hardening gives the positive continuum coefficient. This is a conditional noncommutation statement (actual reference exponent is not proved), not a new physical divergent-pressure example. It explains why resolving the absolute eigenvalue at fixed finite stiffness cannot certify the asymptotic power or its coefficient. G442's uniform absolute convergence is compatible with this phenomenon.
+
+## 222. Scope after G506 (stage 901)
+
+G502 proves an actual local plate-gap obstruction to uniform strong energy-norm repair on bounded feasible fields, not on the improving or critical subset. G503 gives an affine-cancelled sharp O(h) contact-sampling modulus and uniform sampled coercivity. G504 establishes exact stiffness-relaxation and cap inequalities for a fixed full-domain model with a uniform shear-invisible opening direction, with arbitrary positive or infinite linear shear stiffnesses. G505 proves an explicit uniform quantitative rate from any previously established normal-tail power bound, including G419's conservative physical exponent; G506 supplies a sufficient relative resolution schedule and conditional noncommuting-limit result. No reference pressure finiteness, actual sharp physical saturation exponent, universal uniform opening direction, count/placement uniformity over moving physical screws, design-dependent prestress, or independent continuum validation is asserted. No journal theorem is changed. Only the exact local algebraic checks are executed, not FE, experiments or the full regression.
