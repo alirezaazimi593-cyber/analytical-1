@@ -70,3 +70,7 @@ The original 51 tests passed. Both additional overlap-field regressions passed. 
 ## Homogeneous contact-tip continuation (G434–G438)
 
 Executed python verification/contact_tip_classification_checks.py (SymPy) on the same script contents added in this revision. Output: contact-tip determinant, seam, jump, scaling and reaction identities: PASS. The checks are exact symbolic algebra, not a numerical solution of the free-edge reference or a proof of global blow-up existence. No full regression suite, FE or experiment was run.
+
+## General force-certificate continuation (G439–G443)
+
+Executed python general_force_certificate_checks.py with SymPy on the exact script added in this revision (Git blob SHA a13649f73d7f77a61891ace6c68d917ca708a359). Output: force duality, load/index, exponent conversion, moving-layout obstruction: PASS. Checks cover two coupled-port complementarity cases, an exact bilateral load and index, the rational exponent identities and the moving-port counterexample. These are not continuum proof verification or a physical benchmark. No full regression, FE or experiments.

@@ -1107,3 +1107,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 45. Contact-tip selection and general residual saturation criterion (G434–G438)
 
 [Normal–shear §§139–144](GENERAL_NORMAL_SHEAR_SATURATION.md) classifies nonzero homogeneous scalar isotropic contact tips of degree between one and two, proves transfer for actual homogeneous blow-ups and a full contact-cell spectral lower coefficient (sum over distinct sites of one hard mode), and establishes a general projected weak contact-residual criterion for sharp power rates and a diagonal test for uniform joint normal/shear inverse hardening without shear elimination. Actual global blow-up existence, matching upper coefficient and count-uniform estimates remain open.
+
+## 46. Static force certificates, separate saturation exponents and uniform hard-contact refinement (G439–G443)
+
+[Normal–shear §§145–150](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes the exact positive-reference force-coordinate projection criterion, the equivalent static approximate force radius for all positive saturation orders up to the inverse law, separate normal/shear rate criteria without a lift or mode selection, and a family-uniform criterion with common energy/static bounds. Fixed-layout contact and geometric-tail refinement are uniform in the full extended stiffness orthant; a moving-layout counterexample excludes extending this by compactness of the port dictionary alone. These are full-field analytical criteria, not evaluated elementary layout solutions or an unconditional sharp physical rate.

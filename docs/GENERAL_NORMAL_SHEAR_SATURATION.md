@@ -3369,3 +3369,174 @@ The forward implication follows by taking the diagonal and G437b. Conversely set
 ## 144. Status after G438 (stage 833)
 
 G434 classifies all nonzero homogeneous scalar isotropic subquadratic contact tips: a single ray and exponent 3/2, without an assumed angular contact topology. G435 proves the conditional transfer from actual homogeneous global blow-ups, including the averaged linear shear lower-order source. G436 gives a full variational contact-cell LOWER spectral coefficient for actual crack blow-ups, adding contributions of distinct sites in a single normalized hard field. G437 identifies rate and (for nonclassical powers) coefficient directly from the projected full weak contact residual for arbitrary fixed finite normal/shear ports and homogeneous convex cones. G438 is a geometry-independent necessary/sufficient diagonal test for uniform joint inverse hardening without any shear lift. None imposes a particular global mode or changes the reference boundary conditions. Existence and homogeneity of actual blow-ups, exclusion/occurrence in the reference, matching global upper coefficient, elementary C_infty evaluation, anisotropic/coupled singularity classification, count-uniform constants, actual Green/reaction benchmarks and independent review remain open. No modification of the journal theorem scope. The small exact symbolic determinant, seam, jump, scaling and reaction identities in the accompanying verification script were executed; no full suite, FE or physical validation.
+
+
+## 145. Exact force-coordinate stability theorem for a general contact cone (G439; stage 834)
+
+Use G385's positive reference metric E0=B+R0 (B bounded nonnegative with gap off its finite-dimensional kernel; R0 finite-rank positive correction controlling that kernel), in the full mechanically compatible space V. Write all Riesz operators, norms, adjoints and projections in E0. Thus B=I-R in these coordinates, R>=0 finite rank, G>=0 compact, D_s=R+sG for prescribed s>=0. H is any weakly closed convex homogeneous contact cone. C=(C_n,C_t) is the finite stack of bounded point-normal or footprint-averaged normal observations and averaged linear shear observations with actual eccentricities and base directional square-root weights. Arbitrary wall orientation, coupled elasticity, redundant ports, and relative rigid fields are allowed. The reference correction is exactly subtracted, not an installed spring. Both reference longitudinal edges remain free; connectors remain strictly interior. Use consistently nondimensionalized energy, load, port and stiffness units and the no-common-half convention.
+
+For fixed finite positive stiffness matrix K on the Euclidean stacked port space, define A_K=I+C*KC and b=D_s^(1/2)z. In particular K=diag(k_n I_n,k_t I_t), with one or both blocks omitted if absent. For a virtual force coordinate f put
+$$
+\rho_b(f)=\|\Pi_H(b-C^*f)\|_{E_0}.
+$$
+Pi_H is the orthogonal projection in E0, not a local contact-point truncation. The exact support identity is
+$$
+\boxed{\mathcal R_H(A_K,D_s)=
+\max_{\|z\|\le1}\min_f
+\{\rho_{D_s^{1/2}z}(f)^2+f^TK^{-1}f\}.}\tag{G439a}
+$$
+This is valid at arbitrary target, including poles and equality. Stability is equivalent to the right side <=1. For a general positive semidefinite K, restrict f to ran K and replace K^-1 by K^dagger (or diagonalize and drop zero eigenchannels). No full-row-rank assumption on C is needed. Individual hard channels can first be imposed as linear equalities by restricting V and H, compressing B,G,R and using the inherited positive metric.
+
+Proof. For fixed b the squared support of the A_K-unit cone ball equals
+$$
+j_K(b)=\sup_{u\in H}\{2\langle b,u\rangle-\|u\|^2-\|K^{1/2}Cu\|^2\}.
+$$
+The equality follows by optimizing the nonnegative scaling of each cone direction. This strongly concave quadratic has a unique maximizer u_b by coercivity and closed convexity. Put f_b=KCu_b. The first variation is exactly the E0 projection inequality for u_b=Pi_H(b-C*f_b), and orthogonality of its polar remainder to u_b follows by testing zero and 2u_b. For any f, complete the square in the spring term:
+$$
+-\|K^{1/2}Cu\|^2\le-2\langle f,Cu\rangle+f^TK^{-1}f .
+$$
+Taking the supremum over u gives j_K(b)<=rho_b(f)^2+f^TK^-1 f, with equality at f_b by the projection inequality. Thus the inner minimum is exact; it is attained and unique for K>0. The virtual field u_b and virtual force f_b solve a convex driven problem, not necessarily the actual normalized buckling eigenfield. They should not be identified with the G425 critical reactions without the appropriate outer maximizing and normalization steps. The outer maximum follows by taking the supremum over b in the compact set D_s^(1/2) of the closed unit ball and interchanging the two suprema, as in G385. Continuity of the support norm follows from A_K>=I. Equivalently a feasible target is characterized by the existence, FOR EACH b, of a force f with rho_b(f)^2+f^TK^-1 f<=1. A single f shared by all b is generally not sufficient and is not required.
+
+For all channels hard, set X=ker C and let K=k I, k->infinity. For each b, the maximizing u_b(k) remains bounded and Cu_b(k)->0 from the nonnegative value and the penalty. A weak cluster limit belongs to H intersect X, giving convergence of j_k(b) to the same quadratic support problem on H intersect X; the reverse bound is from hard trials. On the force side the decreasing positive penalties give convergence to inf_f rho_b(f)^2, by testing each fixed f. Consequently
+$$
+\boxed{\inf_f\rho_b(f)^2=\|\Pi_{H\cap X}b\|^2.}\tag{G439b}
+$$
+The infimum need not be attained at hard stiffness. This is precisely where unbounded pressure/force certificates can occur. These formulas are exact projections and finite-force reductions of the complete fields. Evaluation of the full contact projection and the outer spectral maximum remains a variational task in general; no elementary solution of arbitrary contact or optimal layout is claimed.
+
+## 146. A static approximate force certificate and necessary/sufficient saturation orders (G440; stage 835)
+
+Continue G439, with fixed finite C and G independent of design. Require B[u]+||Cu||²>=c||u||² on H, c>0 in E0, and a finite positive hard load d=inf_{H intersect X,G=1}B. These are G401's existence hypotheses. The zero ceiling case is trivial (all installed loads are zero), and the infinite ceiling does not have a finite-deficit rate. Let lambda(k) denote the installed load with common multiplier k>=1, Delta(k)=d-lambda(k), and define the target index excess eta(k)=R_H(I+k C*C,D_d)-1>=0. The hard normalized minimizer exists by G401. Then
+$$
+\boxed{
+\frac{\Delta(k)}{d(1+\|R\|/c)}
+\le\eta(k)\le\|G\|\Delta(k).}\tag{G440a}
+$$
+Indeed on every feasible field D_d[u]-A_k[u]<=Delta G[u] (including G[u]=0 by nonnegative elastic/spring energy) and A_k>=I. For the other direction test an actual minimizing G-normalized field, whose A_k-work is lambda(k)+R[u]<=d+||R||d/c by coercivity. The same proof works with independent positive channel multipliers >=1. This compares the index to the physical stress deficit without claiming equality of their sharp coefficients.
+
+Put B_d={D_d^(1/2)z:||z||<=1}, a compact set, and for epsilon>=0 define M(epsilon) as the least radius M>=0 such that
+$$
+\forall b\in B_d\quad\exists f,\quad
+\|f\|\le M,\qquad \rho_b(f)\le1+\epsilon.
+$$
+Use infinity for an impossible finite radius. Unlike G437 this test contains no actual soft critical minimizer, no contact pressure decomposition and no assumed local exponent. It uses only the known hard target and the static cone/observation maps. The following exact closed ratio holds:
+$$
+\boxed{M(\epsilon)=
+\sup_{\substack{u\in H,\ \|u\|=1\\\|Cu\|>0}}
+\frac{(\sqrt{D_d[u]}-1-\epsilon)_+}{\|Cu\|}.}\tag{G440b}
+$$
+Empty sup is zero. Invisible directions satisfy D_d[u]<=||u||² because the hard target is stable, including G[u]=0. Proof: rho_b(f)<=1+epsilon iff b-C*f lies in the sum of the reference closed ball of radius 1+epsilon and the polar cone -H*. This is Moreau's orthogonal projection decomposition; the reverse follows by pairing with unit cone fields. The sum of that ball, C* of the Euclidean closed M-ball, and -H* is weakly closed and convex: the two bounded terms are weakly compact, the cone is weakly closed. Separation says it contains B_d iff for every u in H,
+$$
+\|D_d^{1/2}u\|\le(1+\epsilon)\|u\|+M\|Cu\|.
+$$
+Outside H the support of -H* is infinite. This gives G440b including endpoint equality and redundant ports. In particular M(epsilon)<infinity for epsilon>0: otherwise there are unit cone fields with Cu->0 and sqrt(D_d[u])>1+epsilon; weak compactness, compact D_d and hard stability give a contradiction. No assertion M(0)<infinity follows merely from that compactness.
+
+G439 implies for every epsilon with finite M(epsilon)
+$$
+\boxed{\eta(k)\le(1+\epsilon)^2-1+M(\epsilon)^2/k.}\tag{G440c}
+$$
+For each forcing the exact individual tradeoff is m_b(t)=min{||f||:rho_b(f)<=t} (infinity if empty). Then
+$$
+\mathcal R_H(A_k,D_d)=
+\max_{b\in B_d}\inf_{t\ge0}\{t^2+m_b(t)^2/k\}.
+\tag{G440d}
+$$
+For finite k the original force minimum is attained; substituting its t=rho_b(f) proves equality with the infimum. Taking the worst M first as in G440c is an upper bound, not a justified exchange of min and max.
+
+For 0<alpha<=1 set beta=2alpha/(1+alpha). The following are equivalent:
+$$
+\boxed{\begin{aligned}
+&d-\lambda(k)=O(k^{-\alpha}),\\
+&(\sqrt{D_d[u]}-1)_+\le L\|Cu\|^\beta
+\quad(u\in H,\ \|u\|=1),\\
+&M(\epsilon)=O(\epsilon^{-(1-\alpha)/(2\alpha)})
+\quad(\epsilon\downarrow0).
+\end{aligned}}\tag{G440e}
+$$
+For alpha=1 the third condition is equivalently M(0)<infinity. Proof of necessity of the middle condition: write r=||Cu|| on the unit cone sphere. For every k>=1,
+$$
+D_d[u]-1\le k r²+A_*\|G\|k^{-\alpha}
+$$
+for a positive rate bound A_*. For small r>0 optimize at k=(alpha A_*||G||/r²)^(1/(1+alpha)); the resulting upper bound is
+$$
+(1+\alpha)\alpha^{-\alpha/(1+\alpha)}
+(A_*\|G\|)^{1/(1+\alpha)} r^{2\alpha/(1+\alpha)}.
+$$
+For r=0 take k->infinity. Large r are covered by bounded D_d. Since sqrt(t)-1<=(t-1)/2 for t>=1 this gives the middle condition. Conversely D_d[u]-1<= (sqrt(||D_d||)+1)L r^beta whenever the left side is positive. Maximize the resulting upper bound minus k r² explicitly in r>=0; for 0<beta<2 the maximum of a r^beta-k r² is a(1-beta/2)(a beta/(2k))^(beta/(2-beta)). The index quotient denominator is >=1 and hard fields give eta>=0. G440a transfers the order, with beta/(2-beta)=alpha.
+
+For beta<1, G440b and the middle condition give M(epsilon)<=beta L^(1/beta)(1-beta)^((1-beta)/beta) epsilon^(-(1-beta)/beta) by maximizing (L r^beta-epsilon)_+/r. If beta=1, M(0)<=L. Conversely G440c with epsilon proportional to k^-1/(1+2p), p=(1-alpha)/(2alpha)>0, proves eta=O(k^-alpha). For p=0 bounded M(epsilon) as epsilon->0 gives M(0)<infinity directly from G440b and then the same inverse rate. Thus the geometry-independent exact exponent relation for the static force radius is
+$$
+\boxed{p=\frac{1-\alpha}{2\alpha},\qquad \alpha=\frac1{1+2p}.}\tag{G440f}
+$$
+This is an order equivalence, not a claim that either asymptotic power or its sharp coefficient must exist. It covers arbitrarily slow rates consistent with G406 and gives a static alternative to G425/G437's actual-reaction tests. For example an observed/proved force-certificate growth M(epsilon) of exact order epsilon^-1/2 corresponds to the upper spectral rate k^-1/2 and rules out any larger upper exponent (but need not imply a sharp equivalent). The force radius is a worst-forcing virtual certificate and its exponent p is not the critical reaction exponent of G425.
+
+## 147. Separate channel exponents and uniform structural families (G441; stage 836)
+
+Keep G440's assumptions with any fixed finite number m of groups of linear port channels C_j (including normal and two simple shear groups); C is their stack. Give each group its own multiplier k_j>=1, set r_j=||C_j u|| on the reference unit cone sphere, and choose arbitrary 0<alpha_j<=1. Put beta_j=2alpha_j/(1+alpha_j). The hard ceiling d uses ALL these groups simultaneously. Then
+$$
+\boxed{\begin{aligned}
+&d-\lambda(k_1,\ldots,k_m)=
+O\left(\sum_{j=1}^m k_j^{-\alpha_j}\right)
+\quad\text{uniformly in all }k_j\ge1\\
+&\Longleftrightarrow\
+(\sqrt{D_d[u]}-1)_+\le
+\sum_{j=1}^m L_j r_j^{\beta_j}
+\quad(u\in H,\ \|u\|=1).
+\end{aligned}}\tag{G441a}
+$$
+For necessity the target inequality gives D_d[u]-1<=sum_j(k_j r_j²+A_j||G||k_j^-alpha_j). Optimize each k_j independently by the G440e formula. At zero r_j take its k_j to infinity. If any r_j exceeds its small-r cutoff, boundedness of D_d directly bounds the left side by a constant times that term. This gives the static bound with finite constants L_j. For sufficiency multiply the static bound by sqrt(||D_d||)+1 and independently maximize each a_j r_j^beta_j-k_j r_j². The index excess is bounded by the sum of those maxima since A_K[u]>=1 on the unit sphere; G440a transfers it to the load. This is uniform in arbitrary relative speeds and requires neither shear elimination nor independent observation ranges, nor a local contact model. It is not a sum of leading coefficients.
+
+There is an exact static force-box version valid for any epsilon>=0 and nonnegative numbers M_j:
+$$
+\boxed{\begin{aligned}
+&\forall b\in B_d\quad\exists(f_1,\ldots,f_m),\
+\|f_j\|\le M_j,\
+\left\|\Pi_H\left(b-\sum_j C_j^* f_j\right)\right\|\le1+\epsilon\\
+&\Longleftrightarrow\
+\sqrt{D_d[u]}\le 1+\epsilon+\sum_j M_j r_j
+\quad(u\in H,\ \|u\|=1).
+\end{aligned}}\tag{G441b}
+$$
+Apply the same closed convex sum separation as in G440b, with the independent force balls; their support functions add. In particular eta<=2epsilon+epsilon²+sum_j M_j²/k_j by G439. For a general positive definite K, the corresponding force ellipsoid f^T K^-1 f<=M² has support M||K^(1/2)Cu||; use this support in the same separation. No inverse of a singular observation Gram matrix is used.
+
+Equivalences G440e and G441a also hold UNIFORMLY over a family of structures or installed layouts (including varying finite count and rank), provided the number of groups m is fixed, the positive-reference normalizations have uniform bounds on ||R|| and ||G||, the finite positive hard ceilings are bounded above, and the cone-coercivity constants c have a common positive lower bound. If d=0 for some members treat their zero deficits separately (the static left side is then zero because D_0=R<=I). Proof: all estimates just used depend only on these bounds, the rate constants or the static constants and exponents; no minimum singular value of C occurs. For necessity the large-r cutoff argument uses the uniform bound on D_d and does not require bounded port rank or an upper bound on ||C||. For sufficiency the uniform transfer uses the upper bound on d(1+||R||/c). This is a count-uniform CRITERION, not proof that the actual physical varying-count family satisfies the required static estimate or uniform coercivity. Moving footprints, vanishing weights, rigid rank changes and design-dependent prestress must be checked, not hidden in the normalization.
+
+## 148. Uniform contact refinement even at infinite connector stiffness for fixed layout (G442; stage 837)
+
+Use G439's positive reference, fixed finite port groups C_j, fixed prescribed G, and any nested weakly closed convex homogeneous outer cones H_l decreasing to H (for example finite dual contact tests as in G387). For any k=(k_1,...,k_m) in the COMPACT extended orthant [0,infinity]^m, define the index I_l(s,k) of G385 on H_l with hard equality C_j u=0 whenever k_j=infinity. Finite k_j contribute their usual nonnegative energy including zero. Define I(s,k) on H analogously. A zero feasible cone has index zero. For any S<infinity,
+$$
+\boxed{\sup_{\substack{0\le s\le S\\ k\in[0,\infty]^m}}
+|I_l(s,k)-I(s,k)|\longrightarrow0.}\tag{G442a}
+$$
+This strengthens G387's bounded-soft-stiffness uniform convergence for a FIXED observation map. No pressure modulus, strict target stability or finite active contact area is assumed.
+
+Proof of continuity on the compactified parameter set (topology k_j/(1+k_j) in [0,1]). For either any fixed H_l or H, take a converging sequence of (s,k). Normalize maximizers in the corresponding finite-penalty unit ball, with hard equalities for infinite groups. Their E0 norms are <=1; weak subsequences exist. If a limiting multiplier is infinite, its observed coordinate tends to zero (already zero when hard; otherwise bounded by k_j^-1/2). At finite limiting multipliers, weak lower semicontinuity of the reference norm and convergence of finite-dimensional observations give a limiting admissible unit-ball field. Compact D_s and its norm-continuity in s give convergence of the numerator, proving the upper semicontinuity. For the lower semicontinuity test any field feasible for the limiting hard equalities. Its observations in those channels are exactly zero regardless of the nearby multipliers. Every other channel is eventually finite and its work converges. Rescale to the nearby unit ball if needed. Taking the supremum proves continuity, including the zero-cone case.
+
+For fixed parameters, I_l decreases to I by the compact-numerator weak limit argument on nested cones (all hard equalities fixed). Since these continuous functions decrease to a continuous function on a compact domain, Dini's theorem gives uniform convergence; alternatively choose a violating sequence of parameters, take a compact cluster point, and compare with each fixed outer cone before passing l->infinity. This also handles simultaneous contact and stiffness limits in any order for the index, but gives no quantitative mesh rate.
+
+If the compact geometric numerator is truncated by G386, retain all R and use a certified eigenvalue tail delta_m=s lambda_{m+1}(G). The error bound in G386 holds with hard channels and all stiffness multipliers because the denominator is >=||u||². Thus the contact and spectral truncations converge jointly and uniformly in all stiffness multipliers for this fixed layout. A finite contact/finite spectral Gram evaluation may impose every designated hard channel exactly, as in G386b. Uniform ABSOLUTE index convergence does not resolve a deficit tending to zero relatively, nor imply convergence of asymptotic coefficients obtained by hardening at fixed contact resolution.
+
+For the actual normalized loads, assume in addition the G440 coercivity and a finite hard d. Then B+||C.||² is uniformly coercive on H_l for all sufficiently large l. Otherwise take unit fields u_l in nested H_l with B[u_l]+||Cu_l||²->0; a weak cluster point belongs to H with both terms zero, hence is zero. The gap off ker B and finite-dimensional ker B force strong norm convergence to zero, contradiction. For k_j>=1, including infinite, the installed load on each cone is <=d by a hard H trial; normalized minimizing fields are therefore uniformly bounded. Compact G preserves normalization, weak limits respect limiting hard channels, and the finite penalties and B are lower semicontinuous. Hard-feasible fixed trials give the reverse limit when the multipliers vary. Consequently the load functions are continuous on [1,infinity]^m for all sufficiently large l and H, increase pointwise to the true load by nested-cone compactness, and converge uniformly there by the same compactness argument:
+$$
+\boxed{\sup_{k\in[1,\infty]^m}
+|\lambda_{H_l}(k)-\lambda_H(k)|\longrightarrow0.}\tag{G442b}
+$$
+This is again absolute load error only. The fixed layout and prescribed G are essential to this proof.
+
+## 149. Exact counterexample to uniform refinement over moving hard layouts (G443; stage 838)
+
+The fixed observation map in G442 cannot simply be replaced by a compact norm-continuous dictionary of changing ports and unbounded stiffness. Consider the following exact finite-dimensional counterexample (not a physical plate). Use V=R³, B=I, G=diag(1,0,1/2), R=0, H_l={x>=0, |y|<=x/l, z arbitrary}, H={x>=0,y=0,z arbitrary}. These closed convex homogeneous cones decrease to H. Let the one scalar linear observation depend continuously on q in [0,1] by C_q(x,y,z)=y-qx. The true hard cone for q>0 has x=y=0, hence hard load d=2; for q=0 it has first load 1. For s=1 and finite k, on H
+$$
+\mathcal R_H(I+k C_q^* C_q,G)
+=\max\{(1+kq²)^{-1},1/2\}.
+$$
+Choose q_l=1/(2l), k_l=4l² (all finite). Then the exact index is 1/2. The outer cone contains (1,q_l,0), with C_q_l=0, so its index is at least 1/(1+q_l²). Therefore
+$$
+\boxed{\liminf_{l\to\infty}
+[\mathcal R_{H_l}(I+k_l C_{q_l}^* C_{q_l},G)-
+\mathcal R_H(I+k_l C_{q_l}^* C_{q_l},G)]\ge1/2.}\tag{G443}
+$$
+Even uniform positive B and a compact continuous family of ports do not suffice. The load version likewise fails: the true load is 2 on that sequence and the outer trial has quotient 1+q_l². This example does not invalidate G442 for any single fixed q. Uniform design/count convergence at hard stiffness needs additional uniform geometry/compatibility or a separate construction. G441's uniform static rate criterion applies when its hypotheses and static bound hold, but does not automatically supply such contact approximation control.
+
+## 150. Status after G443 (stage 838)
+
+G439 gives an exact force-coordinate projection criterion for full cone stability at all targets, including poles and arbitrary independent linear normal/shear stiffnesses, and a hard-limit force infimum that need not attain. G440 replaces soft critical-mode reaction estimates by an equivalent static approximate force-certificate criterion, with explicit order conversion. G441 characterizes different channel exponents uniformly in their relative speeds and supplies a structure/count-uniform criterion under stated uniform energy and static bounds. G442 proves uniform absolute contact/spectral refinement over the complete stiffness orthant, including hard channels, for a fixed layout. G443 proves why this uniformity cannot be inferred for moving layouts. These results do not depend on a homogeneous contact-tip assumption, nor solve the actual static modulus, global optimal layout, sharp mixed coefficient or physical count-uniform bounds. G434–G436 remain conditional local-to-global results. No universal elementary closed form for arbitrary contact is claimed. The small exact algebra checks in the accompanying script were executed; no full regression, FE, independent continuum audit, or reference/folded benchmark evaluation. The journal scope is unchanged.
