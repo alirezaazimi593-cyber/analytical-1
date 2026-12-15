@@ -379,3 +379,7 @@ Continuous finite-shear uniqueness is now proved under force-transfer injectivit
 
 Exact hard reaction and coupled gap equations no longer require proportional eccentricity. The remaining structural obstruction is regularity of Delta div(unaveraged slip) under the ORIGINAL full averaged hard dictionary; do not equate averaged with pointwise zero slip. Use G365–G368 to investigate finite-footprint compatibility and measure regularity on the permitted interval, then recover actual mechanical residual/traces, physical transition and sharp count/shear laws. Folded networks need separate kinematics. G369 provides strong convergence of bounded quadratic dual work for limit arguments.
 
+## After G375 (stage 651)
+
+The original rectangular averaged hard dictionary now has an exact phase reduction and closed coupled flexibility. Arbitrary-eccentricity bilateral periodic normal measures have no singular continuous part; common-footprint forests are included. Unilateral contact requires control of the explicit cross-contact measure Lambda in G373–G374, particularly its singular transverse part. Also determine seam matching, actual mechanical exposure and transition, and sharp full-dictionary count/shear recovery. General footprint dictionaries and folded/cyclic geometry remain separate extensions.
+

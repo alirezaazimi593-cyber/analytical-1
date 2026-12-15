@@ -1056,3 +1056,7 @@ G356–G363: exact finite-shear force identification and continuous uniqueness (
 
 G364–G369: exact hard distributed reaction without proportional eccentricity, corrected-moment regularity and weak exposure reconstruction, closed effective rigidity and slip-divergence criterion, coupled co-oriented network matrix elimination, and strong quadratic dual convergence. See [Normal–shear §§57–63](GENERAL_NORMAL_SHEAR_SATURATION.md). Stronger row/area regularity for the actual averaged hard dictionary remains open.
 
+## 33. Exact averaged-slip phase reduction and coupled measure structure (G370–G375)
+
+G370–G375: exact rectangular hard-slip nullspace, periodized force equilibrium, closed positive phase-coupled flexibility and local transverse exposure regularity, exclusion of singular continuous normal mass for arbitrary eccentricities in the bilateral class, explicit unilateral cross-contact obstruction, coupled density/jump recovery and common-footprint forest extension. See [Normal–shear §§64–69](GENERAL_NORMAL_SHEAR_SATURATION.md). No unconditional arbitrary-eccentricity unilateral structure theorem or sharp count law is claimed.
+

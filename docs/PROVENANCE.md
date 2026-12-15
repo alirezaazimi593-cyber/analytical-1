@@ -321,3 +321,7 @@ G356–G363 derive from G329/G337–G345/G353–G355, two-sided membrane station
 
 G364–G369 derive from G329/G337–G344/G352/G359–G360, exact pointwise shear-invisible virtual work, isotropic membrane divergence, logarithmic measure potentials, weak product identities, finite-dimensional incidence projections, Sherman–Morrison/Woodbury, and the dual energy equality with compact geometric work. SymPy returned zero for the single-edge inverse-matrix agreement and 1D product-rule difference; positive denominator factored explicitly. No FE, fitted data or independent validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
 
+## Averaged-slip phase reduction from 9e3abcaf59427ef968b025c80158080f4df785c6
+
+G370–G375 derive from G338/G341/G344/G364–G369, moving-average differentiation, compactly supported reaction periodization, orthogonal projections, local biharmonic measure potentials and the standard BV diffuse level-set locality (Ambrosio–Fusco–Pallara Prop. 3.92, chapter DOI 10.1093/oso/9780198502456.003.0003). The coupled Gram positivity argument is derived explicitly in [normal–shear §§64–69](GENERAL_NORMAL_SHEAR_SATURATION.md). No new empirical data, FE or independent validation.
+

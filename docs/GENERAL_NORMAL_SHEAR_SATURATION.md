@@ -1534,3 +1534,137 @@ Consequently for EVERY bounded bilinear form Q_b on V, integral Q_b[u]dnu_j -> i
 
 The proportional-eccentricity restriction is now removed for the exact hard distributional equilibrium of two plates. G364–G366 supply an energy-controlled distributed force, uniform corrected-moment regularity and a weak exposure reconstruction with an exact jump formula. G367 identifies the precise additional quantity Delta div(unaveraged slip) that prevents the stronger scalar structure theorem from following automatically, and gives effective rigidity and a sufficient regularity criterion for the arbitrary-eccentricity hard row/area decomposition. G368 extends the exact coupled local equations to co-oriented networks using incidence/eccentricity matrices and a pseudoinverse; contact representation and admissible local variations are essential. G369 establishes general strong convergence of quadratic dual work and justifies passing the weak reconstruction to the hard limit. The original finite-footprint hard constraint is retained; the pointwise-hard special case is distinguished, not substituted. The regularity of unaveraged slip divergence for the actual full overlap, finite physical transition load, sharp joint count/shear recovery, and folded geometry extension remain open. Symbolic algebra checked the single-edge effective rigidity and the one-dimensional product-rule specialization; no FE, full numerical run, fitted parameters, experiments or independent proof audit. Journal manuscript unchanged.
 
+## 64. Exact nullspace of the full rectangular hard dictionary (G370; stage 636)
+
+Retain the G364–G369 model with both active tangential directions, arbitrary constant isotropic plate coefficients and eccentricities, periodic longitudinal coordinate x in T_L, all transverse port centers in I=[a,b] with a<b, and fixed rectangular footprint half-widths h,c>0, 2h<L. Its full physical coverage J=[a-c,b+c] is strictly interior to the common overlap (fixed positive clearance). Both physical longitudinal edges remain free. The normal dictionary is the full T_L times I, and the hard tangential dictionary is the same; this is not the hard constraint at only the purchased normal ports. Use dA=dx/L dy and the no-half energy convention. Below the word bilateral means absence of unilateral normal contact (lambda=0), not a zero-gap constraint. In the unilateral case retain the G337 opening lift and finite contact measure. We do not impose pointwise hard slip.
+
+Write t=v1-v2-e1 grad w1-e2 grad w2 in H¹ on the common overlap. For any longitudinal Fourier mode m, k_m=2 pi m/L, chi_m=sinc(k_m h), the hard constraint is precisely
+$$
+\chi_m\int_{y-c}^{y+c}t_m(Y)dY=0\quad (y\in I).
+$$
+Let O be the orthogonal longitudinal Fourier projection onto observable modes chi_m !=0 and P_0=I-O onto the invisible modes (P_0 in this section is not a rigid-mode form). If alpha=2h/L is irrational, O=I. If alpha=p/q in lowest terms, P_0=P_q-P_mean, where P_q is averaging the q shifts jL/q and P_mean is the full longitudinal mean. Hence both O and P_0 extend boundedly to each L^p, Sobolev space used below, and finite signed measures; there is no small-divisor inversion. In particular, the zero mode is observable.
+
+Set T=2c, A_0=a-c, B_0=b+c. Differentiation of the moving integral in y gives (Ot)(x,y+T)=(Ot)(x,y) on A_0<y<B_0-T, in H¹. Conversely this periodicity and zero mean on the first period give the moving integral zero everywhere on I. Thus
+$$
+\boxed{Ot\text{ is the restriction to }J\text{ of an }H^1(\mathbb T_L\times\mathbb T_T)
+\text{ field with zero transverse mean; }P_0t\text{ is unconstrained by averaging}.}\tag{G370}
+$$
+To see the extension, restrict to the first period and use equality of its two traces (which follows from the shift identity and H¹ continuity into L²_x); repeat by translation, including the final partial period. This applies even when b-a<T. For q=div t (scalar, distinct from the denominator q in the preceding rational-width sentence), Oq is the restriction of an L² periodic field with zero transverse mean, since both x differentiation and the periodic y derivative preserve this property. No smoothness of q follows from periodicity alone. Conversely the conclusion about q alone does not imply the entire vector hard constraint; G370 is the exact constraint on t.
+
+## 65. Folded reaction equilibrium without a port multiplier (G371; stages 637–638)
+
+Use the actual distributed hard reaction R in H^-1 from G364; its support in the common overlap is contained in T_L times J, because every membrane test supported outside that closed coverage is invisible. If a smooth relative membrane test is in the invisible longitudinal modes, it is hard-compatible everywhere. If it is observable and equals a smooth T-periodic field of zero transverse mean on J, it is also hard-compatible. Such tests extend into the physical overlap by a smooth cutoff identically one on a neighborhood of J; the clearance makes this possible. The latter cutoff is not applied inside J. By stationarity, their reaction work vanishes. Consequently P_0 R=0, and the distributional periodization of R onto T_L times T_T is independent of the transverse phase:
+$$
+\boxed{\mathfrak P_T R(x,z)=F(x),\qquad P_0F=0,\quad F\in H^{-1}(\mathbb T_L;\mathbb R^2).}\tag{G371a}
+$$
+Here periodization is the pushforward under y mod T after the extension by zero in the transverse coordinate (well-defined since R vanishes off the interior compact coverage); equivalently test against a smooth periodic function times the cutoff. The transverse-independent value is F=(1/T) times the pushforward integrating y, in the convention dx/L dz on the phase cylinder. Its H^-1_x bound follows by testing R against a vector x-function in H¹_x times the fixed cutoff. Annihilation of every zero-transverse-mean observable test and of all invisible tests proves the identity, including any reaction supported on the endpoints of J. In particular no assumption that R is a finite measure is used.
+
+Partition the phase circle at the images of A_0 and B_0 (at most two points). On each open phase interval U the number n of transverse copies y_j(z)=z+jT in the interior of J is constant; use any local real phase coordinate and enumerate these copies. It is at least one. Write v_j(x,z)=v(x,y_j(z)) for fields, with the corresponding pullbacks for measures. Since Oq is periodic on J, its copies coincide. Periodization commutes with distributional differentiation, and on U the periodized div R is just the sum of its n copies. Set H_u=l1/D1-l2/D2, B_e=e1 l1/D1+e2 l2/D2, l_i=N_i w_i,xx, f=lambda-g xi_h as before, and S,zeta from G367. Use G367a, namely S div R=Delta q+zeta f-B_e. With C_F(x)=partial_x F_x(x) (F_x is the longitudinal component), we obtain the exact equations on U
+$$
+\boxed{
+\begin{aligned}
+\Delta (P_0 q_j)&=-\zeta P_0f_j+P_0 B_{e,j},\\
+\Delta (Oq)_j&=\frac{S}{n}C_F-\frac{\zeta}{n}\sum_{k=1}^n O f_k+\frac1n\sum_{k=1}^n O B_{e,k}.
+\end{aligned}}\tag{G371b}
+$$
+Here Delta=partial_x²+partial_z² in every translated sheet; C_F is transverse independent, has zero longitudinal mean, and belongs to H^-2_x. There are no additional seam terms on the OPEN phase intervals. No conclusion across a seam is made by these formulas, and the physical boundary conditions on the original plates are unchanged. This gives a direct evaluation of Delta q from the actual hard constraint, up to one transverse-independent longitudinal distribution determined by global equilibrium.
+
+## 66. Closed phase-coupled flexibility, local gap regularity and exposure equation (G372–G373; stages 639–643)
+
+On U define a projection \mathcal T on stacks of n functions of x (and by the same averaging on measures) by
+$$
+(\mathcal T v)_j=P_0 v_j+\frac1n\sum_{k=1}^n O v_k .
+$$
+It is the orthogonal projection in the direct-sum L²(dx/L) space onto all invisible modes plus the observable modes common to the n copies. Indeed P_0 O=0 and both longitudinal projections are self-adjoint idempotents; averaging the copy coordinates is another commuting orthogonal projection. Define
+$$
+J_*=\frac1{D_r}-\frac{\zeta^2}{S}=\frac1{D_{\rm eff}}>0,\qquad \kappa=\frac{\zeta^2}{S}\ge0,\qquad
+\mathcal J=J_* I+\kappa\mathcal T .
+$$
+Substitute G371b into Delta²g=J_* f-H_u-(zeta/S)Delta q+(zeta/S)B_e (G367). In stack notation,
+$$
+\boxed{\Delta^2\mathbf g=\mathcal J\mathbf f+\mathbf L-\frac{\zeta}{n}C_F\mathbf1,\qquad
+\mathbf L=-\mathbf H+\frac{\zeta}{S}(I-\mathcal T)\mathbf B_e.}\tag{G372a}
+$$
+Here L is L² on each phase patch; J is a constant bounded positive operator in x and copy coordinates, explicitly defined even at rational widths. Its inverse and exact spectral bounds are
+$$
+\boxed{\mathcal J^{-1}=D_{\rm eff}(I-\mathcal T)+D_r\mathcal T,\qquad
+D_{\rm eff}^{-1}I\preceq\mathcal J\preceq D_r^{-1}I.}\tag{G372b}
+$$
+These identities follow by splitting into the two orthogonal projection spaces. They are a local phase-coupled constitutive flexibility for the actual averaged hard problem, not a replacement for the full structural eigenproblem. The unobserved longitudinal modes have the original relative rigidity D_r. Observable copies with zero sum have effective rigidity D_eff; their common mode has rigidity D_r. If n=1, T=I and the relative flexibility is exactly 1/D_r on this patch, still with the transverse-independent reaction term. No assertion that shear has no global effect follows.
+
+Regularity: on any compact subinterval of U, solve the zero-longitudinal-mean periodic equation partial_x^4 v_F=-(zeta/n)C_F on T_L. Its Fourier series is v_F,m=-(zeta/n)C_F,m/k_m^4 for m!=0, zero for m=0. Since C_F is H^-2_x this is H²_x with a norm controlled by the original energy. View v_F as independent of z on each copy. Then Delta²(g_j-v_F) is a finite measure plus L² density, since T maps finite measures boundedly. The localized biharmonic fundamental-solution argument of G339 gives g_j-v_F in W^{3,p}_loc, 1<p<2, uniformly for bounded-energy critical fields with bounded normal and reaction mass on fixed compact phase subpatches. The x-only term v_F is C^{1,1/2} by the one-dimensional H² embedding (one may use any smaller Holder exponent). Thus g_j is C¹ locally and partial_z³g_j is L^p locally, although the full third x derivative of v_F need not be L^p. This is actual gap regularity for arbitrary eccentricity and the ORIGINAL averaged dictionary, away from the finitely many translated seam lines. The seam points of I comprise at most the intersections of I with A_0+T Z and B_0+T Z; they may carry atoms and require exterior matching for their weights.
+
+For the hard optimal dual nu, let phi_j(z)=integral int_TL g_j(x,z)^2 dx/L dnu. We keep the G338 hard uniqueness and translation symmetry, so each copied normal force is g_j(x,z) dx/L eta_j(dz), where eta_j is the translate of the transverse optimal measure eta, extended by zero outside I. Let
+$$
+M_{jk}(z)=\int \langle e_j g_j(\cdot,z),\mathcal J(e_k g_k(\cdot,z))\rangle_{L²_x{}^n}d\nu(u).
+$$
+Here e_j inserts a function in copy j; M is a continuous symmetric matrix locally, by the uniform regularity or uniform H²-to-C^0 continuity of the fields on the original strip. Its key bound is
+$$
+\boxed{M(z)\succeq J_*\operatorname{diag}(\phi_1(z),\ldots,\phi_n(z)).}\tag{G373a}
+$$
+Indeed the quadratic form on a vector r is integral <(r_j g_j)_j,J(r_j g_j)_j>dnu. Define a vector of signed transverse contact-work measures by
+$$
+\Lambda_j(dz)=\int_{\mathcal H_t}\int_{\mathbb T_L}g_j(x,z)(\mathcal J\boldsymbol\lambda)_j(dx,dz)d\nu(u).
+$$
+The direct J_* term vanishes by local contact complementarity; the phase coupling term need not vanish. If the choice of contact reactions is not measurably parametrized, use instead the distributional difference obtained by subtracting the normal-force and lower-order terms in the equation below field by field; its uniformly bounded measure representation gives the same integrated signed measure through weak measurability of those terms. For a chosen measurable reaction one can use the displayed formula literally. There is no need to assume uniqueness of contact multipliers. In the bilateral case Lambda=0.
+
+The exact longitudinally averaged exposure equations are
+$$
+\boxed{D_z^4\boldsymbol\phi=\mathbf F_{\rm reg}(z)dz-2M(z)\boldsymbol\eta+2\boldsymbol\Lambda.}\tag{G373b}
+$$
+For completeness F_reg,j is the integral over dual fields and x of
+$$
+8g_{j,z}g_{j,zzz}+6g_{j,zz}^2-4g_{j,xx}g_{j,zz}-2g_{j,xx}^2+2g_j L_j
+$$
+plus the density -(2zeta/n) integral <C_F,g_j(.,z)>_x dnu. The last duality is H^-2_x,H²_x, defined a.e. z, not the multiplication of arbitrary distributions. Derivation: differentiate g_j² four times in z, substitute G372a for Delta²g_j, and integrate the mixed and pure x derivatives against g_j by parts twice in x. To justify all steps, mollify locally in both coordinates, test in z by a compact smooth function and pass to the limit. H² convergence and uniform g convergence justify testing the measure loads; g_z converges uniformly locally (the x-only part has zero z derivative), g_zzz in L^p, the Hessian terms converge in L¹, and the transverse-independent C_F term pairs with L²_z H²_x convergence. Equivalently apply the weak H² product identity of G366. F_reg is locally L¹; in fact locally L^p_z for each 1<p<2: the regular part has third derivatives in L^p and second derivatives in all finite L^r (choose the local regularity exponent closer to two), and the x-only second derivative is L²_x independent of z; Cauchy–Schwarz in x bounds cross products. The C_F pairing is L²_z. Bounds are uniform on fixed compact phase subpatches for bounded-mass duals and fixed mechanical parameters, but not asserted uniform to the seams. With contact, measurability of Lambda in the weak sense follows directly from G373b before integration: its fieldwise pairing against smooth z-tests equals the other measurable expressions (C_F is linear in the membrane stress), and the uniform measure bound extends the pairing to continuous tests.
+
+Since the RHS is a finite measure locally, each phi_j is C² with locally Lipschitz second derivative and BV third derivative on U. This statement now holds even for nonproportional eccentricity, for the original hard averaging and for both contact conventions on these open phase patches. It is stronger than G366's corrected-flux regularity but does not give global C² across seams.
+
+## 67. Exclusion of singular continuous optimal normal mass by matrix positivity (G374; stages 644–647)
+
+Assume first the bilateral problem (lambda=0), with strict feasibility, full hard dictionary and G338 uniqueness as above. No symmetry of material constants or proportionality of eccentricities is imposed. On each phase patch, eta_j is supported where phi_j=1 and within the allowed I in the original coordinate; phi_j<=1 on that allowed interval. Exclude the finitely many phases of allowed interval endpoints (a,b) as well as the coverage seams; for this rectangle those endpoint phases are A_0+c and B_0-c mod T, so at most four phase points total. They have no mass for any nonatomic measure. On the remaining open phase patches every copy is either entirely permitted or not permitted. Work on compact interior subintervals and exhaust them.
+
+Let omega=sum_j eta_j^sc be the positive common singular continuous dominating measure of the copied normal measures; let r_j=d eta_j^sc/d omega>=0, sum r_j=1 omega-a.e. In each copy, all but countably many points of supp eta_j in the permitted interior are bilateral accumulation points. There phi_j'=phi_j''=0 and both traces of phi_j''' are zero, by the G341 Taylor argument. The diffuse BV derivative of phi_j''' gives zero mass to that level set of its precise representative (Ambrosio–Fusco–Pallara, Functions of Bounded Variation, Prop. 3.92). Hence the singular continuous part of D⁴phi_j vanishes on {r_j>0}, omega-a.e. In particular the density of D⁴phi_j with respect to omega is zero wherever r_j>0. From G373b with Lambda=0 and the absolute continuity of F_reg dz,
+$$
+(Mr)_j=0\quad\text{where }r_j>0,\qquad
+0=r^T M r\ge J_*\sum_j\phi_j r_j²=J_*\sum_j r_j²>0
+$$
+if omega is nonzero. Here the equality phi_j=1 on r_j>0 is crucial; off-diagonal entries of M need not have any sign. This contradiction proves
+$$
+\boxed{\eta^{sc}=0,\qquad \eta=\rho(y)dy+\sum_j k_j\delta_{y_j}.}\tag{G374a}
+$$
+The finite excluded seam and endpoint phases cannot carry nonatomic mass, so exhaustion gives the global result on I. The density is nonnegative and L¹ globally, locally L^p, 1<p<2, away from the finite seam/endpoint set as follows also from G375. No global L^p bound near the seams, finite row count or actual support selection is proved. This extends G341 to arbitrary unequal plate stiffness and arbitrary eccentricities in the bilateral periodic rectangular case, without substituting a pointwise hard constraint.
+
+For the unilateral problem the same proof gives an exact necessary balance, not a contradiction in general. Decompose Lambda relative to omega and put ell=dLambda/domega. On r_j>0 the equations imply (Mr)_j=ell_j; hence
+$$
+\boxed{r^T\ell=r^TMr\ge J_*\sum_j r_j²\ge J_*/n\quad\omega\text{-a.e.}}\tag{G374b}
+$$
+This is a necessary contact-mediated work condition for any singular continuous normal mass on a phase patch. In particular if the projection of every relevant contact measure to the transverse coordinate has no singular continuous part there (or more generally the coupling work Lambda has no singular continuous component), omega must vanish. More generally it suffices that r^T ell<=0. No such contact regularity or sign is presumed in the actual unilateral model. The direct contact work cancels but the coupled work g_j (T lambda)_j generally does not. Thus G374a is not yet an unconditional theorem for arbitrary-eccentricity unilateral contact.
+
+## 68. Closed active-set density and atomic recovery; forest extension (G375; stages 648–650)
+
+Under the bilateral hypotheses of G374, on an open phase patch let \mathcal A(z)={j:rho_j(z)>0} at Lebesgue-a.e. point, where rho_j are the copied densities. BV locality as above gives D⁴phi_j's absolutely continuous density zero almost everywhere on this set. The matrix M_AA is positive definite with eigenvalues >=J_*, because all corresponding phi_j=1. The exact local density law is
+$$
+\boxed{\boldsymbol\rho_{\mathcal A}=\tfrac12 M_{\mathcal A\mathcal A}^{-1}(\mathbf F_{\rm reg})_{\mathcal A},\qquad \rho_j=0\ (j\notin\mathcal A).}\tag{G375a}
+$$
+This implies the local L^p bound for rho on compact phase subpatches. Likewise at any phase z_0 not excluded as a seam or endpoint, let \mathcal B index the copies carrying positive atomic weights k_j. If Delta_3 phi_j=phi_j'''(z_0+)-phi_j'''(z_0-), then from G373b
+$$
+\boxed{\mathbf k_{\mathcal B}=-\tfrac12 M_{\mathcal B\mathcal B}(z_0)^{-1}(\Delta_3\boldsymbol\phi)_{\mathcal B}.}\tag{G375b}
+$$
+The full jump equations also hold on the inactive copies, which can exhibit jumps due to the coupled forces. In the presence of contact replace F_reg by F_reg+2 Lambda_ac density in the density formula and Delta_3 phi by Delta_3 phi-2 Lambda({z_0}) in the atomic formula; the formulas apply on the specified active sets independently of whether a singular continuous component is present. These are inverse reconstruction identities given the actual dual fields, not a finite-dimensional solution of their global optimization. Normal measure positivity and full feasibility remain essential.
+
+The same phase mechanism and bilateral no-singular-continuous theorem extend to a co-oriented forest of n_p parallel plates on a common open overlap with independent membrane edge tests G344, a common periodic longitudinal coordinate, common fixed rectangular footprint and common full hard port interval I on every edge. Different stiffnesses, prestresses and arbitrary constant signed eccentricity matrix E are allowed. Use the A,D,C matrices of G368; normal measures and gaps are edge labelled. The entire union of footprints must have interior clearance and the full hard variation/strict reference hypotheses must hold. For a forest S_m is SPD and distributed edge forces R=A^dagger div Sigma exist in H^-1. Independent membrane tests via a constant right inverse of A^T establish G371a for every edge. Normal gaps on each edge can be tested independently using G344, so G338 gives unique hard measures, all longitudinally invariant. Put
+$$
+J_{\rm base}=A^TD^{-1}A,\quad K_c=A^TD^{-1}E S_m^{-1}E^TD^{-1}A,\quad J_m=J_{\rm base}-K_c\succ0 .
+$$
+Let the phase projection T act identically on each edge. From G368 and the same periodization of S_m r=Delta q+E^TD^{-1}(A f-l), the stack normal-load coefficient is
+$$
+\boxed{\mathcal J_{\rm net}=J_m(I-\mathcal T)+J_{\rm base}\mathcal T,\qquad
+\mathcal J_{\rm net}^{-1}=J_m^{-1}(I-\mathcal T)+J_{\rm base}^{-1}\mathcal T.}\tag{G375c}
+$$
+Matrices act on the edge coordinate, commuting with T. Explicit lower-order term is -A^TD^-1 l+A^TD^-1 E S_m^-1(I-T)E^TD^-1 l; the transverse-independent distribution is -(1/n)A^TD^-1 E C_F, with n the number of phase copies, and C_F=partial_x of the vector of periodized longitudinal edge forces. To verify, sum the observable equation for Delta q on U: its common copy equals S_m C_F/n - (1/n)sum O E^TD^-1(A f-l). In the invisible modes r=0 gives Delta q=-P_0 E^TD^-1(A f-l). Substitute into G368. This is exactly the single-edge G372 calculation with commuting constant matrices. Positivity bound is \mathcal J_net >=lambda_min(J_m) I, since K_c>=0. The x-only particular solution is constructed componentwise as above, yielding the same local exposure identity and regularity per edge and copy. Define M on the combined edge-copy index by the Gram formula of G373a; M>=lambda_min(J_m) diag(phi). Apply the G374 proof with omega the sum of all edge-copy singular continuous measures. Therefore every labelled hard optimal normal measure in this bilateral forest class has only row atoms and an absolutely continuous component; the density/jump formulas G375a,b use the enlarged Gram matrix. For unilateral contact the corresponding necessary balance G374b holds with J_* replaced by lambda_min(J_m) and n replaced by the total number of edge-copy coordinates. Cyclic graphs, unequal footprint periods or different port intervals do not automatically admit this common-phase projection; G368 remains the general local identity but the present positivity and regularity proof does not silently extend to those cases. Folded normals also need their own kinematics.
+
+## 69. Status after G375 (stage 651)
+
+G370 solves the exact rectangular averaging nullspace. G371 obtains periodized force equilibrium and evaluates the slip-divergence term on phase patches without inverting small Fourier multipliers or requiring a bounded port-force representation. G372–G373 give a closed positive phase-coupled flexibility and exposure equation, with local C² transverse exposure for arbitrary eccentricity away from finitely many seams. G374 closes the no-singular-continuous theorem for the bilateral periodic rectangular parallel-plate problem, and gives an exact necessary cross-contact-work condition in the unilateral problem. G375 supplies coupled density and atomic jump inversions and the common-footprint co-oriented forest extension. No claim of universal row count, physical transition load, uniform regularity across phase seams, sharp joint count/shear law or arbitrary-eccentricity unilateral no-Cantor theorem. The remaining contact-work obstruction is explicit. The existing equal/proportional eccentricity unilateral G341/G360 is unchanged. Proof uses exact translation identities, Hilbert projections, the existing measure-potential argument and standard BV diffuse locality (background https://doi.org/10.1093/oso/9780198502456.003.0003). No FE, full numerical execution, fitted data, experimental or independent mathematical validation; journal manuscript unchanged.
+
