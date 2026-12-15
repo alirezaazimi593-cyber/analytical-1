@@ -3089,3 +3089,150 @@ Here Delta_n=(1+k_n)^-1 and S_min=0,S_max=1 on the normalized hard set z_1²+z_2
 ## 133. Status after G429 (stage 824)
 
 New: local isotropic finite-measure biharmonic expansion with the exact logarithmic point-force coefficient and averaged shear/lower-order L² divergence remainder; sign of finite hard effective normal force, contact isolation when positive, absence of pressure atoms at finite stiffness in those interior disks, and a sufficient no-concentration criterion. General G-null shear-lift result: uniform reciprocal-shear expansion and bounds relative to the exact normal-only deficit at arbitrary joint speeds, additive expansion if the hard critical set has constant squared shear reaction, and a bounded scalar competition profile with an exact counterexample to universal additivity. The local point expansion requires finite punctured hard pressure and constant isotropic uncoupled bending in the disk; unequal rigidities and Poisson ratios allowed. It does NOT prove finite hard pressure, uniform soft force bounds, absence of limiting concentration or a sharp normal rate for the reference. G428–G429 retain arbitrary contact cones under the stated fixed-layout lift/coercivity hypotheses; normal-only optimization and the competition profile are not elementary closed forms. Averaged normal and arbitrary inclined/folded contact, layout/count-uniform bounds, actual reference/folded Green/reaction benchmarks, global placement, design-dependent prestress and G179–G224 recovery remain open. Journal unchanged. Small exact SymPy checks actually executed for biharmonic flux and sign, resolvent error and competing-branch envelope. No full regression, independent continuum audit, FE, physical interval evaluation or experiments.
+
+
+## 134. A physical local crack-contact solution with infinite pressure (G430; stage 825)
+
+The finite-pressure hypothesis of G426–G427 is not a consequence of the local isotropic plate equation, H² regularity and contact complementarity alone. Here is an exact mechanical local counterexample (not a global buckling eigenfield). Use a common interior disk D_1 in fixed nondimensional length and field units; two identical homogeneous isotropic KL sheets, bending rigidity D_s, the same Poisson ratio in (-1,1/2), uncoupled positive membrane energy, initially touching frictionless contact g=w_1-w_2>=0, and a single point-normal connector at its center p=0 with base weight a>0. Put D_r=D_s/2. Define polar angle 0<=theta<=2 pi measured from the positive horizontal ray. On the whole plane put
+$$
+g_*(r,\theta)=r^{3/2}(3\sin(\theta/2)-\sin(3\theta/2))
+=4r^{3/2}\sin^3(\theta/2).
+\tag{G430a}
+$$
+This continuous single-valued function is nonnegative, vanishes precisely on the positive ray including the origin, is C¹ there, and belongs to H² on bounded disks: away from the origin each piece is smooth, its first derivatives match on the ray, and its Hessian is O(r^-1/2). At zero its derivative is zero. No point evaluation of an arbitrary H² slope is used. Compute
+$$
+\Delta g_*=6r^{-1/2}\sin(\theta/2),\qquad \Delta^2 g_*=0
+$$
+off the ray. The Laplacian is continuous across the ray away from the origin; its angular derivative jumps from -3 r^-1/2 at 2 pi to +3 r^-1/2 at 0. Hence on the punctured disk
+$$
+D_r\Delta^2 g_* = 6D_r r^{-3/2}\,dr\ \text{on the positive ray}.
+\tag{G430b}
+$$
+Here dr is line measure along the ray, not area measure. The pressure is positive, supported on contact and has infinite mass at the tip. It satisfies the weighted moment for every power s>1/2. Also int_{D_R}|Delta g_*|²=36 pi R. For any compactly supported smooth test v on the plane the exact compensated distribution is
+$$
+\boxed{T_*(v)=\int_{\mathbb R²}\Delta g_*\Delta v
+=6\int_0^\infty \frac{v(s,0)-v(0)}{s^{3/2}}\,ds.}\tag{G430c}
+$$
+To prove it, integrate by parts on r>epsilon, splitting at the ray. The ray contribution is 6 int_epsilon^infinity v(s,0)s^-3/2 ds. At the inner circle the outward normal is -e_r; the boundary pairing (Delta g_*) partial_n v-v partial_n Delta g_* gives -12 epsilon^-1/2 v(0)+O(sqrt(epsilon)), since int_0^{2 pi} sin(theta/2)dtheta=4. This exactly subtracts the divergent constant 6 v(0) int_epsilon^infinity s^-3/2 ds. The volume integral on the deleted disk tends to zero by H² integrability. This proves G430c, including its sign and normalization. By G408 or the fixed-domain H² point continuity estimate the integral near zero converges absolutely and continuously on compactly supported H² tests in a fixed disk. Density extends the identity to H²_0 of any disk, with extension by zero. No finite scalar delta coefficient plus a locally finite positive pressure can represent this distribution; see G421.
+
+It is not merely a formal PDE field. Prescribe the outer displacement AND normal derivative traces of w_1=g_*/2 and w_2=-g_*/2 on D_1 (the disk is a local clamped-trace patch, not a change to the free longitudinal edges of the global reference). Require the actual contact inequality on the entire disk, and the hard central point gap g(0)=0. Take the membrane traces zero and allow all compatible H¹ membrane variations. Include simple linear shear channels exactly as in G293, with fixed L² averaging footprints in the disk and equal positive interface eccentricity magnitudes e: slip A_i[v_1-v_2-e grad w_1-e grad w_2]. These are the sign conventions of §1. All shear stiffnesses can be arbitrary nonnegative, including hard shear. In terms of mean m=(w_1+w_2)/2, slip is A_i[v_1-v_2-2e grad m]. It vanishes identically for m=v_1=v_2=0, independently of g. The elastic bending energy decomposes into the positive mean part and D_r times the isotropic gap bending form. Mean and membrane energy and shear work attain their common lower bound zero for these fields, for EVERY feasible gap. This constructs a genuine local two-sheet model including simple shear, with exact symmetry-induced decoupling in this example only; do not infer decoupling for the general model.
+
+Thus the local hard problem reduces to minimizing D_r times the isotropic gap bending energy on g=g_*+v, v in H²_0(D_1), g>=0, g(0)=0. For variations with zero clamped trace the bilinear Hessian pairing equals the Laplacian pairing even when the first argument is g_* (use compactly supported tests and density). The bending energy difference is exactly
+$$
+D_r(2T_*(v)+\|\Delta v\|_2²).
+$$
+For hard feasible v, v(0)=0 and v(s,0)>=0 on the positive ray because g_* vanishes there; outside the disk extend v by zero. Hence T_*(v)>=0. The squared Laplacian norm is coercive on H²_0, so g_* is the UNIQUE hard minimizer of the local gap energy. This is a full 2D local obstacle problem with prescribed nonhomogeneous outer trace, no geometric work in this patch problem, and not a normalized global buckling minimization. It rigorously refutes a purely local universal finite-pressure claim for the isotropic mechanics of G426. It does NOT prove that the rectangular free-edge reference has an infinite-pressure critical mode. The full structural prestress, external supports and spectral normalization may impose additional restrictions.
+
+## 135. Exact square-root hardening law for the local mechanical example (G431; stage 826)
+
+Keep all the local patch data of G430. Now replace the hard central normal equality by k_n a g(0)². Because the shear and mean/membrane energies minimize to zero at every gap, their exact inclusion does not change this patch's scalar value for ANY shear multiplier or already-hard shear. Define E_h to be the hard minimum bending energy and E(k_n) the local soft minimum total energy. They have dimensions of energy in the chosen scaling, NOT critical load or stress. The exact difference by the preceding gap reduction is
+$$
+E_h-E(k_n)=\sup_{v\in H^2_0(D_1),\ g_*+v\ge0}
+\{-2D_r T_*(v)-D_r\|\Delta v\|²-k_n a v(0)²\}.
+$$
+Existence and uniqueness of the soft gap minimizer follow from coercivity of the strictly convex quadratic on the affine clamped-trace space, weakly closed convex contact, and point continuity. Let L=sqrt(D_r/(k_n a)) in the fixed scales. Homogeneity g_*(L y)=L^{3/2}g_*(y) gives the bijective change v(x)=L^{3/2}V(x/L), with V in H²_0(D_{1/L}), extension by zero. Then T_*(v)=L T_*(V), ||Delta v||²=L||Delta V||² and k_n a v(0)²=D_r L V(0)². Consequently
+$$
+\boxed{E_h-E(k_n)=D_r L\,\mathcal C(1/L),\quad
+\mathcal C(R)=\sup_{\substack{V\in H^2_0(D_R)\\g_*+V\ge0}}
+[-2T_*(V)-\|\Delta V\|²-V(0)²].}\tag{G431a}
+$$
+Extend V by zero; contact then holds on the whole plane. C(R) is nonnegative, nondecreasing in R by zero extension. We next prove a positive finite limiting constant with explicit bounds, not assume a blow-up optimizer.
+
+Let q=V(0)>=0 and H=||Delta V||_2. On the entire positive ray V>=0. For any R'>0, t in (0,1), the affine-annihilating observation
+$$
+\ell(V)=V(tR',0)-(1-t)V(0)-tV(R',0)
+$$
+has homogeneous bending dual norm squared
+$$
+(R')² t(1-t)\mathsf H(t)/(4\pi),\qquad
+\mathsf H(t)=-t\log t-(1-t)\log(1-t).
+\tag{G431b}
+$$
+Indeed use the whole-plane biharmonic fundamental solution of G426 with the three point coefficients 1,-(1-t),-t. Their zeroth and first moments vanish, making the potential K grow at most logarithmically at infinity, Delta K=O(r^-2) and its first derivative O(r^-3). The logarithmic singularities of Delta K at the three points are square integrable. Distributional integration by parts gives int Delta K Delta V=ell(V) and int |Delta K|²=sum_{i,j} c_i c_j Phi(x_i-x_j); the latter follows by large-radius cutoff (boundary terms vanish by the stated decay) or regularizing the point kernels. Evaluating the pair distances gives exactly G431b; the log R' coefficient cancels. Density covers the compactly supported H² V. Thus Cauchy–Schwarz and V(R',0)>=0 give
+$$
+V(tR',0)-q\ge -tq-H R'\sqrt{t(1-t)\mathsf H(t)/(4\pi)}.
+$$
+Since -(1-t)log(1-t)<=t, the integral of the square-root factor against t^-3/2 dt on (0,1) is <=c_0=sqrt(3/pi): bound it by (4 pi)^-1/2 int_0^1 t^-1/2 sqrt(1-log t)dt, and use Jensen with normalized density (1/2)t^-1/2 whose mean of -log t is 2. Integrate the displayed lower bound on s<R', and use V(s,0)>=0 on s>=R'. G430c gives
+$$
+T_*(V)\ge-6(4q/\sqrt{R'}+c_0 H\sqrt{R'}).
+$$
+Optimize R'=4q/(c_0 H) for q,H>0, with q=0 giving T_*(V)>=0 and H=0 implying V=0. It follows that
+$$
+-T_*(V)\le24\sqrt{c_0}\sqrt{qH},\qquad
+-2T_*(V)-H²-q²\le288c_0
+$$
+by q²+H²>=2qH and maximizing the remaining quadratic in sqrt(qH). This bound is independent of the support radius. For a lower bound take the nonnegative radial bump W(x)=(1-|x|²)_+², where the subscript means the polynomial on the unit disk and zero outside (not the square of a negative exterior value). It has continuous first derivatives across the circle and is in H²_0(D_1). Direct integration gives W(0)=1, T_*(W)=-128/7, ||Delta W||²=64 pi/3. Use V(x)=b W(x/R') with b>=0, feasible since g_*>=0. The supremum over b is (128/7)² R'/[(R')²+64 pi/3], maximized at R'=sqrt(64 pi/3). This bump fits every sufficiently large disk. Hence
+$$
+\boxed{
+0<\frac{1024}{49}\sqrt{\frac3\pi}
+\le\mathcal C_\infty:=\lim_{R\to\infty}\mathcal C(R)
+\le288\sqrt{\frac3\pi}<\infty.}\tag{G431c}
+$$
+Combining with the exact scaling proves the sharp exponent and exact variational coefficient
+$$
+\boxed{E_h-E(k_n)\sim
+\frac{D_r^{3/2}}{\sqrt a}\mathcal C_\infty\, k_n^{-1/2}.}\tag{G431d}
+$$
+The constant C_infty is defined by a monotone whole-plane limit of full contact problems and is bounded explicitly; its elementary value or a maximizing whole-plane field is NOT determined. The upper and lower bounds do not purport to be equal. The amplitude of g_* and outer disk trace were fixed by G430, and the coefficient uses that normalization and units. For this local example the square-root exponent is exact, with no numerical fit, irrespective of linear shear stiffness due to its actual symmetry. It is not a computed exponent for a globally normalized eigenvalue.
+
+## 136. Exact reaction exponent for the local example (G432; stage 827)
+
+The soft patch energy is concave, increasing in k_n, with derivative a g_{k_n}(0)² by the same minimizing difference-quotient proof as G425 (here an affine space with fixed traces, no spectral normalization; compactness comes from clamped coercivity). Apply the concave regular-variation derivative squeeze of G425 to G431d. Write A_loc=D_r^{3/2} C_infty/sqrt(a)>0. Then
+$$
+\boxed{
+g_{k_n}(0)\sim\sqrt{\frac{A_{\rm loc}}{2a}}\,k_n^{-3/4},
+\quad
+f_n(k_n)=k_n a g_{k_n}(0)\sim
+\sqrt{\frac{a A_{\rm loc}}{2}}\,k_n^{1/4}.
+}\tag{G432}
+$$
+The raw normal force grows without bound, even though its gap tends to zero and the total penalty work tends to zero. The weighted force k_n sqrt(a) g has coefficient sqrt(A_loc/2). Shear reactions in this exact patch minimizer are zero for the reason proved in G430; this does not assert zero shear for a global buckling field or a general asymmetric pair. In particular these results show a realizable local infinite-pressure mechanism and nonclassical penalty law in the actual 2D bending mechanics, not merely an epigraph cone. They do not settle G425 for the reference eigenproblem.
+
+## 137. A general quantitative pressure-tail obstruction to fast spectral saturation (G433; stage 828)
+
+Return to the normalized GLOBAL cone buckling problem of G401/G411/G420–G422, finite fixed interior point layout, fixed prescribed G, and actual normal-invisible pure membrane shear lift. The following implication is not restricted to the crack field of G430. Let z be any simultaneous hard normalized critical field, and choose one isolated two-sheet contact disk of G421 with normal point weight a and positive punctured pressure mu. Fix a smaller radius R0 where chi=1. Put
+$$
+M(R)=\mu(\{R<|x-p|<R_0\}),\quad
+\psi(t)=(1-t²)^2\ (0\le t\le1),\quad \psi(t)=0\ (t>1),
+\quad \phi_R(x)=\psi(|x-p|/R).
+$$
+Define M_b(R)=-T(phi_R), where T is the actual hard functional of G421a. The compensated formula applies to this H²_0 test; G420 supplies a weighted moment with exponent <1. From positivity,
+$$
+M_b(R)=\int(\chi-\phi_R)d\mu-T(\chi)\ge M(R)-T(\chi)
+$$
+for R<R0, with all integrals compensated as in G421. Also |M_b(R)|<=C/R by the boundedness of T in H². Let v_R be the corresponding unit-gap variation corrected to zero shear, as in G421. It lies in H, has only the normal point at p observed with squared norm a, has B[v_R]<=C_b/R² and G[v_R]<=C_g, |G(z,v_R)|<=sqrt(C_g). These follow by rescaling the compact gap bump in 2D, fixed bounded constitutive tensors, bounded transverse-gradient G, and the bounded pure membrane lift of its O(1) averaged slip. Choose C_b>0 sufficiently large, and a small R. In G411a use amplitude epsilon=M_b(R)_+/(C_b/R²+k_n a). The numerator is at least M_b(R)_+²/(C_b/R²+k_n a) because Q_d[v_R]<=B[v_R]. At k_n=R^-2, epsilon=O(R), and the denominator is 1+O(R). Therefore
+$$
+\boxed{
+d-\lambda(R^{-2},k_t)\ge
+c_b R² M_b(R)_+²,\qquad
+d-\lambda(k_n,\infty)\le C k_n^{-\alpha}\ \Longrightarrow\
+M(R)=O(1+R^{\alpha-1}).
+}\tag{G433a}
+$$
+Here lambda(k_n,infinity)=d_t(k_n), the already-hard-shear problem; the lower inequality holds for all k_t>=1 including hard shear. The constants are fixed-layout and may depend on the chosen hard field. In the implication alpha>0. In particular alpha>=1 forces finite punctured pressure, and a measured/proved tail M(R)~c R^-sigma with sigma>0 excludes any upper spectral power alpha>1-sigma. This strengthens G422 to a quantitative obstruction. It does not show existence of a critical field with a particular tail.
+
+For the locally isotropic uncoupled material of G426 the lower-bound coefficient can be made explicit. Assume the actual pressure tail M(R)~c_mu R^-sigma with c_mu>0 and 0<sigma<1 (consistent with the available weighted moment). This is an assumption on the actual hard field in this conditional result, not a prescribed pressure in the global model. The gap variation with weights D_r/D_i of G426 has the same T pairing. Tonelli and the layer-cake representation give, up to the fixed finite cutoff term,
+$$
+M_b(R)=\int_0^R[-\psi'(s/R)/R]M(s)\,ds+O(1)
+\sim c_\mu R^{-\sigma} I_\sigma,\qquad
+I_\sigma=\frac8{(2-\sigma)(4-\sigma)} .
+$$
+For the limit use M(Rt)<=2c_mu (Rt)^-sigma for small R and the integrable kernel -psi'(t)=4t(1-t²). In the bending term, compact support, the isotropic constant tensors and weighted gap variation give exactly D_r (64 pi/3)/R². Shear correction costs O(1) because of its bounded norm and no local membrane/bending coupling; geometric work is O(1). Thus Q_d[v_R]=b/R²+O(1) with b=D_r 64 pi/3. Choose R=h/sqrt(k_n), h>0 fixed. In G411a the exact minimizing quadratic amplitude M_b(R)/(Q_d[v_R]+k_n a) tends to zero (the coefficient in the denominator is positive for large k_n), and G normalization denominator tends to one. This yields
+$$
+\liminf_{k_n\to\infty} k_n^{1-\sigma}(d-\lambda(k_n,k_t))
+\ge (c_\mu I_\sigma)^2 h^{-2\sigma}/(a+b/h²).
+$$
+It holds along every sequence of k_t>=1, including hard shear, since the trial's shear is identically zero. Maximize over h by h²=(1-sigma)b/(sigma a). We obtain
+$$
+\boxed{
+\liminf_{k_n\to\infty} k_n^{1-\sigma}(d-\lambda(k_n,k_t))
+\ge
+(c_\mu I_\sigma)^2\,\sigma^\sigma(1-\sigma)^{1-\sigma}
+a^{\sigma-1} b^{-\sigma}.
+}\tag{G433b}
+$$
+This is an explicit optimized radial-bump LOWER coefficient, not the sharp global coefficient. For the G430 local pressure c_mu=12D_r, sigma=1/2, it recovers the same lower constant D_r^{3/2}/sqrt(a) times (1024/49)sqrt(3/pi) as G431c; this is an algebraic consistency check only because the local patch is not a global eigenfield. The global upper rate remains G419 for its applicable class, or a sharper result must be proved separately. No mode, active contact region or shear ratio is assumed in the implication G433a. G428–G429 remain the exact joint shear-selection results.
+
+## 138. Status after G433 (stage 828)
+
+New: an exact r^(3/2) nonnegative 2D isotropic crack-contact field with positive infinite-mass punctured pressure, proved to be the unique gap minimizer of a local two-plate clamped-trace obstacle problem including the actual simple averaged shear law (decoupled there by equal sheet symmetry); exact square-root energy hardening exponent and reaction growth exponent for this patch, with an exact variational limiting constant and explicit positive finite bounds; general quantitative pressure-tail obstruction for global critical fields and an optimized lower coefficient when an actual pressure tail is known. The patch has nonhomogeneous outer traces, no geometric work, and is NOT a global buckling counterexample or a change to the free longitudinal edges of the reference. The local example shows that a universal finite-pressure proof based only on the interior equilibrium and positivity is impossible. It neither proves nor refutes finite pressure in the actual globally normalized rectangular reference. The constant in G431 has not been evaluated sharply; no exact elementary whole-plane optimizer is claimed. G433b requires the actual tail law and local isotropic tensors, G433a only the prior local gap/lift conditions. No universal sharp global normal rate or mixed coefficient, no arbitrary inclined/folded or averaged-normal extension, no count-uniform estimates, global placement, design-dependent prestress, actual reference/folded numerical reaction benchmarks or G179–G224 recovery. Journal unchanged. Executed exact SymPy checks for angular solution, pressure jump, bending and bump integrals, Green Gram, scaling, bounds and optimized pressure-tail trial; no full regression, FE, independent continuum audit or physical experiment.

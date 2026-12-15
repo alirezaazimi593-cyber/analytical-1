@@ -81,3 +81,7 @@ Run `python verification/pressure_reaction_rate_checks.py` with SymPy and assert
 ## Local Green and joint selection continuation
 
 Run `python verification/green_joint_checks.py` with SymPy and assertions enabled for the small exact biharmonic flux/sign, resolvent error and competing-branch envelope checks executed during development. [G426–G429](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives the analytic proofs; no physical pressure or rate evaluation is implied.
+
+## Mechanical crack-contact continuation
+
+Run `python verification/crack_contact_checks.py` with SymPy and assertions enabled for the small exact angular solution, pressure jump, bending and bump integrals, Green Gram, scaling, explicit bound algebra and pressure-tail optimization checks executed during development. [G430–G433](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives the analytic proofs. This does not evaluate the sharp local coefficient or independently validate any global buckling model.

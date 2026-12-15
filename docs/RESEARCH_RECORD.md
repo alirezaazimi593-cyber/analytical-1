@@ -229,3 +229,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G426–G429 (stages 821–824)
 
 [Normal–shear §§129–133](GENERAL_NORMAL_SHEAR_SATURATION.md): local finite-pressure logarithmic Green expansion, force sign and isolation, fixed-soft atom exclusion and conditional no-concentration, general uniform shear correction and near-critical competition profile, constant-hard-reaction additive criterion and exact nonadditivity example. Small symbolic checks executed; no finite hard pressure or sharp physical normal coefficient theorem.
+
+## G430–G433 (stages 825–828)
+
+[Normal–shear §§134–138](GENERAL_NORMAL_SHEAR_SATURATION.md): exact mechanical crack-contact patch with infinite pressure, unique hard minimizer and square-root energy penalty exponent with explicit variational coefficient bounds, reaction fourth-root exponent, quantitative general hard critical pressure-tail obstruction and optimized lower coefficient. Linear shear included, exactly decoupled only in the local symmetric example. Small symbolic checks actually executed; not a reference global buckling counterexample.

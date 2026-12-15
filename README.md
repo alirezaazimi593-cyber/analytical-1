@@ -431,3 +431,7 @@ G421–G425 (stage 820): compensated hard-point pressure distribution, infinite-
 ## Local Green singularity and uniform joint shear selection (G426–G429)
 
 G426–G429 (stage 824): exact local logarithmic point-force expansion for finite pressure and isotropic interior disks, hard force sign/contact isolation, no atoms at finite stiffness, conditional no-concentration, and general uniform joint shear correction relative to the exact normal deficit, with bounded competition profile. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Finite hard pressure and sharp normal saturation remain open.
+
+## Mechanical infinite-pressure example and quantitative spectral obstruction (G430–G433)
+
+G430–G433 (stage 828): exact local 2D crack-contact gap and infinite pressure, unique hard gap minimizer on a clamped-trace two-sheet patch with linear shear included, exact local energy square-root and reaction fourth-root rates with explicit coefficient bounds, and a quantitative global critical-pressure tail obstruction. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Local patch is not a global eigenmode or a reference benchmark; sharp global rate remains open.

@@ -1099,3 +1099,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 43. Local Green singularity and joint shear correction (G426–G429)
 
 [Normal–shear §§129–133](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes the finite-pressure isotropic local logarithmic coefficient including averaged shear, nonnegative hard force and isolated positive-force contact, fixed-soft atom exclusion, and uniform joint shear correction relative to the exact normal-only deficit under the G412 lift. Constant hard squared shear reaction yields a joint additive expansion; otherwise the near-critical profile selects the coefficient. No unconditional physical normal rate or no-concentration claim.
+
+## 44. Mechanical pressure singularity and quantitative spectral obstruction (G430–G433)
+
+[Normal–shear §§134–138](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes an exact local r^(3/2) nonnegative plate gap with positive infinite punctured pressure, local hard minimization and sharp square-root energy relaxation with actual linear shear channels (symmetry-decoupled), and a quantitative obstruction to fast global spectral hardening from any actual hard critical pressure tail. The local patch has prescribed nonhomogeneous outer trace and is not a global buckling eigenfield. Its exact variational coefficient is bounded, not evaluated sharply. No assumed global pressure exponent.
