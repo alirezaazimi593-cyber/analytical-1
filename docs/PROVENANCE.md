@@ -296,3 +296,7 @@ G312–G319 derive from G293, G305–G309, the existing strip free-edge membrane
 ## Stable-slice and reaction continuation from 50b29a5b56d6c709998e1ef5cba1e897ca3ca0df
 
 G320–G328 derive from G293, G305, G312–G319, positive-form Cauchy–Schwarz, stable-slice minimization, a positive extension of the slice reaction functional, rescaled weighted free-edge Kirchhoff form and Fourier quadrature. The standard plate H² formulation is background (DOI 10.1093/imanum/drab062); the kernel estimate and rates are derived in [normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md), not attributed to that source. No fitted data, experimental validation or full computation.
+
+## Hard dual and force recovery from 4dbad6f33370045a4dc6d9a34af2afeb0dfc6488
+
+G329–G336 derive from G1/G2/G52, G305/G306 and G328, weak compactness, shear-invisible product variations, smooth occupied-cell masks, quadratic line tests, bipolar separation and convex perspective minimax. Background references are explicitly distinguished from the derived results. No new fitted data, numerical simulations, experiments or external validation. [Full derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).

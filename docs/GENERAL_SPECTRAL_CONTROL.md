@@ -1031,3 +1031,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 26. Stable-slice and physical reaction transfer (G320–G328)
 
 [Normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md) proves a quantitative whole-cone price transfer based on strong shear convergence and hard-slice residuals, not a full-space norm source estimate. For the free-edge periodic single permitted row, hard-slice reaction measures, scaled bending Green estimates and equilibrium yield uniform O(m^-3) slip and gap Fourier coefficients and the joint upper law N^-3+R_alpha((K_h tau)^-1+N^-4), in particular O(N^-3+tau^-3/4) for rational width. No sharpness or unrestricted full-overlap location result is claimed.
+
+## 27. Two-sided hard-price bounds and force recovery (G329–G336)
+
+[Normal–shear §§26–32](GENERAL_NORMAL_SHEAR_SATURATION.md) gives attained hard duals, an exact excess identity, layout-independent count lower bounds via shear-invisible masks (including c N^-3 on the entire periodic overlap), a finite-shear reaction lower bound, and arbitrary-support full-field hard-force recovery with an exact common reserve allocation. The latter avoids assuming a membrane lift or full-support hard optimum. Sharp physical joint rates remain open.

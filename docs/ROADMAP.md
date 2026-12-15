@@ -354,3 +354,7 @@ The fixed common-space covariance and compatible-lift joint energy estimate are 
 ## After G328 (stage 541)
 
 The single permitted periodic row now has a joint optimized-price upper rate including unilateral contact, obtained without assuming slip smoothness. G320–G323 supply the general stable-slice transfer; G324–G326 supply physical reaction and coefficient estimates. Next prove sharp lower bounds and actual asymptotic coefficient (possible contact cancellations), extend to multiple interacting rows with their mean rigid projection and to full-overlap free placement and nonperiodic geometry. The arithmetic-free modulus is convergent but not a universal power. Do not extrapolate the upper rate O(N^-3+tau^-3/4) or sufficient balance tau~N^4 to all geometries. Earlier finite placement and missing-sequence issues remain.
+
+## After G336 (stage 554)
+
+The full-overlap periodic two-sheet model now has a global placement-independent lower c N^-3 (or stronger c N^-2 with a bounded-density hard submeasure), and the single-row rational-width class has matching count order when tau>=c0 N^4. The shear exponent remains between the proven lower and upper powers when the hard membrane residual is nonzero. Use G333–G335 to estimate actual hard-force effort and number of reserve ports; characterize the hard transverse optimal measure, improve quadrature/normal residual rates and derive sharp joint coefficients. General networks need their own shear-invisible contact variation for G331. No universal additive law is asserted.

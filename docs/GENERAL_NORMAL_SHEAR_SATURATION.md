@@ -567,3 +567,194 @@ The corresponding sufficient balance of the two upper terms is tau of order N^4.
 
 G320–G323 replace the full-space uniform error hypothesis of G319 by hard-slice energy and residual tests, with a uniform positive complement derived from strong (not norm) shear convergence; invisible relative neutral motions are retained in the cone. G324 supplies finite reaction measures on slices under an opening lift. G325–G326 derive actual free-edge high-frequency decay and uniform hard-slice slip/gap coefficients O(m^-3), without assuming Sobolev source regularity or finitely many harmonics. G327–G328 transfer this to an explicit optimized-price upper law for a single permitted periodic row, including an arithmetic-free convergent modulus and the rational-width N^-3+tau^-3/4 bound. These are upper bounds, not sharp two-term asymptotics. The physical sharp lower bound, possible improvements from contact cancellation, multiple interacting rows (mean/alias rigid projection must be redone), full-overlap free placement, nonperiodic geometries and general networks lacking a common compatible lift or opening lift remain open. No numerical FE, experiment, fitted data or independent proof review performed. No change to the first journal manuscript.
 
+## 26. Hard dual attainment and an exact excess identity (G329; stages 542–543)
+
+Return to the original full energy space V and G1 assumptions, with bounded norm-continuous normal observation g_p and vector shear observation T_p (including the square roots of fixed directional ratios), compact P, prescribed prestress and a weakly closed homogeneous cone H. In the force-recovery part below H is also convex. No membrane elimination, compatible lift, periodicity, or a prescribed contact-active set is needed for G329 or G333–G335. Use Q=B-sigma_*G with nonnegative target, H_t=H intersect all ker T_p, and
+$$
+L_{\xi,\tau}[u]=Q[u]+S_{n,\xi}[u]+\tau S_{t,\xi}[u],\quad
+S_{n,\xi}=\int g_p^*g_p\,d\xi,\quad S_{t,\xi}=\int T_p^*T_p\,d\xi.
+$$
+Cost is normal stiffness mass, not a monetary or combined normal/shear cost. Assume a finite reference xi_ref with L_(xi_ref,tau0)>=c_ref ||u||² on H, c_ref>0, tau0>0. Let xi_h be ANY optimal hard measure of G305, with mass K_h>0 (zero-cost cases can be treated separately). All energy identities use the no-half convention.
+
+**G329.** There is a finite positive Radon measure nu on the weakly compact unit ball of H_t with
+$$
+\Phi(p)=\int g_p(u)^2\,d\nu(u)\le1,\qquad
+-\int Q[u]\,d\nu(u)=K_h.
+$$
+Proof: G306/G2 supplies maximizing finite lists. Normalize each nonzero field to norm one, using its squared norm as the dual atom weight. Restrict the strict reference to H_t; on it shear vanishes. For a feasible list of value d, c_ref nu(V)<=integral (Q+S_n,xi_ref)[u]dnu<=K_ref-d. Thus a maximizing sequence has bounded mass. The weak unit ball is compact metrizable (V separable); extract a weak measure limit. Each g_p is finite rank, so g_p(u)^2 is weakly continuous on this ball, preserving feasibility at each p. Q is weakly lower semicontinuous since B>=0 and G compact; Portmanteau gives upper semicontinuity of the objective. Weak duality bounds the limit objective by K_h, proving attainment. No atomic attainment or finite contact multiplier is asserted. Norm and bilinear integrals are measurable on this ball. Zero fields may have weight but have no work.
+
+Complementarity, from integrating the hard stability inequality, gives L_h[u]=(Q+S_n,xi_h)[u]=0 for nu-a.e. u and Phi=1 xi_h-a.e. This holds for EVERY hard optimum with the same certificate. For any soft feasible measure xi of mass K:
+$$
+\boxed{K-K_h=\int_P(1-\Phi)\,d\xi+\int L_{\xi,\tau}[u]\,d\nu(u).}\tag{G329}
+$$
+All dual fields lie in H_t, so their shear work is zero for every layout. Both terms on the right are nonnegative. This is an exact lower-bound mechanism independent of the support of xi_h; it does not require optimality or bounded spectral rank of xi.
+
+## 27. Shear-invisible variations and a lower count bound for unrestricted placement (G330–G331; stages 544–547)
+
+The next physical lower bound concerns two parallel Kirchhoff–Love sheets, common overlap D, free longitudinal edges in the reference, fixed positive clearance of P from the overlap boundary, frictionless initially touching contact, and slip v1-v2-e1 grad w1-e2 grad w2 averaged on fixed footprints. Independent membrane fields and no essential constraints on variations supported in the interior overlap. Use H² bending and H¹ membrane spaces on Lipschitz strips/overlap with the usual extension and multiplication bounds (periodic x allowed). For nonperiodic ends take P with positive clearance there too, or verify admissible cutoff and end conditions separately. Q bounded on full V; no need for positive membrane block in this proof. Let g=w1-w2 in D, choose orientation so g>=0. For any real smooth q of compact support in D with 0<=q<=1, define V_q u by
+$$
+\delta w_1=qg/2,\quad \delta w_2=-qg/2,\qquad
+\delta v_1=e_1\nabla\delta w_1+e_2\nabla\delta w_2,\quad \delta v_2=0.
+$$
+Extend the compactly supported corrections by zero to each sheet. All gauges, if used, are removed by their harmless common representatives. Then delta g=qg, delta s=0 pointwise, so T_p V_q u=0 for all p, for either directional shear ratio. For u in H_t, u+s V_q u lies in H_t for |s|<=1, since gap becomes (1+s q)g and contact elsewhere is unchanged. The H² algebra bound in dimension two gives ||V_q u||_V<=C||q||_H² ||u||_V; the derivative in the membrane correction is in H¹. Thus the variation uses the actual full field, not a prescribed normal mode. For a general network this construction is valid only when there is a corresponding bounded shear-invisible, contact-preserving local variation; cycles or essential constraints can obstruct it. Background multiplication theorem: https://r-grande.github.io/Expository/Products%20in%20Sobolev%20Spaces.pdf (H^s algebra for s>d/2); the variation and price estimates are derived here.
+
+**G330 (exact empty-site test).** Let xi be any feasible soft N-atomic measure, and q vanish at every purchased location. For nu-a.e. u, L_h[u]=0 and the two-sided feasible variation give L_h(u,V_q u)=0 by differentiating its nonnegative quadratic at s=0. At the actual purchased sites both normal and shear observations of the correction vanish. Hence
+$$
+L_{\xi,\tau}(u,V_q u)=-\int q\,g_p(u)^2d\xi_h(p),\qquad
+L_{\xi,\tau}[V_q u]=Q[V_q u].
+$$
+Test u+s V_q u for 0<=s<=1, then integrate and use G329 and complementarity Phi=1 xi_h-a.e.:
+$$
+\boxed{K-K_h\ge 2s I_q-s^2 C_0\|q\|_{H²}^2,\qquad
+I_q=\int q\,d\xi_h,\quad 0\le s\le1.}\tag{G330a}
+$$
+Here C_0 may be any positive bound >=||Q|| C_lift² integral ||u||²dnu. It is independent of layout, count and shear ratio tau. If J_q=C_0||q||_H²², optimizing the scalar s gives
+$$
+K-K_h\ge
+\begin{cases}I_q^2/J_q,&0\le I_q\le J_q,\ J_q>0,\\
+2I_q-J_q,&I_q>J_q.
+\end{cases}
+$$
+Take zero when I_q=J_q=0. Thus a convenient bound is I_q²/(J_q+I_q) with zero convention; no small-amplitude assumption on q is made. This is not a claim that all hard critical gap traces are uniformly positive. Dual saturation supplies the aggregate normal coverage exactly. Shear cannot eliminate this lower bound, even at arbitrarily high stiffness, because the test is shear-invisible.
+
+**G331 (concentration law).** Let zeta be any nonzero diffuse positive submeasure of xi_h, M=zeta(P)>0. It may be xi_h itself. Define omega_zeta(r)=sup_{p in P} zeta(B(p,r)), Euclidean balls (periodic distance in x if applicable). For h<=h0 choose a smooth grid partition of unity on a neighborhood of P with supports of diameter <=C_g h, bounded overlap and derivatives of order j<=2 bounded by C h^-j. Such functions are obtained by rescaling and normalizing translates of a fixed smooth nonnegative bump covering a square grid, or by using periodic charts; constants are independent of h. Mark every partition function nonzero at any purchased p_i. At most C N functions are marked. Their sum b lies in [0,1], equals 1 at every purchased p_i, and has support in the union of B(p_i,C_g h). Let q0 be a fixed smooth cutoff supported in D with q0=1 on P, 0<=q0<=1, and put q=q0(1-b). Then q vanishes at all sites, 0<=q<=1, and
+$$
+I_q\ge M-N\omega_\zeta(C_g h),\qquad
+\|q\|_{H²(D)}²\le C(1+Nh^{-2}).
+$$
+For the norm bound use bounded overlap pointwise on derivatives, each marked support has area O(h²), and each derivative of order j contributes O(h^(2-2j)); multiplying by the fixed q0 adds only lower derivative terms and a constant. There is no site-separation condition, even if all N sites nearly coincide. Then whenever N omega_zeta(C_g h)<=M/2,
+$$
+\boxed{K_N^\star(\tau)-K_h\ge \frac{c}{1+Nh^{-2}}.}\tag{G331a}
+$$
+Constants depend on the fixed hard optimum/certificate, submeasure mass and mechanical domains, not on N, tau, or the chosen layout. For arbitrary atomless zeta the concentration function tends uniformly to zero (compactness plus absence of atoms), so an h>0 exists for every finite N; this proves a strict finite-count gap for every tau, including the infimum at infinite tau. It also precludes an alternative finite hard optimum under these physical variation assumptions.
+
+If zeta satisfies the upper mass bound zeta(B(p,r))<=C r^d for 0<r<=r0, 0<d<=2, choose h=c_d N^-1/d small enough. Then
+$$
+\boxed{K_N^\star(\tau)-K_h\ge c_d' N^{-(1+2/d)}.}\tag{G331b}
+$$
+This needs an upper local mass bound on a nonzero portion of a hard optimum, not a smooth density, fixed rows or a lower bound on a selected critical gap. It is consistent with the earlier bump estimates but removes their prescribed empty-patch coverage assumption by using dual saturation and a mask of occupied cells.
+
+In the full-overlap periodic two-strip reference, P=T_L times a compact transverse allowed interval with fixed positive clearance. The full contact cone, prescribed energy and hard space H_t are invariant under simultaneous longitudinal translations (constant ratios and translation-invariant footprints). Average any hard optimum over those translations, preserving mass and stability on H_t. The resulting measure is xi_h=dx/L times a finite transverse measure eta, not necessarily a finite row mixture. Its ball mass is <=2 K_h r/L for r<L/2. Consequently, for the GLOBAL optimum over the entire allowed overlap, irrespective of the actual transverse placement,
+$$
+\boxed{K_{N,\mathrm{overlap}}^\star(\tau)-K_{h,\mathrm{overlap}}^\star\ge c N^{-3}.}\tag{G331c}
+$$
+This uses K_h>0 and strict reachability on the full dictionary. If a nonzero submeasure of the averaged optimum has bounded area density, G331b with d=2 gives the stronger c N^-2 lower bound. A uniform transverse density, or a finite set of optimal rows, is NOT established. On the single permitted row of G328, the uniform hard optimum gives d=1 and the same lower exponent. These results are lower bounds, not sharp coefficients. If the hard normal price vanishes they do not supply a positive constant. The physical local variation is a substantive hypothesis and cannot be applied automatically to general folded networks.
+
+## 28. A layout-independent lower bound on the finite-shear loss (G332; stage 548)
+
+Use G329 again in the full space. Let W_m be any closed linear subspace of the lineality H intersect (-H) such that g_p(v)=0 for all v in W_m and all p (e.g. pure membrane variations for frictionless parallel sheets). Convexity of H makes u+s v admissible for all real s. This is more general than the specific membrane condensation. Define r_u in W_m as the Riesz representative of Q(u,.) restricted to W_m, using the chosen V norm. Put
+$$
+R_m=\int\|r_u\|^2d\nu,\qquad
+M=\|Q\|+1,\qquad C_t=\sup_{p\in P}\|T_p|_{W_m}\|^2.
+$$
+The harmless 1 here is a fixed positive form-norm unit; any positive upper bound for Q[v]/||v||² on W_m is sufficient. For u in H_t, L_(xi,tau)(u,v)=Q(u,v). Stability on the full affine line yields
+$$
+|Q(u,v)|^2\le L_{\xi,\tau}[u]L_{\xi,\tau}[v]
+\le L_{\xi,\tau}[u](M+\tau K C_t)\|v\|^2.
+$$
+Take v=r_u, integrate and use G329:
+$$
+\boxed{(K-K_h)(M+\tau K C_t)\ge R_m.}\tag{G332a}
+$$
+If R_m>0 and C_t>0, solve the quadratic for delta=K-K_h:
+$$
+\boxed{\delta\ge
+\frac{2R_m}{M+\tau C_t K_h+
+\sqrt{(M+\tau C_t K_h)^2+4\tau C_t R_m}}.}\tag{G332b}
+$$
+For C_t=0 take delta>=R_m/M. In the strict joint limit G305, R_m>0, K_h>0 and C_t>0 give liminf tau delta>=R_m/(C_t K_h). The lower bound is exact as an inequality for all N and tau; it is not a proof that the physical sharp shear exponent is 1. It is nontrivial only if a hard certificate carries nonzero membrane reaction work. If there is a family of such certificates, any one can be used and one may maximize the lower bounds over them. If R_m=0 there is no positive shear lower bound from this test. Indeed in the actual uncoupled flat plate model with zero eccentricity, Q=Q_b+M_m, M_m>=0, s observes only v, and contact/normal observation depends only on w, minimization v=0 proves price independent of tau for every N. Thus a universal strictly positive shear correction cannot follow merely from a linear shear channel. For nonzero eccentricity the reaction condition must be checked, not assumed.
+
+Combine G331 and G332 using max(x,y)>=(x+y)/2. For the full-overlap periodic reference with R_m>0 and K_h>0, for large tau,N:
+$$
+K_{N,\mathrm{overlap}}^\star(\tau)-K_{h,\mathrm{overlap}}^\star
+\ge c_1 N^{-3}+c_2\tau^{-1},
+$$
+with reduced positive constants. A d-dimensional diffuse submeasure replaces N^-3 by N^-(1+2/d). On the single rational-width row, G328 supplies the matching COUNT order for tau>=constant N^4, but not a matching shear exponent: lower tau^-1 and upper tau^-3/4 remain distinct. No sharp crossover follows.
+
+## 29. Hard force approximation without membrane lifts (G333; stages 549–550)
+
+Now return to the arbitrary full-field convex cone H of G1. Let Q=A^*A-Z^*Z, where A is the square root of the positive spectral part of Q and Z maps the negative spectral subspace to Euclidean coordinates weighted by square roots of its negative eigenvalues. Negative dimension m is finite by the compact geometric perturbation of B and its finite kernel. No positive gap for Q is required in the argument below; only the finite negative dimension. If m=0, no connectors are needed. Let xi_h be a hard optimum, possibly with incomplete support. Put D u=(Au,g_.u in L²(xi_h)). Hard feasibility is equivalent to ||Zu||<=||Du|| on H_t.
+
+For every unit direction a in R^m, separating the cone image (a dot Zu,Du) of H_t from the open cone t>||y||, as in G52, gives y_a with ||y_a||<=1 and
+$$
+D^*y_a-Z^*a\in H_t^*.
+$$
+Positive dual convention H^*={l:l(u)>=0 on H}. The bipolar identity is
+$$
+\boxed{H_t^*=\overline{H^*+\operatorname{span}\{T_p^*f:p\in P,\ f\in\mathbb R^{r}\}}^{\|\cdot\|}.}\tag{G333a}
+$$
+Proof: the positive dual of the sum inside the closure is exactly H intersect all ker T_p, since the linear span contains both signs. Apply the bipolar theorem for closed convex cones and identify Hilbert duals. The closure is essential: no closed-range, constraint qualification or exact hard shear multiplier is presumed. Background separation/bipolar theorem: https://link.springer.com/article/10.1007/s43069-023-00279-4 ; the following constructive certificate is derived from it and G52.
+
+Fix epsilon>0 (in the units of the normalized inequality ||Zu||<=||Du||). Choose a finite net of unit directions a_j of radius <=epsilon/(2||Z||), with ||Z||>0. For each a_j use G333a to choose l_j in H^* and finitely many port force vectors f_ji, on a common union p_1,...,p_q, with
+$$
+\|D^*y_j-Z^*a_j-l_j-\sum_i T_{p_i}^* f_{ji}\|\le\epsilon/2,\quad \|y_j\|\le1.
+$$
+Zero-pad omitted forces. Signs of the f's in the next norm estimate are irrelevant. Since l_j(u)>=0, Cauchy–Schwarz in weighted port space and approximation of the maximizing direction imply for every u in H
+$$
+\boxed{\|Zu\|\le\|Du\|+
+F_\epsilon\left(\sum_i\omega_i\|T_{p_i}u\|²\right)^{1/2}
++\epsilon\|u\|.}\tag{G333b}
+$$
+Here omega_i>0 sum 1 and F_epsilon²=max_j sum_i ||f_ji||²/omega_i. There always exist finite q and F_epsilon for every epsilon>0: discard zero columns and use any strictly positive weights. If all f=0, omit the shear reserve entirely, F=0. The maximum over the net is upgraded to the norm by the additive epsilon/2 bound, not a fixed finite-mode approximation. All u in the original cone are tested. No restrictions on shape, contact activity, number of components, location of xi_h, or existence of a membrane lift. The certificate may become costly as epsilon decreases; no universal bound on q(epsilon), F_epsilon is claimed.
+
+## 30. Optimal sharing of the shear-force reserve (G334; stage 551)
+
+For the finite certificate family of G333 the best common weights solve an exact finite-dimensional convex perspective problem:
+$$
+F_\epsilon^2=\min_{\omega\in\Delta_q}\max_j\sum_i\frac{\|f_{ji}\|^2}{\omega_i}.
+$$
+After deleting all-zero columns, objective is coercive at the simplex boundary (some j has nonzero force in each column), so an interior minimizer exists. Equivalently use 0/0=0, positive/0=infinity. The exact dual is
+$$
+\boxed{F_\epsilon^2=\max_{\pi\in\Delta_J}
+\left(\sum_i\sqrt{\sum_j\pi_j\|f_{ji}\|^2}\right)^2.}\tag{G334a}
+$$
+Proof: express the maximum as maximum over probability pi; the cost is convex in omega, affine in pi. Apply convex minimax with compact pi on the open positive simplex, or truncate omega_i>=delta and let delta decrease to zero. For fixed pi use Cauchy–Schwarz to minimize sum_i a_i/omega_i at omega_i proportional to sqrt(a_i), with zero coefficients by a limiting weight. The maximum is attained by continuity. At an optimal pi paired with a primal minimizer, stationarity in omega gives
+$$
+\boxed{\omega_i^\star=\frac{\sqrt{\sum_j\pi_j^\star\|f_{ji}\|^2}}{\sum_k\sqrt{\sum_j\pi_j^\star\|f_{jk}\|^2}}.}\tag{G334b}
+$$
+If nonzero columns remain, F>0 and every such maximizing pi has positive aggregate in each column, since a saddle with the strictly positive primal minimizer has F²>0 and the Lagrange multiplier for sum weights equals F². At zero total force no reserve is needed. This optimizes the common force certificate, not the entire placement problem. Different destabilizing directions can use different forces, but the locations and weights purchased must be shared.
+
+## 31. Quantitative whole-domain recovery with arbitrary hard-optimal support (G335; stages 552–553)
+
+Let xi_(h,n) be any mass-matched n-atomic approximation of xi_h with normal form error eta_n=||S_n,xi_(h,n)-S_n,xi_h||. Such approximations exist by compactness and norm continuity of g_p^*g_p; on a compact metric cover of mesh h, eta_n<=K_h omega_g(h), where omega_g is the operator-norm modulus of that normal rank-one form (choose representatives and assign cell masses). No requirement that xi_h have full support. If K_h=0 use zero measure. Take the G333 certificate on q sites, optimized weights of G334 (or any certificate weights), reserve mass b>0 and add b sum omega_i delta_pi. Unlike G313–G328, the reserve sites need not lie on support xi_h. Since all actual connectors have both normal and tau-scaled shear channels, ignoring their added normal work and ignoring shear work of the normal quadrature is conservative and mechanically legitimate.
+
+Write z0=||Z||, t=b tau, F=F_epsilon. G333b gives
+$$
+\|Zu\|\le\sqrt{1+F²/t}\,[\|Du\|²+t\sum_i\omega_i\|T_{p_i}u\|²]^{1/2}+\epsilon\|u\|.
+$$
+Therefore, using (x-e)_+²>=x²-2ex for x,e>=0,
+$$
+Q[u]+S_{n,\xi_h}[u]+t\sum_i\omega_i\|T_{p_i}u\|²
+\ge -\left(z_0^2\frac{F²}{t+F²}+2\epsilon z_0\right)\|u\|².
+$$
+Replace xi_h by xi_(h,n), add the other nonnegative connector work. The purchased measure xi0 has mass K_h+b and satisfies L_(xi0,tau)>=-E ||u||² on H where
+$$
+E=\eta_n+2\epsilon z_0+z_0²\frac{F_\epsilon²}{b\tau+F_\epsilon²}.
+$$
+When F=0 and b=0 interpret the last fraction as zero; otherwise take b>0. For tau>=tau0 the strict reference still has L_ref>=c_ref||u||². Mix xi0 with xi_ref in fraction E/(c_ref+E); affine full-form dependence on xi at fixed tau makes the result stable on H. If n_ref is the reference count, the total count is at most n+q+n_ref (coincidences can only reduce it), and
+$$
+\boxed{0\le K_{n+q+n_{\rm ref}}^\star(\tau)-K_h
+\le b+(K_{\rm ref}-K_h-b)\frac{E}{c_{\rm ref}+E}.}\tag{G335a}
+$$
+The right side is the exact excess of the constructed design. K_ref is the strict reference mass, K_ref>=K_h. A simpler (weaker) bound uses C_ref=K_ref/c_ref:
+$$
+K_{n+q+n_{\rm ref}}^\star(\tau)-K_h
+\le b+C_{\rm ref}\left(\eta_n+2\epsilon z_0+\frac{z_0²F_\epsilon²}{b\tau}\right).
+$$
+If F>0, minimize the last b-dependent terms by choosing b=z0 F_epsilon sqrt(C_ref/tau):
+$$
+\boxed{K_{n+q+n_{\rm ref}}^\star(\tau)-K_h
+\le C_{\rm ref}(\eta_n+2\epsilon z_0)
++2z_0 F_\epsilon\sqrt{C_{\rm ref}/\tau}.}\tag{G335b}
+$$
+If F=0 no b term, use b=0 and q=0. This is an explicit two-parameter recovery bound valid for every chosen finite force certificate, including arbitrary plate networks or full-overlap placement with no common compatible membrane lift. Taking n->infinity, tau->infinity at fixed epsilon, then epsilon->0, reproduces the joint hard limit G305 constructively. It is quantitatively useful when force effort and count are controlled as epsilon decreases. For example if all unit a admit exact certificates (epsilon=0) on a common fixed finite force set with sup directional effort F<infinity, the same inequality directly gives O(eta_n+tau^-1/2); this is an additional exact-certificate condition, not a universal rate. For a compact regular d-dimensional spatial dictionary and norm-Hölder normal observations of exponent gamma, mesh quadrature gives eta_n=O(n^-gamma/d), with gamma<1 available for point H² openings in two dimensions via Sobolev embedding. This crude upper rate is not the sharp row/area law. More refined moment matching and force estimates can improve it. If shear force ports are already purchased with adequate positive weights, the reserve b can be avoided in a separate construction; no such assumption is used here.
+
+## 32. Two-sided consequences and scope (G336; stage 554)
+
+The geometry-independent core is G329 (hard critical dual and exact cost identity), G332 (finite shear lower bound whenever an appropriate normal-invisible lineality subspace and nonzero residual exist), G333–G335 (approximate hard-force representation, exact common allocation, and finite-count recovery). They use full fields and linear shear, and do not require G293 membrane condensation, single/multiple rows, periodicity, a full-support hard optimum or a fixed active contact set. They do require the stated G1 gap/compactness and strict reference; convexity for the directional force and lineality arguments. The local count bound G330–G331 is proved for the compatible two-parallel-sheet variation, not for all networks. The full-overlap periodic lower bound c N^-3 is genuinely independent of chosen connector locations and does not assert a hard optimal row arrangement. A diffuse submeasure with bounded d-dimensional mass gives the stronger stated exponent where applicable. For a rational-width single permitted row, combining G328 and G331–G332 gives, under R_m>0,
+$$
+c(N^{-3}+\tau^{-1})\le K_{N,row}^\star(\tau)-K_{h,row}^\star
+\le C(N^{-3}+\tau^{-3/4})
+$$
+for sufficiently large N,tau (without R_m>0 keep only N^-3 below). In particular the count-dominated range tau>=c0 N^4 has two-sided Theta(N^-3), not a sharp coefficient. For full-overlap placement no matching upper N^-3 is proved here; the hard measure can have area support or more complicated transverse structure. Remaining decisive tasks are sharp physical force-effort/count estimates in G333, the exact shear exponent, classification of hard optimal transverse measures, and general network local variation compatibility. The formulas contain no fitted constants; bounding constants are mechanical and certificate dependent. No numerical FE, experiments, full regression or independent proof audit was run; the first journal manuscript is unchanged.
+

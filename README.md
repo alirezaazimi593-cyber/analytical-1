@@ -363,3 +363,7 @@ The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATI
 ## Stable-slice transfer and hard-field regularity (G320–G328)
 
 [Normal–shear §§20–25](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives a general stable-slice price bound without full-space uniform shear convergence, and a derived contact-driven Fourier decay and joint upper rate on the physical single permitted periodic row. Rational footprint: O(N^-3+tau^-3/4); arbitrary width: explicit convergent modulus. Sharp global full-overlap rates remain open.
+
+## Two-sided hard-price bounds and force recovery (G329–G336)
+
+[Normal–shear §§26–32](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) establishes a hard dual and exact excess identity, unrestricted-overlap periodic count lower bound, finite-shear residual lower bound and general finite-site hard-force recovery with optimal certificate weights. No membrane lift or full-support hard optimum required for recovery; sharp physical joint coefficients remain open.

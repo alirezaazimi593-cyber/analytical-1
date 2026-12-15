@@ -161,3 +161,7 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 ## G320–G328 (stages 527–541)
 
 [Normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md) gives strong-convergence stable-slice transfer, finite slice reactions, uniform free-edge bending Green decay, O(m^-3) hard-slice slip/gap coefficients, normal quadrature residual rates and an explicit joint optimized-price upper law on a single permitted periodic row. General sharp joint asymptotics remain open.
+
+## G329–G336 (stages 542–554)
+
+[Normal–shear §§26–32](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes hard dual attainment and exact excess identity, concentration-based count lower bounds including unrestricted overlap, a finite-shear residual lower bound, approximate hard-force certificates and exact common weight allocation, and quantitative finite-site full-field recovery. Single-row matching count order at sufficiently high shear; sharp global joint law remains open.
