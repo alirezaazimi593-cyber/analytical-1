@@ -57,3 +57,7 @@ The [finite-load continuation](../docs/FINITE_LOAD_PLACEMENT.md) includes four e
 ## Finite rectangular panel Green continuation
 
 Run `python verification/finite_panel_series_checks.py` with SymPy and assertions enabled for five exact small checks of reflection, redundant frame identity, residual identity, pole border and cutoff. [G395–G400](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) derives the nonperiodic Green series and residual enclosures; these checks are not a physical Green evaluation, proof audit or full regression.
+
+## Contact-dependent hardening continuation
+
+Run `python verification/hardening_modulus_checks.py` with SymPy and assertions enabled for the small exact anisotropic sandwich, power-cone stationary/deficit and linear-envelope checks. G401–G406 proofs are in [the normal–shear note](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md). No continuum contact or physical Green evaluation is implied.

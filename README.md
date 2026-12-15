@@ -407,3 +407,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## Nonperiodic full-panel Green series and spectral certificates (G395–G400)
 
 G395–G400 (stage 744): explicit finite rectangular extension/coercivity, exact redundant Fourier Green series without physical periodicity, residual-based Green Gram enclosure for normal points and averaged shear, non-diagonal support/fold elimination, pole-free bilateral characteristic and full-cone spectral certification. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual physical Green benchmarks, sharp joint laws, general contact regularity and independent review remain open.
+
+## Full-cone saturation modulus and anisotropic hardening (G401–G406)
+
+G401–G406 (stage 779): exact scalar/two-channel deficit envelopes and endpoint regions, modulus-to-rate coefficient, contact metric regularity, finite-contact exact face selector and saturation dichotomy, fixed-layout bilateral uniform relative normal/shear reaction asymptote, and slower-power/logarithmic abstract cone counterexamples. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual continuum contact modulus and count-uniform rates remain open.

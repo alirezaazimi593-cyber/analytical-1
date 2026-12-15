@@ -205,3 +205,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G395–G400 (stages 716–744)
 
 [Normal–shear §§92–98](GENERAL_NORMAL_SHEAR_SATURATION.md): explicit finite rectangle extension/coercivity, redundant Fourier Green series, dual residual Gram enclosure, non-diagonal support/fold projection, pole-free bilateral characteristic and general finite-length cone criterion. Small symbolic algebra checks only; physical evaluation, independent review and sharp joint laws remain open.
+
+## G401–G406 (stages 745–779)
+
+[Normal–shear §§99–105](GENERAL_NORMAL_SHEAR_SATURATION.md): scalar and two-channel hard deficit envelopes, endpoint and inverse concave-majorant identity, sharp modulus-to-rate coefficient, local metric bound, finite-contact face-selector dichotomy, uniform anisotropic bilateral reaction law and abstract slower-power/logarithmic counterexamples. Small symbolic checks executed; no actual continuum contact rate or physical evaluation.

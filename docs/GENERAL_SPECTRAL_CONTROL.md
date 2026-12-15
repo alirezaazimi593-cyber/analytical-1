@@ -1075,3 +1075,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 37. Nonperiodic full-panel Green and spectral certificates (G395–G400)
 
 [Normal–shear §§92–98](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes explicit rectangular extension and coercivity, a redundant-Fourier Green series and residual enclosures, arbitrary closed linear supports/folds through ordered Gram limits, a pole-free bilateral determinant and finite border, and a complete cone certificate with simple linear normal/shear screw channels. Auxiliary periodicity is not a physical boundary condition. No elementary global placement solution, generic trace-lift rate or physical evaluation is claimed.
+
+## 38. General hardening modulus and contact-dependent saturation (G401–G406)
+
+[Normal–shear §§99–105](GENERAL_NORMAL_SHEAR_SATURATION.md) extends G6–G9 and G303–G304 with exact full-cone scalar/two-channel envelopes, sharp modulus-to-rate transfer, finite-contact face selection and endpoint dichotomy, and a uniform relative fixed-layout bilateral reaction law at arbitrary diverging normal/shear ratios. Abstract rank-one cone examples yield arbitrarily slow powers and a logarithmic rate. No physical continuum-contact rate is inferred from finite tests.

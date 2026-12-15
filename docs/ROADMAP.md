@@ -398,3 +398,7 @@ The periodic full-section reference Green operator now has an exact eight-state 
 ## After G400 (stage 744)
 
 Finite nonperiodic rectangular reference Green representation is now explicit, with geometric outer series error and dual-residual Gram bounds. Next evaluate actual two-plate and folded benchmark Green entries with outward-rounded arithmetic, obtain stable lift constants for specified non-diagonal supports, and apply G400 to full-contact and hard spectral/price brackets. Investigate contact-induced singular mass, actual support transition and sharp joint count/shear laws; recover G179–G224. G399 is bilateral, G400 is the cone test. No generic finite-list convergence rate or elementary placement optimizer is claimed.
+
+## After G406 (stage 779)
+
+The general finite-layout deficit envelope and its modulus-to-rate transfer are exact. Finite linear contact lists have finite attainment or a sharp inverse-first-power law under full-space coercivity; arbitrary continuum cones need not have any positive power. Bilateral independent normal/shear hardening has a uniform relative reaction estimate for a fixed finite layout. Next derive the actual plate contact-to-hard modulus from physical gap/footprint compatibility, compute certified hard reaction matrices for the reference and folded cases, investigate whether the finite-face coefficients converge under continuum contact refinement, and obtain layout-uniform bounds as count changes. G179–G224, finite placement, actual row/area transition and independent validation remain open.

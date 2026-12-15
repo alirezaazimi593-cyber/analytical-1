@@ -2326,3 +2326,155 @@ The combination G395–G400 is an analytical extension of G389–G394 to finite 
 New: explicit finite rectangular panel extension/coercivity, exact redundant-Fourier reference Green series with geometric outer error, computable residual-based Green Gram enclosures for point opening and distributed shear, general non-diagonal support/fold elimination (quantitative if a stable lift is known), pole-free bilateral determinant and finite pole border, and integration into the complete unilateral spectral certificate. No additional screw constitutive complexity. No periodic physical end condition. The reference correction is exactly removed. The auxiliary Fourier representation retains all admissible fields.
 
 Verification: small exact SymPy checks of reflection, cutoff, redundant frame identity, residual identity and bordered nullity were executed; see verification/finite_panel_series_checks.py. They do not prove the continuum arguments or validate physical loads. No full FE, full regression suite, outward-rounded physical Green evaluation, independent mathematical audit, external theorem build or experiment was performed. Open: actual reference/folded benchmark evaluation; stable lift constants for specific non-diagonal support maps; quantitative simultaneous contact/hard-list refinement; general nonrectangular charts without supplied extension/energy constants; G179–G224 recovery; actual transition, finite-layout global optimizer and sharp joint count/shear law. The journal manuscript is unchanged. The new determinant is a bilateral singularity diagnostic, not a replacement for the G400 cone or G8 inertia test.
+
+
+## 99. Exact observation-deficit envelope for an arbitrary homogeneous contact cone (G401; stages 745–749)
+
+The existing G6–G9 already solve bilateral endpoint and reaction-price classification; G303–G304 cover a specific membrane-condensed fixed-normal shear limit. The new question is full-field simultaneous normal/shear hardening on a fixed finite physical layout with an arbitrary closed convex homogeneous contact cone, and in particular which rate is possible without a contact regularity hypothesis.
+
+Use the actual compatible space V of G383/G400, with a fixed positive reference norm, common gauges removed only when justified. All bilinear forms are real, in the no-common-half convention, and all equations may be expressed in consistently nondimensionalized load/energy/port coordinates. B is bounded nonnegative, G bounded nonnegative compact, H a weakly closed homogeneous cone. For actual linear screws let C=(C_n,C_t) be the stack of bounded observations including base directional square-root weights and signed eccentricities. C_t contains the two averaged tangential slips, C_n the legitimate point gap or averaged normal channel. Both longitudinal edges of the original reference remain free and actual footprints strictly interior. Zero base channels are omitted. For a common multiplier kappa>0 define lambda(kappa)=inf_{u in H,G[u]=1}(B[u]+kappa||Cu||²). The exact hard ceiling is
+$$
+d=\inf_{u\in H\cap\ker C,\ G[u]=1}B[u].
+$$
+Assume for this section that B[u]+||Cu||²>=c||u||² on H, c>0, and a hard normalized field exists (so d finite). This coercivity is a physical observability hypothesis, not a deletion of relative rigid modes. It follows for B coercive off a finite kernel if H intersect ker B intersect ker C={0}, by the usual compact-kernel contradiction. If H has no G-positive field the critical load is infinite; if only the hard normalized set is empty the limit is infinity by the compactness proof below. If the observability hypothesis fails, use G400 directly; the normalized compactness and rates below are not automatic.
+
+For r>=0 introduce the exact hard deficit modulus
+$$
+F(r)=\max_{\substack{u\in H,\ G[u]=1\\\|Cu\|\le r}}(d-B[u]).
+\tag{G401a}
+$$
+This is a nonnegative nondecreasing function bounded above by d. Attainment: test a hard minimizer (itself attained by coercivity on the hard cone and compact G); a maximizing sequence can have B<=d+1, so bounded r implies a bounded energy norm; weak subsequences preserve the constraints and G normalization and the deficit is weakly upper semicontinuous. Also F(0)=0 and F(r)->0 as r downarrow 0 by the same compactness argument. F can fail to be concave.
+
+Then the exact finite-kappa deficit is
+$$
+\boxed{d-\lambda(\kappa)=\sup_{r\ge0}\{F(r)-\kappa r²\}.}\tag{G401b}
+$$
+Indeed every normalized field supplies r=||Cu|| for one inequality; every maximizing field of F(r) has penalty at most kappa r² for the other. The supremum is attained for kappa>0 (alternatively take a minimizing field for lambda). In particular lambda is nondecreasing concave and continuous for kappa>0, and lambda(kappa)->d, with no active region fixed. For d=infinity, if lambda(kappa_j) bounded along kappa_j->infinity, bounded near-minimizers would converge weakly to a hard normalized field, a contradiction. No assertion of a finite deficit in that case.
+
+The EXACT endpoint threshold in the finite d case is
+$$
+\boxed{\kappa_*=\sup_{r>0}\frac{F(r)}{r²}\in[0,\infty],\qquad
+\lambda(\kappa)=d\ \Longleftrightarrow\ \kappa\ge\kappa_*.}\tag{G401c}
+$$
+This is a reformulation of the full-field target penalty ratio, now in a single nonnegative scalar argument. The relevant new information is the modulus and its duality with saturation, not a new elementary global location optimizer.
+
+## 100. Sharp modulus-to-saturation theorem, without a prescribed power (G402; stages 750–754)
+
+Suppose F(r)~a r^beta as r downarrow 0 with a>0, 0<beta<2. Every r maximizing G401b can be confined to r<=sqrt(d/kappa) since the value at zero is zero. For any epsilon>0, bound F(r) between (a-epsilon)r^beta and (a+epsilon)r^beta on that shrinking region. The maximum over all r>=0 of A r^beta-kappa r² is attained at r=(A beta/(2 kappa))^(1/(2-beta)). For the lower bound evaluate this explicit point, which tends to zero; for the upper maximize the upper power globally. Sending epsilon to zero gives
+$$
+\boxed{
+d-\lambda(\kappa)\sim
+a(1-\beta/2)(a\beta/2)^{\beta/(2-\beta)}
+\kappa^{-\beta/(2-\beta)}.}\tag{G402a}
+$$
+A one-sided F(r)<=A r^beta near zero gives the corresponding upper order and coefficient bound, and a lower power bound gives the corresponding lower estimate. If F(r)=O(r²) near zero, G401c gives a finite exact endpoint because F<=d elsewhere. In particular beta=1 gives coefficient a²/4, not a universal unit coefficient. If F/r² is unbounded, no finite endpoint. No assertion that a power asymptote exists in the general cone.
+
+An exact inverse relation clarifies what finite-load data determine. Put f(t)=F(sqrt(t)), t>=0, Delta(k)=d-lambda(k), and include Delta(0)=sup_t f(t) (the unconstrained infimum of B, not necessarily attained). Define
+$$
+\widehat f(t)=\inf_{k\ge0}\{\Delta(k)+kt\}.
+\tag{G402b}
+$$
+This is the smallest upper semicontinuous nondecreasing concave majorant of f on [0,infinity): each supporting affine majorant has nonnegative slope (negative slopes cannot majorize f>=0 on an unbounded interval); separation of the hypograph of a closed concave function or elementary supporting lines gives the reverse characterization. At t=0 both sides are zero by saturation. Each affine function majorizes f by G401b, and using the infimum preserves concavity and upper semicontinuity. Also sup_t(hat f(t)-kt)=Delta(k), since hat f<=Delta(k)+kt and hat f>=f. Thus load measurements determine the concave majorant, not necessarily f itself. This is a scalar closed convex duality identity, not a claim that the original cone geometry is known from the load.
+
+## 101. Contact regularity is the missing mechanical condition (G403; stages 755–759)
+
+The following sufficient hypothesis is local on the normalized sublevel B<=d, ||Cu||<=r0; all such fields are bounded by G401 coercivity. Suppose the distance to the true hard cone H0=H intersect ker C obeys
+$$
+\operatorname{dist}(u,H_0)\le L\|Cu\|^\gamma,\qquad 0<\gamma\le1,
+\tag{G403a}
+$$
+on that sublevel, in the fixed energy norm. Use h=P_{H0}u (or a near-best lift; H0 is closed convex), so ||h|| is bounded. The hard target form Q_d=B-dG is nonnegative on H0, even for G[h]=0 since B>=0. Hence for G[u]=1,
+$$
+d-B[u]=-Q_d[u]\le Q_d[h]-Q_d[u]
+\le\|Q_d\|\,(\|h\|+\|u\|)\|h-u\|.
+$$
+Taking F maximizers gives F(r)<=A r^gamma with an explicit A from the sublevel radius, L and ||Q_d||. G402 implies deficit O(kappa^-gamma/(2-gamma)). In particular linear metric regularity gives O(1/kappa). This estimate needs neither an isolated mode nor a preselected contact region. A bounded right inverse of C in the ambient space alone DOES NOT establish G403a: the corrected field may violate unilateral contact.
+
+For finitely many linear contact inequalities H={u:Lu>=0}, L:V->R^m, G403a with gamma=1 does hold. Let D=(L,C), P=ran D, a finite-dimensional subspace, and D^dagger its bounded minimal lift. In P the hard feasible polyhedral cone is P intersect {l>=0,c=0}. The finite-dimensional Hoffman error bound for linear equalities/inequalities gives dist_P((Lu,Cu),P intersect {l>=0,c=0})<=h||Cu|| for Lu>=0. For completeness, on each active face the nearest-point residual belongs to a cone generated by finitely many inequality normals and equality normals; take a linearly independent subset of the active generators modulo the equality space, with nonnegative inequality coefficients (eliminate dependent generators while preserving signs). In each such subset the norm of the coefficients is bounded by the reciprocal of the smallest positive singular value of its generator matrix. Dotting the residual with the difference of the original and projected points bounds the squared residual by coefficient norm times the violated constraint norm; active inequalities contribute only their negative violations. Taking the maximum over the finite independent subsets gives a finite h (zero-dimensional trivial cases omitted). Lift the correction by D^dagger to get dist(u,H0)<=||D^dagger||h||Cu||. This proof includes redundant contact and connector rows. The constant may diverge as the contact list grows. A true continuum contact cone is not replaced by a fixed finite list.
+
+## 102. Exact finite-contact saturation dichotomy and coefficient selector (G404; stages 760–765)
+
+In addition to G401, suppose B+||C.||² is coercive on ALL V, not just H, and H has finitely many homogeneous linear inequalities Lu>=0. For each subset I of contact rows let V_I={u:L_i u=0,i in I}. Write lambda_I(kappa) for the unconstrained bilateral first quotient on V_I, infinity if no G-positive field. At any positive kappa with finite lambda, choose a normalized minimizing u and let I be its actual zero rows. The target form is nonnegative on H and zero on u. For every v in V_I both u+tv and u-tv are feasible for sufficiently small |t| (finitely many strictly positive other rows). Expanding the quadratic gives Q_installed(u,v)=0 and Q_installed[v]>=0. Therefore lambda(kappa)=lambda_I(kappa). Conversely any normalized bilateral first field in V_I that satisfies all inequalities is a trial field for the cone. Thus
+$$
+\boxed{\lambda(\kappa)=
+\min_{I:\ E_I(\kappa)\cap H\cap\{G=1\}\ne\varnothing}
+\lambda_I(\kappa),}\tag{G404a}
+$$
+where E_I is the bilateral first eigenspace. The set is nonempty; testing an entire multiple eigenspace is necessary, not one chosen eigenvector. The count is finite, including I empty.
+
+Let d_I be the hard ceiling of V_I. Each lambda_I increases to d_I by the bilateral compactness argument. Only I with d_I=d can be selected along an unbounded sequence of kappa, because lambda->d. For each such I the G6–G9 reaction decomposition, or G405 below with a common multiplier, gives either exact finite attainment when its hard first-eigenspace reaction R_I is zero, or
+$$
+d-\lambda_I(\kappa)=a_I/\kappa+O(\kappa^{-2}),\qquad a_I>0.
+$$
+Here a_I is the largest eigenvalue of R_I R_I^* in G-orthonormal hard coordinates and the Euclidean attainable port coordinates (base square-root weights already in C). If the port range is zero, take a_I=0. There are finitely many candidates; all d_I differing from d are eventually excluded. The continuous function kappa(d-lambda(kappa)) has all its cluster points in the finite set of a_I, with 0 for endpoint faces. It is bounded, so its cluster set at infinity is connected (intermediate value theorem between any separated subsequential values). Consequently it converges to one candidate a_*. If a_*=0, some zero-reaction face must be selected at arbitrarily large kappa; on that face the bilateral endpoint is exact, hence the cone reaches d at finite kappa and stays there. If a_*>0, no finite endpoint and the first-order law is exact:
+$$
+\boxed{\text{finite exact attainment, or }\quad
+d-\lambda(\kappa)\sim a_*/\kappa,\quad a_*>0.}\tag{G404b}
+$$
+Indeed once the cluster coefficient is selected, all other coefficients are eventually excluded and the remainder is O(kappa^-2), since finitely many face remainders are involved. This improves the generic error-bound rate for finite contact. Selection is by G404a, not by simply maximizing a_I over all equality faces without checking feasibility. G404 does not establish a uniform rate as contact tests become dense, nor an exact coefficient for continuum unilateral contact.
+
+## 103. Uniform bilateral anisotropic normal/shear hardening (G405; stages 766–771)
+
+For fixed finite layout, H=V, keep the full-space coercivity B+||C.||²>=c||.||² and assume a finite hard d. This refines the earlier total-price expansion G9 for independent normal and shear stiffness multipliers tending to infinity at arbitrary relative speeds. Write Z=ran C with its induced Euclidean metric, H_n=P_n^*P_n, H_t=P_t^*P_t where P_n,P_t are coordinate restrictions; H_n+H_t=I_Z even when the channel observations are redundant. Set
+$$
+D=k_n H_n+k_t H_t,\qquad k_{\min}=\min(k_n,k_t)>0.
+$$
+If a block is absent its H is zero, so a lower bound on D on Z can be used instead of k_min. All actual base per-site/directional stiffness factors are included in C, and k_n,k_t are dimensionless multipliers. No independent rotational spring.
+
+Choose hard first eigenspace U G-orthonormal, Y={v:G(U,v)=0}, F=Y intersect ker C, lift J:Z->Y. The bounded positive inverse on F near s=d exists by the hard complementary gap; if F is zero omit it. Set Rz=Q_d(U,Jz), and M(s)=J^*Q_s J-L_s^*(Q_s|_F)^-1 L_s with L_s=Q_s(F,J). R does not depend on the lift in Y since Q_d(U,F)=0. For s=d-delta, G6/G9 square completion gives after eliminating F the exact form
+$$
+\delta|a|²+2a^T Rz+z^T(D+M(s))z.
+$$
+For s in a fixed neighborhood below d choose a finite M_*>=sup ||M(s)||. At large k_min, D+M(s)>0, and stability iff
+$$
+\delta I-R(D+M(d-\delta))^{-1}R^*\succeq0.
+\tag{G405a}
+$$
+Since lambda tends to d when k_min->infinity (comparison to the common multiplier), at the actual first load this matrix has smallest eigenvalue zero: a strict positive margin would give coercivity of every block and permit a larger load. The Schur expression is valid also at delta=0. Thus with A(D)=lambda_max(RD^-1R^*) and epsilon=M_*/k_min<1,
+$$
+\boxed{\frac{A(D)}{1+\epsilon}
+\le d-\lambda(k_n,k_t)\le
+\frac{A(D)}{1-\epsilon}.}\tag{G405b}
+$$
+Use (1-epsilon)D<=D+M<=(1+epsilon)D and inverse order. If R=0, d is exactly attained once D+M(d)>=0. Otherwise A(D)>0 for every finite positive D and
+$$
+d-\lambda(k_n,k_t)=A(D)[1+O(k_{\min}^{-1})].
+\tag{G405c}
+$$
+This is a uniform RELATIVE estimate, even when one multiplier grows arbitrarily faster than the other. For an independent full product range Z, D^-1 is block diagonal, so A(D)=lambda_max(R_n R_n^*/k_n+R_t R_t^*/k_t). With one hard mode this is a sum of the two squared reaction norms divided by their multipliers; with multiple modes the maximum of the combined reaction matrix is generally not the sum of the two maxima. For redundant ports use the compressed D on Z, not separate inverses of H_n,H_t. With k_n=k_t=kappa recover A=||R||²/kappa and O(kappa^-2) absolute remainder, as used in G404. If d=0 and B>=0 then R=0 (polarization of B on hard null fields), so the exact zero ceiling is consistent. These are fixed-layout results, not estimates uniform in count or shrinking footprints.
+
+## 104. Exact two-channel cone envelope and counterexamples to universal hardening powers (G406; stages 772–778)
+
+For G401 with both channel groups define
+$$
+F_{nt}(r_n,r_t)=\max_{\substack{u\in H,G[u]=1\\
+\|C_nu\|\le r_n,\ \|C_tu\|\le r_t}}(d-B[u]).
+$$
+The same compactness and elementary penalty argument gives
+$$
+\boxed{d-\lambda(k_n,k_t)=\sup_{r_n,r_t\ge0}
+\{F_{nt}(r_n,r_t)-k_n r_n²-k_t r_t²\}.}\tag{G406a}
+$$
+The exact finite endpoint region is the intersection of closed half-spaces k_n r_n²+k_t r_t²>=F_nt(r_n,r_t) for every nonnegative pair. It is convex and upward closed, possibly empty. For a target s<=d replace F_nt by F_nt-(d-s) on the right; this is the exact normal/shear stiffness feasibility region for that layout. Along any fixed positive ratio one can use G402 on its weighted radial modulus. This is not a generally separable formula or an optimized count law.
+
+**Counterexample 1 (arbitrarily slow positive powers with just one finite port).** In real coordinates (x,y,z) choose B=x²+y²-2yz+2z²>0 off zero, G=z², C=x. Let H be z>=0, x>=0, |y|^p<=xz^(p-1), p>1 (at z=0 require y=0). This is the closed convex epigraph cone of the perspective of |y|^p, so it is an intersection of homogeneous linear inequalities. At G=1 one has z=1, hard x=0 implies y=0 and d=2. The exact minimizer has x=y^p and y in (0,1), unique by strict convexity, satisfying
+$$
+y+p(1+\kappa)y^{2p-1}=1.
+$$
+Thus y~(p kappa)^-1/(2p-1), and direct substitution gives
+$$
+\boxed{d-\lambda(\kappa)=
+(2-1/p)y-(1-1/p)y²
+\sim (2-1/p)p^{-1/(2p-1)}\kappa^{-1/(2p-1)}.}\tag{G406b}
+$$
+This independently agrees with G402 since F(r)~2r^(1/p). All assumptions of G401 hold, rank C=1, and B itself is positive definite. The hard contact geometry, not an increasing port rank or vanishing Green eigenvalue, changes the rate. One can add any coercive stable field or independent shear channel without changing the critical minimizer. This is an abstract contact-cone counterexample, not a claimed physical Kirchhoff–Love plate realization.
+
+**Counterexample 2 (no positive power law).** Replace |y|^p by an even convex h(y) equal to exp(-1/|y|) for 0<|y|<=1/4, h(0)=0, and extend linearly with its positive tangent slope for |y|>=1/4. It is convex, since h''=exp(-1/y)(1-2y)/y^4>0 on the positive small interval, and derivatives match at the continuation point. Use the closed perspective epigraph cone x>=z h(y/z), z>0 with its closure at z=0. At z=1, hard y=0, d=2. The positive minimizer y->0 by G401 and satisfies y+(1+kappa)exp(-2/y)/y²=1 for large kappa. Hence 2/y=log(1+kappa)-2 log y-log(1-y), which implies y~2/log kappa because y log y->0. The deficit is 2y-y²-(1-y)y²=2y-2y²+y³, so
+$$
+\boxed{d-\lambda(\kappa)\sim4/\log\kappa.}\tag{G406c}
+$$
+This rules out a universal positive power even for a fixed finite port and a coercive full quadratic form under the general cone hypotheses. Determining the actual physical cone modulus, or showing additional regularity for it, is indispensable; do not identify a general abstract epigraph with a specific two-sheet contact geometry.
+
+## 105. Status after G406 (stage 779)
+
+New: exact scalar and two-channel deficit envelopes, endpoint criterion and inverse concave majorant; sharp modulus-to-rate transfer including coefficient; local contact-to-hard metric regularity bound; finite-contact exact face selector and finite endpoint versus inverse-first-power dichotomy; uniform relative bilateral two-channel reaction asymptote even at diverging stiffness ratio; explicit arbitrary slower-power and logarithmic abstract counterexamples. These extend G6–G9 and G303–G304 rather than re-proving their price classifications. No prescribed single buckling mode, symmetric geometry, fixed unilateral active region or complicated screw constitutive law is used. G401–G403 require normalized compactness/coercivity on H; G404–G405 require coercivity on the whole compatible space and finite contact list for G404 or bilateral contact-free space for G405. True continuum-contact exponents and coefficients are NOT determined by finite face selection; no claim that the abstract counterexamples occur in the reference plate. Open: actual reference/folded Green and reaction evaluation; proof of continuum contact regularity or explicit physical counterexample; layout-uniform reaction/deficit bounds as count changes, finite-placement optimization and sharp joint count/shear law; G179–G224 recovery. Journal unchanged. Small exact symbolic checks executed, not a continuum proof audit or full FE.
