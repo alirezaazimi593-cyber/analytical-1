@@ -245,3 +245,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G502–G506 (stages 897–901)
 
 [Normal–shear §§217–222](GENERAL_NORMAL_SHEAR_SATURATION.md): physical bounded-field metric obstruction, sharp contact interpolation modulus, normal stiffness relaxation with exact shear preservation, uniform quantitative refinement from a known normal-tail bound, and relative coefficient resolution. Exact algebra checks executed. Actual physical exponent and finite-pressure branch remain open.
+
+## G507–G511 (stages 902–906)
+
+[Normal–shear §§223–228](GENERAL_NORMAL_SHEAR_SATURATION.md): exact primal-polar residual square, approximate hard polar decomposition, finite uniform full-domain certificate representation, relative load brackets and a sharp virtual-support example of nonattained hard multiplier. Algebra checks executed; physical sharp saturation and constructive driven-field/polar recovery remain open.

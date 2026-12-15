@@ -491,3 +491,7 @@ Stages 892–896: sharp raw scalar modulus converse and limsup coefficient; gene
 ## Physical metric obstruction and uniform contact resolution (G502–G506)
 
 Stages 897–901: a physical plate-gap example with vanishing pin opening but nonvanishing energy-distance to hard contact; sharp affine-cancelled O(h) sampling modulus; pressure-independent stiffness relaxation and cap; uniform contact-load rate h^min(1,2alpha/(1+alpha)) from an established normal-tail power; sufficient relative resolution schedule. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#217-sharp-scale-obstruction-to-energy-norm-contact-repair-g502-stage-897) · [Exact checks](verification/contact_resolution_checks.py). Fixed layout and a shear-invisible uniform opening direction are required for the quantitative load estimates. Contact-test count is not screw count.
+
+## General primal-polar certificates and uniform relative spectral brackets (G507–G511)
+
+Stages 902–906: exact residual square on arbitrary hard slices; approximate polar decomposition at hard channels; finite uniform full-domain certificate list without an opening direction, pressure or rate assumption; explicit relative buckling brackets; sharp nonattainment example with active linear shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#223-exact-primal-polar-residual-certificate-on-every-hard-slice-g507-stage-902) · [Exact checks](verification/dual_cover_checks.py). Driven solutions and polar tests still need to be constructed; no universal list-length or physical sharp exponent claim.

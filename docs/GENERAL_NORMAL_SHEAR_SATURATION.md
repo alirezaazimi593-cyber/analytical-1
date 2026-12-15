@@ -5538,3 +5538,166 @@ For each fixed finite contact mesh the cone is polyhedral, so G404's inverse-pow
 ## 222. Scope after G506 (stage 901)
 
 G502 proves an actual local plate-gap obstruction to uniform strong energy-norm repair on bounded feasible fields, not on the improving or critical subset. G503 gives an affine-cancelled sharp O(h) contact-sampling modulus and uniform sampled coercivity. G504 establishes exact stiffness-relaxation and cap inequalities for a fixed full-domain model with a uniform shear-invisible opening direction, with arbitrary positive or infinite linear shear stiffnesses. G505 proves an explicit uniform quantitative rate from any previously established normal-tail power bound, including G419's conservative physical exponent; G506 supplies a sufficient relative resolution schedule and conditional noncommuting-limit result. No reference pressure finiteness, actual sharp physical saturation exponent, universal uniform opening direction, count/placement uniformity over moving physical screws, design-dependent prestress, or independent continuum validation is asserted. No journal theorem is changed. Only the exact local algebraic checks are executed, not FE, experiments or the full regression.
+
+
+## 223. Exact primal-polar residual certificate on every hard slice (G507; stage 902)
+
+Retain the full compatible Hilbert space V, weakly closed convex homogeneous contact cone H, G385/G439's fixed positive reference metric E0=B+R0, so in its Riesz coordinates B=I-R>=0, R>=0 finite rank, G>=0 compact and prescribed. Keep all legitimate relative rigid modes. The fixed finite bounded observation groups C_j include the actual normal gap and two simple averaged linear shear components (base directional weights and eccentricities included). No point evaluation of H¹ membrane displacement or H² slope, and no extra rotational spring. Reference longitudinal edges remain free and connectors strictly interior. Use consistent dimensionless units, no common half.
+
+Allow independently k_j in [1,infinity], and define the set of exactly hard indices H_k={j:k_j=infinity}, the closed subspace X_k=intersection_{j in H_k} ker C_j, and the positive form A=I+sum_{j notin H_k} k_j C_j^*C_j. Its compression A_X to X=X_k satisfies A_X>=I_X. For b in V define the driven support
+$$
+J_H(b,k)=\max_{w\in H\cap X}\{2\langle b,w\rangle-A[w]\}.
+$$
+Existence and uniqueness follow from strict coercivity on the weakly closed convex feasible set. It equals the squared support of the A-unit feasible ball by optimizing the nonnegative scale of w. Set H^circ={p:<p,w><=0 for all w in H}; this is the NEGATIVE polar. Take any feasible v in H intersect X and any p in H^circ. Write
+$$
+l=2\langle b,v\rangle-A[v],\quad
+r_X=P_X(b-Av-p),\quad
+e=-2\langle p,v\rangle+\langle r_X,A_X^{-1}r_X\rangle.
+$$
+Then the following inequality holds for EVERY outer cone O containing H and contained in the halfspace <p,w><=0:
+$$
+\boxed{l\le J_H(b,k)\le J_O(b,k)\le l+e.}\tag{G507a}
+$$
+In J_O retain the same exact hard equalities X. Proof: for w in O intersect X write z=w-v. Expansion of the quadratic objective gives l+2<p,z>+2<r_X,z>-A_X[z]. Since <p,w><=0, the first term after l is <=-2<p,v>. Completing the remaining square gives (G507a) with the exact residual norm. In fact the difference of l+e and the objective at w equals
+$$
+\|z-A_X^{-1}r_X\|_{A_X}^2-2\langle p,w\rangle\ge0.
+$$
+This proves the bound even for inexact equilibrium and nonzero complementarity defect. If v is the exact driven maximizer and k is wholly finite, p=b-Av lies in H^circ with <p,v>=0 by the projection inequality and the tests 0 and 2v. Then e=0; a SINGLE halfspace is exact for this particular forcing and stiffness. No pressure measure or local contact active set is needed.
+
+All residual inverse evaluations are finite-rank corrections to the reference identity. If C_h stacks hard rows, P_X=I-C_h^*(C_h C_h^*)^dagger C_h (empty stack means I). For finite groups let D stack their rows restricted to X and K be their positive block-diagonal multiplier. Then
+$$
+A_X^{-1}=I_X-D^*(K^{-1}+DD^*)^{-1}D.\tag{G507b}
+$$
+This Woodbury identity follows by multiplication; K^{-1}+DD^*>0 even for redundant rows. It uses actual hard compression and does not invert a singular port Gram as if full rank. For any p in H^circ the exact SINGLE-halfspace support is also explicit:
+$$
+J_{\{p\cdot w\le0\}}(b,k)=
+\langle b_X,A_X^{-1}b_X\rangle-
+\frac{(\langle p_X,A_X^{-1}b_X\rangle_+)^2}
+{\langle p_X,A_X^{-1}p_X\rangle},\tag{G507c}
+$$
+where b_X=P_X b,p_X=P_X p; omit the fraction when p_X=0. This follows from the scalar multiplier for one linear halfspace, or direct orthogonal projection in A_X. For a list of polar tests the minimum of these expressions is an upper bound, not necessarily the support of their intersection. The reference Riesz work and fields must still be obtained from the actual full compatible problem.
+
+## 224. Approximate polar decomposition at arbitrary hard channels (G508; stage 903)
+
+At any node (b0,k0) of the compactified stiffness space, let X0=X_{k0}, A0=I+sum of finite installed works and v0 the exact normalized-by-driving (not G-normalized) maximizer of J_H. Put q=b0-A0v0. Its optimality gives q in (H intersect X0)^circ and <q,v0>=0. The exact cone identity is
+$$
+(H\cap X_0)^\circ=\overline{H^\circ+X_0^\perp}^{\|\cdot\|}.
+\tag{G508a}
+$$
+Indeed the polar of the sum on the right is H intersect X0, since the polar of a linear subspace is its orthogonal complement; the bipolar theorem for closed convex cones proves the identity. The sum need NOT be closed, even for a finite number of independent hard rows; no finite physical contact pressure or exact multiplier attainment is imposed.
+
+Given any eta>0 choose p in H^circ and finite vectors f_j in the hard node port coordinates such that
+$$
+q=p+\sum_{j\in H_{k0}} C_j^* f_j+e_0,\qquad \|e_0\|\le\eta.
+$$
+Every vector in X0^perp has this form by finite rank. Since C_jv0=0 at these rows, 0<=-2<p,v0>=2<e_0,v0><=2 eta ||v0||. At a wholly finite node take p=q and eta=0 with no hard f. Every node satisfies ||v0||_{A0}<=||b0|| by scaling stationarity A0[v0]=<b0,v0>.
+
+Consider a nearby actual stiffness k with no NEW hard group outside H_{k0}. For finite node groups impose |k_j/k0_j-1|<=delta<1. For hard node groups allow arbitrary sufficiently large finite k_j or exact infinity. Then v0 remains feasible in H intersect X_k. Apply G507 with the same p,v0 at (b,k); using the decomposition and C_jv0=0 at the hard node groups yields
+$$
+\boxed{
+e(b,k;v_0,p)\le 2\eta\|v_0\|+
+\left[\|b-b_0\|+\eta+
+\frac{\delta}{\sqrt{1-\delta}}\|v_0\|_{A_0}+
+\left(\sum_{j\in H_{k0}}\frac{\|f_j\|^2}{k_j}\right)^{1/2}\right]^2.}\tag{G508b}
+$$
+The convention 1/infinity=0 applies, and the sum is zero for no hard node groups. Proof: use the dual A_X norm, bounded by the reference dual norm because A_X>=I_X. For the finite node stiffness change, weighted Cauchy–Schwarz against any z in X_k gives
+$$
+|\sum_{\rm finite\ node}(k_j-k0_j)\langle C_jv_0,C_jz\rangle|
+\le\frac{\delta}{\sqrt{1-\delta}}\|v_0\|_{A_0}\|z\|_{A_X}.
+$$
+For the hard node forces, the actually hard rows vanish on X_k and the remaining ones satisfy
+$$
+|\sum_{\rm hard\ node}\langle f_j,C_jz\rangle|
+\le(\sum_{\rm hard\ node}\|f_j\|^2/k_j)^{1/2}\|z\|_{A_X}.
+$$
+This proves the residual norm bound and then (G507a). It is uniform in arbitrary relative hardening speeds within the described neighborhood. It controls the virtual dual certificates, NOT physical critical connector forces. The vectors f_j may become arbitrarily large as eta tends to zero. No uniform bound on their magnitudes is asserted.
+
+## 225. General finite-certificate uniform approximation theorem (G509; stage 904)
+
+This result replaces the uniform physical opening direction of G504–G506 by polar certificates and removes any assumed hardening rate. It does not assert that a given mesh of physical contact samples achieves the same accuracy. Fix the actual finite port maps, H, the reference metric and compact G of G507. Let S be any finite nonnegative target cap. For a load enclosure it may be taken as the energy quotient of ANY known G-positive simultaneous hard admissible field (no exact hard eigenfield is necessary). Put D_s=R+sG and
+$$
+\mathcal B_S=\{D_S^{1/2}z:\|z\|\le1\}.
+$$
+This is norm compact because D_S is compact positive. For 0<=s<=S, the corresponding B_s is contained in B_S: both are closed convex ellipsoids and their support functions are sqrt(D_s[v])<=sqrt(D_S[v]). The spectral index is
+$$
+I_H(s,k)=\sup_{w\in H\cap X_k,\ w\ne0} D_s[w]/A[w]=\max_{b\in\mathcal B_s}J_H(b,k).
+$$
+Assign index zero to a zero feasible cone. The equality is the nonnegative scaling identity and interchange of two suprema; no min-max exchange.
+
+**Theorem.** For every epsilon>0 there is a finite list of actual feasible driven fields v_i in H and polar tests p_i in H^circ, independent of the subsequent target s and installed stiffness k, such that, defining
+$$
+O=\{w:\langle p_i,w\rangle\le0\ \text{for every }i\},\quad
+I^-(s,k)=\max\left(\{0\}\cup
+\left\{\frac{R[v_i]+sG[v_i]}{\|v_i\|^2+\sum_{j:\,k_j<\infty} k_j\|C_j v_i\|^2}:
+0\ne v_i\in X_k\right\}\right),
+$$
+one has
+$$
+\boxed{I^-(s,k)\le I_H(s,k)\le I_O(s,k)\le I^-(s,k)+\epsilon
+\quad(0\le s\le S,\ k\in[1,\infty]^m).}\tag{G509}
+$$
+Hard-incompatible trials are EXCLUDED, not assigned finite stiffness. This is a finite maximum of explicit affine-over-affine functions in s and the finite stiffnesses on each hard slice. No contact pressure regularity, opening direction, shear lineality lift, spectral gap between selected modes, or rate law is required.
+
+Proof: on the compact set B_S times [1,infinity]^m, with stiffness topology k_j/(1+k_j), take each node (b0,k0) and its exact driven solution v0. For eta small enough, choose p,f by G508. First make the term 2 eta ||v0|| and the eta inside the square small enough, then take a sufficiently small forcing neighborhood, finite relative stiffness neighborhood, and sufficiently high lower stiffness cutoffs at hard node indices, so the right side of G508b is strictly below epsilon. These define an open neighborhood in the compactified parameter set (finite node multipliers stay finite). In a wholly finite node take the exact p=q. Thus each node has a neighborhood with G507a error <epsilon for its field and polar test. A finite subcover exists; keep precisely those fields and tests. For each (b,k) the covering node has v_i in X_k. Since O imposes its polar test, J_O(b,k)<=2<b,v_i>-A[v_i]+epsilon. For b in B_s,
+$$
+2\langle b,v_i\rangle-A[v_i]\le
+2\sqrt{D_s[v_i]}-A[v_i]\le D_s[v_i]/A[v_i]
+$$
+when v_i nonzero, by the scalar square (and zero otherwise). Taking the forcing supremum proves the upper bound in G509. The lower bounds hold because every retained compatible field is actually feasible and H is contained in O. No assumption of finite pressure of the limiting driven fields is made; approximate polar decompositions at hard nodes are essential.
+
+One may use the exact residual test G507a instead of the conservative neighborhood formula and verify coverage with it. For a finite training region all of whose stiffnesses are finite, exact complementarity gives a purely quadratic error (G508b with eta=0 and no hard-force term). On hard neighborhoods one additionally pays the approximate complementarity and suppressed hard-force terms. This is a finite-certificate EXISTENCE theorem and an a posteriori error formula; it is NOT an explicit universal bound on the list length or a guaranteed effective procedure to construct the exact driven fields and polar approximants without solving contact problems. The compactness subcover may be expensive, and the residual certificate requires valid full-domain polar tests, not merely sampled nonnegativity. The result is stronger in generality than G505's physical opening-direction approximation, but does not replace that result's explicit mesh exponent. It is for FIXED physical observation maps and prescribed prestress; moving-layout nonuniformity in G443 is not removed.
+
+## 226. Uniform relative buckling-load brackets from finite certificates (G510; stage 905)
+
+In addition to G509 assume the G401 joint coercivity B[u]+sum_j ||C_j u||²>=c||u||² on H, c>0, and a G-positive simultaneous hard field giving a finite positive cap S (e.g. its normalized B-work). These conditions guarantee the critical normalized minima exist for all k in [1,infinity]^m, including mixed hard slices, and 0<lambda(k)<=S. All modes and relative rigid degrees of freedom remain in the actual space. Write M=||R||, gamma=c/(c+M)>0 (gamma=1 if M=0). Then for all feasible fields on any hard slice
+$$
+R[u]/A[u]\le1-\gamma,
+$$
+because A[u]-R[u]>=c||u||² and R[u]<=M||u||². At the actual lambda(k), I_H(lambda,k)=1: nonnegative target work gives <=1, and the actual G-normalized minimizer gives equality.
+
+Use G509 with 0<epsilon<gamma and the same S. For each retained nonzero compatible v_i with G[v_i]>0 define
+$$
+U_i(k)=\frac{A[v_i]-R[v_i]}{G[v_i]},\qquad
+L_i(k)=\frac{(1-\epsilon)A[v_i]-R[v_i]}{G[v_i]} .
+$$
+Set U=min(S,min_i U_i) and L=min(S,min_i L_i), omitting incompatible fields and G-null fields (empty minima infinity). A G-null field is safe for the lower test since R/A<=1-gamma. The following explicit relative brackets hold simultaneously for ALL stiffnesses and hard slices:
+$$
+\boxed{
+(1-\epsilon/\gamma)\lambda(k)\le L(k)\le\lambda(k)
+\le U(k)\le\frac{\gamma}{\gamma-\epsilon}\lambda(k).}\tag{G510a}
+$$
+For L<=lambda, at s=L<=S all the retained quotients are <=1-epsilon; G509 proves true stability at L. For U>=lambda use each admissible trial and the cap. At s=(1-epsilon/gamma)lambda, for every feasible w the index quotient is the convex combination of its value at lambda (<=1) and its value at zero (<=1-gamma), hence <=1-epsilon. Every trial satisfies this bound, giving the first inequality. Finally at s=lambda, I^->=1-epsilon>1-gamma, so some retained compatible field has positive G and lambda G/A>=gamma-epsilon. For it,
+$$
+U_i-\lambda=(A-D_\lambda)[v_i]/G[v_i]
+\le \epsilon A[v_i]/G[v_i]\le\epsilon\lambda/(\gamma-\epsilon).
+$$
+This proves the last bound. In particular the list contains a G-positive hard-compatible trial at every slice. The formulas are explicit finite minima in the stored full-domain works; no further driven solves, load sweep or FE is needed for this evaluation.
+
+For any desired relative tolerance rho>0, choose epsilon<=gamma rho/(1+rho) (and epsilon>0), giving U<= (1+rho)lambda and L>=lambda/(1+rho). If a rigorous lower coercivity constant is unavailable, G509 still gives the target index enclosure I^-<=I_H<=I^-+epsilon: I^-+epsilon<=1 certifies stability and I^->1 certifies instability, but an interval straddling 1 is inconclusive. Neither the exact finite attainment boundary nor a vanishing physical hardening deficit is identified from a fixed nonzero tolerance; choose tolerance small relative to the deficit to recover a previously proved asymptote. This theorem gives a general convergent analytical representation with explicit uniform relative error, not an elementary expression for arbitrary full-domain cone projections.
+
+## 227. Sharp example of nonattainment in the polar sum, with simple shear (G511; stage 906)
+
+The closure in G508a cannot in general be dropped, even with a single hard normal row and a perfectly regular free linear shear direction. Consider the abstract finite-dimensional cone
+$$
+H=\{(x,y,z,h):x,z\ge0,\ y^2\le xz,\ h\in\mathbb R\}
+$$
+and C_n=x,C_t=h in the Euclidean reference. H is a closed convex rotated second-order cone times a line (equivalently the 2x2 symmetric matrix with diagonal x,z and off-diagonal y is PSD). This is NOT a plate equilibrium example. Use forcing b=(0,1,1,b_t) with any fixed b_t real, and A=diag(K,1,1,1+k_t), K=1+k_n. At the simultaneous hard slice the maximizer is v0=(0,0,1,0), J_hard=1. The residual at hard normal and shear is q=(0,1,0,b_t) using A0=I. It belongs to the polar of H intersect ker C, but there is no representation q=p+C_n^* f_n+C_t^* f_t with p in H^circ. Such p would have p_y=1,p_z=0, and on x=1,y=sqrt(z),h=0 with z arbitrarily large its work would become positive. However for each M>0,
+$$
+p_M=(-M,1,-1/(4M),0)\in H^\circ,\qquad
+q=p_M+M e_x+b_t e_h+(1/(4M))e_z .
+$$
+Positivity of Mx+z/(4M)-sqrt(xz) follows by a square. The actual virtual shear variable shortens independently, h=b_t/(1+k_t), adding exactly b_t²/(1+k_t) to J (zero if shear is hard). G507 with v0,p_M, or just its scalar normal part, gives
+$$
+0\le J_H(b,k)-1-\frac{b_t^2}{1+k_t}
+\le\frac1{2M}+\frac{M^2}{K}+\frac1{16M^2}.
+$$
+Choose M=(K/4)^(1/3). For the reverse bound test the feasible (x,y,z)=(a²,a,1), a=(1/(2K))^(1/3), and the exact eliminated shear variable. This gives normal excess >=2a-Ka^4-a². The leading terms of the upper and lower estimates coincide:
+$$
+\boxed{J_H(b,k)-1=
+\frac{b_t^2}{1+k_t}+\frac{3}{2^{4/3}}K^{-1/3}+O(K^{-2/3}).}\tag{G511}
+$$
+The error is uniform in the shear multiplier, including exact hard shear. Thus approximate dual forces of diverging size can be indispensable even in a finite-dimensional convex cone, while the primal-polar certificate still gives the exact leading coefficient in this virtual support problem. This example illustrates the need for G508 rather than assuming a bounded hard multiplier; it is NOT a buckling-load asymptote for the physical reference, and the virtual forces must not be confused with normalized critical connector reactions.
+
+## 228. Scope after G511 (stage 906)
+
+G507 provides an exact primal-polar residual square and one-halfspace expression with finite-rank normal/shear inverse and exact hard compression. G508 handles every hard slice by approximate polar decomposition without assuming an attained contact multiplier. G509 constructs a finite set of full-domain feasible fields and polar tests with arbitrary uniform index tolerance over the entire compactified stiffness orthant and load interval, without an opening direction or pressure assumption. G510 converts this into explicit uniform relative load brackets under the existing joint coercivity. G511 shows sharp virtual-support behavior when the polar sum is not closed. The hard-node projection problems, valid polar-test construction, list length and sharp actual reference saturation exponent/coefficients are not evaluated. No general moving-layout/count uniformity, prestress dependence, friction/preload generalization, independent continuum audit, FE, experiment or journal theorem change. The new exact algebraic checks were executed, not a full regression.
