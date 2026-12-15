@@ -1848,3 +1848,173 @@ This mass identification is for a fixed actual certificate and fixed active set;
 
 G376–G377 give exact diffuse reconstruction with contact, domination of singular continuous normal mass by the singular transverse contact reaction, and unconditional exclusion of singular continuous mass in the one-copy phase region (in particular for the full interval b-a<=c, arbitrary eccentricities and unilateral contact). The unrestricted unilateral cross-contact regularity problem is not solved. G378 gives a global exact corrected flux and seam atom formula for two plates, without an unjustified classical trace at seams. G379–G381 extend the phase-coupled equilibrium and bilateral row/area decomposition to cyclic co-oriented graphs with common rectangular footprints: the cyclic flexibility is semidefinite, but actual hard gaps are in its range and positive saturated loads obey a coercive mass bound. Invariant optima exist, not necessarily unique; pseudoinverse reconstruction identifies total active weight for a fixed certificate. General folded normals, distinct footprints, actual physical transition loads and sharp finite-count/shear rates remain open. The proof uses exact virtual work, finite-dimensional range/kernel algebra, the G339 measure-potential argument and BV locality; no full numerical computation, FE, fit, experiment or independent mathematical audit. Journal manuscript unchanged.
 
+## 77. Improved contact transfer constant (G382; stage 670)
+
+Retain the single-interface, arbitrary-eccentricity unilateral periodic rectangular class of G370–G377, including full hard shear dictionary, fixed interior clearance and a strictly attainable target. For this sharpening take irrational longitudinal footprint fraction, so the phase projection T is the common-copy average with no invisible longitudinal modes. All notation is as in G377: J_*=1/D_eff, kappa=zeta²/S, G_max the uniform absolute gap bound over unit-ball dual fields, beta the aggregate transverse positive contact reaction and omega=sum eta_j^sc on an open phase patch with n covered copies. The aggregate beta^sc is its own Lebesgue decomposition, not the average of individual decompositions. Use r_j=d eta_j^sc/d omega, r>=0, sum r=1. At a contact point of copy j, g_j=0. Therefore for the work test h_i=r_i g_i,
+$$
+0\le(\mathcal T h)_j\le \frac{G_{\max}}n(1-r_j),\qquad r^TMr\ge J_*\sum_i r_i².
+$$
+On an omega carrier, the exact contact identity G374b/G377, applied with Borel tests r divided by sum r_i² (bounded away from zero), gives
+$$
+\omega\le \frac{\kappa G_{\max}}{J_*}\,
+\max_{r\in\Delta_n,j}\frac{1-r_j}{n\sum_i r_i²}\,\beta^{sc}.
+$$
+For n=1 this is zero. For n>=2, put b=1-r_j; the sum of squares is minimized at equal remaining coordinates, and the scalar ratio is b/[n((1-b)²+b²/(n-1))]. Its derivative has the sign of 1-n b²/(n-1); the maximum is attained at b=sqrt((n-1)/n). Thus
+$$
+\boxed{\omega\le c_n G_{\max}(D_{\rm eff}/D_r-1)\beta^{sc},\quad
+c_1=0,\quad c_n=\tfrac12\sqrt{(n-1)/n}(1+\sqrt{(n-1)/n}).}\tag{G382}
+$$
+This is a sharp algebraic improvement of this particular estimate, not a sharp constant for an actual plate solution. The corresponding values for n=2,3,4,10 are about 0.6036,0.7416,0.8080,0.9243. Rational longitudinal widths retain G377b. The general multi-copy unilateral exclusion is NOT established: beta^sc may not be discarded without a further mechanical regularity theorem. The remaining sections give a geometry-independent spectral route which does not require transverse contact regularity or an exposure PDE.
+
+## 78. Objective spatial port construction for arbitrary panel orientations (G383; stages 671–673)
+
+This extends, rather than replaces, the folded-wall kinematics already in GENERAL_SPECTRAL_CONTROL §10/G15. Take a finite set of bounded planar Kirchhoff–Love panels with reference charts X_i(y)=o_i+E_i y, E_i a 3-by-2 isometry with oriented normal n_i, and fields v_i in H¹(Omega_i;R²), w_i in H²(Omega_i). The signed thickness coordinate r gives the global displacement
+$$
+U_i(y,r)=E_i v_i(y)+n_i w_i(y)-r E_i\nabla w_i(y).
+$$
+Use actual closed linear support and fold constraints on these fields, including compatible displacement traces and specified rotation relations. No artificial edges, predetermined buckling waves, equal moduli or parallel normals. In particular the reference two plates keep both longitudinal edges free and strictly interior connectors. Independent walls may have arbitrary spatial orientations. Positive membrane and bending forms, together with Korn and second-order Poincare modulo their finite-dimensional kernels, give the elastic gap on the closed compatible subspace as in §10. Check rigid kernels for the actual supports. The geometric form G is prescribed, nonnegative and compact in the energy metric (e.g. bounded compressive resultants acting on transverse gradients); no design-dependent prestate claim. Let H be the actual closed convex homogeneous admissible cone, e.g. the initial-touching frictionless nonpenetration constraints given by bounded gap maps and positive tests. This includes an H¹ contribution to an inclined gap defined a.e., not necessarily pointwise continuous.
+
+At each port p between panels i and j, prescribe physically matched material/offset coordinates or a justified reference transport to a common comparison location. For actual finite footprints, use normalized L² averaging kernels with bounded pullbacks and norm-continuous observation dependence on the compact port dictionary; for example translated internal footprints of fixed positive area. Define relative displacement d_p as the difference of the two averaged global displacements. Let (a_p,b_p,c_p) be the orthonormal connector frame, a_p the normal channel and b_p,c_p the tangential channels. For nonnegative fixed directional coefficients r_n,r_1,r_2, per unit cost and finite tau>=0 put
+$$
+\boxed{
+C_{p,\tau}u=\operatorname{diag}(\sqrt{r_n},\sqrt{\tau r_1},\sqrt{\tau r_2})
+[a_p\ b_p\ c_p]^T d_p(u).}\tag{G383a}
+$$
+The actual force components are k_n times gap and k_t times slip, with k_n=k r_n, k_tj=k tau r_j for purchased mass k. Equivalently the global translational spring tensor is
+$$
+\boxed{K_p=k[r_n a_pa_p^T+\tau r_1 b_pb_p^T+\tau r_2 c_pc_p^T].}\tag{G383b}
+$$
+Virtual work follows by polarization of k|C_{p,tau}u|² in the established no-half form; physical forces are conjugate to the displacement jump. A common orthogonal rotation of frames and displacements leaves these energies unchanged. No independent rotational spring or nonlinear shear law. For the co-oriented parallel reference the normal channel is the gap w1-w2 (a point normal observation is legitimate by H² embedding), and the averaged tangential channels reduce to the established signed-eccentricity formula. For general inclined interfaces a projected normal channel may involve H¹ membrane displacement or H² slopes; its unregularized point value is NOT a bounded observation. Retain the footprint in such a channel.
+
+For clarity, rigid-body objectivity requires the compared reference locations to coincide or an objective connector transport. If two distinct attachment locations X_i,X_j are used, subtracting their raw displacements gives a nonzero increment for a common infinitesimal rotation. One admissible linear rigid-transport prescription, if appropriate to the specified connector, is to compare U_i(X_i)+omega_i cross (X_p-X_i) and U_j(X_j)+omega_j cross (X_p-X_j) at a common X_p, with rotation fields
+$$
+\omega_i=-n_i\times E_i\nabla w_i+
+\tfrac12(\partial_1v_{i2}-\partial_2v_{i1})n_i.
+$$
+These rotations are L², so transport terms are to be averaged too. On a component rigid motion t_i+omega_i^rigid cross X they reproduce exactly that motion at X_p; hence common rigid work vanishes. This is a possible explicitly stated kinematic transport, not an assertion that every separated connector has this law. Use the actual mechanical transport if different; do not add this prescription to a matched-point connector unnecessarily. All subsequent abstract results apply to any bounded objective observation family C with the G1 assumptions, whether derived by this construction or supplied directly. For heterogeneous normal/shear coefficients use continuous finite channel matrices as above, with zero channels allowed. The general spectral result needs no scalar decoupling, full-rank membrane block, common footprint periods, or acyclic graph.
+
+## 79. Exact rigid-motion rank and cycle compatibility (G384; stages 674–676)
+
+For this finite-dimensional subproblem only, consider independently rigid unrestrained spatial components prior to any fold/support constraints, with motions t_i+omega_i cross X. Use a common global origin, compatible common comparison locations with the same average first moment for both sides of a port (or the objective transport in G383), and linear observations in translation. Put x_i=(t_i,omega_i) in R^6 and denote by [X]_cross the matrix with [X]_cross v=X cross v. For a port p on edge e=(i,j) at comparison centroid X_p, its rigid restriction is
+$$
+\boxed{C_{p,\tau}^{rig}x=B_p(x_i-x_j),\qquad
+ B_p=\operatorname{diag}(\sqrt{r_n},\sqrt{\tau r_1},\sqrt{\tau r_2})Q_p^T[I_3\ -[X_p]_{\times}].}\tag{G384a}
+$$
+For matched reference parallel plates the normal point and shear footprint centroid may differ; use the corresponding centroid in EACH row of B_p, and the rank statements for a full three-channel common point below assume the three centroids coincide. Arbitrary orientations and anisotropic or vanishing channel weights are allowed in the rank formula. On each edge stack its purchased B_p for positive stiffness mass, write B_e and W_e=ker B_e. With incidence A in R^(n_p by m), c connected components, and any full-column cycle basis Z of ker A, relative twists d=(A^T tensor I_6)x are characterized exactly by (Z^T tensor I_6)d=0. This follows from ran A^T=(ker A)^perp in each of six coordinates. The kernel of the complete rigid observation consists of relative twists d_e in W_e with this cycle compatibility, plus independent common twists on the c connected components. Thus
+$$
+\boxed{
+\dim\ker C^{rig}
+=6c+\sum_e\dim W_e-
+\operatorname{rank}\big[(Z^T\otimes I_6)|_{\oplus_e W_e}\big].}\tag{G384b}
+$$
+For a forest the last rank is zero, so the rank is sum_e rank B_e. For cycles the rank is computed by the displayed compatibility matrix; summing edge ranks independently is generally incorrect. Supports/folds restrict the original rigid vector space to a linear subspace R_adm: then use the rank of the stacked C^{rig} restricted to that subspace, quotienting only its actual common zero-work gauges. Homogeneous unilateral constraints restrict it further to a cone; for G1's rigid obstruction test use the intersection of that cone with the observation kernel. In particular rank deficiency is not by itself a count theorem for unilateral buckling.
+
+For a single pair, with all three positive channels evaluated at the same centroid, the common-relative twist invisibility equations are t+omega cross X_p=0 at all purchased centroids. At one point rank is 3; at two distinct points omega must be parallel to their separation, leaving one rotation and giving rank 5. At three noncollinear points omega=0 and t=0, so rank is 6. Any larger collinear set still has rank 5. For only normal channels in a fixed direction a, the row is [a^T,(X_p cross a)^T]; its rank is 1 plus the affine dimension (0,1,2) of the projections of the nonempty centroid set onto a^perp. This follows by subtracting the first row and using the invertible cross-product rotation on a^perp. Thus finite positive shear may change the invisible rigid space fundamentally even when the elastic law is simple. These are rigid observability counts, NOT sufficient counts for stability of all deformational modes and not universal minimum screw counts. No assertion that every physical connector acts at a common centroid. The full-field spectral test below retains all components.
+
+## 80. A positive-reference spectral theorem for the complete cone (G385; stages 677–679)
+
+Return to arbitrary geometry and the G1 assumptions. Use a real separable Hilbert energy space V with bounded nonnegative elastic B, a gap off its finite-dimensional kernel, compact nonnegative G, compact norm-continuous finite-rank port family C_p,tau, and a closed convex homogeneous cone H. Prescribed nonnegative target s; tau finite unless a hard constraint is explicitly imposed. Construct a coercive reference form E0=B+R0, where R0 is the squared original Hilbert projection norm onto ker B (or another fixed finite-rank positive correction controlling that kernel). E0 is an equivalent norm, not an added physical spring: the correction is subtracted exactly below. In the E0 inner product identify forms with their Riesz operators. Write R and G for the corresponding nonnegative compact operators and
+$$
+D_s=R+sG,\qquad S_{\xi,\tau}=\int C_{p,\tau}^*C_{p,\tau}\,d\xi,\qquad
+A_{\xi,\tau}=I+S_{\xi,\tau}\succeq I.
+$$
+The complete stability form is exactly A-D_s, with no change to original gauges or rigid fields. Define the nonnegative constrained spectral index
+$$
+\mathcal R_H(A,D_s)=\sup_{u\in H\setminus0}
+\frac{\langle D_su,u\rangle_{E0}}{\langle Au,u\rangle_{E0}},
+$$
+zero if H={0}. This supremum is attained on the A-unit ball by weak compactness and compactness of D_s; if positive the maximizer is A-unit. Thus stability is equivalent to R_H<=1, and strict energy coercivity on H (relative to E0) is equivalent to R_H<1 for bounded A. This includes equality and poles of the bare B-sG; no inverse of that indefinite operator is taken. The cone need not have interior. With H^*={ell:<ell,u>_E0>=0 for all u in H}, let Pi_H^A denote orthogonal projection in the positive A metric. Support-function evaluation on the cone's A-unit ball and the positive square root of D_s give
+$$
+\boxed{
+\mathcal R_H(A,D_s)=\sup_{\|z\|_{E0}\le1}
+\|\Pi_H^A A^{-1}D_s^{1/2}z\|_A²
+=\sup_{\|z\|\le1}\min_{\ell\in H^*}
+\langle D_s^{1/2}z+\ell,A^{-1}(D_s^{1/2}z+\ell)\rangle_{E0}.}\tag{G385a}
+$$
+Proof: interchange the two suprema over the A-unit cone ball and E0-unit z ball in the bilinear form <D_s^1/2 z,u>. For w=A^-1 D_s^1/2 z, write w=p+q with p=Pi_H^A w, q in the A-polar cone, <p,q>_A=0 (projection variational inequality and conicity). The supremum of <w,u>_A on the unit cone ball is ||p||_A, including p=0. The distance-to-polar formula follows from the same orthogonal splitting: q=-A^-1 ell, ell in H^*, and p=A^-1(D_s^1/2 z+ell). The closest point is attained, so the minimum is exact. The ell is an admissible contact functional; representation as a finite measure and its regularity are separate questions. This is a target index rather than G52's minimum-price dual.
+
+For bilateral H=V,
+$$
+\boxed{\mathcal R_V(A,D_s)=\lambda_{\max}(D_s^{1/2}A^{-1}D_s^{1/2}).}\tag{G385b}
+$$
+For any installed finite normal-shear layout let W be the stack of weighted C_p,tau rows, including sqrt(k_i). Since S=W*W, the exact positive Green inverse is
+$$
+\boxed{A^{-1}=I-W^*(I+WW^*)^{-1}W.}\tag{G385c}
+$$
+Multiplication by I+W*W verifies the identity directly. No unstable/pole inversion, no assumption of independent ports or strictly positive k_i, no truncation of physical deformation space. In the original coordinates E0^-1 is the reference Green operator and WW* is its full port Gram matrix. Its evaluation still needs the full structural Green problem. For a continuous design, S is bounded compact (norm integral of compact forms); the positive inverse exists, and e.g. the convergent operator geometric series A^-1=(1/c)sum_{j>=0}(I-A/c)^j with c>=||A|| and c>0 provides an exact representation. These identities do not solve arbitrary optimal locations in elementary functions.
+
+## 81. Uniform compact-spectrum tail and exact finite-contact Gram problem (G386; stages 680–683)
+
+Take the ordered positive spectrum lambda_i of G in the E0 norm, padding with zeros if finite rank, and its orthogonal spectral truncation G_m. Keep the entire finite-rank R in D_{s,m}=R+sG_m. For every cone H, every purchased A>=I, and also every closed linear hard subspace X intersected with H, the elementary operator inequality 0<=D_s-D_{s,m}<=s lambda_{m+1} I gives
+$$
+\boxed{
+\mathcal R_{H\cap X}(A,D_{s,m})\le
+\mathcal R_{H\cap X}(A,D_s)\le
+\mathcal R_{H\cap X}(A,D_{s,m})+s\lambda_{m+1}.}\tag{G386a}
+$$
+The error is uniform in connector positions, stiffness mass, finite shear ratio and contact active set. The truncated index omits only a certified compact geometric-work tail, not a guessed displacement-mode truncation. No numerical value of lambda_{m+1} has been established for arbitrary panel geometry; to certify an application use an analytical enclosure of this E0-normalized eigenvalue. R is exact and never truncated. An arbitrary rank approximation with a valid PSD residual norm bound may substitute for the exact G spectrum.
+
+For finitely many unilateral tests l_j in V, H_j={u:<l_j,u>>=0 for each test}; for finitely many homogeneous hard linear constraints t_a let X=intersection ker <t_a, .>. Write D_{s,m}=sum_{i=1}^d b_i tensor b_i using its positive spectral factors or any finite factorization. Let B_0 be the list of b_i followed by l_j, and T_0 the list of hard test Riesz vectors t_a. Define the A-orthogonal projection P_X^A. For u in X, projection onto the finite-dimensional span
+$$
+Z=\operatorname{span}\{P_X^A A^{-1}b_i,\ P_X^A A^{-1}l_j\}
+$$
+in the A metric preserves every numerator and inequality pairing and cannot increase the denominator. Thus the truncated conic maximum is EXACTLY the maximum on Z intersect H_j; if all numerator pairings vanish it is zero. No Galerkin approximation of the positive displacement block.
+
+The Gram matrix in this span is obtained without constructing these infinite-dimensional vectors explicitly:
+$$
+\boxed{
+H_Z=B_0^*A^{-1}B_0-
+B_0^*A^{-1}T_0(T_0^*A^{-1}T_0)^\dagger T_0^*A^{-1}B_0.}\tag{G386b}
+$$
+Here lists are column operators; empty hard list means the second term is zero. This is the orthogonal projector off the span of A^-1 t_a in the A metric, with a pseudoinverse accommodating redundant constraints. It uses the exact A inverse G385c for finite layouts. For u=sum coefficient alpha_i P_X^A A^-1 (B_0)_i, the index on the finite cone is
+$$
+\boxed{
+\max_{\alpha:\,(H_Z\alpha)_{d+j}\ge0,\ \alpha^TH_Z\alpha>0}
+\frac{\sum_{i=1}^d (H_Z\alpha)_i²}{\alpha^TH_Z\alpha}.}\tag{G386c}
+$$
+The zero cone is assigned value zero. Quotient ker H_Z, which contributes neither numerator nor constraints, or whiten by the positive eigenvalues of H_Z. In the resulting Euclidean space this is a nonnegative symmetric Rayleigh quotient on a polyhedral cone. For completeness its exact value can be found by finite active-face enumeration: for every subset J of inequality indices impose equality on those rows, restrict the symmetric numerator to that linear subspace, and retain its largest eigenvalue only if its top eigenspace contains a nonzero vector satisfying ALL inequalities. Ignore zero subspaces. Take the largest retained value (zero if cone is zero). Proof: at a maximum of positive value on the unit cone sphere, take its actual active equality set. All remaining inequalities are strict and permit small variations in both directions inside that equality subspace. Stationarity gives a restricted eigenvector; if a higher restricted eigenvalue existed, an arbitrarily small perturbation toward an orthogonal higher eigenvector would increase the Rayleigh quotient while preserving feasibility. Thus its eigenvalue is the largest on that subspace. Conversely each retained eigenvector is feasible. At maximum zero any nonzero feasible vector attains it and the same argument applies. Multiplicity is handled by testing the entire top eigenspace, not an arbitrary eigenvector. No enumeration of physical contact areas or assumption of one active set in advance. Cone-constrained eigenvalues are a known mathematical subject (background https://www.sciencedirect.com/science/article/pii/S0024379503005536); this derivation is direct, and the new mechanical content is the positive full-field Green reduction and uniform tail estimate. Complexity can be exponential in the finite contact tests; not a claim of an efficient algorithm for arbitrary continuum contact.
+
+## 82. Two-sided convergence for arbitrary continuum contact and hard shear (G387; stages 684–687)
+
+Fix a closed convex homogeneous cone H in separable V. By separation, H is the intersection of the nonnegative halfspaces of H^*. Choose a countable norm-dense sequence of unit dual tests in H^* (if H^*={0}, omit tests). For actual L² nonpenetration maps use a countable dense set of nonnegative L² test functions and the corresponding bounded pullback functionals instead. Let H_j be the finite outer cones, H_j decreasing to H. For the full hard shear problem set X_t=intersection_{p in P} ker T_p, using the original averaged observations, not unaveraged pointwise slip. Enumerate all active shear components at a dense port sequence; X_j the common kernel of the first finitely many observations decreases to X_t by norm continuity. For the soft problem use X_j=X_t=V. The normal-only A is used in the hard case, with hard constraints defined over the FULL dictionary, not just installed normal sites. Positive finite soft shear is included in A in the soft case. Define the exact outer bound U_{m,j}=R_{H_j intersect X_j}(A,D_{s,m})+s lambda_{m+1} by G386. Choose a countable dense sequence of nonzero fields v_l in H intersect X_t (or soft H), dense in its unit sphere in E0; their construction must preserve actual contact and shear constraints. When the set is zero use lower bound zero. Define
+$$
+L_j=\max_{\ell\le j}\frac{D_s[v_\ell]}{A[v_\ell]},\qquad
+\boxed{L_j\le\mathcal R_{H\cap X_t}(A,D_s)\le U_{m,j}.}\tag{G387a}
+$$
+The admissible lower list is an analytical construction requirement; one may use projection of an ambient dense list onto the true cone intersected with X_t, or any exactly feasible fields. Merely sampling ambient modes and rejecting negative gaps need not be dense. The lower ratios may also use the PSD truncated D_{s,m}, with the same limiting conclusion as m,j increase.
+
+For convergence of the upper bound, first apply the full compact D_s on the outer decreasing cones. Take maximizers in their A-unit balls; any weak cluster point is in every fixed closed outer cone and equality subspace, hence in H intersect X_t, and has A-norm <=1. Compactness of D_s preserves the numerator. This proves convergence of the outer indices to the exact index, even without strict positivity at the target and without simple eigenvalue. Then use G386a and lambda_{m+1}->0 for the truncated version; the upper bound converges along any m,j->infinity. The lower bound increases to the exact supremum by density. Taking minimum over preceding upper bounds if desired makes them monotonically decreasing. In particular one can characterize the full hard spectral test without assuming closed range of the infinite observation operator or regular contact pressure.
+
+The convergence is uniform on compact parameter/design sets of bounded mass and finite shear ratios (or normal mass on a fixed hard dictionary). In detail, for A,A'>=I and D,D'>=0 bounded by a fixed M,
+$$
+|\mathcal R_K(A,D)-\mathcal R_K(A',D')|
+\le\|D-D'\|+M\|A-A'\|
+$$
+for any fixed K by comparing quotients on E0-unit vectors. The same bound holds for finite feasible lists and every outer cone, and s lambda_{m+1} varies uniformly on bounded load intervals. For the compact set of measures of mass <=K0, norm continuity of C_p,tau and compactness of P imply norm continuity of S under weak measure convergence and finite tau convergence. To see this approximate the compact operator-valued continuous dictionary uniformly by finite sums of fixed operators times continuous scalar partition-of-unity functions. Thus the parameter images (A,D) are compact in norm; equicontinuity plus pointwise convergence gives uniform convergence by a finite-net argument. This applies to all finite layouts of bounded count as well as the continuum, without moving the physical boundaries or introducing a fictitious point shear constraint. It is not a uniform contact approximation theorem over unbounded stiffness ratios; that limit is handled by X_t and the separate hard recovery theorems.
+
+## 83. Certified optimal-price brackets and the count-boundary caveat (G388; stages 688–690)
+
+Use the general target test with fixed s,tau (or the hard X_t) and a compact admissible design set of nonnegative measures of mass <=K0. It can be the whole continuous set or the set of at most N atoms, which is compact by parametrization with compact P^N and a closed bounded weight simplex, including zero weights and coincidences. For K(s) or K_N(s) within this cap, minimize mass subject to the true index <=1. Use +infinity for infeasible minima. Define lower and upper price problems by the finite tests:
+$$
+\boxed{
+K^-_{m,j}=\min_{\xi:L_j(\xi)\le1}\xi(P)
+\ \le\ K^\star\ \le\
+K^+_{m,j}=\min_{\xi:U_{m,j}(\xi)\le1}\xi(P).}\tag{G388a}
+$$
+All three are over the same design set. A certified upper-test layout is a true stable design, and failure of the lower test excludes a design. Minima, when finite, exist by continuity and compactness. These are analytic characterizations with global location optimization still present, not a claim that the optimizer can be found by an elementary formula. The lower prices converge to K^star, including infeasibility within the cap: take minimizing subsequences and use uniform index convergence to obtain a true feasible limiting design, with mass convergence. If no such feasible design exists compactness and uniform convergence exclude all lower-test designs eventually.
+
+The upper prices converge whenever strictly stable admissible designs approach the exact minimum price within the cap, by testing each such design for sufficiently large m,j. For the continuous design problem at a strictly attainable target and K0>K^star, this condition follows by mixing an optimum with a fixed strict reference in an arbitrarily small positive fraction. The stability form is affine in the design for fixed tau (or on fixed hard X_t); hence the mixture is strictly coercive. Its mass approaches the optimal mass and eventually lies inside the cap. Therefore
+$$
+\boxed{\lim K^-_{m,j}=\lim K^+_{m,j}=K^\star
+\quad\text{for the continuous strictly attainable problem with }K_0>K^\star.}\tag{G388b}
+$$
+For a fixed count N the same upper convergence is conditional: mixing can add sites, and an equality-only feasible optimum may have no strict nearby N-site design. Do not infer upper convergence at such a boundary from uniform value convergence alone. With a finite strict reference of N_ref sites and cap >K_N, mixing gives instead the count-augmented statement
+$$
+\boxed{\limsup_{m,j\to\infty}K^+_{m,j;N+N_{\rm ref}}\le K_N.}\tag{G388c}
+$$
+This is not equality in general because the augmented design class is larger. For a hard normal design with strict reference, X_t remains fixed in this mixing. The results cover arbitrary spatial orientations with the G383 bounded observation construction, general graph topology, simultaneous normal/shear channels, arbitrary multiplicity, and homogeneous contact. The price bounds use analytical Green quantities, geometric spectral tails and actual contact test sequences; an independent numerical certification of these inputs for a physical benchmark is a separate task.
+
+## 84. Status after G388 (stage 691)
+
+G382 improves the irrational-width singular-contact transfer estimate with an exact algebraic coefficient, but does not close multi-copy unilateral contact regularity. G383 supplies an objective full three-dimensional normal/shear port formulation for arbitrary planar panel orientations and explicit treatment of reference-location transport. G384 gives exact rigid rank with cycles and elementary one/two/three-centroid observability counts; these are not full buckling counts. G385 gives a positive-reference cone spectral theorem with finite-port Woodbury Green inverse. G386 gives a geometry-independent compact geometric-spectrum error bound and an exact finite-contact matrix reduction including redundant hard constraints. G387 supplies two-sided uniform spectral convergence on compact bounded design sets for continuum contact and the actual full hard averaging constraints. G388 supplies certified price brackets and the precise fixed-count upper-convergence caveat. No modal ansatz, parallelism, equal thicknesses or tree assumption is needed for G385–G388 beyond their stated Hilbert/coercivity/compactness/cone assumptions. The full physical Green inverse and eigenvalue tail require evaluation or certification for a specified geometry; there is no elementary solution of all optimal coordinates. The arbitrary-eccentricity multi-copy unilateral structure, folded-wall local exposure PDE, sharp joint count/shear law and actual transition load remain open. No FE, large numerical execution, fitting, experiment or independent mathematical audit; journal manuscript unchanged.
+

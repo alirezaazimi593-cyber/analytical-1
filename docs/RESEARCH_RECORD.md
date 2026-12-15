@@ -194,3 +194,7 @@ G370–G375: exact rectangular hard-slip nullspace, periodized force equilibrium
 
 G376–G381: diffuse/contact reconstruction and singular-mass domination, unilateral one-copy no-singular-continuous result, global corrected-flux seam atoms, cyclic quotient phase equilibrium, compatibility coercivity and bilateral cyclic row/area structure for invariant optima. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). Multi-copy unilateral contact and sharp physical rates remain open.
 
+## G382–G388 (stages 670–691)
+
+G382–G388: sharpened singular-contact transfer, objective spatial normal–shear ports, exact rigid cycle rank, positive-reference full-cone spectral criterion, uniform compact spectral tail and exact finite-contact Gram reduction, two-sided continuum/hard convergence, and certified optimal-price brackets. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). No physical Green evaluation or independent validation in this continuation.
+

@@ -387,3 +387,7 @@ The original rectangular averaged hard dictionary now has an exact phase reducti
 
 Contact-induced singular normal mass is now dominated by the singular transverse contact reaction; one-copy regions exclude it without proportional eccentricity. Global corrected flux recovers seam atoms. Common-footprint cyclic co-oriented graphs now have an effective quotient phase equation and bilateral no-singular-continuous structure for invariant hard optima. Next control singular transverse contact work in multi-copy regions, establish cyclic uniqueness or characterize noninvariant optima, extend to unequal footprints/folded normals, and solve actual mechanical transition and sharp count/shear recovery. Do not infer full positive definiteness or general unilateral exclusion.
 
+## After G388 (stage 691)
+
+General spatial normal–shear observations and a positive-reference spectral reduction now cover folded orientations without assuming membrane decoupling. Compute certified full-reference Green matrices and geometric-spectrum tail bounds for the actual reference and folded benchmarks, then apply the two-sided contact/hard spectral and price tests. Retain the fixed-count strict-near-optimum caveat. Multi-copy unilateral singular contact regularity, folded local exposure PDE, actual transition and sharp joint rates remain open.
+

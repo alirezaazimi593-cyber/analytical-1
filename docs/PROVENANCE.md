@@ -329,3 +329,7 @@ G370–G375 derive from G338/G341/G344/G364–G369, moving-average differentiati
 
 G376–G381 derive from G338/G341/G366/G368/G370–G375, diffuse BV level-set locality (AFP Prop. 3.92, chapter DOI 10.1093/oso/9780198502456.003.0003), exact corrected-moment differentiation, hard-compatible periodized virtual work and constant-matrix range/kernel identities. The cyclic positive-load bound is derived by projecting actual gaps and applying Cauchy–Schwarz; no external network theorem or empirical input. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md). No FE, full numerical execution, experiments or independent audit.
 
+## Spatial ports and positive-reference spectral continuation from f659a3a91ec83595744323b50da90aff19f5d46c
+
+G382–G388 derive from G1/G15/G52/G329/G377, direct simplex optimization, Kirchhoff–Love linear offset kinematics, cycle-space compatibility, positive-metric cone projection, Woodbury, compact spectral truncation, Gram pseudoinverse projection, finite active-face Rayleigh stationarity and weak compactness. Cone-constrained eigenvalue background: https://www.sciencedirect.com/science/article/pii/S0024379503005536 ; shell kinematics background https://pmc.ncbi.nlm.nih.gov/articles/PMC7248779/ . The mechanical derivations are explicit in the note. No measured data, FE, fits or independent validation. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
+
