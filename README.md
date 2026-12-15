@@ -435,3 +435,7 @@ G426–G429 (stage 824): exact local logarithmic point-force expansion for finit
 ## Mechanical infinite-pressure example and quantitative spectral obstruction (G430–G433)
 
 G430–G433 (stage 828): exact local 2D crack-contact gap and infinite pressure, unique hard gap minimizer on a clamped-trace two-sheet patch with linear shear included, exact local energy square-root and reaction fourth-root rates with explicit coefficient bounds, and a quantitative global critical-pressure tail obstruction. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Local patch is not a global eigenmode or a reference benchmark; sharp global rate remains open.
+
+## Contact-tip classification and joint residual saturation (G434–G438)
+
+G434–G438 (stage 833): a single-ray, 3/2 classification for all nonzero homogeneous subquadratic isotropic scalar contact tips; conditional transfer to actual global blow-ups and full contact-cell spectral lower coefficient, with multiple sites of the same field; general projected weak contact-residual characterization of power rates and a uniform joint inverse-rate test without a shear lift. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual reference blow-up, matching global upper law and count-uniform rates remain open.

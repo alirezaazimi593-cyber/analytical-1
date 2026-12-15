@@ -3236,3 +3236,136 @@ This is an explicit optimized radial-bump LOWER coefficient, not the sharp globa
 ## 138. Status after G433 (stage 828)
 
 New: an exact r^(3/2) nonnegative 2D isotropic crack-contact field with positive infinite-mass punctured pressure, proved to be the unique gap minimizer of a local two-plate clamped-trace obstacle problem including the actual simple averaged shear law (decoupled there by equal sheet symmetry); exact square-root energy hardening exponent and reaction growth exponent for this patch, with an exact variational limiting constant and explicit positive finite bounds; general quantitative pressure-tail obstruction for global critical fields and an optimized lower coefficient when an actual pressure tail is known. The patch has nonhomogeneous outer traces, no geometric work, and is NOT a global buckling counterexample or a change to the free longitudinal edges of the reference. The local example shows that a universal finite-pressure proof based only on the interior equilibrium and positivity is impossible. It neither proves nor refutes finite pressure in the actual globally normalized rectangular reference. The constant in G431 has not been evaluated sharply; no exact elementary whole-plane optimizer is claimed. G433b requires the actual tail law and local isotropic tensors, G433a only the prior local gap/lift conditions. No universal sharp global normal rate or mixed coefficient, no arbitrary inclined/folded or averaged-normal extension, no count-uniform estimates, global placement, design-dependent prestress, actual reference/folded numerical reaction benchmarks or G179–G224 recovery. Journal unchanged. Executed exact SymPy checks for angular solution, pressure jump, bending and bump integrals, Green Gram, scaling, bounds and optimized pressure-tail trial; no full regression, FE, independent continuum audit or physical experiment.
+
+
+## 139. Classification of homogeneous subquadratic contact tips (G434; stage 829)
+
+Keep the actual full-field model, bounded averaged linear shear ports and the fixed positive interior clearance. This local theorem concerns the scalar constant isotropic relative bending operator of G426 (unequal positive sheet rigidities are allowed), NOT a general anisotropic or membrane-coupled principal operator. Let g=r^beta f(theta) be nonzero, nonnegative, homogeneous on the plane, locally H², with 1<beta<2, and D_r Delta²g a positive distribution on the punctured plane supported on {g=0}. No topology, number of contact rays, symmetry, or angular positivity interval is prescribed. A positive distribution is a Radon measure away from the origin. Put m=beta-1 in (0,1). On a fixed annulus f is periodic H² and hence C¹. At every zero f'=0 by nonnegativity. On any component (0,omega) of {f>0}, after rotation, the angular equation is
+$$
+(\partial_\theta²+(\beta-2)²)(\partial_\theta²+\beta²)f=0.
+$$
+The clamped conditions at theta=0 give
+$$
+f=A[\cos(\beta\theta)-\cos((\beta-2)\theta)]
++B[\sin(\beta\theta)-\frac{\beta}{\beta-2}\sin((\beta-2)\theta)].
+$$
+The determinant of the two remaining endpoint conditions f(omega)=f'(omega)=0 is
+$$
+\frac4{m-1}[m²\sin²\omega-\sin²(m\omega)].
+\tag{G434a}
+$$
+This follows by direct expansion of the two basis functions and their first derivatives. For 0<omega<=pi, strict concavity of sin on [0,pi] implies sin(m omega)>m sin(omega), so the determinant cannot vanish. Thus every positivity component has length >pi; there can be at most one. If f>0 everywhere, periodicity and the Fourier equation require one of beta or |beta-2| to be an integer, impossible in this open interval. Since g is nonzero there is one positivity interval.
+
+If its length is <2 pi, the complementary interval has positive length and f=0 there. At a boundary ray away from the origin, the distribution Delta²g contains a normal derivative of a line delta if Delta g jumps. Such a derivative cannot be part of a measure: test with uniformly bounded smooth functions whose normal derivative on a compact segment of the ray diverges. Since f=f'=0 and the other side is zero, this requires f''=0 at the two ends. At the initial end f''=-4m A, so A=0. At omega in (pi,2 pi), f'(omega)=0 gives cos(beta omega)=cos((beta-2)omega), hence sin(m omega) sin(omega)=0. Here sin(omega) is nonzero; m omega is an integer multiple n pi. Then f(omega)=B(-1)^n sin(omega) [1+beta/(beta-2)], nonzero unless B=0 (m>0). Contradiction.
+
+Therefore omega=2 pi, the contact set is one ray. The determinant requires sin(2 pi m)=0, giving m=1/2. For beta=3/2 the two basis functions satisfy the endpoint value and derivative conditions, but f''(0)=-2A and f''(2 pi)=2A. Positivity of the punctured pressure again requires no jump of Delta g, so A=0. The remaining basis is minus 4 sin³(theta/2); nonnegativity requires B<0. Writing a positive amplitude c=-B, the exact classification is
+$$
+\boxed{\beta=3/2,\qquad
+g=c r^{3/2}(3\sin(\theta/2)-\sin(3\theta/2)),\quad c>0.}\tag{G434b}
+$$
+The converse including sign and H² admissibility is G430: the pressure is 6D_r c r^-3/2 dr on that ray. This is exhaustive only in the homogeneous nonzero subquadratic scalar isotropic class. Quadratic/logarithmic, nonhomogeneous, anisotropic and coupled limits are not classified. It neither assumes nor proves that the global reference admits a homogeneous blow-up.
+
+## 140. Transfer from an actual critical gap to the homogeneous classification (G435; stage 830)
+
+Use the isolated interior two-sheet disk, fixed prescribed prestress, weighted gap variation and actual normal-invisible pure membrane shear lift of G421/G426. Without a finite pressure assumption, their punctured equation is D_r Delta²g=mu+div b with b in L² locally: this follows from the same weighted bending pairing on tests supported away from p; the pressure is the positive punctured distribution of G421. It is supported on contact. Translate p to zero. Suppose along R_j down to zero, g_j(y)=R_j^-beta g(R_j y) converges weakly in H² on each bounded disk to a nonzero homogeneous field h of degree beta in (1,2). The assumption is on the actual normalized hard global field; no assumption on contact topology is added.
+
+For any smooth compact test phi supported away from zero,
+$$
+D_r\int\Delta g_j\Delta\phi
+=R_j^{2-\beta}\left[\mu(\phi(\cdot/R_j))
+-\int b\cdot\nabla[\phi(\cdot/R_j)]\right].
+$$
+The second term tends to zero since the L² norm of the rescaled test gradient is unchanged in two dimensions, b is locally L² and 2-beta>0. Hence D_r Delta²h is a positive distribution on the punctured plane, supported on {h=0}: weak H² convergence gives strong uniform convergence on compact subsets by the compact two-dimensional Sobolev embedding (or by subsequence and uniqueness), so a test supported where h>0 eventually lies in {g_j>0}. Consequently G434 applies. The normalized limit, with arbitrary orientation, MUST have beta=3/2 and amplitude c>0. The scaled positive pressures converge distributionally and vaguely on compact punctured annuli (use a nonnegative test equal to one on the compact set to bound mass). No convergence of total pressure through the origin follows. In particular this proves a selection rule for any actual subquadratic homogeneous blow-up, without prescribing a ray or ignoring the linear shear. Existence, uniqueness and homogeneity of such blow-ups for global critical fields remain open.
+
+## 141. Full contact-cell spectral lower coefficient from actual blow-ups (G436; stage 831)
+
+This improves the radial test of G433b when an actual gap blow-up is available. Keep the same hypotheses as G435, and a fixed finite layout. Let z be a simultaneous hard critical field, G[z]=1, B[z]=d. At an isolated normal site with weight a>0, suppose R^-3/2 g(R.) converges weakly in H² on every fixed disk to c g_* of G430, c>0, as R tends to zero (rotation is immaterial). For a subsequential limit only, the conclusion below holds along the corresponding stiffness subsequence. Set
+$$
+R=\sqrt{D_r/(k_n a)}.
+$$
+For any V compactly supported in H² of the plane with c g_*+V>=0, choose a nonnegative smooth compact cutoff chi equal to one on its support. Uniform convergence on a disk containing the support implies g_R+V+epsilon chi>=0 for all sufficiently small R at each epsilon>0. Outside the support of V the addition is nonnegative. Put W=V+epsilon chi. Introduce the physical gap increment R^(3/2)W(x/R), split into the two sheets with weights D_r/D_i of G426 and subtract its exact pure membrane shear lift. Denote the full increment by v_R. It preserves all contact constraints (isolated two-sheet disk), leaves other normal sites unchanged, and has C_t v_R=0. The pure membrane correction has norm O(R^(3/2)): the L² norm of the transverse gradient and hence all fixed L²-averaged slips are O(R^(3/2)). It does not change contact or geometric work under the G426 lift assumptions. The normal gap increment at the site is R^(3/2)W(0). For compactly supported H² tests the weak bending pairing and geometric/shear estimates give
+$$
+Q_d(z,v_R)=D_r R \int\Delta g_R\Delta W+o(R),\quad
+Q_d[v_R]=D_r R\|\Delta W\|²+o(R),\quad
+k_n\|C_nv_R\|²=D_r R W(0)².
+$$
+Indeed the lower-order geometric and shear pairing is bounded by the fixed L² divergence kernel times the gradient norm O(R^(3/2)); the pure membrane self-energy and geometric self-work are O(R³). The compact-support isotropic bending identity is independent of the two Poisson ratios. Also G[z+v_R]=1+o(1)>0. Evaluate the full Rayleigh quotient on z+v_R, with zero shear penalty for ANY k_t including hard shear:
+$$
+\liminf_{k_n\to\infty}
+\sqrt{k_n}(d-\lambda(k_n,k_t))
+\ge\frac{D_r^{3/2}}{\sqrt a}
+[-2c T_*(W)-\|\Delta W\|²-W(0)²].
+$$
+First take the stiffness limit, then epsilon down to zero. T_* is continuous on H² tests supported in the fixed disk by G430. Now take the supremum over all compactly supported V satisfying the cell obstacle. Scaling V=c V_0 identifies exactly c² C_infty of G431, not merely the nonnegative radial bump. Thus
+$$
+\boxed{\liminf_{k_n\to\infty}\sqrt{k_n}
+(d-\lambda(k_n,k_t))
+\ge c² D_r^{3/2}a^{-1/2}\mathcal C_\infty.}\tag{G436a}
+$$
+The inequality holds for arbitrary shear hardening speeds, uniformly in the sense of all sequences, and does not require the soft minimizing gap to have the same topology. C_infty is the exact variational cell constant bounded in G431; its sharp elementary value is unknown. If only a sequence R_j gives the limit, use k_n,j=D_r/(a R_j²); then the liminf is along that sequence only.
+
+For finitely many distinct isolated sites of the SAME normalized hard field, each possessing the full blow-up limit with amplitude c_i and rigidity D_ri, take disjoint fixed disks and sum the rescaled increments, using R_i=sqrt(D_ri/(k_n a_i)). Local bending self-works add exactly, the cross geometric and global membrane-lift works are O(k_n^-3/2) by the finite number of sites and gradient estimates, and the normal observation matrix is diagonal for these local variations. Feasibility survives in each disk and elsewhere. Repeat the limit for independent compact tests at every site and take their separate suprema:
+$$
+\boxed{\liminf_{k_n\to\infty}\sqrt{k_n}
+(d-\lambda(k_n,k_t))
+\ge\mathcal C_\infty\sum_i
+c_i² D_{ri}^{3/2}/\sqrt{a_i}.}\tag{G436b}
+$$
+The sum is over sites of one hard field, not independent maxima from different modes. This does not prove a matching upper bound, actual blow-up existence, uniformity in count or a sharp global coefficient. The use of a global hard field, rather than a prescribed local outer trace, is essential.
+
+## 142. General contact-residual characterization of saturation (G437; stage 832)
+
+Return to G425 with arbitrary fixed finite normal/shear ports, any number/orientation of walls, any weakly closed convex homogeneous contact cone H' in a Hilbert space V', and no local material, topology, shear lift, spectral multiplicity or active-set hypothesis. V' may be a closed linear subspace with exact hard constraints, e.g. ker C_t. Retain the G425 hypotheses: bounded nonnegative A, compact nonnegative G, bounded finite-rank D, A+||D.||² coercive on H', finite hard ceiling d_D. D is the weighted normal stack on a fixed-shear slice, the shear stack, or the combined weighted stack for any fixed positive ray of linear normal and shear stiffnesses. All adjoints below use the fixed reference metric on V' and Euclidean observation metric. No point evaluation of unregularized membrane displacement/slopes is introduced.
+
+For a normalized minimizing field u at k>=1, write L=L(k), f=kDu, T=(A-LG)u (Riesz vector), and define the full equilibrium/contact residual
+$$
+P=T+D^* f.
+$$
+The feasible one-sided direction u+t v for v in H', t>=0, in the Rayleigh quotient proves <P,v>>=0. Also <P,u>=0 by normalization and stationarity of the quotient along u. Thus P is in the positive dual cone and is complementary, without requiring the existence of individual contact multipliers or a measure representation. On the bilateral space P=0. In a physical contact model P is the weak contact-reaction functional after support/hard constraints have been incorporated in V'.
+
+Let Z=ran D and define J=(DD^*|_Z)^-1 D, taking J=0 for Z={0}. This is a fixed bounded map from V' to Z; the inverse exists on the actual attainable finite-dimensional observation range. Since f belongs to Z, JD^*f=f. Hence
+$$
+\boxed{f=JP-JT,\qquad
+\|f-JP\|\le C_T,\quad
+\|P\|\le C_0+\|D\|\|f\|.}\tag{G437a}
+$$
+Here C_0=(||A||+d_D||G||) sqrt(d_D/c) with c the coercivity constant of A+||D.||², and C_T=||J|| C_0, since 0<=L<=d_D and ||u||²<=d_D/c. Also ||f||<=||J|| ||P||+C_T. No full-row-rank assumption is needed. The constants depend on the layout, metric and ray, not k or the chosen minimizer. This recovers actual reaction magnitudes from the projected dual residual even when pressure measures cannot be separated.
+
+For every 0<alpha<=1, G425 and concavity give the following exact order equivalence (all minimizing fields at each k):
+$$
+\boxed{
+d_D-L(k)=O(k^{-\alpha})
+\ \Longleftrightarrow\
+\sup_{u\in Z(k)}\|P(k,u)\|=O(k^{(1-\alpha)/2})
+\ \Longleftrightarrow\
+\sup_{u\in Z(k)}\|JP(k,u)\|=O(k^{(1-\alpha)/2}).
+}\tag{G437b}
+$$
+Here Z(k) denotes the set of normalized critical minimizers, distinct from Z=ran D. Proof: the rate implies ||f||²=k²||Du||²<=2k[d_D-L(k/2)]=O(k^(1-alpha)) by the left difference quotient of the concave load. Conversely that force estimate integrates by G425b since alpha>0. The residual inequalities above give both equivalences because the exponent is nonnegative. In particular bounded weak contact residual is necessary and sufficient for classical inverse hardening. For alpha>1 the bounded additive T cannot be discarded.
+
+For 0<alpha<1 and A_* >0, the sharp coefficient also transfers:
+$$
+\boxed{d_D-L(k)\sim A_* k^{-\alpha}
+\ \Longleftrightarrow\
+\|JP(k,u)\|\sim\sqrt{\alpha A_*}\,k^{(1-\alpha)/2}
+\quad\text{uniformly over }u\in Z(k).}\tag{G437c}
+$$
+Use G425d for necessity and G425b for sufficiency, noting the O(1) error in (G437a) is negligible at the growing scale. Almost-everywhere convergence for a choice of minimizing fields suffices for the integral direction. At alpha=1 the exact coefficient is from JP-JT, not JP alone. This is a geometry-independent order and coefficient criterion, not a closed elementary evaluation of P.
+
+A local pressure version follows in the isolated disks of G424: with base weight a_i, let p_i be the positive soft pressure, choose a fixed nonnegative smooth chi_i supported in its disk and equal to one on a smaller disk. The actual weighted force satisfies f_i=[p_i(chi_i)-T_i(chi_i)]/sqrt(a_i), with T_i(chi_i) uniformly bounded by full-field energy and fixed shear-corrected tests. Thus (G437b) is equivalently an O(k^((1-alpha)/2)) bound on all these local pressure tests when they cover all variable normal sites on the hard-shear slice. For alpha<1 the corresponding weighted Euclidean pressure vector has the same asymptotic norm as f. Positivity controls the masses on the smaller disks; the outer annular parts are uniformly bounded by fixed tests away from the sites. No hard pressure mass assumption is sufficient by itself; actual soft residuals or pressures are required. No statement about distinct contact multipliers in general folded networks is inferred from this local corollary.
+
+## 143. General joint inverse-rate test without shear elimination (G438; stage 833)
+
+Take any fixed finite layout in G401, with both linear normal and shear channels and the simultaneous finite hard ceiling d. Require B+||C_n.||²+||C_t.||² coercive on H. Let P_diag be the G437 residual on the common ray k_n=k_t=k, D=(C_n,C_t). Monotonicity in both penalties yields, without any contact-lineality lift,
+$$
+\boxed{
+d-\lambda(k_n,k_t)=O(k_n^{-1}+k_t^{-1})
+\ \text{uniformly for }k_n,k_t\ge1
+\quad\Longleftrightarrow\quad
+\sup_{k\ge1,u\in Z_{\rm diag}(k)}\|P_{\rm diag}(k,u)\|<\infty.}\tag{G438a}
+$$
+The forward implication follows by taking the diagonal and G437b. Conversely set k=min(k_n,k_t); monotonicity bounds the joint deficit by the diagonal deficit, and 1/k<=1/k_n+1/k_t. The same proof for 0<alpha<=1 gives a uniform O(k_n^-alpha+k_t^-alpha) bound iff the diagonal residual is O(k^((1-alpha)/2)). This is a joint bound, not an additive asymptotic. It covers arbitrary relative speeds and general folded orientations wherever G401 applies, even with no pure membrane lift. In the G428 lift class the sharper separation Delta_n+O(k_t^-1) remains available and a nonclassical normal exponent need not be imposed on the shear channel. Neither the diagonal criterion nor its local counterpart determines the coefficient when two competing modes switch. No uniformity as the number of ports or their geometry changes is asserted.
+
+## 144. Status after G438 (stage 833)
+
+G434 classifies all nonzero homogeneous scalar isotropic subquadratic contact tips: a single ray and exponent 3/2, without an assumed angular contact topology. G435 proves the conditional transfer from actual homogeneous global blow-ups, including the averaged linear shear lower-order source. G436 gives a full variational contact-cell LOWER spectral coefficient for actual crack blow-ups, adding contributions of distinct sites in a single normalized hard field. G437 identifies rate and (for nonclassical powers) coefficient directly from the projected full weak contact residual for arbitrary fixed finite normal/shear ports and homogeneous convex cones. G438 is a geometry-independent necessary/sufficient diagonal test for uniform joint inverse hardening without any shear lift. None imposes a particular global mode or changes the reference boundary conditions. Existence and homogeneity of actual blow-ups, exclusion/occurrence in the reference, matching global upper coefficient, elementary C_infty evaluation, anisotropic/coupled singularity classification, count-uniform constants, actual Green/reaction benchmarks and independent review remain open. No modification of the journal theorem scope. The small exact symbolic determinant, seam, jump, scaling and reaction identities in the accompanying verification script were executed; no full suite, FE or physical validation.

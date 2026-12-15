@@ -1103,3 +1103,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 44. Mechanical pressure singularity and quantitative spectral obstruction (G430–G433)
 
 [Normal–shear §§134–138](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes an exact local r^(3/2) nonnegative plate gap with positive infinite punctured pressure, local hard minimization and sharp square-root energy relaxation with actual linear shear channels (symmetry-decoupled), and a quantitative obstruction to fast global spectral hardening from any actual hard critical pressure tail. The local patch has prescribed nonhomogeneous outer trace and is not a global buckling eigenfield. Its exact variational coefficient is bounded, not evaluated sharply. No assumed global pressure exponent.
+
+## 45. Contact-tip selection and general residual saturation criterion (G434–G438)
+
+[Normal–shear §§139–144](GENERAL_NORMAL_SHEAR_SATURATION.md) classifies nonzero homogeneous scalar isotropic contact tips of degree between one and two, proves transfer for actual homogeneous blow-ups and a full contact-cell spectral lower coefficient (sum over distinct sites of one hard mode), and establishes a general projected weak contact-residual criterion for sharp power rates and a diagonal test for uniform joint normal/shear inverse hardening without shear elimination. Actual global blow-up existence, matching upper coefficient and count-uniform estimates remain open.

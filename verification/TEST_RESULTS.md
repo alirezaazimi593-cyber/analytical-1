@@ -66,3 +66,7 @@ Three joint refinement commands, seven separate mesh/cutoff configurations, and 
 ## Extended overlap verification
 
 The original 51 tests passed. Both additional overlap-field regressions passed. Seven directed continuum jobs reproduced the archived text outputs. The six coarse and six fine polynomial trial certificates were independently regenerated with strictly negative energy and positive cone margins. Last-place differences in trial budgets are possible because the field finder uses floating point. Full commands and extensions are in [EXTENDED_CHECKS](analytical_validation/EXTENDED_CHECKS.md).
+
+## Homogeneous contact-tip continuation (G434–G438)
+
+Executed python verification/contact_tip_classification_checks.py (SymPy) on the same script contents added in this revision. Output: contact-tip determinant, seam, jump, scaling and reaction identities: PASS. The checks are exact symbolic algebra, not a numerical solution of the free-edge reference or a proof of global blow-up existence. No full regression suite, FE or experiment was run.
