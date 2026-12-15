@@ -90,3 +90,7 @@ Executed `verification/anisotropic_contact_pencil.py` with SymPy. PASS: orthotro
 ## Matrix one-ray contact theorem (G461–G466)
 
 Executed python /tmp/vector_tip_checks.py with SymPy; exact Git blob 0080151376b6696b52dd5b40949db6967351a7c7. Output: Hessian incompatibility, repeated-root projector, line compliance, coupled reactions, monodromy and weighted rigid elimination: PASS. Tests are symbolic identities, not an independent continuum proof or global reference benchmark. No full regression, FE or experiments.
+
+## Angular measure and opposite-ray contact (G467–G472)
+
+Executed python /tmp/multiray_tip_checks.py with SymPy; Git blob f768aa8e09cf5eee3f2e75b5a4e4f03fb7ba6b84. Output: periodic kernel, jump, positive gap, chain correlation, compensation, scaling and lift: PASS. Checks are exact symbolic identities, not an independent continuum proof, actual global eigenfield validation or complete regression. No FE or experiments.

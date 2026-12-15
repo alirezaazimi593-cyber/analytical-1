@@ -459,3 +459,7 @@ G455–G460 (stage 855): pointwise graph Hessian relaxation for anisotropic/coup
 ## General matrix contact-tip theorem (G461–G466)
 
 Stage 861: compatible Fourier principal Schur reduction (corrects G455), weighted rigid/shear shorting (corrects G456), repeated-root matrix slit formula, exact one-reaction-ray exponent 3/2 from positive line compliance and complementarity, coupled two-gap example, and general square-root local cell. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Global homogeneous blow-up existence and general reaction topology remain open.
+
+## General angular contact and interacting-gap exponents (G467–G472)
+
+Stage 867: exact homogeneous angular Green representation for arbitrary finite angular reaction measures, acute-metric restriction, closed two-opposite-ray law, uncoupled three-plate local exponent 5/3, exact fixed-port linear shear compatibility and general local normal-hardening exponent beta-1. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual global eigenfield blow-up and sharp global coefficients remain open.

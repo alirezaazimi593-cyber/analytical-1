@@ -4321,3 +4321,181 @@ For an actual normalized global simultaneous hard field z, suppose its full tran
 ## 176. Scope after G466 (stage 861)
 
 G461–G466 correct the incompatible Hessian relaxation and unweighted matrix shear substitution, give exact compatible principal Fourier reduction, weighted rigid/shear shorting, full matrix slit solution including repeated roots, unilateral one-reaction-ray quantization and explicit force-to-field reconstruction, a coupled two-gap tip and general local square-root cell. G464 derives all full-field traces zero on the reaction ray rather than imposing all gaps closed. The reaction support (one ray) and homogeneity remain hypotheses. Arbitrary multiple/diffuse reaction supports, actual global blow-up existence, mixed membrane-bending principal systems, global matching upper coefficients, reference/folded Green/reaction benchmarks, general placement, design-dependent prestress, G179–G224 recovery and independent continuum audit remain open. No journal theorem changed. Symbolic checks were executed; no FE or full regression.
+
+
+## 177. Angular reaction Green representation without a prescribed contact itinerary (G467; stage 862)
+
+Retain the full compatible transverse space W and constant strongly elliptic symmetric matrix quartic P from G461–G464; use the actual closed convex contact cone H_c in W (restrict any imposed linear equalities first). For the physical transfer retain G462's principal hypotheses, fixed finite averaged two-component linear screw shear, prescribed G, and interior sites. The following homogeneous principal theorem itself needs no finite-ray, polyhedral-cone, active-face or isotropy assumption.
+
+Fix 1<beta<2, sigma=2-beta, e_theta=(cos theta,sin theta). Every homogeneous punctured vector Radon reaction of degree beta-4 as a distribution can be written uniquely in polar measure coordinates
+$$
+d\mu(r,\theta)=r^{-1-\sigma}\,dr\,d\mathfrak f(\theta),
+$$
+where mathfrak f is a finite W-valued measure on the circle. Indeed on a compact annulus the measure is finite, and the change to log r converts the radial homogeneity into translation invariance after multiplying by r^sigma. Uniqueness of Lebesgue measure in that variable gives the product. For a dual-valued reaction the angular measure is H_c^*-valued (polar density in H_c^* relative to its total variation). Its full homogeneous extension on compact smooth tests is
+$$
+\boxed{T_{\mathfrak f}(V)=
+\int_{\mathbb S^1}\int_0^\infty
+d\mathfrak f(\theta)^T[V(r e_\theta)-V(0)]\,r^{-1-\sigma}dr.}\tag{G467a}
+$$
+This is also continuous on H² tests with any fixed compact support, by G449's point-increment bound (or any Hölder exponent strictly between sigma and 1). Near infinity the constant subtraction is integrable. The unique homogeneous extension follows because degree beta-4 is strictly between -3 and -2, not the degree of a point-supported distribution.
+
+For each theta rotate the physical coordinates by theta: x'=x dot e_theta, y'=x dot (-sin theta,cos theta), and form M_theta,Pi_theta,A4_theta of G463 for the rotated quartic. Define the angular response operator K_beta(phi,theta):W->W by evaluating the following homogeneous function at x=e_phi:
+$$
+\boxed{H_{\beta,\theta,F}(x)=
+\operatorname{Re}\left\{R_0(x'I+y'M_\theta)_+^\beta
+\frac{2\Pi_\theta(0,0,0,A_{4,\theta}^{-1}F)^T}
+{(\beta)_3(1-e^{2\pi i\beta})}\right\}.}\tag{G467b}
+$$
+The slit phase and falling factorial are as in G463. The proof of G464 before imposing complementarity shows that H has matching traces through second order on this ray and exactly the line reaction F r^{beta-3}dr. It belongs to H²_loc, including at the origin. Its full source is G467a for the single atom F delta_theta by homogeneity. These formulas remain valid at repeated roots by holomorphic matrix calculus; the projectors and their derivatives in the rotation parameter are controlled on compact sets by a separating resolvent contour locally in theta. On the unit circle the function and first two angular derivatives are uniformly bounded in theta for fixed beta and P: on either side use the holomorphic formula and its finite one-sided traces, and compactness of the rotated coefficients. The same bounds give a uniform H²(B_R) bound for each unit F, since the radial Hessian behaves as O(r^{beta-2}).
+
+It follows that the general homogeneous response is exactly
+$$
+\boxed{\Phi(\phi)=\int_{\mathbb S^1}K_\beta(\phi,\theta)d\mathfrak f(\theta),\qquad h(r,\phi)=r^\beta\Phi(\phi).}\tag{G467c}
+$$
+The integral is a bounded H²_loc superposition, satisfies the distributional equation by testing and Fubini, and has a continuous angular profile. Uniqueness: subtract two homogeneous solutions with the same punctured reaction. Their full fourth-order distribution is supported at zero and homogeneous of degree beta-4, hence zero. Elliptic regularity makes the difference smooth at zero, where a noninteger homogeneous smooth function of degree in (1,2) must vanish (Taylor expansion). This proves completeness, not simply a construction of some profiles. This is an analytical matrix-function/measure-integral representation, not an elementary solution of the unknown reaction measure.
+
+The exact general contact classification is therefore the following nonlinear spectral feasibility condition in beta and a finite nonzero angular measure:
+$$
+\boxed{\begin{gathered}
+d\mathfrak f\in H_c^*,\qquad K_\beta\mathfrak f(\phi)\in H_c\quad\forall\phi,\\
+\int_{\mathbb S^1}(K_\beta\mathfrak f)^T\,d\mathfrak f=0.
+\end{gathered}}\tag{G467d}
+$$
+Since the integrand pairing with the polar density is nonnegative, the single integral equality is equivalent to complementarity almost everywhere with respect to the measure. Conversely these conditions and G467c imply the full punctured homogeneous contact system. The normalized measure can be taken to have total variation one, since the equations are positively homogeneous. No reciprocity of the angular inverse at a fixed beta for general anisotropy is assumed. The kernel's diagonal is exactly cot(pi beta) S_theta/(beta)_3 by G464c. In the case of J distinct finite reaction directions the trace system is a block matrix with entries K_beta(theta_i,theta_j); the global angular sign condition and componentwise complementary forces still must be checked. Unknown directions are additional variables, not prescribed by the theorem. Diffuse and singular angular measures are included without a finite face enumeration. The actual global existence of a homogeneous blow-up remains a separate problem.
+
+## 178. Closed isotropic matrix angular kernel and general interaction restrictions (G468; stage 863)
+
+For the important subclass P(xi)=D |xi|^4 with any constant symmetric positive definite component stiffness matrix D, write a=beta-1 in (0,1), sigma=1-a. The angular operator is D (partial_theta²+beta²)(partial_theta²+sigma²). With circular angular distance t in [0,pi], define
+$$
+\boxed{G_\beta(t)=
+\frac{\cos[\sigma(\pi-t)]/\sigma+\cos[\beta(\pi-t)]/\beta}
+{8a\sin(\pi a)},\qquad
+K_\beta(\phi,\theta)=G_\beta(t)D^{-1}.}\tag{G468a}
+$$
+Proof: the periodic Green function of partial_theta²+b² is cos[b(pi-t)]/(2b sin(pi b)) for noninteger b, verified by periodicity and unit first derivative jump. Partial fractions for the two factors, with beta²-sigma²=4a and sin(pi beta)=-sin(pi sigma), yield G468a. Alternatively its first two derivatives match across zero, and its third derivative jump is one. In particular
+$$
+G_\beta(\pi)=\frac{1}{4a\beta\sigma\sin(\pi a)}>0,\qquad
+\frac{G_\beta(0)}{G_\beta(\pi)}=\cos(\pi\beta)=-\cos(\pi a).
+\tag{G468b}
+$$
+For a scalar or vector finite angular measure define f_n=int exp(-in theta)dmathfrak f(theta). The exact integrated complementarity from G467d becomes
+$$
+\boxed{\sum_{n\in\mathbb Z}
+\frac{f_n^*D^{-1}f_n}{(\beta²-n²)(\sigma²-n²)}=0.}\tag{G468c}
+$$
+The common 1/(2pi) cancels; the series converges absolutely by bounded measure Fourier coefficients and O(n^-4). Only n=+/-1 have negative denominator. Thus every nonzero complementary reaction has nonzero first angular moment; a vector measure invariant under theta->theta+pi is impossible. The force vector can differ on opposite rays, which is not excluded by this condition.
+
+Assume additionally that the dual cone is acute in the D^-1 metric, i.e. F^TD^-1 H>=0 for all F,H in H_c^*. Then no nonzero complementary profile has beta>3/2. Indeed for a>1/2 the numerator of G468a, written as C(u)=cos(sigma u)/sigma+cos(beta u)/beta for u=pi-t, has derivative -2 sin u cos(a u). Its minimum on [0,pi] occurs at u=pi/(2a), where C=sin(u)(1/sigma-1/beta)>0. Thus the complementarity double integral is strictly positive: the vector measure has nonzero total force when the cone is full dimensional, and all metric products are nonnegative. At a=1/2, G_beta(0)=0 and G_beta(t)>0 for t>0 (the same derivative argument). Equality then forces metric orthogonality of forces on distinct directions. More precisely write f(theta)=dmathfrak f/d|mathfrak f|; the double integral of the nonnegative kernel times f(phi)^TD^-1 f(theta) is zero, so the integrated forces of any disjoint angular Borel sets are orthogonal. Any positive-mass set has nonzero force because an interior cone vector pairs strictly positively with all unit dual vectors. There can therefore be at most dim W positive-mass disjoint angular sets: the measure is a finite sum of at most dim W atoms with pairwise D^-1 orthogonal forces. Conversely such atoms give complementarity; the actual cone sign still must be checked (it holds for independent nonnegative components with diagonal D). This is a general reaction-topology restriction within the stated acute metric class, not an assertion that the physical gap compliance of an arbitrary graph is acute.
+
+## 179. Exact two-opposite-ray solution and continuous range of exponents (G469; stage 864)
+
+Consider TWO independent scalar gap inequalities g_1,g_2>=0 with isotropic matrix bending P_g(xi)=S^-1 |xi|^4, S a symmetric positive definite 2 by 2 compliance matrix. More generally S=L D^-1 L^T for two independent gaps of uncoupled isotropic plates and full component D>0. Put rho=S_12/sqrt(S_11 S_22) in (-1,1). Seek positive reactions f_1 e_1 and f_2 e_2 on two opposite rays theta=0 and pi, respectively, and no other reaction. Here e_1,e_2 denote the gap coordinate unit vectors, not angular directions. G468b gives the two necessary complementary trace equations
+$$
+\begin{pmatrix}
+S_{11}G_\beta(0)&S_{12}G_\beta(\pi)\\
+S_{12}G_\beta(\pi)&S_{22}G_\beta(0)
+\end{pmatrix}
+\binom{f_1}{f_2}=0.
+$$
+For positive forces, they are solved by
+$$
+\boxed{
+\cos(\pi\beta)=-\rho,\qquad
+\beta=1+\frac{\arccos\rho}{\pi},\qquad
+f_1\sqrt{S_{11}}=f_2\sqrt{S_{22}}>0.}\tag{G469a}
+$$
+For rho=0 the trace equations give beta=3/2 but do not constrain the positive force ratio; the displayed equal normalized amplitude remains one admissible choice. For rho!=0 the ratio is necessary.
+
+The GLOBAL sign of the angular profile is not merely assumed. For the common normalized amplitude one, the gap profile is
+$$
+\Phi_1(\theta)=\sqrt{S_{11}}\,[G_\beta(t)+\rho G_\beta(\pi-t)],\quad
+\Phi_2(\theta)=\sqrt{S_{22}}\,[G_\beta(\pi-t)+\rho G_\beta(t)]
+$$
+where t is the angular distance to the first ray. Substituting rho=cos(pi a) in G468a gives the exact closed identity
+$$
+G_\beta(t)+\rho G_\beta(\pi-t)=
+H_a(t):=\frac{\sin[(1-a)t]/(1-a)-\sin[(1+a)t]/(1+a)}{8a}.
+\tag{G469b}
+$$
+Now H_a(0)=0 and H_a'(t)=sin(t)sin(a t)/(4a)>0 for 0<t<pi. Hence gap 1 vanishes only on its own reaction ray, and gap 2 only on the opposite ray. Both are positive everywhere else; both contact reactions have the correct sign. This proves sufficiency, including H²_loc and complementarity, via G467. The two-ray ansatz is a solved class, not a claim that arbitrary reactions are opposite. For rho=0 arbitrary positive amplitudes work by decoupling. For arbitrary SPD S with equal diagonal and correlation rho chosen in (-1,1), this realizes EVERY beta in (1,2) in a coupled two-gap local model. Consequently there is no universal 3/2 law for general vector contact. The sign of cross compliance determines whether this class is below, at or above 3/2. No change in the linear spring law is involved.
+
+## 180. Uncoupled three-plate realization and exact finite averaged shear compatibility (G470; stage 865)
+
+For three independent parallel identical Kirchhoff–Love plates with unit isotropic bending rigidity and two successive initially touching frictionless interfaces, take full field w in R³, D=I and
+$$
+L=\begin{pmatrix}1&-1&0\\0&1&-1\end{pmatrix},
+\qquad S=LL^T=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
+$$
+The opposite signs of the shared middle plate in successive gaps are essential; both inequalities Lw>=0 have the consistent through-thickness ordering. The physical common chart is interior to all sheets. No cross-component constitutive bending coupling is needed. G469 gives rho=-1/2, beta=5/3. In full fields set
+$$
+\boxed{
+w(r,\theta)=r^{5/3}L^T
+\binom{G_{5/3}(t)}{G_{5/3}(\pi-t)},\qquad
+Lw=r^{5/3}\binom{2H_{2/3}(t)}{2H_{2/3}(\pi-t)}.}\tag{G470a}
+$$
+The source is L^T e_1 on the first ray and L^T e_2 on the opposite ray, each times r^{-4/3}dr. Thus total reaction mass near the central point is infinite with tail order R^-1/3, and both gaps vanish at the point. Unit rigidities and unit reaction amplitudes are a normalization. Unequal positive sheet rigidities D_a yield
+$$
+\rho=-\frac{D_2^{-1}}{\sqrt{(D_1^{-1}+D_2^{-1})(D_2^{-1}+D_3^{-1})}},
+\quad
+\beta=1+\frac{\arccos\rho}{\pi}\in(3/2,2).
+$$
+This is a genuine uncoupled local bending model with physical gap signs; it is NOT a computed normalized global free-edge column eigenfield or a claim that the two-plate reference has this exponent. Its clamped local boundary data can be chosen from w, with hard point gap constraints as in G471.
+
+The simple linear screw shear can be included without changing the leading principal exponent under an exact finite-port lift. State that lift precisely. Let B_s be the actual bounded membrane observation, E_s the raw bending slip (here no mixed principal energy), and let the permitted pure membrane subspace preserve every normal observation and contact constraint. For the fixed layout:
+$$
+\boxed{\operatorname{ran}E_s\subset\operatorname{ran}B_s
+\ \Longleftrightarrow\ \ker B_s^*\subset\ker E_s^*.}\tag{G470b}
+$$
+The finite observation ranges are closed. Choose a bounded right inverse J of B_s on its actual range (e.g. minimum reference membrane norm via the finite Gram pseudoinverse). Then J E_s cancels the slip exactly for any transverse increment; ||J E_s w||_{H¹}<=C||E_s w||<=C'||grad w||_2 for fixed L² footprints and fixed signed eccentricities. For a common-chart parallel tree of component interfaces with freely admissible compactly supported membrane variations and constant signed eccentricities per interface, the range condition for compact transverse increments follows constructively: root the tree, prescribe the root membrane variation zero, and recursively prescribe the membrane difference across each edge to equal its signed slope target. The fields are H¹ and compactly supported when the transverse increment is compactly supported. This establishes range inclusion for these increments, including any fixed number of averaged screws on each edge. To estimate the cost use the bounded finite-port right inverse, NOT the norm of the pointwise recursive slope field (which may be of principal Hessian order). On a graph with cycles the analogous pointwise construction requires signed slope targets to sum to zero around every cycle; it is a sufficient test, not a necessary condition for the actual averaged observations. The exact range criterion is G470b, with E_s restricted to the increments of interest if appropriate. On folded/inclined interfaces or different charts/eccentricities, check the actual normal-invisible subspace and port ranges. All constants are fixed-layout, not uniform in count or shrinking footprints.
+
+For the three-plate chain under these conditions, hardening both shear directions does not prevent the local comparison variations. The proof preserves normal gaps and all weighted slips exactly, including for anisotropic positive semidefinite K_t, using the weighted identity G462 for general finite stiffness. For the physical full local patch with membrane energy the exact leading cell requires the membrane energy to be lower order under the lift and compatible boundary data; it is not asserted that the membrane energy vanishes. The global transfer in G472 explicitly accounts for it.
+
+## 181. Exact arbitrary angular reaction penalty exponent with explicit bounds (G471; stage 866)
+
+Let h be any nonzero admissible homogeneous field from G467 of degree beta in (1,2), with nonzero dual angular measure mathfrak f, total vector F=int dmathfrak f, M=|mathfrak f|(S¹), sigma=2-beta. Assume H_c is full-dimensional in retained W and N is the weighted normal point observation, with F=N^T f_0 for some f_0. In particular all constrained interface gaps can be observed at the central point. Use a unit disk with clamped transverse trace of h, constant principal bending B_P with ellipticity P(xi)>=c |xi|^4 I, no factor 1/2, nondimensional units. Because h(0)=0 and h+V in H_c, the scalar F^T V(0) is nonnegative, and f(theta)^T V(r e_theta)>=0 for |mathfrak f|-almost every theta and all r>0 by complementarity of h. Thus T_mathfrak f(V)>=0 for every hard-feasible V with NV(0)=0. The unique hard bending minimizer is h. The soft bending gain is exactly the supremum of -2T(V)-B_P[V]-k|NV(0)|² over compact clamped disk increments with h+V feasible. Under R=k^-1/2, V(x)=R^beta Z(x/R), each term scales as R^(2beta-2), so
+$$
+E_h-E(k)=k^{-(\beta-1)}\mathcal C(\sqrt k)
+$$
+where C(L) is the same supremum with k=1 on disk of radius L. It is nondecreasing by zero extension.
+
+Here is a uniform explicit upper bound independent of support radius and reaction topology. Put Q=F^T Z(0)>=0, H=sqrt(B_P[Z]), n=|NZ(0)|. For the scalar function f(theta)^T Z on each ray use G431b at s=t l with outer value at l nonnegative. After integration in r and angle, using |f(theta)|=1 relative to total variation,
+$$
+-T_{\mathfrak f}(Z)
+\le A_\sigma Q l^{-\sigma}
++B_\sigma H l^{1-\sigma},\qquad
+A_\sigma=\frac1{\sigma(1-\sigma)},\quad
+B_\sigma=\frac{M}{\sqrt c}\frac{\sqrt{1+1/(1-\sigma)}}{\sqrt{4\pi}(1-\sigma)} .
+$$
+Indeed the inner interpolation error is <=l H/sqrt(c) sqrt(t(1-t) entropy(t)/(4pi)); use entropy(t)<=t(1-log t), then Jensen with density (1-sigma)t^-sigma on (0,1). The q term inside l integrates to q l^-sigma/(1-sigma) and the tail to q l^-sigma/sigma. These estimates also handle zero Q or H by limits. Minimize over l: for positive Q,H use l=sigma A_sigma Q/[(1-sigma)B_sigma H]. Since Q<=|f_0| n, this gives -T<=C_* n^(1-sigma) H^sigma with
+$$
+C_*=\frac{(A_\sigma|f_0|)^{1-\sigma} B_\sigma^\sigma}
+{\sigma^\sigma(1-\sigma)^{1-\sigma}}.
+$$
+Because n^(1-sigma)H^sigma<=sqrt(n²+H²), maximizing 2 C_* sqrt(n²+H²)-n²-H² gives C(L)<=C_*².
+
+For an explicit positive lower bound choose b in int H_c, W=b psi(|x|) with psi=(1-r²)^2 inside unit disk and zero outside. Set A=B_P[W]>0, B=|Nb|²>0 (F^Tb>0 implies B>0), J=-T(W). The radial integral gives
+$$
+J=F^Tb\,\frac8{\sigma(2-\sigma)(4-\sigma)}.
+$$
+Use nonnegative multiples of W(x/l), feasible by conic addition. Optimize the amplitude to get J² l^(2-2sigma)/(A+B l²), then choose l²=(1-sigma)A/(sigma B). Consequently
+$$
+\boxed{0<J²\sigma^\sigma(1-\sigma)^{1-\sigma} A^{-\sigma} B^{\sigma-1}
+\le \mathcal C_\infty\le C_*²<\infty.}\tag{G471a}
+$$
+The bump fits sufficiently large disks. Thus for EVERY admissible homogeneous angular reaction in this class,
+$$
+\boxed{
+E_h-E(k)\sim\mathcal C_\infty k^{-(\beta-1)},\qquad
+|kNV_k(0)|\sim\sqrt{(\beta-1)\mathcal C_\infty}\, k^{(2-\beta)/2}.}\tag{G471b}
+$$
+The second follows from the one-sided derivative squeeze for the concave minimized energy: slopes are the squared normal observation of the unique soft minimizer; compare finite differences at (1+epsilon)k and (1-epsilon)k and then let epsilon->0. Existence/uniqueness on finite disks follow by coercivity on H²_0 and convex closed feasibility. The coefficient is an exact variational cell constant with explicit bounds, not asserted elementary. With P=D_* times a dimensionless symbol and fixed normalized h, restore R=sqrt(D_*/k), multiplying the deficit coefficient by D_*^beta. For beta=3/2 this reduces to the G466 exponent. For G470's identical stack beta=5/3, the local bending deficit is proportional to k^-2/3 and the weighted point reaction grows as k^1/6. With general two-gap rho the exponent of the local energy deficit is arccos(rho)/pi. These are local bending energy results, not unconditional global critical-load equivalents.
+
+## 182. Conditional full-field transfer and remaining scope (G472; stage 867)
+
+Take a fixed finite interior normal/shear layout, an actual normalized simultaneous hard global critical field z (G[z]=1,B[z]=d), prescribed G, full principal assumptions of G462, and an isolated site or coincident group of normal observations N. Suppose after removal of a compatible affine part with zero gaps, its full transverse field has a nonzero weak H²_loc homogeneous blow-up h of degree beta in (1,2) with the punctured contact system of G467, and the actual pure membrane lift of G470b exists on the relevant variations. Assume the local contact cone has nonempty interior in the retained amplitude space and no other local contact constraints than those used in the cell. Suppose F in ran N^T as in G471. For any compact feasible cell trial Z, add epsilon times a nonnegative cutoff times an interior cone vector to absorb the uniform difference between the rescaled z and h on its support (compact embedding). The scaled increment R^beta Z(x/R) has Hessian norm O(R^(beta-1)), gradient norm O(R^beta), and weighted point observation R^beta NZ(0). Its averaged slip is O(R^beta); use the bounded finite-port membrane right inverse, whose H¹ cost is O(R^beta), preserving all normals/contact and exactly cancelling shear. The geometric, membrane and lower-order self-works are O(R^(2beta)); cross works against the fixed hard field are O(R^beta)=o(R^(2beta-2)) since beta<2. The principal hard cross work divided by R^(2beta-2) converges by weak H²_loc blow-up; normal spring cross work is zero at the hard point; bending self-work is exact to leading order. G normalization tends to one. With R=k^-1/2, take the limit, then epsilon->0, then supremize over compact cell trials:
+$$
+\boxed{\liminf_{k\to\infty} k^{\beta-1}[d-\lambda(k,k_t)]\ge\mathcal C_\infty.}\tag{G472a}
+$$
+This holds along arbitrary shear sequences, including already-hard shear, because the variation has zero slip. Along only a subsequential blow-up it holds on the corresponding stiffness subsequence. Distinct disjoint sites of the same normalized z permit adding the compact trials: if exponents differ, the slowest decay dominates the leading lower order, with coefficients adding for sites having that exponent. The global lift can be applied to the total transverse increment; its lower-order cost remains negligible for finitely many sites. Do not assume any global matching upper bound, any particular blow-up in the actual two-sheet reference, or independence of cell amplitudes of different global eigenfields.
+
+G467–G472 solve the homogeneous principal representation and exact feasibility criterion with general angular measures, derive the scalar-times-matrix kernel and acute-metric topology restriction, solve the two-opposite-ray class and give a physical uncoupled three-sheet local exponent 5/3, prove the exact finite-port shear compatibility criterion and general homogeneous penalty exponent, and transfer a conditional lower coefficient to full buckling. They do NOT solve unknown beta/measure for every anisotropic tensor, prove global blow-up existence/homogeneity, establish matching global upper coefficients, cover mixed principal membrane-bending systems without new analysis, or provide count-uniform estimates for changing layouts. Reference free longitudinal edges and positive interior clearance are unchanged; no journal theorem scope is changed. The actual reference/folded Green/reaction benchmarks, general placement, design-dependent prestress, G179–G224 recovery and independent continuum audit remain open. The new small symbolic script was executed; no FE, full regression or experiment.
