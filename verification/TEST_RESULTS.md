@@ -82,3 +82,7 @@ Executed python /tmp/transport_budget_checks.py with SymPy, on exactly the conte
 ## Ceiling-count continuation (G449–G454)
 
 Executed python /tmp/ceiling_checks.py with SymPy on exactly the script contents added as verification/ceiling_count_checks.py (Git blob SHA d9b4c67cae56c86a3078162a2e739db170b348af). The initial direct integral-to-Bessel simplification assertion failed to simplify; replaced by exact substitution and Bessel differential identities. Final output: Bessel kernel, scalar relaxation, allocation, packing and variance identities: PASS. No complete regression, FE, physical benchmark or independent continuum audit. These checks are algebraic only; the integral representation and all continuum arguments are proved separately in the text.
+
+## Anisotropic contact pencil (G455–G460)
+
+Executed `verification/anisotropic_contact_pencil.py` with SymPy. PASS: orthotropic quartic expansion; positive Hessian-coordinate tensor; one-ray boundary moments; third-normal jump and reaction coefficient 9/8; exact positivity identity for the complex-power profile; compensated bump trace integral -64/21; anisotropic bump energy 160π/3; two-plate graph Schur complement; blow-up scaling exponents. These are symbolic/algebraic checks only. No FE, experiment, full regression or independent continuum audit.

@@ -451,3 +451,7 @@ G444–G448 (stage 843): common-weight optimized normal/shear budget dual, stati
 ## Sharp reference moduli, count lower bounds and rate obstruction (G449–G454)
 
 G449–G454 (stage 849): exact standard point and averaged shear observation increments, deterministic stratified count recovery, general hard-work load lower bound, conditional physical row/area count and normal budget lower bounds, and an exact finite-ceiling Lipschitz example without positive universal count/budget powers. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Physical hard reaction sign and sharp matching rates remain open.
+
+## Anisotropic multicomponent contact-tip continuation (G455–G460)
+
+G455–G460 (stage 855): exact graph Schur complement for anisotropic/coupled plate bending; two linear averaged shear channels per screw with exact membrane shorting; lower-order shear in subquadratic blow-ups; cone-valued reaction measures and a matrix Mellin angular pencil; scalar anisotropic one-ray 3/2 classification; an exact positive orthotropic tip with infinite compensated reaction; and a local square-root hardening law with conditional global spectral transfer. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual global blow-up existence and matching global coefficients remain open.

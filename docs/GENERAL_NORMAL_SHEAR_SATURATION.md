@@ -3904,3 +3904,292 @@ The arbitrary joint limit of G447c is consistent with this example, while ANY ge
 G449 evaluates exact whole-plane reference observation increments (including normal logarithmic coefficient and averaged shear directional limit). G450 gives deterministic common-weight stratified operator cubature and an improved finite-budget/count upper estimate, requiring optimizer coercivity for the direct fixed-budget result or a separate anchor for joint recovery. G451 obtains an exact one-sided global Rayleigh lower estimate, uniform in layout, and a hard-work obstruction to faster-than-inverse common hardening. G452 converts an actual negative hard-gap work density plus a compatible local shear-free lift into row/area ceiling-load count lower orders and an inverse normal-budget lower bound. This is a conditional mechanical application; its sign condition is NOT established for the reference. G453 proves, by an exact optimized finite-ceiling linear normal/shear example with Lipschitz observations, that neither count nor budget powers can be specified from the general assumptions alone.
 
 The combined upper and lower bounds do not match unconditionally. The actual physical mixture modulus, existence or exclusion of the required hard virtual-work density, sharp coefficients, homogeneous blow-up existence, uniformity for arbitrary folds/footprints, design-dependent prestress, G179-G224 recovery, actual reference/folded numerical Green/reaction benchmarks and independent continuum audit remain open. No change to the journal theorem scope. The accompanying small algebra script was executed; its initial direct symbolic integral-to-Bessel simplification did not reduce to zero, then a symbolic Bessel differential identity and exact substitution identity replaced that unsupported simplification. The analytic integral representation above is proved directly. No full regression, FE or experiment was performed.
+
+
+## 163. Exact graph Schur complement for multicomponent anisotropic bending (G455; stage 850)
+
+This section extends the full-field model to an arbitrary finite component graph and anisotropic/coupled Kirchhoff–Love bending. It is an interior principal-energy identity; it does not change the free longitudinal edges, positive connector clearance, admissible relative affine fields, or any prescribed global support subspace.
+
+Let there be m transverse component fields w=(w_1,...,w_m) and q oriented interface gaps g=Lw, where L is the q by m incidence/kinematic matrix. It need not be a tree or have independent rows. For each component set
+$$
+H(w_a)=(w_{a,xx},\sqrt2\,w_{a,xy},w_{a,yy})^T,
+\qquad H(w)=(H(w_1)^T,\ldots,H(w_m)^T)^T.
+$$
+Let the constant principal bending tensor \mathbb D be any real symmetric positive-definite 3m by 3m matrix; off-diagonal component blocks allow coupled bending. The principal energy, with the repository's no-common-half convention, is
+$$
+\mathcal B[w]=\int_\Omega H(w)^T\mathbb D H(w)\,dx.
+$$
+Write \mathbb L=L\otimes I_3 and H(g)=(H(g_1)^T,...,H(g_q)^T)^T. Compatibility is exactly H(g)\in\operatorname{ran}\mathbb L (and g itself belongs to the corresponding graph range, modulo the retained affine gauges).
+
+Put
+$$
+S_L=\mathbb L\mathbb D^{-1}\mathbb L^T,\qquad
+\mathbb D_{\rm eff}=S_L^\dagger\quad\hbox{on }\operatorname{ran}\mathbb L.
+$$
+For every compatible gap-Hessian vector \Gamma, the finite-dimensional constrained minimum is
+$$
+\boxed{
+\min_{\mathbb L H=\Gamma}H^T\mathbb D H
+=\Gamma^T S_L^\dagger\Gamma,\qquad
+H_*=\mathbb D^{-1}\mathbb L^T S_L^\dagger\Gamma.
+}\tag{G455a}
+$$
+Indeed, the Lagrange multiplier equations give \mathbb D H+\mathbb L^T\lambda=0 and \mathbb L H=\Gamma; substitution gives the displayed pseudoinverse formula. Since all coefficients are constant, H_* is a fixed linear combination of the Hessians of the gap fields and is therefore integrable as a component displacement field, up to affine modes. Thus (G455a) is an exact condensation on the unconstrained common-field space. If additional componentwise essential boundary constraints are imposed, retain them in the global admissible subspace: (G455a) remains the exact local principal symbol and a lower bound, but need not be the attained global condensation under those extra trace constraints.
+
+For \xi=(\xi_x,\xi_y), define
+$$
+v(\xi)=(\xi_x^2,\sqrt2\,\xi_x\xi_y,\xi_y^2)^T,\qquad
+\mathbb H_q(\xi)=I_q\otimes v(\xi).
+$$
+The resulting q by q matrix-valued quartic symbol is
+$$
+\boxed{\mathbb P_{\rm eff}(\xi)
+=\mathbb H_q(\xi)^T S_L^\dagger\mathbb H_q(\xi).}\tag{G455b}
+$$
+It is positive definite on the compatible gap-amplitude space for every \xi\ne0. If L has cycles or redundant interfaces, the pseudoinverse and restriction to \operatorname{ran}L are essential; treating all q gaps as independent would introduce nonphysical modes. For one interface between two uncoupled plates this reduces, in Hessian coordinates, to the familiar exact parallel sum
+$$
+D_{\rm rel}=(D_1^{-1}+D_2^{-1})^{-1}.
+$$
+This formula is valid for full anisotropic 3 by 3 plate bending tensors, not just scalar isotropic rigidities.
+
+## 164. Two-component screw shear, exact membrane shorting and its tip order (G456; stage 851)
+
+Keep the screw shear law deliberately simple. For screw i joining components a(i),b(i), let \phi_i be a fixed smooth footprint strictly inside both components, let T_i map into its two local tangent directions, and let e_a,e_b be the signed eccentricity offsets. The measured slip is
+$$
+s_i=\int_\Omega\phi_i(x-p_i)\,
+T_i\{v_{b(i)}-v_{a(i)}-e_{a(i)}\nabla w_{a(i)}
+-e_{b(i)}\nabla w_{b(i)}\}\,dx\in\mathbb R^2.
+$$
+Use the quadratic spring work s_i^T K_{t,i}s_i with K_{t,i}\succeq0; the normal point gap or fixed-footprint gap has its own nonnegative quadratic spring. There is no friction law, nonlinear bearing law, point H^1 membrane evaluation, or point H^2 slope. The two tangential directions are retained independently.
+
+For a fixed finite screw layout, exact elimination of the coercive membrane complement is still the finite-dimensional parallel-sum identity G293. In the notation of that theorem, if \ell(w) is the projected footprint/eccentricity slip target and J\succeq0 is the membrane compliance Gram matrix, then for a positive shear matrix K_t
+$$
+\boxed{S_{\rm sh,cond}[w]
+=\langle\ell(w),(K_t^{-1}+J)^{-1}\ell(w)\rangle.}\tag{G456a}
+$$
+Use the range restriction/pseudoinverse limit for semidefinite K_t. This is an exact finite-rank quadratic form; it is not an added local bending stiffness. The two shear components at every screw are already included in K_t and \ell.
+
+After membrane condensation, fixed smooth footprints turn every shear contribution to the local gap equation into a finite sum of smooth or L^2 sources. Bounded prescribed prestress contributes a divergence source. Thus on an interior patch the reduced hard-gap equation has the form
+$$
+\boxed{\mathbb P_{\rm eff}(D)g
+=\mu+\operatorname{div}b+f,\qquad b,f\in L^2_{\rm loc},}\tag{G456b}
+$$
+where \mu is the normal contact reaction and the sign convention is chosen so that it is positive in the dual contact cone. This statement is for a fixed finite layout, fixed nonshrinking footprints, bounded membrane response and bounded prescribed geometric coefficients. It does not assert a count-uniform L^2 bound as the layout changes.
+
+The lower-order terms disappear in any nonzero subquadratic homogeneous blow-up. If g_R(x)=R^{-\beta}g(Rx), 1<\beta<2, and \varphi is a fixed compact test, the rescaled divergence and L^2 source terms are bounded respectively by
+$$
+R^{2-\beta}\|b\|_{L^2(B_{cR})}\|\nabla\varphi\|_2,\qquad
+R^{3-\beta}\|f\|_{L^2(B_{cR})}\|\varphi\|_2,
+$$
+and both tend to zero. Consequently the principal anisotropic bending symbol, not the fixed-footprint screw shear, determines the leading homogeneous tip equation. Shear still affects the global critical field, its amplitude, the finite-stiffness response and the global matching problem. If shear stiffness tends to infinity at an arbitrary speed, an exact normal-invisible membrane lift is still needed to make the comparison trials shear-free; without that lift no uniform-in-k_t conclusion is claimed. Shrinking footprints and point-slope shear ports are outside this result.
+
+## 165. Cone-valued reaction measures and the matrix Mellin contact pencil (G457; stage 852)
+
+Let K\subset\mathbb R^q be a closed, pointed, full-dimensional convex contact cone after restriction to its span and removal of lineality gauges. The compatible gap satisfies g(x)\in K. The polar reaction is a K^*-valued distribution. For every k\in K, the scalar distribution \langle k,\mu\rangle is positive; every positive distribution is a Radon measure. Choosing q linearly independent vectors in K therefore shows that
+$$
+\boxed{\mu\in\mathcal M_{\rm loc}(\mathbb R^2;K^*),\qquad
+\langle g,\mu\rangle=0,\qquad
+\operatorname{supp}\mu\subset\{x:g(x)\in\partial K\}.}\tag{G457a}
+$$
+No finite total reaction mass at a contact tip is assumed. The measure is locally finite on punctured neighborhoods; its mass may diverge as the tip is approached, in which case the full H^2-dual reaction is understood through the compensated extension, as in G421 and G430.
+
+Suppose a nonzero blow-up exists:
+$$
+g_{R_j}(x)=R_j^{-\beta}g(R_jx)\rightharpoonup h(x)
+=r^\beta\Phi(\theta),\qquad 1<\beta<2.
+$$
+The rescaled positive measures have locally bounded mass on compact punctured annuli by testing (G456b) against nonnegative cone-valued cutoffs. A subsequence converges vaguely there, and the lower-order terms vanish by G456. Hence
+$$
+\boxed{\mathbb P_{\rm eff}(D)h=\mu_0
+\quad\hbox{on }\mathbb R^2\setminus\{0\},\quad
+\mu_0\in\mathcal M_{\rm loc}(K^*),\quad
+h\in K,\quad\langle h,\mu_0\rangle=0.}\tag{G457b}
+$$
+
+Define the angular Mellin pencil by the exact identity
+$$
+\mathbb P_{\rm eff}(D)\,[r^\beta\Phi(\theta)]
+=r^{\beta-4}\mathscr M_\beta\Phi(\theta).
+$$
+Here \mathscr M_\beta is an explicitly determined fourth-order matrix differential operator on the circle; its coefficients are obtained by substituting
+\partial_x=r^{-1}(\beta\cos\theta-\sin\theta\,\partial_\theta),
+\quad
+\partial_y=r^{-1}(\beta\sin\theta+\cos\theta\,\partial_\theta)
+successively through the four derivatives, decrementing \beta by one after each derivative. It is polynomial in \beta and analytic-periodic in \theta. On every open angular interval where \Phi\in\operatorname{int}K, complementarity gives \mathscr M_\beta\Phi=0. On contact intervals the angular reaction belongs to K^* and is complementary to \Phi. Across contact rays, all coefficients of \delta',\delta'',\delta''' in the fourth-order distribution must vanish; these are the conormal transmission conditions. The remaining \delta coefficient must lie in K^*.
+
+For a fixed finite polyhedral face itinerary on the circle, write the angular equation as a first-order system Y'=A_\beta(\theta)Y with Y=(\Phi,\Phi',\Phi'',\Phi''') in the compatible component space. Its fundamental transfer matrix is defined by
+$$
+\partial_\theta T_\beta(\theta,\theta_0)
+=A_\beta(\theta)T_\beta(\theta,\theta_0),\qquad
+T_\beta(\theta_0,\theta_0)=I.
+$$
+The active-face, periodicity and conormal matching conditions form a finite real matrix system M_{\mathfrak F}(\beta)c=0. Thus the admissible homogeneities for that face itinerary are exactly the real roots
+$$
+\boxed{\Delta_{\mathfrak F}(\beta)
+:=\det(M_{\mathfrak F}(\beta)^TM_{\mathfrak F}(\beta))=0,}\tag{G457c}
+$$
+together with the cone-positivity and reaction-sign inequalities. This is a finite-dimensional analytic/transcendental characteristic equation, not a finite-element approximation. For a general nonpolyhedral K the same statement is the angular variational inequality (G457b), without a finite face enumeration. The determinant is a classification device; it does not assert that every root is physically admissible or that a blow-up exists. In particular, no universal exponent is imposed on arbitrary vector contact systems.
+
+## 166. Closed scalar anisotropic factorization and the one-ray exponent (G458; stage 853)
+
+Now take one scalar gap and a constant strongly elliptic real quartic symbol P(\xi)>0 for \xi\ne0. Every positive binary quartic factors over the reals as
+$$
+P(\xi)=c\,Q_1(\xi)Q_2(\xi),\qquad c>0,
+$$
+with Q_1,Q_2 positive-definite quadratic forms. To see this, P(1,t) has no real roots; pair its four complex roots into conjugate pairs. Write the upper-half-plane roots as \lambda_j=u_j+iv_j, v_j>0, so that
+$$
+Q_j(1,\lambda_j)=0,\qquad
+Q_j(\xi)=|\lambda_j|^2\xi_x^2-2u_j\xi_x\xi_y+\xi_y^2
+$$
+up to a positive scalar. The complex linear form z_j=x+\lambda_j y is annihilated by Q_j(D) when applied to any analytic function of z_j.
+
+Assume the homogeneous positivity set is the slit plane \mathbb R^2\setminus\Gamma, with the single contact ray \Gamma=\{(x,0):x\ge0\}, and h is nonzero, nonnegative, homogeneous of degree \beta\in(1,2), locally H^2, with P(D)h a positive measure on the punctured plane supported on \Gamma. On the slit plane every homogeneous solution of P(D)h=0 for distinct Q_1,Q_2 has the form
+$$
+h(x,y)=\operatorname{Re}\{A z_1^\beta+B z_2^\beta\},
+$$
+where the powers use the continuous branches with arguments increasing from 0 to 2\pi around the positive ray. The clamped contact traces h=\partial_y h=0 on both sides give
+$$
+\begin{gathered}
+\operatorname{Re}(A+B)=
+\operatorname{Re}(e^{2\pi i\beta}(A+B))=0,\\
+\operatorname{Re}(A\lambda_1+B\lambda_2)=
+\operatorname{Re}(e^{2\pi i(\beta-1)}
+(A\lambda_1+B\lambda_2))=0.
+\end{gathered}
+$$
+Since \lambda_1\ne\lambda_2, A+B and A\lambda_1+B\lambda_2 cannot both vanish unless A=B=0. A nonzero solution therefore requires \sin(2\pi\beta)=0. In the open subquadratic interval this gives
+$$
+\boxed{\beta=3/2.}\tag{G458a}
+$$
+The measure condition excludes a dipole on the ray. Equivalently, the jump of h_{yy} must vanish; at \beta=3/2 this is
+$$
+\operatorname{Re}(A\lambda_1^2+B\lambda_2^2)=0.
+$$
+For distinct factors these three real moment equations have rank three and determine (A,B) up to one real multiplier. An explicit choice is
+$$
+\gamma=\frac{\operatorname{Im}(\lambda_1\lambda_2)}
+{\operatorname{Im}(\lambda_1+\lambda_2)},\qquad
+A=i a_0\frac{\gamma-\lambda_2}{\lambda_1-\lambda_2},\qquad
+B=i a_0\frac{\lambda_1-\gamma}{\lambda_1-\lambda_2},
+\quad a_0\in\mathbb R.
+$$
+Indeed A+B=i a_0, A\lambda_1+B\lambda_2=i a_0\gamma, and
+A\lambda_1^2+B\lambda_2^2
+=i a_0[\gamma(\lambda_1+\lambda_2)-\lambda_1\lambda_2],
+whose real part is zero by the definition of \gamma.
+
+The positive punctured reaction density is
+$$
+\boxed{
+P(D)h=
+-\frac34 P(0,1)\operatorname{Re}(A\lambda_1^3+B\lambda_2^3)
+\,x^{-3/2}\,dx\otimes\delta_0(dy)
+\quad\hbox{on }\Gamma\setminus\{0\}.}\tag{G458b}
+$$
+This follows by taking the jump of the third normal derivative; all lower jumps vanish. The coefficient must be positive, and the explicit angular profile must satisfy h>0 off \Gamma. These two inequalities are the exact remaining admissibility test. The result is a necessary-and-sufficient closed-form classification within the distinct-factor, single-ray homogeneous class. It does not assume isotropy, equal sheet rigidities or a particular orientation of the anisotropic axes.
+
+If Q_1=Q_2, the complex-power basis is repeated and is replaced by its derivative limit. A real linear change of coordinates transforms Q_1(D)^2 to the biharmonic operator. G434 then gives the same exponent 3/2 and the transformed isotropic profile. Thus the repeated-factor case is included without dividing by \lambda_1-\lambda_2.
+
+## 167. Exact orthotropic contact-tip solution and positive infinite reaction (G459; stage 854)
+
+A fully explicit non-isotropic example verifies that the preceding classification is not merely formal. Take
+$$
+P(\xi)=(\xi_x^2+\xi_y^2)(\xi_x^2+4\xi_y^2)
+=\xi_x^4+5\xi_x^2\xi_y^2+4\xi_y^4.
+$$
+Its bending energy is
+$$
+\mathcal B_P[V]=\int_{\mathbb R^2}
+(V_{xx}^2+5V_{xy}^2+4V_{yy}^2)\,dx,
+$$
+whose Hessian-coordinate matrix is \operatorname{diag}(1,5/2,4)>0. The factors have \lambda_1=i,\lambda_2=i/2. Choose A=-i/2, B=i. With the positive-ray branch convention,
+$$
+\boxed{
+h_P(x,y)=\frac12\operatorname{Im}(x+iy)^{3/2}
+-\operatorname{Im}(x+\tfrac i2y)^{3/2}.}\tag{G459a}
+$$
+It is homogeneous of degree 3/2, belongs to H^2_{\rm loc}, vanishes on the positive x-axis and is strictly positive elsewhere. Positivity has a short exact proof. For t>0 put F(t)=\operatorname{Im}(x+ity)^{3/2}, write x+ity=\rho e^{i\vartheta} with the slit-plane branch 0<\vartheta<2\pi, and differentiate:
+$$
+tF'(t)-F(t)
+=\rho^{3/2}\left[
+\frac32\sin\vartheta\cos(\vartheta/2)
+-\sin(3\vartheta/2)\right]
+=\rho^{3/2}\sin^3(\vartheta/2)>0.
+$$
+Hence F(t)/t is strictly increasing, so F(1/2)<F(1)/2 and h_P>0 off the ray. On the negative x-axis the limiting value is |x|^{3/2}/2; on the positive ray it is zero.
+
+The first two normal traces and the second-normal jump vanish. Since
+\operatorname{Re}(A\lambda_1^3+B\lambda_2^3)=-3/8 and P(0,1)=4, the punctured reaction is exactly
+$$
+\boxed{P(D)h_P=\frac98\,x^{-3/2}\,dx\otimes\delta_0(dy)
+\quad\hbox{on }\Gamma\setminus\{0\}.}\tag{G459b}
+$$
+The mass is infinite at the tip. Its H^2-continuous homogeneous extension is compensated:
+$$
+\boxed{
+T_P(V)=\frac98\int_0^\infty
+\frac{V(s,0)-V(0,0)}{s^{3/2}}\,ds.}\tag{G459c}
+$$
+The integral converges for compactly supported H^2 tests by the two-dimensional point-increment estimate. The subtraction is essential; (G459b) is a positive Radon measure only away from the origin.
+
+This is an exact anisotropic orthotropic contact-tip solution with positive reaction, not an isotropic example in rescaled notation. It establishes that the 3/2 single-ray profile survives at least this genuinely distinct-factor orthotropic tensor, while its angular shape and pressure coefficient change. It does not establish that every positive quartic has a positive one-ray profile; the admissibility inequalities in G458 must be checked for the chosen tensor.
+
+## 168. Anisotropic square-root penalty cell and conditional global buckling transfer (G460; stage 855)
+
+The same homogeneity gives an exact local normal-spring law. Consider the clamped-trace local obstacle problem with outer trace h_P, contact h_P+V\ge0, V\in H^2_0(D_1), and one soft normal point spring k_n a V(0)^2, a>0. The hard minimizer is V=0 because V(0)=0 and V(s,0)\ge0 on the contact ray imply T_P(V)\ge0. Expanding the quadratic energy gives
+$$
+E_h-E(k_n)=
+\sup_{\substack{V\in H^2_0(D_1)\\h_P+V\ge0}}
+\{-2T_P(V)-\mathcal B_P[V]-k_n a V(0)^2\}.
+$$
+Let P=D_*\bar P with D_*>0 and normalize h_P consistently. Under
+$$
+R=\sqrt{\frac{D_*}{k_n a}},\qquad V(x)=R^{3/2}W(x/R),
+$$
+the contact constraint is unchanged in scaled variables and the three work terms all acquire the common factor D_*R. Therefore
+$$
+\boxed{
+E_h-E(k_n)=D_*R\,\mathcal C_{\bar P}(1/R),\quad
+\mathcal C_{\bar P}(L)=
+\sup_{\substack{W\in H^2_0(D_L)\\h_P+W\ge0}}
+[-2T_{\bar P}(W)-\mathcal B_{\bar P}[W]-W(0)^2].}\tag{G460a}
+$$
+Zero extension makes \mathcal C_{\bar P}(L) nondecreasing. Uniform finiteness follows by ellipticity equivalence with the H^2 bending norm and the same three-point affine-annihilating estimate used in G431; the exact isotropic dual norm is replaced by its bound multiplied by the inverse square root of the lower ellipticity constant. Strict positivity follows from a compact bump with W(0)>0 and W\ge0.
+
+For the normalization in G459, take W_0(x)=(1-|x|^2)_+^2. Direct integration gives
+$$
+T_P(W_0)=-\frac{24}{7},\qquad
+\mathcal B_P[W_0]=\frac{160\pi}{3}.
+$$
+The trial bW_0(x/L), optimized over b and L, gives the explicit positive bound
+$$
+\boxed{
+\mathcal C_{P,\infty}\ge
+\frac{(24/7)^2}{2\sqrt{160\pi/3}}
+=\frac{72}{49\sqrt{10\pi/3}}>0.}\tag{G460b}
+$$
+The upper estimate just described proves \mathcal C_{P,\infty}<\infty. Hence the local energy law is exact:
+$$
+\boxed{
+E_h-E(k_n)\sim
+\frac{D_*^{3/2}}{\sqrt a}\,
+\mathcal C_{P,\infty}\,k_n^{-1/2}.}\tag{G460c}
+$$
+The constant is a well-defined whole-plane variational cell constant; its elementary closed value is not claimed.
+
+There is also a global spectral consequence, conditional on an actual global critical field. If a normalized hard critical gap has the blow-up
+R^{-3/2}g(R\cdot)\rightharpoonup c h_P, c>0, at an isolated interior normal site, and the finite-footprint shear channels admit the exact normal-invisible membrane lift of G421, the G436 rescaled full-field trial applies with the anisotropic cell. For every shear-hardening sequence, including arbitrary k_t growth,
+$$
+\boxed{
+\liminf_{k_n\to\infty}\sqrt{k_n}\,
+[d-\lambda(k_n,k_t)]
+\ge
+c^2\frac{D_*^{3/2}}{\sqrt a}\mathcal C_{P,\infty}.}\tag{G460d}
+$$
+For finitely many distinct isolated sites of the same normalized hard field, the right side adds their individual coefficients. This is a lower bound, not a matching global equivalent. Existence of this blow-up in the free-edge reference, its amplitude and a matching upper bound remain open.
+
+## 169. Scope after G460 (stage 855)
+
+G455 gives the exact graph Schur complement for anisotropic/coupled multicomponent bending, with cycle compatibility retained. G456 retains two linear averaged shear components per screw, condenses them exactly, and proves that fixed-footprint shear and bounded prestress are lower order in subquadratic tip blow-ups; an exact shear lift remains necessary for arbitrary diverging shear stiffness. G457 converts the full vector contact reaction into a cone-valued Radon measure on punctured neighborhoods and defines the finite-dimensional matrix Mellin/face determinant for homogeneous exponents. G458 proves the 3/2 exponent for the scalar distinct-factor one-ray class and gives its explicit coefficient and admissibility test. G459 supplies a genuinely orthotropic positive profile and its compensated infinite reaction. G460 proves its local square-root penalty law and transfers the cell lower coefficient to the global spectral problem when an actual global blow-up and shear lift exist.
+
+The following are deliberately not asserted: a universal exponent for every vector cone/contact topology; positivity of the distinct-factor profile for every positive quartic without checking G458's angular inequality; existence, uniqueness or homogeneity of blow-ups for the actual free-edge reference; a global matching upper coefficient; count-uniform estimates for changing footprints; arbitrary inclined/folded contact without the corresponding graph/contact lift; or design-dependent prestress. The journal manuscript scope is unchanged. No FE, experiment or full regression was run. The new SymPy script checks exact algebra and cell integrals only; the continuum arguments are proved above and still require independent review.
