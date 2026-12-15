@@ -173,3 +173,8 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 ## G343–G348 (stages 565–581)
 
 [Normal–shear §§38–43](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes finite-shear weighted identification, exact co-oriented network local compatibility and forest uniqueness, transverse sign diagnostics, exact hard onset derivative and limiting normal measure, C² exposure convergence and a conditional near-onset finite-row theorem. Actual parameter-specific sign/curvature and sharp joint law remain open.
+
+## G349–G355 (stages 582–596)
+
+G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). No physical transition value or sharp count law yet.
+

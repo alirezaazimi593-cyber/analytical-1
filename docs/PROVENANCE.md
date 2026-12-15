@@ -308,3 +308,8 @@ G337–G342 use G329–G331, hard contact reaction extension, exact shear-invisi
 ## Finite shear, network and onset continuation from 99f46d9e036ab9759f007beade0a3137b56f096b
 
 G343–G348 derive from G1/G329/G330/G338–G342, two-sided critical-field stationarity, finite-dimensional incidence/cycle projections, the transverse measure equation tested by a clamped exposure defect, Rolle/concavity, and weak compactness of parametric hard duals with the existing local measure regularity. The support-sign proof is self-contained and does not import a beam Green theorem. [Full derivations](GENERAL_NORMAL_SHEAR_SATURATION.md). No new measurements, fitted parameters, FE or independent validation.
+
+## Joint sensitivity and transition continuation from 740fd0699e99f3cada88a3d6b37d3205093b424b
+
+G349–G355 derive from G329/G338/G341/G343/G346–G348, the saddle inequalities, weak compactness, minimax, normalized dual representatives, the hard excess identity and local measure-load regularity. General parametric saddle-envelope background: https://www.sciencedirect.com/science/article/abs/pii/S0022053121001265 ; the mechanical derivative proof is self-contained. No fitted data, FE, experiments or independent review. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md).
+

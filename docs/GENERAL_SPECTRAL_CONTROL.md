@@ -1043,3 +1043,8 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 29. Finite-shear identification, network compatibility and onset structure (G343–G348)
 
 [Normal–shear §§38–43](GENERAL_NORMAL_SHEAR_SATURATION.md) proves finite-shear normal-weighted identification, an exact pointwise multiplier compatibility test for co-oriented parallel networks (all independent edge multipliers on forests), residual-sign transverse support diagnostics, the general hard onset price derivative and limiting design optimization, and a conditional finite-row theorem near onset from nondegenerate free-hard dual exposures. No prescribed critical mode or row arrangement. Actual physical sign and curvature verification and sharp joint rates remain open.
+
+## 30. Joint price sensitivity and structural transitions (G349–G355)
+
+G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. See [Normal–shear §§44–49](GENERAL_NORMAL_SHEAR_SATURATION.md). No finite-count derivative or universal transition load is asserted.
+

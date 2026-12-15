@@ -375,3 +375,8 @@ The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATI
 ## Finite shear, network compatibility and intrinsic onset structure (G343–G348)
 
 [Normal–shear §§38–43](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives finite-shear normal-weighted identification, exact pointwise co-oriented network multiplier compatibility, transverse sign diagnostics, the general hard onset derivative and a conditional finite-row theorem near onset. Actual benchmark sign/curvature and sharp joint rates remain open.
+
+## Joint mechanical sensitivity and structural transitions (G349–G355)
+
+G349–G355: exact continuous-price finite increments and joint directional sensitivities, hard-limit dual exposure convergence, O(price excess) TV diameter of soft optima under multiplier identification, full-load weak design stability, area-mass upper semicontinuity and necessary degenerate exposure for row-to-area transitions. [Full derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). No universal transition load or finite-count sharp rate claimed.
+

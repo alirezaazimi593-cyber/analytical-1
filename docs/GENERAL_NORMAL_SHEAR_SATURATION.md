@@ -1036,3 +1036,150 @@ and the minimum is J_0. This is a finite set of unknown weights but still potent
 
 G343 extends identification to finite shear for continuous design, conditional on normal coverage for full uniqueness. G344 supplies an exact pointwise local shear-compatibility criterion for co-oriented parallel networks, with independent portwise multipliers and hard uniqueness for forests, and explicit restrictions on cyclic edges. It does not apply directly to folded-section kinematics. G345 gives residual-sign support diagnostics (including a finite-row bound for a strictly negative residual); G346 proves the exact hard onset price derivative and onset design optimization for arbitrary geometry; G347–G348 turn nondegenerate limiting exposures into a rigorous finite-row theorem near onset in the physical scalar-decoupling class. The latter does not assume the finite-load design is a row design. Actual onset exposures, sign/curvature verification for specified benchmark parameters, positive area regime at finite load, the sharp joint shear/count exponent and full-overlap upper count recovery remain open. The general theory still uses a fixed prestress, homogeneous contact and bounded finite-footprint linear shear, not design-dependent prestress or frictional nonlinear slip. These are analytical identities, certificates and conditional structure theorems, not a universal elementary evaluation of arbitrary optimal geometry. No FE, full numerical run, fitted data, experimental or independent proof validation; journal manuscript unchanged.
 
+## 44. Exact finite-increment law for the full continuous design (G349; stages 582–583)
+
+Retain G1/G329/G343: separable full energy Hilbert space V, weakly closed homogeneous cone H (convex for the earlier contact/variation results), bounded nonnegative elastic B with finite-dimensional kernel and a gap, compact nonnegative G, prescribed prestress, compact port dictionary P, norm-continuous bounded finite-rank normal g_p and shear T_p observations. Point normal opening is allowed by H² embedding; membrane and slope observations retain the actual finite footprint. No prescribed mode, plate equality, periodicity, membrane elimination or fixed active contact set is required in this section. Use the original squared-energy convention without a half and normal stiffness mass as cost. At finite parameters x=(s,tau), tau>=0, define
+$$
+L_x(\xi)[u]=B[u]-sG[u]+\int_P(g_p(u)^2+\tau\|T_pu\|^2)d\xi(p),\qquad
+K(x)=\min_{\xi\ge0}\{\xi(P):L_x(\xi)\ge0\text{ on }H\}.
+$$
+K is the CONTINUOUS design price K_infty, not the nonconvex N-atom optimum. Hard versions below replace H by H_t and omit shear work; the hard space is independent of load. Allow several independent nonnegative shear multipliers by replacing tau T* T by the corresponding sum of port forms. A common finite strict reference at the point of interest implies one in a relative neighborhood of admissible parameters, by boundedness of all coefficient forms. We work only in the strict attainable regime. At each such parameter there is a primal optimum by compactness and a dual optimum by G329/G343.
+
+Write U for the weak unit ball of H, or of H_t for hard design. A dual nu is a finite nonnegative Radon measure on U with combined exposure <=1 on P. Define
+$$
+J_G(\nu)=\int_U G[u]d\nu,\qquad
+J_t(\xi,\nu)=\int_P\int_U\|T_pu\|²d\nu(u)d\xi(p).
+$$
+For multiple shear parameters define J_t,j separately. The Lagrangian is
+$$
+\mathscr L_x(\xi,\nu)=\xi(P)-\int_U L_x(\xi)[u]d\nu(u).
+$$
+At any primal and dual optimum, its value is K(x), and the saddle inequalities hold against every finite positive trial measure on either side. Indeed primal feasibility gives mathscr L<=K for all nu at an optimal xi; dual feasibility gives mathscr L>=K for all xi at an optimal nu, by expansion and the dual objective. No saddle continuity of B in the weak field topology is needed.
+
+For two parameters x_1,x_2 in the strict regime and arbitrary corresponding primal/dual optimal pairs (xi_i,nu_i), subtract the Lagrangians at fixed xi,nu:
+$$
+\mathscr L_{x_2}-\mathscr L_{x_1}=(s_2-s_1)J_G(\nu)-(\tau_2-\tau_1)J_t(\xi,\nu).
+$$
+Apply the saddle inequalities at the cross pairs (xi_2,nu_1) and (xi_1,nu_2). This proves the exact, finite-increment bounds
+$$
+\boxed{\Delta s J_G(\nu_1)-\Delta\tau J_t(\xi_2,\nu_1)
+\le K(x_2)-K(x_1)
+\le\Delta s J_G(\nu_2)-\Delta\tau J_t(\xi_1,\nu_2).}\tag{G349}
+$$
+There is no small-change assumption or eigenvalue simplicity. For several shear parameters sum their individual terms. For hard price use only the load terms on H_t. These are comparisons of global continuous optima; for prescribed layouts use their own fixed-support duals, not the unrestricted dual as a sharp fixed-layout derivative.
+
+## 45. General saddle directional derivative and mechanical price sensitivities (G350–G351; stages 584–587)
+
+Fix x in the strict regime, with common strict reference mass K_ref and margin c_ref>0 on a relative neighborhood. All primal optimizers have mass <=K_ref. For duals it is important to distinguish mass in the weak unit ball from the integral of squared field norm. The reference inequality bounds the latter by (K_ref-K)/c_ref. To obtain a bounded MASS representative, use the finite-list approximating duals of G2/G329 with each nonzero atom rescaled to norm one, then extract weak limits. This gives at least one optimal dual at each parameter with mass <=M=K_ref/c_ref (enlarge M by any fixed positive amount if desired). Do not claim the mass bound for arbitrary unnormalized dual representations. Define X(x) as the convex set of optimal primal measures and Y(x) as the optimal dual measures with mass <=M. Both sets are nonempty compact convex in weak measure topologies. For X use closed feasibility inequalities and bounded mass. For Y use weak continuity of finite-rank port observations and G, and upper semicontinuity of the dual objective (B weakly lower semicontinuous). The weak unit ball of the closed cone is compact metrizable. All mixed J_t are jointly continuous on these bounded measure sets: the kernel (p,u)->||T_pu||² is jointly continuous on P times U by finite rank at fixed p, norm continuity in p, and the uniform field norm bound. Approximate the continuous kernel uniformly by finite sums of product functions, or use compactness and equicontinuity.
+
+G349 implies local Lipschitz continuity of K in the parameters by taking these uniformly bounded primal and dual optimizers. If x_j->x, any weak cluster limit of such optimizers is optimal at x: for primal feasibility pass each fixed field inequality, and for dual use closed feasibility and upper semicontinuity of objective, combined with K(x_j)->K(x) and weak duality. The same argument works on H_t for hard load variation.
+
+For any admissible direction h=(a,b) (or vector b for several shear ratios), put
+$$
+D_h(\xi,\nu)=a J_G(\nu)-b J_t(\xi,\nu).
+$$
+Then the right directional derivative, including Hadamard directions h_j->h with x+epsilon_j h_j admissible, is
+$$
+\boxed{
+K'(x;h)=\min_{\xi\in X(x)}\max_{\nu\in Y(x)}D_h(\xi,\nu)
+=\max_{\nu\in Y(x)}\min_{\xi\in X(x)}D_h(\xi,\nu).
+}\tag{G350}
+$$
+Proof: select bounded optimal pairs at the perturbed parameters, and pass to cluster limits xi',nu' in X(x),Y(x). Divide G349 by epsilon_j. For every fixed base optimal nu the lower inequality gives liminf >=D_h(xi',nu), hence >=min_X max_Y D_h. More precisely select a subsequence realizing the liminf before extracting xi'. For every fixed base optimal xi the upper inequality gives limsup <=D_h(xi,nu'), hence <=max_Y min_X D_h, using a subsequence realizing the limsup. Compactness and continuity justify both limits. The middle quantities coincide by convex minimax for continuous affine functions on compact convex sets. This proves the directional limit and shows it is independent of the sufficiently large common mass bound chosen. The proof is a direct mechanical saddle-envelope argument, related to the standard general parametric envelope theorem (background: https://www.sciencedirect.com/science/article/abs/pii/S0022053121001265); no differentiability of optimal mode shapes, locations, active contact or eigenvalues is invoked.
+
+In particular for fixed tau (or the hard problem), the price is convex and nondecreasing in s, since the dual feasible set is independent of s and the objective is affine with nonnegative slope J_G. Its left/right ordinary derivatives at an interior load are
+$$
+\boxed{\partial_s^-K=\min_{Y(x)}J_G,\qquad \partial_s^+K=\max_{Y(x)}J_G.}\tag{G351a}
+$$
+For hard design these hold with its hard dual set. At s>0 and K>0, every optimal dual has sJ_G=K+integral B dnu>=K, so both slopes are >=K/s>0. Hence the price is strictly increasing wherever positive. On any compact load interval within the strict positive-price regime its inverse, the optimal continuous critical-load frontier versus K, is well-defined there. Its one-sided derivatives are 1/partial_s^-K and 1/partial_s^+K on the respective sides (ordinary inverse difference quotients). This does not assert finite attainment at the global invisible ceiling.
+
+For tau>0, the shear slopes are
+$$
+\boxed{\partial_\tau^+K=-\max_{X(x)}\min_{Y(x)}J_t,\qquad
+\partial_\tau^-K=-\min_{X(x)}\max_{Y(x)}J_t.}\tag{G351b}
+$$
+Here the left ordinary derivative is minus the directional derivative in direction -1. The right derivative is nonpositive, as is the left. Complementarity gives for any optimal pair
+$$
+\int_P\Phi_n(p)d\xi+\tau J_t(\xi,\nu)=K .
+$$
+Consequently -K/tau<=both shear slopes<=0. The exact finite counterpart, independently of differentiability, follows from monotonicity and scaling any design at tau_2 down to tau_1 with its normal mass multiplied by tau_2/tau_1:
+$$
+\boxed{\frac{\tau_1}{\tau_2}K(s,\tau_1)\le K(s,\tau_2)\le K(s,\tau_1),\quad 0<\tau_1\le\tau_2.}\tag{G351c}
+$$
+For a unique primal xi, the two shear derivatives are minus the minimum and maximum respectively of the dual shear work (right uses minimum, left maximum). For unique primal and a unique dual work vector (J_G,J_t), the full directional derivative is linear, so the value is differentiable in the finite-dimensional interior parameter space by the Hadamard statement. In particular if all optimal pairs give the same J_t and J_G, this holds without uniqueness of either measure. Zero derivative is not equivalent to zero eccentricity or to irrelevance of shear for a finite change.
+
+No general convexity in tau: take a one-dimensional abstract displacement u, H=R, B[u]=0, G[u]=u², s=1, two ports with (g²,T²) coefficients (2,1) and (1,2). Then K(tau)=1/max(2+tau,1+2tau) exactly, with strict references at all finite tau>=0. At tau=1 the left slope is -1/9 and right slope is -2/9, so K is not convex there. This is a finite-dimensional illustration of switching optimal supports, not a realization of the free-edge plate geometry. It checks the order of extrema in G351b. The fixed-load normal/shear law itself stays linear.
+
+## 46. Hard-limit identification of soft optimal duals and designs (G352; stages 588–589)
+
+Fix a strictly attainable target s and let tau->infinity. Keep the full dictionary of shear observations, including ports outside the normal support. Use G305's joint/continuous limit K(s,tau)->K_h(s) (also follows from G335). Assume a common strict finite reference for tau>=tau0. Choose soft optimal duals with uniformly bounded mass M by the normalization argument in G350, and let xi_tau be any soft continuous optimum. Their masses are bounded. For any weak measure limit nu_h of these duals on the weak unit ball of H,
+$$
+\int_U\|T_pu\|²d\nu_\tau(u)\le1/\tau\quad(p\in P)
+$$
+implies the limit integral is zero for each p. Use a countable dense set of ports (compact metric P), and continuity of the observations in p, to conclude nu_h is concentrated on H_t. The normal exposures remain <=1. By weak upper semicontinuity of the objective and price convergence, nu_h is an optimal hard dual. Every weak limit of xi_tau is a hard optimum: test soft feasibility on each hard-compatible u (all shear work exactly zero), pass weak limits, and use mass convergence. If G338 or G344 supplies hard uniqueness then the whole family converges weakly to xi_h, uniformly in the sense that every choice of optimal xi_tau has this limit. This proof applies regardless of full support of xi_h and does not use a compatible membrane lift.
+
+Let Phi_n,tau(p)=integral g_p² dnu_tau. Bounded-mass weak convergence of the duals gives uniform convergence of normal exposures on P along convergent subsequences, by joint continuity and compactness. The hard optimal dual set with mass <=M is compact, and its image in C(P) is compact. Thus
+$$
+\boxed{\operatorname{dist}_{C(P)}(\Phi_{n,\tau},\{\Phi_h:\nu_h\text{ hard optimal},\ \nu_h(U)\le M\})\longrightarrow0.}\tag{G352a}
+$$
+The convergence is uniform over bounded-mass optimal soft certificates, by the preceding sequential compactness argument. On the support S_h of any fixed hard optimum, every hard optimal exposure equals one by complementarity and continuity. Equicontinuity of the compact exposure family implies a fixed neighborhood of S_h on which all these hard exposures exceed 3/4. For all large tau, every selected bounded-mass soft certificate therefore has Phi_n,tau>1/2 on that same neighborhood. In the uniqueness class G343 this excludes ambiguity of the soft measure in the neighborhood of the actual hard normal support. It does not exclude purely shear purchases far from the support.
+
+Furthermore when the hard measure is unique,
+$$
+\boxed{\tau J_t(\xi_\tau,\nu_\tau)\longrightarrow0.}\tag{G352b}
+$$
+Indeed by soft complementary saturation it equals K(s,tau)-integral Phi_n,tau dxi_tau. On any joint cluster subsequence the latter integral tends to integral Phi_h dxi_h=K_h by uniform exposure convergence and weak primal convergence. In fact the argument also works without hard uniqueness, since any cluster hard primal and hard dual are complementary. It bounds the *fraction of dual work* from shear as stiffness increases; it does not show actual individual shear force tends to zero (force involves tau rather than sqrt(tau)).
+
+## 47. Quantitative suppression of soft design nonuniqueness (G353; stage 590)
+
+Now impose the two-sided shear-invisible multiplier property of G343, valid for the reference two parallel plates and the labelled forest class of G344 (with admissible compactly supported kinematics). Take one bounded-mass optimal soft dual at each tau and set P_shear,tau={p:Phi_n,tau(p)=0, Psi_tau(p)=1}. Every pair of soft continuous optima xi_1,xi_2 coincides off this set by G343. By G352a, for all sufficiently large tau there exists a hard optimal certificate with exposure Phi_h,tau satisfying ||Phi_n,tau-Phi_h,tau||_infty<=1/2. This hard certificate can depend on tau, but is shared by both soft optima. On P_shear,tau it has Phi_h,tau<=1/2. Apply the exact hard excess identity G329 to EACH soft optimum, with this hard certificate:
+$$
+\frac12\xi_i(P_{\rm shear,\tau})\le
+\int_P(1-\Phi_{h,\tau})d\xi_i\le K(s,\tau)-K_h(s).
+$$
+Their difference is supported on P_shear,tau. In the convention ||mu||_TV=|mu|(P), we obtain
+$$
+\boxed{\|\xi_1-\xi_2\|_{\rm TV}\le4[K(s,\tau)-K_h(s)]\qquad(\tau\ \text{sufficiently large}).}\tag{G353}
+$$
+This is a bound on the DIAMETER of the set of continuous soft optimal measures, not total variation convergence of discrete designs to a diffuse optimum. It requires the multiplier identification property, not exact uniqueness at finite tau. The hard-optimal measure uniqueness in that class already follows from G338. Uniform existence of the hard certificate in this proof follows from the compactness of bounded-mass hard duals and G352a, not an assumed rate of multiplier convergence. For fixed target with zero hard price the same argument is valid; more simply both soft masses themselves tend to zero. No rate for K-K_h is inferred here; any previously proved rate for this continuous full-dictionary class can be substituted. Single-row rates cannot be used for the full overlap without establishing the corresponding price comparison.
+
+## 48. Full-load regularity of hard designs and the structural transition obstruction (G354–G355; stages 591–595)
+
+Use the physical scalar-decoupling class G337–G341: free longitudinal edges, periodic x, fixed positive clearance from all relevant physical edges, initially touching frictionless contact, uncoupled bending/membrane energy, equal eccentricity and equal plates or the explicitly proportional unequal class of G337. Retain the entire allowed transverse interval I and full hard shear dictionary. At all loads in a compact interval J within the strict attainable regime choose a common finite strict reference at the upper load (if only a local regime is needed, take a neighborhood). By G338 the hard normal optimum is unique and by translation invariance xi_h(s)=dx/L eta_s(dy). Write K_h(s) for its mass. From G350 with hard space, K_h is locally Lipschitz in load, and hard primal measures are weakly continuous in s (compactness, fixed normal observations, feasibility and unique limit).
+
+There is also a quantitative weak norm estimate on the physical overlap. For s_1<=s_2 in J, the design at s_2 is hard feasible at s_1 since G>=0. Apply the quantitative G338 variation estimate using a bounded-mass optimal dual at s_1. Its constants can be uniform on J because the base Q_s are uniformly bounded, reference and dual masses bounded, and the mechanical multiplier estimate independent of s. For smooth real q with compact interior support, normalize by ||q||_H² (embedding controls ||q||_infty) and use the optimized two-sided test. For small ds, price difference is O(ds) and the integrated variation energy is uniformly bounded on normalized tests; choosing test amplitude proportional to sqrt(ds) (reduced by a fixed embedding constant if necessary) gives
+$$
+\boxed{\left|\int q\,d(\xi_h(s_2)-\xi_h(s_1))\right|\le C|s_2-s_1|^{1/2}\|q\|_{H²}.}\tag{G354a}
+$$
+For larger ds on a fixed compact interval enlarge C using bounded masses. No differentiability of the measure or support is asserted. Via a cutoff identically one on P this is an H^-2 type bound on the ambient overlap. In particular it implies weak stability of optimal transverse distributions; it is not a total variation bound between different loads.
+
+Let nu_s be a bounded-mass hard optimal dual and phi_s its longitudinally averaged normal exposure. The same G337 reaction-mass argument and local biharmonic measure estimate as G347 work uniformly on J (no onset assumption needed). Therefore
+$$
+\|F_s\|_{L^p(I')}\le C_p,\quad |D^4\phi_s|(I')\le C,\quad
+\sup_s\|\phi_s\|_{C^{2,1}(I)}<\infty,\qquad 1<p<2,
+$$
+where I' is a fixed larger compact interior neighborhood and C^{2,1} denotes Lipschitz second derivative. Derive the last bound by integrating the measure four times and bounding the residual cubic polynomial from the uniform sup norm, as in G347. For any s_j->s and weak cluster dual nu_s, its optimality follows from G350 on the hard space. Uniform convergence of exposures follows from compact joint continuity and the fixed full dictionary. Precompactness in C² then gives
+$$
+\boxed{\phi_{s_j}\to\phi_s\text{ in }C²(I)\text{ along every dual-convergent subsequence}.}\tag{G354b}
+$$
+The limit exposure is that of the limit certificate, not necessarily a unique function at a load.
+
+Write the intrinsic G341 decomposition eta_s=rho_s dy+eta_s^at. G341 and the uniform F bound give sup_s||rho_s||_Lp<=D_r C_p/2 for any fixed 1<p<2. Given s_j->s, choose a subsequence realizing limsup integral rho_sj. By reflexivity extract a weak L^p limit rho_bar>=0. Since eta_sj>=rho_sj dy and eta_sj->eta_s weakly, positivity against continuous nonnegative tests implies eta_s>=rho_bar dy. Uniqueness of the Lebesgue decomposition gives rho_s>=rho_bar a.e. Hence
+$$
+\boxed{\limsup_{s'\to s}K_{\rm area}(s')\le K_{\rm area}(s),\qquad
+K_{\rm area}(s)=\int_I\rho_sdy.}\tag{G354c}
+$$
+Thus area mass is upper semicontinuous. At a purely row-atomic load, any nearby area mass must vanish in the limit. This does NOT prove lower semicontinuity or continuity at a load with positive area, nor monotonicity with load. Small row atoms may converge to a density. No universal single transition or interval of area dominance follows.
+
+**G355 (general local finite-row persistence and transition degeneracy).** Let s_* be an interior strictly attainable load in this scalar-decoupling class. Suppose every cluster exposure of bounded-mass optimal hard duals at loads tending to s_* has at most M saturated points in I, and each passes the nondegeneracy conditions of G348 (strict negative curvature at interior stationary maxima, inward strictly negative slope at permitted endpoints, or zero slope and negative curvature there). Then in some load neighborhood of s_* every optimal hard design is supported on at most M longitudinal rows. It suffices that every bounded-mass hard optimal dual at s_* passes the test, since all cluster limits are optimal. Proof is exactly localization by C² convergence G354b: complement of the finite saturated neighborhoods has strict exposure gap, each neighborhood retains strict concavity or monotonicity and hence at most one saturation point. Argue by contradiction and subsequence if the limiting exposure is not unique. This extends G348 away from onset.
+
+Conversely, suppose there are loads s_j->s_* at which K_area(s_j)>0. For each j select a point y_j in the interior permitted interval belonging to a bilateral accumulation set of the support of the absolutely continuous part (positive mass implies such points exist; the excluded one-sided accumulation failures and endpoints are countable). At such points phi_sj=1, phi_sj'=0, phi_sj''=0 by G341, for any chosen optimal dual. Extract bounded-mass dual and spatial subsequences and apply G354b. There exists an actual hard optimal dual at s_* and a point y_* in the CLOSED allowed interval such that
+$$
+\boxed{\phi_{s_*}(y_*)=1,\qquad\phi_{s_*}'(y_*)=0,\qquad\phi_{s_*}''(y_*)=0.}\tag{G355}
+$$
+The limit may be a permitted endpoint, still interior to the physical overlap. These equalities are necessary for an area-support sequence to approach a strict target, not sufficient for the appearance of area. In particular if s_tr=inf{s>s_0:K_area(s)>0} lies in the interior strict regime, with a sequence of positive-area loads tending to it, G355 is an exact degeneracy condition at the first possible onset of area support. If s_tr=s_0, use G346/G347 and the corresponding onset dual cluster limit for the same argument; if the set is empty or the limit is at the invisible ceiling, no such interior criterion is asserted. The set of area-positive loads need not be an interval; this definition does not presume irreversibility. Computing the transition value still requires the hard mechanical certificate. It is not obtained by a sign assumption on a guessed mode.
+
+## 49. Status after G355 (stage 596)
+
+The general full-field continuous price now has exact finite-increment comparisons and a Hadamard directional sensitivity formula for simultaneous load and simple linear shear parameters, including nonsimple critical fields, multiple optimal designs and changes in contact. Convex load law, inverse frontier slopes, shear elasticity bounds and an explicit nonconvex-shear example delimit what is universally true. Hard-limit dual compactness yields vanishing relative dual shear work, and, under multiplier identification, an O(price excess) TV diameter bound for soft optima. The scalar-decoupling physical class has full-load weak design stability, C² exposure compactness, upper semicontinuity of area mass and a necessary degenerate-exposure condition for a row-to-area transition. No general assertion of a finite transition load, monotonic area mass, or actual nondegeneracy at the benchmark parameters. The count-constrained problem, sharp shear and count coefficients, and coupled exposure equations for general folded geometries remain open. These are exact analytical identities and variational characterizations, not an elementary evaluation of arbitrary optimal coordinates. No FE, full numerical run, fitting, experiment or independent mathematical audit was performed; journal manuscript unchanged.
+

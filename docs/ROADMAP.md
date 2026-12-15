@@ -366,3 +366,8 @@ Hard normal measure uniqueness is resolved for G330-type multiplier variations; 
 ## After G348 (stage 581)
 
 Finite-tau continuous normal-weighted identification and pointwise network multiplier compatibility are now available. For the scalar-decoupling periodic class G345 supplies sufficient residual-sign diagnostics and G348 gives finite rows near onset if all possible limiting onset exposures pass nondegeneracy. Compute/certify the hard-free onset dual exposure for the actual reference parameters (including full shear dictionary), check curvature and F sign, and identify finite-load transitions to area support. Extend coupled exposure regularity to incompatible eccentricities/folded networks and estimate actual force recovery and sharp joint rates. No claim that the nondegeneracy/sign conditions are automatic.
+
+## After G355 (stage 596)
+
+Continuous full-field sensitivities and transition degeneracy are now established. Next obtain actual hard onset/finite-load exposures from the complete mechanical operator, certify or exclude degenerate saturation for specified parameters, and determine sufficient area-nucleation conditions. Extend coupled exposure regularity beyond scalar decoupling, and estimate sharp full-dictionary force effort and count recovery. Do not infer convexity in shear, monotonic area mass or a single irreversible transition. Finite-count sharp placement remains separate.
+
