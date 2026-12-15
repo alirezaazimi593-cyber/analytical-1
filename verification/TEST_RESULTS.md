@@ -94,3 +94,7 @@ Executed python /tmp/vector_tip_checks.py with SymPy; exact Git blob 0080151376b
 ## Angular measure and opposite-ray contact (G467–G472)
 
 Executed python /tmp/multiray_tip_checks.py with SymPy; Git blob f768aa8e09cf5eee3f2e75b5a4e4f03fb7ba6b84. Output: periodic kernel, jump, positive gap, chain correlation, compensation, scaling and lift: PASS. Checks are exact symbolic identities, not an independent continuum proof, actual global eigenfield validation or complete regression. No FE or experiments.
+
+## Plate-chain and matching global power checks (G473–G477)
+
+Executed python /tmp/chain_global_checks.py with SymPy; Git blob bf434dd79c06fa9bb57dd1b45732e104503146be. Output: angular derivative, chain recurrence, two-color positivity and global absorption identities: PASS. Preliminary numerical fallback for sample chain sizes was removed; final checks are exact for m=2,3,4,6 and symbolic for the general sine recurrence and scaling/absorption. These checks do not prove the continuum arguments or validate actual hard-field hypotheses. No full regression, FE or experiments.

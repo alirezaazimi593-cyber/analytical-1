@@ -4499,3 +4499,163 @@ $$
 This holds along arbitrary shear sequences, including already-hard shear, because the variation has zero slip. Along only a subsequential blow-up it holds on the corresponding stiffness subsequence. Distinct disjoint sites of the same normalized z permit adding the compact trials: if exponents differ, the slowest decay dominates the leading lower order, with coefficients adding for sites having that exponent. The global lift can be applied to the total transverse increment; its lower-order cost remains negligible for finitely many sites. Do not assume any global matching upper bound, any particular blow-up in the actual two-sheet reference, or independence of cell amplitudes of different global eigenfields.
 
 G467–G472 solve the homogeneous principal representation and exact feasibility criterion with general angular measures, derive the scalar-times-matrix kernel and acute-metric topology restriction, solve the two-opposite-ray class and give a physical uncoupled three-sheet local exponent 5/3, prove the exact finite-port shear compatibility criterion and general homogeneous penalty exponent, and transfer a conditional lower coefficient to full buckling. They do NOT solve unknown beta/measure for every anisotropic tensor, prove global blow-up existence/homogeneity, establish matching global upper coefficients, cover mixed principal membrane-bending systems without new analysis, or provide count-uniform estimates for changing layouts. Reference free longitudinal edges and positive interior clearance are unchanged; no journal theorem scope is changed. The actual reference/folded Green/reaction benchmarks, general placement, design-dependent prestress, G179–G224 recovery and independent continuum audit remain open. The new small symbolic script was executed; no FE, full regression or experiment.
+
+
+## 183. Necessity of opposite reaction directions for two interacting gaps (G473; stage 868)
+
+Use G468's isotropic spatial symbol with two independent nonnegative gap components and SPD compliance S. Suppose each gap has exactly one positive angular reaction atom, at angles theta_1,theta_2, and there are no other reactions. This section removes the prescribed opposite-direction hypothesis from G469 WITHIN this two-atom class. Write rho=S_12/sqrt(S_11 S_22), t in [0,pi] for angular separation, a=beta-1 in (0,1). If rho=0 the gaps decouple and each forces beta=3/2, with arbitrary directions and positive amplitudes. Suppose rho!=0.
+
+For distinct directions the vanishing complementary traces are
+$$
+S_{11}f_1 G_\beta(0)+S_{12}f_2G_\beta(t)=0,\quad
+S_{22}f_2 G_\beta(0)+S_{12}f_1G_\beta(t)=0 .
+$$
+Each gap is differentiable and nonnegative on the circle, so its derivative at its own zero is zero. Since the self-kernel derivative is zero, if 0<t<pi, cross interaction forces G_beta'(t)=0. The exact derivative from G468a is
+$$
+G_\beta'(t)=\frac{\sin t\,\cos[a(\pi-t)]}{4a\sin(\pi a)}.
+$$
+For a<=1/2 there is no interior zero. For a>1/2 the only interior zero t_*=pi-pi/(2a) is a strict minimum, with 0<G_beta(t_*)<G_beta(0), as established by the sign calculation of G468. The determinant of the trace equations would then require |rho|=G_beta(0)/G_beta(t_*)>1, contradicting SPD. Therefore
+$$
+\boxed{\rho\ne0,\ \theta_1\ne\theta_2\ \Longrightarrow\ 
+\theta_2=\theta_1+\pi\pmod{2\pi},\quad
+\beta=1+\arccos(\rho)/\pi.}\tag{G473}
+$$
+Sufficiency, force ratio and global gap signs are exactly G469. If both atoms have the same direction, G464 gives beta=3/2; equivalently the kernel is nonnegative, vanishing only at zero, and the profile is admissible precisely when S(f_1,f_2)^T is componentwise nonnegative. This classifies all configurations of exactly one positive atom per gap for two interacting isotropic gaps, including the coincident and decoupled cases. It does not exclude additional atoms or diffuse reactions in the true global field, nor assert opposite directions for general anisotropy.
+
+## 184. Bipartite compliance theorem and exact arbitrary-length plate chain (G474; stage 869)
+
+Take q independent nonnegative gaps with isotropic spatial bending and SPD compliance S. Let H=diag(S_ii), and suppose S_ij<=0 for i!=j and the graph of its nonzero off-diagonal entries is connected and bipartite (q=1 allowed). Put
+$$
+C=I-H^{-1/2}S H^{-1/2}.
+$$
+C is real symmetric entrywise nonnegative with zero diagonal, and its largest eigenvalue r_C satisfies 0<=r_C<1 by SPD. A positive eigenvector v for r_C exists: maximize the Rayleigh quotient on the sphere and replace a maximizer by its componentwise absolute value, which cannot reduce the quotient; connectivity and the eigen-equation exclude zero entries. For q=1 take v=1. The positive eigenvector is unique up to scaling in the connected case: for two positive eigenvectors at r_C, subtract the largest nonnegative multiple of one from the other that leaves a nonnegative vector, which has a zero entry; connectivity forces that difference to vanish. Any strictly positive eigenvector has eigenvalue r_C by orthogonality to v.
+
+Assign one reaction ray to each gap, with opposite directions for the two color classes, and strictly positive force f_i at gap i on its assigned ray. The complementary trace equations reduce exactly to
+$$
+[\cos(\pi\beta)I-C]H^{1/2}f=0 .
+$$
+Consequently the unique subquadratic exponent in this class and the positive force vector are
+$$
+\boxed{\beta=2-\frac{\arccos r_C}{\pi},\qquad f=H^{-1/2}v.}\tag{G474a}
+$$
+Overall positive amplitude is arbitrary. To establish sufficiency rather than only a determinant condition, put a=beta-1, so cos(pi a)=-r_C. For t the angular distance to gap i's own ray, its profile is
+$$
+\Phi_i(t)=S_{ii} f_i[G_\beta(t)-r_C G_\beta(\pi-t)]
+=S_{ii}f_i H_a(t),
+$$
+using G469b; H_a(0)=0 and H_a'(t)=sin(t)sin(at)/(4a)>0 for 0<t<pi. All gaps are strictly positive away from their respective ray, and all reactions are complementary with the correct sign. This is a closed spectral formula on a general bipartite compliance graph; it is not a classification of arbitrary angular arrangements. A disconnected graph may be treated blockwise; a common beta across simultaneously active blocks requires matching their selected eigenvalues. The actual compliance of arbitrary cyclic/folded interfaces need not satisfy this sign or independent-gap hypothesis.
+
+For m>=2 independent parallel identical isotropic Kirchhoff–Love sheets of unit rigidity, with consistent through-thickness ordering and m-1 successive gap inequalities, L_i=e_i^T-e_{i+1}^T and S=LL^T=tridiag(-1,2,-1). Then C has off-diagonal neighbor entries 1/2. For v_i=sin(i pi/m), i=1,...,m-1, the sine addition identity gives C v=cos(pi/m)v, with v_0=v_m=0. Positivity identifies this as the largest eigenvalue. In particular
+$$
+\boxed{\beta_m=2-1/m,\quad f_i=c_1\sin(i\pi/m),\quad c_1>0.}\tag{G474b}
+$$
+The full sheet field is w=r^beta L^T q(theta), where q_i(theta)=f_i G_beta(dist(theta,theta_i)) and theta_i alternate between 0 and pi. For unequal positive sheet rigidities D_a replace S by L diag(D_a^-1)L^T and w by r^beta diag(D_a^-1)L^T q; G474a still applies. These are exact local principal fields for uncoupled physical plate stacks, with clamped outer traces chosen from the field, not computed global free-edge column eigenfields. At the central point observing all successive gaps ensures F in ran N^T in G471; the fixed finite tree shear lift of G470 applies to compact variations with consistent signed offsets. Keep the two simple averaged linear shear components and actual normal point observations, not point membrane or point slope ports.
+
+G471 now gives local bending deficit of order k_n^-(1-1/m), weighted force of order k_n^(1/(2m)), and weighted opening of order k_n^(-1+1/(2m)), with the exact positive variational coefficient of that theorem and force coefficient sqrt((1-1/m) C_infty). The m=2,3 cases reproduce 3/2,5/3. Each statement fixes m; as m grows the constants and principal profile may change without a uniform bound. The limit m->infinity does not establish a continuum-stack limit.
+
+## 185. Hard-field growth and pressure-tail control of the full residual (G475; stage 870)
+
+We now derive a matching GLOBAL upper order under explicit mechanical and spectral conditions, without assuming the soft field has a homogeneous blow-up or that its active set agrees with the hard field. This complements rather than replaces G419 and G433.
+
+Use the G401 fixed-layout full field V, weakly closed convex homogeneous contact cone H, bounded nonnegative elastic B, compact nonnegative prescribed G, bounded finite normal and averaged shear ports C_n,C_t, and positive finite simultaneous hard ceiling d. Use the already-hard-shear problem X=H intersect ker C_t, G[u]=1, normal penalty k||C_nu||²; Q_d=B-dG. Let Z be its simultaneous hard normalized minimizer set. Assume the following physical local conditions; they are satisfied at the level of compatible variations for common-chart parallel independent gaps with all participating gap values observed at each site and the G470 finite-port shear lift, but their required hard growth must still be proved for the actual eigenfields.
+
+There are finitely many disjoint strictly interior disks around normal sites p_i, all nonzero normal observations are gap values there, and in each disk the local gap field g_i is a bounded linear restriction of the full field into H²(disk;E_i). E_i is a finite-dimensional compatible gap space and local contact is a fixed full-dimensional closed convex cone K_i in E_i. Assume each site's weighted normal rows control the norm of the local gap value in E_i, in particular g_i(z)(p_i)=0 for z in Z and |g_i(u)(p_i)|<=C||C_nu||. Lineality may first be removed from the local gap coordinates if unobserved, provided it has no contact effect. Assume a bounded local gap lift for compact H² tests, restoring zero shear by a bounded pure membrane normal-invisible contact-lineality lift as in G470/G412. For tests supported in the disk it changes the corresponding gap by the test and has no effect on other contact regions or normal sites. Thus cutting the gap out with a smooth cutoff 0<=chi_i<=1 (equal to one on a smaller disk) preserves contact, and the remaining field is hard-normal and hard-shear admissible. For common parallel independent or compatible graph gaps this transverse lift is a constant right inverse of the actual gap map (not the invalid energy-minimizing Hessian reconstruction of G455); impose support compatibility. The local residual functional T_{z,i} of a lifted test is Q_d(z,lift(test)), bounded in H². Assume the lift cost of its shear correction is bounded by the local gradient/L² norms; no count-uniform constant is assumed.
+
+On the punctured disk T_{z,i} is a positive K_i^*-valued Radon measure mu_{z,i} by positive variations and a spanning set of cone directions, and is complementary to g_i(z): use both signs of a compact variation proportional to g_i(z), bounded scalar factors preserve the cone, and approximate in H². For a fixed 0<sigma<1 put beta=2-sigma. Assume uniformly over z in Z, sites i, and sufficiently small R,
+$$
+\sup_{B_R(p_i)}|g_i(z)|\le C R^\beta,\qquad
+|\mu_{z,i}|(\{R<|x-p_i|<R_0\})\le C R^{-\sigma}.
+\tag{G475a}
+$$
+These are hypotheses on actual hard fields, not guessed pressure or contact shape. A sufficient local source of both bounds is a uniform full transverse Hessian growth estimate ||D²w_z||_{B_R}<=C R^(beta-1) under the constant principal and lower-order/lift assumptions of G462 and the compatible compact variations just specified. The scaled affine Poincare and dyadic gradient-average argument of G420 gives an affine first-order expansion with error O(R^beta). The hard gap is zero at the site; because K_i is full-dimensional and the gap has its values in K_i, its affine derivative belongs to the lineality of K_i (use both signs of each direction); remove any lineality as above. For the pointed contact coordinates the derivative is zero. On each annulus test with a radial nonnegative cutoff times an interior cone vector, whose pairing with unit dual vectors is bounded below. Its Hessian norm is O(1/R), gradient norm O(1). The principal residual work is O(R^(beta-2)), and bounded lower-order/lift work O(1). Sum dyadic annuli to R_0. Thus the growth estimate implies G475a for these contact coordinates. In particular an actual full weak H²_loc blow-up of degree beta after a compatible affine part, along ALL small scales with uniform bounds in z, supplies this growth estimate; a single subsequence alone does not.
+
+By the weighted moment for any gamma in (sigma,1), obtained by summing dyadic pressure tails, G421's compensation proof componentwise gives for compact tests
+$$
+T_{z,i}(v)=a_{z,i}^Tv(p_i)+
+\int [v(x)-\chi_i(x)v(p_i)]^T\,d\mu_{z,i}(x).
+$$
+Here a_{z,i} is the vector functional evaluated on chi_i times constant vectors and is uniformly bounded on bounded Z. There is no independent point dipole: the shrinking cutoff test with zero point value converges weakly to zero in H² as in G421. For any u in X, cutting off chi_i g_i(u) by the compatible lifts gives a remainder h in the simultaneous hard cone. Hard stationarity Q_d(z,h)>=0 follows from Q_d[z+t h]>=0 for t>=0 and Q_d[z]=0, since Q_d is nonnegative on the simultaneous hard cone even without normalization. Thus
+$$
+Q_d(z,u-z)\ge\sum_i T_{z,i}(\chi_i g_i(u)).
+$$
+The compensation integral outside a smaller disk of radius R (on the support of chi_i) is bounded below by -C r R^-sigma, where r=||C_nu||, since the nonnegative cutoff times g_i(u) pairs nonnegatively with mu. Inside the small disk the term with g_i(z) vanishes by complementarity, so only v=g_i(u-z) minus its point value matters.
+
+Write H_0=||u-z|| in the full reference Hilbert norm. For the local vector v on B_R, choose affine slope A equal to the average gradient. Scaled H² Sobolev embedding with exponent gamma and affine Poincare give
+$$
+|v(x)-v(p_i)-A(x-p_i)|\le C R H_0(|x-p_i|/R)^\gamma
+$$
+for |x-p_i|<=R/2 (use the corresponding estimate on B_R for endpoints). For every unit dual direction F in K_i^*, evaluate F^T g_i(u)>=0 at p_i+/- (R/2)e for an arbitrary unit spatial e. Since |g_i(z)|<=C R^beta and |v(p_i)|<=C r, the two inequalities imply
+$$
+|F^T A e|\le C(r/R+R^{\beta-1}+H_0).
+$$
+Thus the negative part of the compensated integrand for such F at distance s<=R/2 is at most C(r+R^beta+RH_0)(s/R)^gamma. The measure polar density is a unit dual direction, and the integral of (s/R)^gamma over this inner disk is <=C R^-sigma by dyadic summation using gamma>sigma. The outer bound already covers the other annuli. Include the bounded point coefficients. This proves the full residual estimate
+$$
+\boxed{-Q_d(z,u-z)\le C\big[r R^{-\sigma}
++H_0 R^{1-\sigma}+R^{\beta-\sigma}\big]}\tag{G475b}
+$$
+for every small R, uniformly on Z. No assumption on the shape, sign of an unconstrained increment, or measure homogeneity is needed. The estimate uses the actual soft feasible gap to control the affine slope of the difference; it does not incorrectly assume that the difference itself is nonnegative off the hard contact set. If the observations leave a relevant contact gap unobserved at the site, or no such contact-preserving cutoff lift exists, this theorem cannot be applied without new analysis.
+
+## 186. A global second-order spectral criterion, including multiple critical modes (G476; stage 871)
+
+The term H_0 in G475b must be absorbed in a genuine second-order spectral estimate; merely using hard stationarity would be insufficient. Here is a sufficient criterion that retains the entire critical set without assuming a unique mode.
+
+In addition to G401's coercivity on H assume on the ambient linear space of hard-shear fields that
+$$
+B[v]+\|C_n v\|²+\|R_f v\|²\ge c_0\|v\|²
+$$
+for a finite-rank bounded rigid stabilization R_f. This follows for ordinary coercive elastic forms modulo a finite elastic kernel with its Korn/Poincare gap; it is a separate ambient hypothesis and does NOT remove physical relative rigid degrees of freedom from the energy. Let Z be the simultaneous hard normalized minimizer set. It is strongly compact: bounded by G401, weak subsequences preserve hard feasibility and G=1; lower semicontinuity and the hard minimum give B convergence to d. The quadratic difference has B tending to zero, finite-rank stabilization and ports tending to zero, hence norm convergence by the ambient estimate. For any sequence of exact normal-penalized minimizers in X with k->infinity, energy<=d, boundedness, vanishing normal ports, compact G and the same argument imply dist(u,Z)->0 in the reference norm. This does not give a rate.
+
+Define the limiting weak secant set T_* as the set of all weak limits of
+$$
+v_j=(u_j-z_j)/\|u_j-z_j\|,
+$$
+where u_j in X, G[u_j]=1, z_j is any nearest point of Z to u_j, 0<dist(u_j,Z)->0, and C_n v_j->0. Each such limit lies in ker C_n intersect ker C_t, has norm<=1, and is G-orthogonal to the strong cluster point z of z_j (normalization identity). The sufficient spectral condition is
+$$
+Q_d[v]\ge\gamma\|v\|²\quad(v\in T_*)\qquad(\gamma>0).
+\tag{G476a}
+$$
+It is a condition on limiting feasible secants, not a claim about the full hard unconstrained spectrum or a guaranteed consequence of a spectral gap between two selected modes. For a finite hard critical set it follows, for example, if the same inequality holds on each closed tangent cone T_H(z) intersect ker C_n intersect ker C_t intersect {G(z,v)=0}. Indeed u_j-z is a tangent secant after z_j becomes fixed on the subsequence, and this convex tangent cone is weakly closed. An even stronger readily spectral-testable sufficient condition is positivity on the whole indicated hard linear G-orthogonal space, if valid. None is automatic for general unilateral contact. For a continuum of hard modes use T_*; it accounts for nearest-mode selection. In particular an empty T_* makes the condition vacuous; the contradiction below would then produce a member.
+
+For any fixed 0<c_1<min(c_0,gamma), there exist a neighborhood of Z and k_0 such that for every normalized u in X in that neighborhood, choosing a nearest z in Z,
+$$
+\boxed{Q_d[u-z]+(k/2)\|C_nu\|²\ge c_1\|u-z\|²,\qquad k\ge k_0.}\tag{G476b}
+$$
+Proof by contradiction: otherwise take k_j->infinity, nonzero differences with dist->0 violating the inequality. The unit differences v_j have bounded Q_d, hence C_n v_j->0. Pass to a weak limit v in T_*. Compactness of G and R_f and the ambient coercivity applied to v_j-v give
+$$
+\liminf Q_d[v_j]\ge Q_d[v]+c_0(1-\|v\|²)\ge\min(\gamma,c_0).
+$$
+Here B cross terms vanish by weak convergence and normal ports of the difference vanish. The nonnegative penalty cannot destroy this bound, contradiction. For exact hard u in Z the inequality is trivial. This argument handles infinite-dimensional deviations and does not replace the cone by a finite contact discretization. Establishing G476a from an actual global plate spectrum remains necessary; no general proof is inferred from local contact regularity.
+
+## 187. Matching full spectral powers from pressure growth, with linear shear (G477; stage 872)
+
+Assume G475 and G476, at fixed layout, with uniform hard growth exponent beta=2-sigma. For a normal-soft, shear-hard normalized minimizer u and nearest z in Z, the exact identity is
+$$
+d-d_t(k)=-2Q_d(z,u-z)-Q_d[u-z]-k r²,\qquad r=\|C_nu\|.
+$$
+It follows from G normalization and Q_d[z]=0. Use G476b to reserve half of the normal penalty, apply G475b with R=k^-1/2 in fixed nondimensional scales, and denote H_0=||u-z||. For large k,
+$$
+d-d_t(k)\le 2C[rR^{-\sigma}+H_0R^{1-\sigma}+R^{\beta-\sigma}]
+-c_1 H_0²-(k/2)r².
+$$
+Complete squares in r and H_0 (or maximize each scalar quadratic). The three resulting powers R^-2sigma/k, R^(2-2sigma), R^(beta-sigma) are all k^-(1-sigma). Therefore
+$$
+\boxed{0\le d-d_t(k)\le C' k^{-(\beta-1)},\quad
+C'=2C²+ C²/c_1+2C.}\tag{G477a}
+$$
+This is a full-field upper order with an explicit constant in the stated residual and gap constants; it is not a sharp coefficient. No local soft homogeneity, angular reaction shape, unique hard mode or relative normal/shear stiffness growth is assumed. The same completion, retaining e.g. half of the two remaining negative squares, yields H_0=O(k^-(beta-1)/2) and r=O(k^-beta/2) for actual minimizers (the deficit is nonnegative).
+
+For the general joint normal/shear problem, additionally use G412/G428's bounded contact-lineality, normal-invisible, G-null shear lift J_t, as holds for the fixed pure membrane correction when G depends only on transverse gradients. The exact finite-rank shear shorting and uniform O(1/k_t) bound G428 yield
+$$
+\boxed{0\le d-\lambda(k_n,k_t)\le C' k_n^{-(\beta-1)}+C_t/k_t.}\tag{G477b}
+$$
+If at least one actual z in Z has a nonzero admissible homogeneous blow-up of degree beta at a normal site satisfying G472, with all-small-scale convergence and compatible lift, G472 gives a strictly positive lower constant for the normal term, even when shear is hard. If in addition S_max=max_{z in Z}||J_t^*Bz||²>0, G428 gives a strictly positive inverse shear lower constant. Combining max(a,b)>=(a+b)/2 proves the matching joint order
+$$
+\boxed{d-\lambda(k_n,k_t)=
+\Theta(k_n^{-(\beta-1)}+k_t^{-1})
+\quad(\min(k_n,k_t)\to\infty).}\tag{G477c}
+$$
+All bounds hold uniformly in the relative speed of hardening at this fixed layout. If S_max=0 no positive inverse-shear lower bound is claimed; if only the normal term is present, the matching normal order is valid on the already-hard-shear slice. For finite hard fields/sites with different actual all-scale degrees, take the smallest degree that occurs, provided all hard fields satisfy the uniform upper growth/tail assumptions at that degree and one attains it with a nonzero blow-up. Larger degrees then obey those bounds automatically at small scales. This is a conditional selection theorem: it identifies the governing power once the actual hard-field regularity and the second-order spectral condition are proved. It does not prove which homogeneous tip a particular global eigenfield selects or that every hard field has a homogeneous expansion. The sharp leading coefficient and its mode competition at comparable shear scale remain open; when S is constant over Z use G428c's additive shear correction to the actual normal deficit, not an assumed additive normal-cell equivalent.
+
+## 188. Scope after G477 (stage 872)
+
+G473 removes the presumed opposite directions for exactly one reaction atom per interacting isotropic gap in the two-gap case. G474 solves the connected bipartite signed-compliance class and yields the explicit arbitrary-length independent identical-plate chain beta_m=2-1/m. G475 derives a pressure-tail and actual hard-growth upper bound on the full residual for local compatible point observations; G476 supplies a separate quantitative second-order gap via limiting feasible secants to the full hard critical set; G477 combines these with the previously proved lower transfer and linear shear reduction to match joint global POWERS under explicit hypotheses. This is not a proof of G475a/G476a for the actual free-edge reference or folded member, nor an exact global leading coefficient. In particular no homogeneity/existence theorem, unrestricted multi-ray or diffuse classification, arbitrary mixed principal membrane-bending system, design-dependent prestress, count-uniform placement result, reference/folded Green/reaction benchmarks, G179–G224 recovery or independent continuum audit has been completed. Fixed positive connector clearance, full plate domains and all legitimate relative rigid modes remain unchanged. No journal theorem is altered. The small exact algebra script was executed; no FE, full regression or experiment.

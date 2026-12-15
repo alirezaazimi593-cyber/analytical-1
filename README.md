@@ -463,3 +463,7 @@ Stage 861: compatible Fourier principal Schur reduction (corrects G455), weighte
 ## General angular contact and interacting-gap exponents (G467–G472)
 
 Stage 867: exact homogeneous angular Green representation for arbitrary finite angular reaction measures, acute-metric restriction, closed two-opposite-ray law, uncoupled three-plate local exponent 5/3, exact fixed-port linear shear compatibility and general local normal-hardening exponent beta-1. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual global eigenfield blow-up and sharp global coefficients remain open.
+
+## Plate-chain exponents and conditional matching global powers (G473–G477)
+
+Stage 872: two-gap reaction-direction necessity in the one-atom class; bipartite compliance theorem and exact identical m-sheet local exponent 2-1/m; hard-field growth and pressure-tail residual control; quantitative second-order spectral criterion for the full hard critical set; conditional matching joint normal/shear powers. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual hard-field regularity and the secant gap for the reference, global sharp coefficients and general contact selection remain open.
