@@ -1143,3 +1143,7 @@ G455–G460 (stage 855): pointwise graph Hessian relaxation for coupled anisotro
 ## 54. Replacement pressure regularity, mixed principal coupling and sharp finite-force coefficients (G483–G486)
 
 [Normal–shear §§194–198](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes uniform conservative pressure tails on local hard replacements by energy contraction, extends pressure-growth equivalence to compatible constant mixed membrane-bending principal systems, derives the anisotropic/mixed finite-pressure leading logarithmic sign test, and proves a sharp joint maximum-over-critical-modes coefficient under uniform finite-pressure nonconcentration. No global secant gap or prescribed homogeneous tip is required. Actual sharp divergent pressure tails and finite-mass nonconcentration for the reference remain open.
+
+## 55. Strict radial pressure contraction and automatic nonconcentration (G487–G491)
+
+[Normal–shear §§199–204](GENERAL_NORMAL_SHEAR_SATURATION.md) derives the scalar isotropic radial Taylor-defect bound 3/5<1; proves uniform mass and nonconcentration for individually finite pinned pressures, with an explicit scalar anisotropic kernel criterion; derives the sharp joint coefficient from individual finiteness of actual-target hard replacements and proves both normal and shear force convergence independently of relative hardening speeds. Actual individual finiteness and the divergent branch remain open for the reference.

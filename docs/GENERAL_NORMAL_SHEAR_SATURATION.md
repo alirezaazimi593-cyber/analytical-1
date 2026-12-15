@@ -4974,3 +4974,156 @@ This includes the already-hard-shear slice by omitting the shear term. It proves
 ## 198. Scope after G486 (stage 881)
 
 G483 supplies conservative uniform replacement pressure tails from the existing G417 energy contraction (and its hard complete-gap cone extension), without prescribing a pressure exponent or global secant gap. G484 keeps full mixed principal membrane-bending coupling through a compatible Fourier Schur symbol and log strain kernels; its pressure-growth implication assumes the stated actual lower-order source form. G485 extends finite-mass leading-log sign and isolation/ordinary atomlessness to this class. G486 proves a finite-force upper bound and a sharp joint maximum-over-modes coefficient conditional on uniform finite mass and nonconcentration on the replacement family and hard critical set. It does not establish those sharper conditions for the two-plate free-edge reference or folded member, prove the actual sharp divergent pressure exponent, classify all mixed homogeneous tips, give count-uniform placement or design-dependent prestress, recover G179–G224 or complete independent continuum audit. Actual positive interior clearances and linear averaged screw shear are unchanged. No journal theorem is altered. Only the small exact symbolic script was executed; no FE, full regression or experiment.
+
+
+## 199. Strict radial defect inequality for the scalar biharmonic kernel (G487; stage 882)
+
+Continue G483–G486. The aim is to remove the UNIFORM mass and nonconcentration hypotheses from the finite-pressure branch, not to assume that every hard field has finite pressure. Keep fixed finite strictly interior normal sites, actual compatible scalar gaps and positive base weights, prescribed G, the two linear L² footprint-averaged shear components and the normal-invisible contact-lineality pure membrane lift. Use the no-common-half convention and fixed nondimensional scales. The original two-sheet free longitudinal edges are not altered. The following kernel lemma is local and does not assume the gap, the critical mode or its contact set is radial.
+
+For E(x)=a_* |x|² log|x|, a_*=1/(8 pi D_r)>0, define at x=r e, |e|=1, the radial Taylor defect of a differentiable function u by
+$$
+\mathcal D_{r,e}u=r e\cdot(\nabla u(re)-\nabla u(0))
+-2[u(re)-u(0)-r e\cdot\nabla u(0)].
+$$
+It kills every polynomial of degree at most two. In particular D_{r,e}E=a_* r². For translated E the logarithmic scale term is quadratic and cancels:
+$$
+\mathcal D_{r,e}E(\cdot-y)=a_*r² J(e,y/r).
+$$
+Put a=|Y|², b=|e-Y|². Direct differentiation gives
+$$
+J(e,Y)=\frac{a+b-1}{2}\log(a/b)+b-a .
+$$
+At Y=e interpret by continuity, J=-1. For every |Y|>=1 there is the strict universal upper bound
+$$
+\boxed{J(e,Y)\le 3/5<1,\qquad |J(e,Y)|\le C/|Y|\ \ (|Y|\ge2).}\tag{G487a}
+$$
+Proof of the first inequality: if b>=a, use log(b/a)>=2(b-a)/(a+b) (differentiate in b/a>=1) to get J<=(b-a)/(a+b). Since b<=(sqrt a+1)² and sqrt a>=1, this ratio is <=3/5. If 0<b<a, the reverse triangle inequality gives a+b-1<=2 sqrt(ab), and sqrt(ab) log(a/b)<=a-b by sinh t>=t for t>=0. Thus J<=0. The far estimate follows from the third derivative bound C/|Y| on the unit Taylor segment; the radial defect cancels the entire quadratic Taylor term. The constant 3/5 is a sufficient uniform bound, not claimed sharp. The sign and the strict factor less than one are the essential properties.
+
+Here is the source estimate required to use this lemma for actual plate equilibrium. On a fixed smaller disk write the scalar gap response as E convolved with the localized signed point/pressure source plus a remainder U from bounded lower-order sources and a smooth homogeneous-equation correction. Under the G426 or G484d constant-principal source hypotheses, in the scalar gap response the lower-order L² sources have high-frequency transverse multipliers of degree -3 or -4, smooth on the unit circle. The Fourier factor of the radial defect is
+$$
+H(t)=(it-2)e^{it}+2+it,\qquad |H(t)|\le C\min(|t|³,1+|t|).
+$$
+By Cauchy–Schwarz and radial integration over |xi|>=1, the L² norm of H(r e dot xi)|xi|^-3 is O(r²), uniformly in e (split at 1/r). For degree -4 it is O(r³ sqrt(1+|log r|)). If the degree -3 source family is strongly precompact in L², the first estimate improves to o(r²) uniformly in the family: approximate by a bounded-frequency family uniformly in L²; on bounded frequencies H=O(r³), and use the O(r²) estimate for the tail. Smooth remainders with bounded third derivatives contribute O(r³). Consequently
+$$
+\boxed{\sup_e|\mathcal D_{r,e}U|\le C r²,\qquad
+\sup_e|\mathcal D_{r,e}U|=o(r²)\text{ for precompact lower-order sources}.}\tag{G487b}
+$$
+The little-o is uniform in such a family. In particular it is available for the actual isotropic two-sheet weak equations of G426 for strongly convergent fields and targets: the prestress and fixed averaged shear terms depend continuously on the fields in the energy norm, and the lift is fixed and bounded. No smooth footprint assumption or point membrane/slope evaluation is needed.
+
+The smooth correction bound must be independent of the individual pressure mass. To see it, the combined localized distribution q=chi mu-F delta_0 equals chi times the actual bounded gap residual distribution (chi=1 near zero); multiplication by fixed smooth chi preserves its H^-2 norm. This is a bound on the combined distribution, not its total variation. The high-frequency inverse maps this bounded H^-2 source to bounded H² locally. The low-frequency part of the fundamental convolution with q on a fixed compact disk is smooth with bounded derivatives: the low-frequency Fourier kernel is smooth of polynomial growth and q has fixed compact support and bounded H^-2 norm. Subtract the localized potentials for q and the L² lower-order sources from the actual bounded field; the residual solves the homogeneous elliptic equation on a fixed smaller disk and has bounded interior derivatives by elliptic regularity. The same argument uses the polynomial adjugate of G484 for mixed principal systems. Thus G487b holds with constants independent of cancellation between a potentially large pressure and point force. Fixed finite individual measures ensure that the first derivatives of their potentials exist as in G426/G485.
+
+## 200. Automatic uniform boundedness and nonconcentration of finite hard pressures (G488; stage 883)
+
+At an isolated hard point translated to zero suppose the actual scalar gap g>=0, g(0)=0, with local residual T and positive punctured pressure mu, supported on g=0 away from zero. Use the isotropic equation of G426 with D_r>0 and bounded L² lower-order sources. For each member of a bounded family of such hard fields assume ONLY individual finite punctured mass on a fixed cutoff support. Do not assume a uniform mass bound. Fix smooth 0<=chi<=1 supported in an interior disk and equal to one on a smaller disk. The finite effective point force is
+$$
+F=\int\chi\,d\mu-T(\chi),\qquad
+g=E*(\chi\mu-F\delta_0)+U
+$$
+on a smaller disk, with the remainder estimated by G487b. The cutoff work T(chi) is uniformly bounded by the energy bounds and fixed compatible test/lift. Positive pressures are uniformly bounded on every compact annulus away from zero by testing a fixed nonnegative bump. For finite mass G426–G427 imply F>=0, actual differentiability, grad g(0)=0, and if F>0, g>0 on some punctured disk (radius may depend on the field).
+
+If F=0 the weighted mass is already bounded by T(chi). If F>0 and there is no contact in a fixed inner disk, its weighted mass is bounded by the annular estimate. Otherwise take a nearest punctured contact point x=r e inside that inner disk. Such a point exists by the isolation just proved and closedness of the zero set. The entire positive pressure support is at distance >=r. The actual g is C¹ locally (finite measure and L² sources as in G426), so g(re)=0 and grad g(re)=0. Thus D_{r,e}g=0. Applying G487a,b to the representation yields the exact identity and bound
+$$
+F=\int J(e,y/r)\chi(y)d\mu(y)+\frac{\mathcal D_{r,e}U}{a_*r²}
+\le \tfrac35\int\chi\,d\mu+C .
+$$
+Combining with F=int chi dmu-T(chi), the weighted mass is <= (5/2)(C+|T(chi)|). In the no-near-contact case use the fixed annular bound. This proves
+$$
+\boxed{\sup_g\left(\int\chi\,d\mu+|F|\right)<\infty}\tag{G488a}
+$$
+for the individually finite-pressure family under the stated uniform energy/source bounds. No quantitative contact separation was assumed. This conclusion is special to the hard PINNED scalar gap; it is not a direct assertion about a soft gap whose point value and point derivative may be nonzero.
+
+Next suppose a sequence of these hard fields converges strongly in energy to a hard feasible equilibrium (or locally stationary replacement) g_*; the targets converge and the lower-order sources converge strongly as in G487b. Assume fixed constitutive coefficients, sites, lift and support. The fixed-test residuals converge, so the positive punctured measures converge vaguely off zero (test positive cutoffs to get local mass bounds). G488a implies the limiting punctured pressure has finite mass on inner supports, even if this was not assumed for g_*. G485 gives F_*>=0. For a radius delta inside chi=1 with mu_*(boundary B_delta)=0,
+$$
+F_j-\mu_j(B_\delta\setminus\{0\})
+\longrightarrow F_*-\mu_*(B_\delta\setminus\{0\}).\tag{G488b}
+$$
+Indeed the difference equals the fixed outer weighted integral minus T_j(chi), and the outer integral converges by vague convergence and the boundary zero-mass condition.
+
+Suppose concentration occurred: along a subsequence mass at radii tending to zero stays >=epsilon>0. Choose delta arbitrarily small with mu_*(B_delta)<(1-3/5)epsilon/4 and boundary of zero mass. Then m_j=mu_j(B_delta punctured)>=epsilon, and G488b gives F_j>=m_j-mu_*(B_delta)-o(1)>0. Nearest contact radii r_j tend to zero because of the concentrated mass, while F_j>0 isolates each hard point individually. At each nearest contact use the radial identity, splitting at delta. The near integral is <=(3/5)m_j; the far integral tends to zero by G487a and the bounded outer mass; the remainder tends to zero by G487b. Hence F_j<=(3/5)m_j+o(1). G488b and F_*>=0 imply (1-3/5)m_j<=mu_*(B_delta)+o(1), contradiction. We have proved
+$$
+\boxed{
+\lim_{\epsilon\downarrow0}\sup_j\mu_j(B_\epsilon\setminus\{0\})=0,\qquad
+F_j\to F_* .}\tag{G488c}
+$$
+Finite initial members do not affect the limit. Thus the finite-punctured-pressure class is closed under this strong convergence among locally stationary pinned hard fields, with automatic uniform nonconcentration. On a strongly precompact family with locally stationary hard limits, all members individually finite, the same conclusions are uniform by a sequential contradiction. This is not a proof of individual finiteness: G430's scalar crack-tip solution still has infinite pressure, so finiteness cannot follow from these local constitutive and contact assumptions alone. Infinite-mass fields are not covered by the nearest-contact argument.
+
+## 201. General scalar anisotropic radial-kernel criterion (G489; stage 884)
+
+The previous proof has a direct extension beyond spatial isotropy, without a prescribed angular contact itinerary. Use one compatible scalar gap with constant anisotropic or mixed principal response, under G484/G485's source hypotheses and actual local contact equilibrium. Denote by E_g=L E_c L^T its scalar fundamental kernel (for pure bending replace P_c by P), and write E_g(re)=r² log r A_g(e)+r² B_g(e), A_g(e)>0. For the scalar gap, the measure and point coefficient are scalar. For e unit and |Y|>=1 set
+$$
+J_g(e,Y)=
+\frac{ e\cdot[\nabla E_g(e-Y)-\nabla E_g(-Y)]
+-2[E_g(e-Y)-E_g(-Y)-e\cdot\nabla E_g(-Y)]}{A_g(e)}.
+$$
+As before the scale-log quadratic term cancels, D_{r,e}E_g=r² A_g(e), and the translated radial defect is r² A_g(e) J_g(e,y/r). Its far bound is O(1/|Y|) because the third derivatives of the ridge kernel are O(1/r). The coefficient A_g has a positive minimum. The following purely constitutive test suffices:
+$$
+\boxed{\vartheta_g=\max(0,\sup_{|e|=1,\ |Y|\ge1}J_g(e,Y))<1.}\tag{G489a}
+$$
+It is an explicit kernel inequality, not an evaluated elementary number for every anisotropic material. Under it G488a,c hold with 3/5 replaced by vartheta_g. Indeed G485 gives F>=0 and point isolation when F>0; division of the radial identity by r² A_g(e) and G487b proves exactly the same estimates.
+
+This class contains an open neighborhood of isotropic scalar gap response in the smooth even angular inverse-symbol topology. In detail let W(omega)=L P_c(omega)^-1 L^T for a unit direction omega (or the pure bending inverse). The ridge expression is linear in this scalar positive angular weight. Convergence of W in C³ on the circle implies uniform convergence of A_g and B_g with derivatives through third angular order: rotate the logarithmic angular integral and differentiate the smooth weight. On bounded sets E_g and grad E_g then converge uniformly, including zero by their r² log r and r log r bounds. The defect ratio converges uniformly for 1<=|Y|<=M by a positive lower bound for A_g. The tail |Y|>=M is uniformly O(1/M) from the third derivative estimates. Hence vartheta_g is continuous under such convergence. For a positive constant W the isotropic lemma gives vartheta_g<=3/5; strict inequality with one persists for all sufficiently small C³ perturbations. This is a sufficient open material class, not an assertion that arbitrary anisotropy satisfies the criterion. Multiple independent vector gaps do not follow from this scalar proof: a nearest contact of one component need not control the complete vector force.
+
+## 202. Sharp finite-pressure branch without a separate nonconcentration hypothesis (G490; stage 885)
+
+Use G401, G478, G483 and G486 with fixed finite interior sites, a scalar compatible gap at each site, a_i>0 base weights (C_nu)_i=sqrt(a_i) g_i(u)(p_i), and G488 or G489a at each site. Redundant identical rows can be grouped. Retain ambient coercivity modulo finite rank as in G476 (not the secant-gap assumption), local compatible cutoffs and both membrane/bending corrected variations in Y, the constant principal/source hypotheses and strong continuity of their lower-order L² sources. These conditions include the parallel isotropic two-sheet interior geometry when its actual global lift and coercivity hold; the two longitudinal edges remain free. The finite-pressure hypothesis here is that the actual local HARD replacements of the normalized critical soft fields at their ACTUAL target s=lambda(k_n,k_t) have individually finite punctured mass at all sites, for every sufficiently large k_n,k_t (and on the already-hard-shear slice if used). This hypothesis is not established for the reference. No uniform finite mass, nonconcentration, blow-up degree, critical multiplicity or global secant gap is assumed.
+
+For normalized soft critical u let h be the unique minimizer of Q_s in (u+Y) intersect H intersect ker C_n, where all variations in Y have zero shear observation, so C_th=C_tu (possibly nonzero). Local coercivity is uniform for s<=d since Q_s>=Q_d on variations. Boundedness and existence follow by the fixed cutoff repair as in G483. G488a/G489 give a uniform bound on all finite effective replacement forces. For y=u-h, subtract the compatible cutoff gap lift of chi_i g_i(u) from y; the remaining direction reaches a hard-normal field in h+Y, hence its pairing with Q_s h is nonnegative by local minimality. Pressure work of the cutoff is nonnegative. Writing r_i=g_i(u)(p_i)>=0, we get
+$$
+Q_s[u]+k_n\sum_i a_i r_i²
+\ge Q_s[h]-k_n^{-1} L_n(h)+c_Y\|y\|_Y²
++k_n\sum_i a_i\left(r_i-\frac{F_i(h)}{k_n a_i}\right)^2,\qquad
+L_n(h)=\sum_i F_i(h)^2/a_i .
+\tag{G490a}
+$$
+F_i(h)>=0 by G485 for these scalar finite hard pressures. This is a direct square completion at the actual target, not a comparison of different loads.
+
+The installed target form is zero at u, and C_th=C_tu. Drop the last two terms of G490a, and decompose h=h_0+J_t p with h_0 simultaneous hard and p=C_th. By G478,
+$$
+(d-s)G[h_0]+Q_d[h_0]
+\le k_n^{-1} L_n(h)
++R_s(h_0)^T(k_t I+M_s)^{-1}R_s(h_0).
+\tag{G490b}
+$$
+The hard Q_d term is nonnegative. Along any min(k_n,k_t)->infinity, u has a strong subsequence to z in Z by the ambient coercivity argument of G476. The replacement h converges strongly to the same z: a hard-normal comparison in u+Y is obtained by fixed compact cutoffs of z-u in the disks and their shear correction (the shear observation remains C_tu); it tends to z strongly. Strong convexity of Q_s in Y bounds the squared difference from the minimizing h by the difference of target energies. That difference tends to zero: boundedness of h and vanishing normal rows and shear observations give liminf Q_s[h]>=0 by weak compactness, compact G and hard feasibility of weak limits; the comparison energy tends to zero. Hence h_0->z and G[h_0]->1. For the already-hard-shear slice omit the shear term. In particular G490b first gives a uniform O(1/k_n+1/k_t) bound.
+
+All global hard normalized fields z have finite punctured pressure: otherwise G422 with a fixed shrinking positive bump direction of arbitrarily large negative work would force k[d-lambda(k,k)]->infinity, contradicting the just-proved diagonal inverse bound. Apply G488c to strongly converging replacement subsequences and to sequences in the strongly compact hard set Z. Thus F_i(h)->F_i(z), and the force functions on Z are continuous. The shear coefficient S(z)=||J_t^*Q_d z||² is also continuous and independent of lift on hard fields. G490b now gives the sharp upper bound of G486c without separately assuming any uniform mass or nonconcentration. The lower trial of G486 uses fixed nonnegative bumps with shrinking supports AFTER the stiffness limit; individual finite pressure at z suffices. We conclude
+$$
+\boxed{
+d-\lambda(k_n,k_t)=
+\max_{z\in Z}\left\{\frac{\sum_i F_i(z)^2/a_i}{k_n}
++\frac{\|J_t^*Q_d z\|²}{k_t}\right\}
++o(k_n^{-1}+k_t^{-1}).}\tag{G490c}
+$$
+The remainder is uniform in relative hardening speeds at fixed layout by the subsequence/compact-weight proof of G486. No assumption that the maxima of the normal and shear coefficients are achieved by the same mode separately is made. This is a sharp conditional coefficient with a materially weaker pressure hypothesis than G486 in the stated scalar class. It does not show that actual hard replacements always belong to the finite-pressure branch.
+
+## 203. Actual reaction convergence and mode selection without a relative stiffness restriction (G491; stage 886)
+
+In G490's hypotheses take any sequence of normalized joint soft critical fields u_j, s_j->d and min(k_n,k_t)->infinity, converging strongly along a subsequence to z in Z. Its actual-target hard replacements h_j->z and F_i(h_j)->F_i(z). The local minimality of u_j for Q_{s_j}+k_n||C_n.||² within u_j+Y is exact because shear observations are fixed and the full installed target is nonnegative everywhere and zero at u_j. For any fixed compact nonnegative bump v_epsilon with gap heights q_i=F_i(z)/a_i at the sites and zero shear, h_j+v_epsilon/k_n is feasible with the same shear observations. Therefore
+$$
+Q_{s_j}[u_j]+k_n\|C_nu_j\|²-Q_{s_j}[h_j]
+\le k_n^{-1}(2Q_{s_j}(h_j,v_\epsilon)+\|C_nv_\epsilon\|²)
++k_n^{-2}Q_{s_j}[v_\epsilon].
+$$
+For fixed epsilon the first coefficient tends to 2Q_d(z,v_epsilon)+||C_nv_epsilon||². Let epsilon downarrow0 only after taking limsup with k_n->infinity. Since the finite hard pressure has no punctured mass in the shrinking support in the limit, this coefficient tends to -L_n(z). Combining with the exact square terms of G490a and L_n(h_j)->L_n(z) proves
+$$
+\boxed{
+k_n\|u_j-h_j\|_Y²\to0,\qquad
+k_n a_i g_i(u_j)(p_i)\to F_i(z)\quad\text{for every }i.}\tag{G491a}
+$$
+This argument uses actual-target local minimization, not division of the joint O(1/k_n+1/k_t) expansion by 1/k_n; it therefore applies even if shear dominates that expansion. For shear, decompose u_j=u_{0,j}+J_t p_j in the full problem and use the exact minimizing p_j of G478a (two-sided lift variations). Since u_{0,j}->z strongly,
+$$
+\boxed{k_t C_tu_j\to-J_t^*Q_d z.}\tag{G491b}
+$$
+These are weighted tangential forces; for the scalar normal rows k_n C_nu_j tends to F_i(z)/sqrt(a_i). The physical unweighted normal spring force in the no-half convention is k_n a_i g_i. No assertion of convergence to a unique hard field is needed.
+
+Set tau_n=1/k_n, tau_t=1/k_t and assume tau_n/(tau_n+tau_t)->theta in [0,1] along the subsequence. The upper proof G490b is evaluated at its actual cluster z, whereas the matching lower bound is the maximum over Z. Thus every cluster z must satisfy
+$$
+\boxed{
+z\in\arg\max_{\zeta\in Z}
+[\theta L_n(\zeta)+(1-\theta)S(\zeta)] .}\tag{G491c}
+$$
+This is a necessary leading-order mode-selection rule. It does not imply that every maximizer occurs as a cluster (higher-order terms can select a subset), nor distinguish modes tied in both coefficients. At theta=0 or 1 the dominant group determines this necessary rule, but BOTH actual force convergences still hold by the separate local and shear arguments. As an additional consequence, the soft scalar pressure converges without concentration along these sequences: the G424 fixed-test identity gives limiting measure mu_z+(F_lim-F_z)delta_0, with F_lim=F_z by G491a, so the concentration coefficient vanishes. Positivity then gives uniformly vanishing local soft mass near the point along the sequence (finite initial terms have no atoms at the scalar site by G427/G485). This conclusion about soft pressure follows from the local energy comparison, not from directly applying the pinned-gap radial lemma to soft fields.
+
+## 204. Scope after G491 (stage 886)
+
+G487 proves a strict 3/5 radial-defect upper bound and the cancellation of lower-order Fourier terms. G488 proves automatic uniform mass bounds and nonconcentration for individually finite pinned scalar pressures, including strong-limit closure of that branch. G489 gives the explicit scalar anisotropic/mixed kernel criterion and its open isotropic neighborhood. G490 derives the sharp joint coefficient from individual finiteness of actual-target replacements, removing separate uniform mass/nonconcentration hypotheses in this class; G491 establishes both force limits at arbitrary relative stiffness speeds, necessary mode selection and consequent soft-pressure nonconcentration. No proof of individual finite pressure of actual reference replacements or exclusion of the infinite-pressure regime is given. General vector-gap radial estimates, sharp divergent pressure rates and coefficients, count-uniform placement, design-dependent prestress, actual reference/folded Green/reaction benchmarks, G179–G224 recovery and independent continuum audit remain open. Fixed positive connector clearance, full domains and simple linear averaged shear are unchanged. Journal theorems unchanged. The small symbolic script was executed; no FE, full regression or experiment.

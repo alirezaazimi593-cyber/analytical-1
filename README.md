@@ -475,3 +475,7 @@ Stage 877: exact load-dependent shear shorting without G-null lift, normalized m
 ## Mixed principal and finite-force spectral theory (G483–G486)
 
 Stage 881: proved conservative replacement pressure tails, compatible mixed membrane-bending Fourier Schur symbol and strain kernels, anisotropic finite-pressure sign and isolation test, and conditional sharp joint first-order normal/shear coefficient over the full hard critical set. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). The sharp actual pressure regime and count/placement laws remain open.
+
+## Scalar radial pressure contraction and sharp force convergence (G487–G491)
+
+Stage 886: strict logarithmic-kernel radial bound, automatic uniform mass and nonconcentration of individually finite pinned pressures, scalar anisotropic criterion, conditional sharp joint coefficient without a separate concentration assumption, and actual normal/shear force convergence with mode selection. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Individual finite pressure in the reference and general vector contact remain open.

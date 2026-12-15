@@ -106,3 +106,7 @@ Executed python /tmp/pressure_replacement_checks.py with SymPy; Git blob e8fa79e
 ## Mixed principal and finite-pressure checks (G483–G486)
 
 Executed python /tmp/mixed_pressure_checks.py with SymPy; Git blob 859a2889a0d18350831648fa5b1d5739af5a2f1d. Output: mixed Schur, log normalization, cone force, mode competition and pressure scaling: PASS. These checks cover exact algebraic identities and illustrative finite examples, not independent validation of the continuum regularity or no-concentration hypotheses. No full regression, FE or experiments.
+
+## Radial pressure and force convergence checks (G487–G491)
+
+Executed python /tmp/radial_pressure_checks.py with SymPy; Git blob 9067bef2b558b415e15828ce5685aaaee67a87a3. Output: radial logarithmic defect, contraction constant, Fourier cancellation and force square: PASS. Initial log simplification and structural comparison assertions failed; corrected exact positive-variable and expanded-difference identities passed without numerical fallback. Tests cover algebra, not independent continuum proof validation or actual pressure finiteness. No FE, full regression or experiments.
