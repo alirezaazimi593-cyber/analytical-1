@@ -395,3 +395,6 @@ General spatial normal–shear observations and a positive-reference spectral re
 
 The periodic full-section reference Green operator now has an exact eight-state transfer/assembly and explicit geometric and Fourier Green-tail bounds; finite spectral tests admit Loewner-safe Gram enclosures. Next evaluate the actual two-plate and folded reference Green matrices with certified arithmetic and derive nonperiodic panel kernels or quantitative non-diagonal support bounds. Preserve the ordered/adaptive limit and actual admissible lower fields. Multi-copy unilateral contact regularity, physical transition and sharp joint count/shear law remain open.
 
+## After G400 (stage 744)
+
+Finite nonperiodic rectangular reference Green representation is now explicit, with geometric outer series error and dual-residual Gram bounds. Next evaluate actual two-plate and folded benchmark Green entries with outward-rounded arithmetic, obtain stable lift constants for specified non-diagonal supports, and apply G400 to full-contact and hard spectral/price brackets. Investigate contact-induced singular mass, actual support transition and sharp joint count/shear laws; recover G179–G224. G399 is bilateral, G400 is the cone test. No generic finite-list convergence rate or elementary placement optimizer is claimed.

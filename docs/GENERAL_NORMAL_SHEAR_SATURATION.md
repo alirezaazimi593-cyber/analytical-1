@@ -2204,3 +2204,125 @@ Use G390 to construct D_{s,h}; for a soft problem omit hard rows and include bot
 
 G389 extends the positive-reference theory to compact corrections and resolves the zero Fourier harmonic without removing relative rigid modes. G390 gives explicit geometry/material bounds on the geometric and periodic reference spectral tails using weighted cell projections, without computing G's eigenfunctions. G391–G392 derive the exact full membrane/bending eight-state Green transfer, the positive endpoint stiffness and arbitrary longitudinally invariant linear fold assembly, including zero mode, different physical orientations and cycles. G393 establishes explicit high-frequency membrane and bending point/average Green bounds; G394 transfers Loewner Gram enclosures to stable finite spectral certificates without unstable pseudoinverse perturbation assumptions. The symbolic polynomial integrals and bending traction identity were checked with SymPy; no full FE, full numerical benchmark, outward-rounded physical Green evaluation or independent audit was performed. General nonperiodic panel kernels and quantitative non-diagonal support approximation, certified numerical evaluation at high exponentials, general unilateral multi-copy contact structure, actual transition loads and sharp joint count/shear laws remain open. Closed form here means exact matrix exponentials, ordered series, finite Gram matrices and rigorous convergent limits; it is not an elementary global optimizer of all screw coordinates. Journal manuscript unchanged.
 
+
+## 92. Explicit extension and coercive reference on finite rectangular panels (G395; stages 716–720)
+
+Keep the G383 objective three-channel linear screw law, including fixed-area averaged tangential slip and, where bounded, point normal opening. The prestate is prescribed, the contact cone is homogeneous, and physical connectors are strictly interior in the reference. The following construction removes longitudinal periodicity, not the small-strain Kirchhoff–Love model. It uses no longitudinal or transverse modal ansatz for the physical displacement. All coordinates in §§92–96 may first be nondimensionalized with a fixed length, displacement and energy scale, identical for all equations and loads; below use ordinary area integrals and Euclidean derivative norms in these coordinates. To restore physical units scale the bilinear forms and dual loads together; no auxiliary periodic area is a physical load normalization.
+
+Let each rectangular panel be (0,a)x(0,b), with positive a,b and independent product space Y=prod_i(H¹(Omega_i;R²) x H²(Omega_i)), with Omega_i the actual rectangle. Write the squared norm as ||v||²+||grad v||²+||w||²+2||grad w||²+||Hess w||² summed over panels. Suppose the measurable elastic constitutive energy has bounds alpha_i(||eps v||²+||Hess w||²)<=B_i<=beta_i(||eps v||²+||Hess w||²), 0<alpha_i<=beta_i<infty; this permits uniformly positive membrane/bending coupling, different materials and orientations. Let R0=sum_i rho_i(||v||²+||w||²), rho_i>0. This compact correction acts on ALL harmonics and is not an installed spring. E0=B+R0 is the positive reference, with R0 subtracted exactly in the stability form.
+
+Here are explicit norm constants avoiding a hidden boundary Korn constant. Extend a scalar f across the left side in its normal coordinate x by 3f(-x)-2f(-2x), for -a/2<x<0, and across the right by 3f(2a-x)-2f(3a-2x), a<x<3a/2. Values and first normal derivatives match at the seams; tangential traces match too. Use the same rule for H¹ components when only an ordinary Sobolev extension is needed. Repeat in y. Each derivative up to order two has strip norm <=11 times its original norm by change of variables, so the extended derivative norm including the original and both strips is <=sqrt(1+2*121)<16 times the original norm in each direction. The two-axis bound is 256. Choose a product cutoff chi equal to 1 on the rectangle and on each outer strip equal to 1-3s²+2s³, s the normalized distance from the physical side; it and its normal derivative vanish at the outer boundary. Extend periodically on the auxiliary torus of periods 2a,2b. Put d1=||grad chi||_infty, d2=||Hess chi||_infty (Frobenius). Both are explicitly bounded by polynomial derivatives, e.g. d1<=3 sqrt(a^-2+b^-2), d2<=24(a^-2+b^-2)+9 sqrt(2)/(ab). Product differentiation with the above derivative norm yields a bounded right inverse J of restriction R from the torus product Z to Y, with
+$$
+\boxed{\|R\|\le1,\quad RJ=I,\quad \|J\|\le C_E=\max_i 1024(1+d_{1,i}+d_{2,i}).}\tag{G395a}
+$$
+The torus norm uses exactly the same integrated derivatives; by Parseval it has weights (1+|k|²)^m. The cutoff estimate follows by the triangle inequality: for m=2 the additional terms have norm at most (sqrt(2)d1+d2)||f||+2d1||grad f||, dominated by (3d1+d2)||f||_{H²,weighted}; m=1 is simpler.
+
+For explicit Korn control, use a different H¹ vector extension across each side: tangential component has coefficients (3,-2), normal component (-3,4) at the same two reflected arguments. Both value traces match. The coefficients in the symmetric strain components nn,tt,nt are respectively (3,-8), (3,-2), (-3,4). The right-side derivatives have the same negative reflection factors. Thus L² displacement and strain norms separately increase by at most 16 per axis (for vector/tensor components use the same coefficient maximum and triangle inequality). Multiplication by chi adds only sym(v tensor grad chi). Periodic Fourier modes satisfy |k|²|vhat|²<=2|sym(i vhat tensor k)|², including k=0. Restrict back to the physical rectangle to obtain
+$$
+\|\nabla v\|²\le 4(256)^2(\|\epsilon v\|²+d_1²\|v\|²).
+$$
+For w, on each interval of length a use phi=6x(a-x)/a³, integral one, zero endpoints and ||phi'||²=12/a³. The fundamental theorem gives ||w'-int phi w'||<=a||w''||, while integration by parts gives sqrt(a)|int phi w'|<=sqrt(12)||w||/a. Apply along both coordinates and integrate the other:
+$$
+\|\nabla w\|²\le2\max(a,b)^2\|\nabla²w\|²+24(a^{-2}+b^{-2})\|w\|².
+$$
+Consequently define per panel
+$$
+c_i=\max\{4(256)^2,\ 1+4(256)^2d_1²,\ 1+4\max(a,b)^2,\ 1+48(a^{-2}+b^{-2})\}.
+$$
+With m0=min_i min(alpha_i,rho_i)/c_i and M0=max_i max(beta_i,rho_i), one has
+$$
+\boxed{m_0\|u\|_Y²\le E_0[u]\le M_0\|u\|_Y².}\tag{G395b}
+$$
+These intentionally conservative constants are explicit; no sharp convergence speed is inferred. The auxiliary extension is only an analytic tool. Free edges remain free, and all mechanically admissible relative rigid/affine fields remain in Y. Actual folds/supports will be imposed separately.
+
+## 93. Exact nonperiodic whole-panel Green series from a redundant Fourier system (G396; stages 721–725)
+
+Let Z have the auxiliary torus product Sobolev inner product above, with orthonormal basis e_l: Fourier functions normalized by torus area and divided by (1+|k|²)^{m/2}, m=1 for membrane components, m=2 for bending. Use real sine/cosine pairs or complex conjugate coefficients, equivalently. Let F_l=R e_l be their restrictions. They are NOT required to be orthogonal on the physical panel. Define bounded positive A_Z on Z by
+$$
+(z,A_Z z')_Z=E_0(Rz,Rz'),\qquad (z,b_f)_Z=f(Rz)
+$$
+(using the corresponding real or Hermitian convention for duals), for any continuous physical load f. Its explicit matrix entries are E0(F_l,F_h), and load coefficients f(F_l); the integrals are over the actual physical rectangles. For constant/piecewise constant coefficients on rectangular subregions they are elementary exponential integrals, including the zero frequencies; for arbitrary bounded measurable material the integrals themselves are input quantities. No boundary conditions have been assigned to the physical rectangle by this representation.
+
+Let Z_0=(ker R)^perp. For z in Z_0, z is the minimum-Z-norm extension of Rz and ||z||<=||JRz||<=C_E||Rz||_Y. Thus A_Z has kernel ker R and on Z_0 has spectral bounds a0=m0/C_E² and b0=M0 (if using larger valid bounds, replace accordingly). In particular b_f lies in Z_0. Put theta=2/(a0+b0), q=(b0-a0)/(b0+a0)<1. The exact Riesz response of the finite free panel product is
+$$
+\boxed{G_0 f=R\,\theta\sum_{n=0}^\infty(I-\theta A_Z)^n b_f.}\tag{G396a}
+$$
+The geometric tail after n=p is bounded in Y by theta q^{p+1}||b_f||_Z/(1-q). Proof: the powers contract on Z_0; their sum solves A_Z z=b_f there; surjectivity of R then gives E0(G0 f,u)=f(u) for every u in Y. This is the natural free-boundary weak Green inverse (with the specified reference mass), including boundary traction loads whenever bounded. The proof uses the lower bound on Z_0 only, not a false inverse on all of Z. On unrestricted Z there is an infinite-dimensional redundant kernel. For numerical evaluation the rate may be extremely conservative. The exact series has no finite-dimensional displacement restriction. Its inner matrix products are bounded operator products, not absolutely convergent arbitrary reordering of multiple infinite sums. For fixed p they may be evaluated with nested Fourier projections by strong convergence, followed by p->infty; a practical error test independent of that order is G397.
+
+For any finite list of normal point loads, averaged shear, support/fold trace tests, contact tests, or geometric-factor rows f_j, the uninstalled reference Gram entries are
+$$
+\boxed{K_{ij}=f_i(G_0 f_j)=\theta\sum_{n=0}^\infty(b_i,(I-\theta A_Z)^n b_j)_Z.}\tag{G396b}
+$$
+The series is absolutely convergent termwise with respect to n, reciprocal before any rounding, and valid for arbitrary aspect ratios and component counts. A point normal kernel is obtained by taking f_j as the bounded H² evaluation; general membrane or slope point kernels are not asserted. This is a closed operator series in the accepted sense of AGENTS.md, not a finite elementary expression. For nonrectangular domains the abstract result still holds if a bounded right inverse of an explicit restriction representation and two-sided E0 bounds are supplied; the explicit rectangular constants do not transfer automatically.
+
+## 94. Two-sided finite Green Gram enclosures by a dual residual (G397; stages 726–730)
+
+For finite Fourier index cutoff J let Y_J be the span of the restricted basis and solve the positive reference Riesz equation on this span (eliminate any redundant columns exactly). Let g_{j,J} denote the result and r_j=f_j-E0(g_{j,J},.). Then K_J=(E0(g_{i,J},g_{j,J})) and K-K_J is the Gram of the exact energy errors. Restriction Fourier spans are dense by G395a, so g_{j,J}->G0 f_j in energy. Since r_j(u)=r_j(RJu), Parseval and G395 give
+$$
+\boxed{e_j= \frac{C_E²}{m_0}\sum_\ell |r_j(F_\ell)|²\ \ge\ \|G_0f_j-g_{j,J}\|_{E_0}²,\qquad
+K_J\preceq K\preceq K_J+(\sum_j e_j)I.}\tag{G397a}
+$$
+The identity matrix is in consistently scaled observation coordinates. For the residual upper bound the full Fourier sum need not be left unevaluated. Every row of the form sum_{|alpha|<=m} int h_alpha D^alpha u, h_alpha in L², has squared torus-dual tail bounded, term by term, by the Parseval tail of the zero-extended h_alpha: |k^alpha|²/(1+|k|²)^m<=1. That tail is ||h_alpha||² minus the retained Fourier squares. Combine the square roots of tail bounds by triangle inequality for multiple terms in a row, and add independent panel/component squared tails. The residual E0(g_{j,J},.) has precisely such kernels even for variable bounded coefficients. Boundary trace rows expressed through a bounded volume lift, or supplied by another rigorously bounded dual Fourier tail, can be treated too; no generic computable tail for an unspecified bounded functional is promised.
+
+For a unit bending point row, using auxiliary area A_T=4ab, c=min(pi/a,pi/b), and q=max(|n1|,|n2|), the shell q has 8q modes, |k|>=cq, so at integer cutoff L>=1
+$$
+\boxed{\sum_{q>L}|F_k(x_0)|²\le \frac{4}{A_T c^4 L²}.}\tag{G397b}
+$$
+This follows by sum_{q>L} q^-3<=1/(2L²). It holds on the closed physical rectangle for the mathematical evaluation row, not permission to install an edge connector. Arbitrarily located interior normal points and all L² footprint-averaged shear channels therefore have explicitly certifiable tails. Combine point and distributed residual terms before squaring via the same triangle bound. Choose the residual cutoff independently of J and increase until its tail is below the desired error. Exact full residual norm goes to zero as J increases by continuity and energy convergence. The resulting bracket converges for each fixed finite list; with outward-rounded integrals, linear algebra and residual bounds it is also a numerical certificate. This paragraph is a derivation of the enclosure, not a reported interval evaluation of a physical benchmark.
+
+## 95. General non-diagonal support and fold elimination (G398; stages 731–735)
+
+Let X be the closed physical linear subspace of Y imposing the actual end supports, folds and common gauge (if used). No physical periodicity or separability is needed. Let X=intersection_j ker t_j for bounded scalar tests t_j. Such a countable total family exists in the separable Hilbert setting by taking a dense family of Riesz vectors in X^perp. For concrete trace equalities one may take dense dual trace tests on the actual sides, with the correct spatial orientation and rotation maps. For first M tests, assemble the uninstalled joint Gram from G396–G397, blocks K_ff,K_ft,K_tt. The exact finite-test Green on X_M is
+$$
+\boxed{K_{X_M}=K_{ff}-K_{ft}K_{tt}^{\dagger}K_{tf},\qquad
+K_X=\lim_{M\to\infty}K_{X_M}.}\tag{G398a}
+$$
+Here daggers are exact range inverses; no subtraction of unrelated singular matrices. Proof: subtract the E0-orthogonal projection onto span of the t_j Riesz vectors. These nested projections converge strongly by the Pythagorean identity, yielding decreasing Loewner Grams with the true constrained Green as limit. The construction includes arbitrary coupled end constraints, unequal lengths, cycles and longitudinally varying linear support relations. It does NOT prescribe which rotation relations hold physically across a fold.
+
+A conditional quantitative estimate is also available. Suppose X=ker T for bounded T:Y->Z_t into a Hilbert trace space, T has closed range and a right inverse on its range with norm beta in the E0 norm. For finite-test Riesz responses g_{j,M}=P_{X_M}G0 f_j,
+$$
+0\preceq K_{X_M}-K_X\preceq \beta²\sum_j\|Tg_{j,M}\|_{Z_t}² I.\tag{G398b}
+$$
+Indeed P_X g_{j,M}=P_X G0 f_j, and the distance from g_{j,M} to X is at most the norm of the lift of T g_{j,M}. The error Gram and trace bound prove the inequality. A specific trace lifting estimate must be furnished to evaluate beta; closed range or a uniform constant for arbitrary coupled support tests is NOT inferred. Without it, (G398a) is still exact and monotonically convergent with no asserted universal rate.
+
+For rigorous finite outer stability tests it is preferable not to evaluate the Schur difference using imperfect Grams. Keep the unconstrained joint Gram K with support tests as extra homogeneous equality rows in G394b. Loewner monotonicity survives the equalities. A true lower stability-index witness must satisfy ALL physical supports, contact and hard constraints, not just the finite tests. Dense outer support tests are handled by the same bounded weak-compactness argument of G387: a sequence of maximizing fields with bounded energy has a weak cluster point obeying every eventually tested equality and inequality, and compact geometric/reference work converges. This proves convergence in the ordered/adaptive limit but not a uniform trace-projection rate. Exact folds and free longitudinal edges of the original reference are unchanged.
+
+## 96. Whole-domain spectral characteristic without artificial poles (G399; stages 736–739)
+
+In the physical compatible Hilbert space X with E0 metric use the notation of G389: R0 represented by R_c, geometric work by G, installed screw stiffness by W*W, where W is the stack of the square-root weighted G383 normal and shear observations (zero channels allowed). The target pencil is L_s+W*W with L_s=I-R_c-sG. This is real selfadjoint for real s. R_c is compact by Rellich and the bounded compressive transverse-gradient geometric form is compact; more general geometric forms require their own compactness proof. In particular no membrane-gradient initial stress is silently included in this assertion.
+
+Here a full rectangular panel gives an explicit Hilbert–Schmidt certificate. G390b bounds G by positive finite-rank cell projections with rank O(h^-2) and residual O(h²). For R_c in G395, project both membrane and bending displacements onto cell constants; the Poincare bound on the mass residual is <= max_i rho_i h_i²/(pi² m0) in E0 units. Its rank is at most three times the cell count. Thus the eigenvalues of each positive compact operator have O(j^-1) upper bounds by choosing square meshes of increasing integer divisions and using min-max. Both are Hilbert–Schmidt; restriction to X only reduces the variational bounds. A finite list of installed ports is not necessary for this argument if the installed operator remains bounded and nonnegative. Put A=I+W*W (or its bounded positive distributed analogue), and define
+$$
+T_s=A^{-1/2}(R_c+sG)A^{-1/2}.
+$$
+For real s the pole-free regularized determinant is
+$$
+\boxed{\mathcal D(s)=\prod_{\ell}(1-\mu_\ell(T_s))e^{\mu_\ell(T_s)}.}\tag{G399a}
+$$
+Nonzero eigenvalues are repeated with multiplicity; zero terms are one. The product converges because sum |mu_l|²<infty and log[(1-mu)e^mu]=O(mu²) for sufficiently small |mu|. Any finitely many larger factors are retained including zero factors. Hence its zero set is exactly the bilateral singular set, with geometric nullity equal to multiplicity of eigenvalue 1 of T_s, not necessarily the order of the scalar determinant as a function of s. It does not divide by an uninstalled eigenvalue, so multiple free poles and invisible modes are retained. R_c must be subtracted; common gauge modes must be removed physically if a nontrivial load spectrum is sought. A surviving zero-energy/zero-geometric-work mechanism can make the determinant vanish identically, not a buckling load at every s. If the installed physical elastic form is coercive then the usual first positive root is the bilateral critical load, as in G8. The determinant itself is not a contact criterion or an inertia count.
+
+For finite W, an alternative explicit bordered characteristic complements the existing G4/G8 inertia identities. At ANY fixed real s let Z_s=ker L_s, Q the orthogonal projection onto its complement, Z an orthonormal inclusion of the kernel coordinates, H_s=WQ(L_s|_{Z_s^perp})^{-1}QW*, W_z=WZ. The inverse on the complement exists by compactness, including at a pole (negative eigenvalues on that complement are retained). Writing p=Wu and u=Zz-Q(L_s|_{Z_s^perp})^{-1}QW*p yields the exact finite system
+$$
+\boxed{
+\begin{pmatrix}0&W_z^*\\-W_z&I+H_s\end{pmatrix}\binom{z}{p}=0.}\tag{G399b}
+$$
+Its kernel maps bijectively to the installed pencil kernel: the first row enforces solvability in the bare kernel, the second enforces p=Wu; a zero reconstructed u gives p=z=0. If the bare kernel is empty, the determinant is det(I+H_s); if not, use the actual bordered matrix without dividing by the bare determinant. In particular dim ker(installed pencil)>=dim ker L_s-rank W_z, representing exactly the surviving invisible bare modes as a subspace, without claiming that these exhaust the installed nullity. This is a singularity test, not a PSD test, so use G8 for inertia and G400 for unilateral stability.
+
+## 97. General finite-length full-cone spectral certificate with simple screw shear (G400; stages 740–743)
+
+For the original homogeneous admissible cone H in X use the positive-reference quotient
+$$
+\boxed{\mathscr R(s)=
+\sup_{u\in H\setminus\{0\}}\frac{R_0[u]+sG[u]}{E_0[u]+\|Wu\|²}.}\tag{G400a}
+$$
+The empty nonzero-cone case may be assigned index zero. Stability (nonnegative incremental quadratic work) is equivalent to R<=1, directly by subtraction, regardless of multiplicity, rigid modes, nonparallel orientations or contact active regions. At finite shear the linear channels W contain sqrt(k_n) delta_n and sqrt(k_s1),sqrt(k_s2) times the two averaged slips, with no nonlinear bolt law. For infinite shear retain the full actual specified hard dictionary as equalities, not merely a finite purchased-site surrogate. The cone and compatible space must be those of the given prestate. If G is nonnegative, the stability interval is monotone in s; the critical load is the supremum of nonnegative stable targets, with the usual possible infinity and zero cases.
+
+For a finite outer list of support/contact/hard tests, approximate D_s=R_c+sG from below as in G390 and G399 with 0<=D_s-D_{s,h}<=epsilon I for s>=0; reference mass cell residual and geometric residual are independent of screw positions and stiffness. Stack their factor rows, W and the finite equality/inequality rows in F; compute the uninstalled Gram via G396–G397. G394 then yields the rigorous upper index V(K^+)+epsilon. Independently use actual feasible fields to bound from below. For fixed finite lists first refine the Gram until its required tolerance is reached; then refine the geometric/reference factors and the outer lists, or use an adaptive diagonal as G394. Weak compactness, compact work and dense actual tests give convergence to the exact index; admissible lower fields can be taken from a dense set in the cone in the abstract separable space. Constructing such fields efficiently and with quantitative rates in arbitrary contact geometry remains a separate problem. No fixed active region or presumed deformation wavelength is introduced. If a valid bracket straddles 1 it does not certify stability or instability; strictness is needed for finite termination and fixed-count price upper convergence retains G388's caveat.
+
+The combination G395–G400 is an analytical extension of G389–G394 to finite rectangular panels with non-diagonal linear supports, arbitrary orientations and bounded positive constitutive coupling under the stated compact geometric-work hypotheses. It is not a new elementary global placement optimizer. Matrix entries, norm bounds and residual formulas are given on the full physical domains. The result remains valid for the original two free-longitudinal-edge sheets with strictly interior screw footprints. Finite length is now supported by an explicit reference series, whereas a single-mode periodic transfer is merely an efficient special case.
+
+## 98. Status after G400 (stage 744)
+
+New: explicit finite rectangular panel extension/coercivity, exact redundant-Fourier reference Green series with geometric outer error, computable residual-based Green Gram enclosures for point opening and distributed shear, general non-diagonal support/fold elimination (quantitative if a stable lift is known), pole-free bilateral determinant and finite pole border, and integration into the complete unilateral spectral certificate. No additional screw constitutive complexity. No periodic physical end condition. The reference correction is exactly removed. The auxiliary Fourier representation retains all admissible fields.
+
+Verification: small exact SymPy checks of reflection, cutoff, redundant frame identity, residual identity and bordered nullity were executed; see verification/finite_panel_series_checks.py. They do not prove the continuum arguments or validate physical loads. No full FE, full regression suite, outward-rounded physical Green evaluation, independent mathematical audit, external theorem build or experiment was performed. Open: actual reference/folded benchmark evaluation; stable lift constants for specific non-diagonal support maps; quantitative simultaneous contact/hard-list refinement; general nonrectangular charts without supplied extension/energy constants; G179–G224 recovery; actual transition, finite-layout global optimizer and sharp joint count/shear law. The journal manuscript is unchanged. The new determinant is a bilateral singularity diagnostic, not a replacement for the G400 cone or G8 inertia test.

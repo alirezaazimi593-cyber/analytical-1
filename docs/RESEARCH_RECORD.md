@@ -202,3 +202,6 @@ G382–G388: sharpened singular-contact transfer, objective spatial normal–she
 
 G389–G394: compact positive reference, explicit material/geometry spectral tails, exact eight-state periodic panel Green transfer and folded assembly, certified membrane/bending Fourier tails, and Loewner-safe Green Gram spectral certificates. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). Symbolic checks only; physical benchmark evaluation and general nonperiodic kernels remain open.
 
+## G395–G400 (stages 716–744)
+
+[Normal–shear §§92–98](GENERAL_NORMAL_SHEAR_SATURATION.md): explicit finite rectangle extension/coercivity, redundant Fourier Green series, dual residual Gram enclosure, non-diagonal support/fold projection, pole-free bilateral characteristic and general finite-length cone criterion. Small symbolic algebra checks only; physical evaluation, independent review and sharp joint laws remain open.

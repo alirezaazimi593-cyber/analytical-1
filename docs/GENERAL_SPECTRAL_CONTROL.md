@@ -1072,3 +1072,6 @@ G382–G388: sharpened singular-contact transfer, objective spatial normal–she
 
 G389–G394: compact positive reference, explicit material/geometry spectral tails, exact eight-state periodic panel Green transfer and folded assembly, certified membrane/bending Fourier tails, and Loewner-safe Green Gram spectral certificates. See [Normal–shear §§85–91](GENERAL_NORMAL_SHEAR_SATURATION.md). The periodic physical Green construction keeps all transverse fields; general nonperiodic kernels and quantitative non-diagonal supports remain separate.
 
+## 37. Nonperiodic full-panel Green and spectral certificates (G395–G400)
+
+[Normal–shear §§92–98](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes explicit rectangular extension and coercivity, a redundant-Fourier Green series and residual enclosures, arbitrary closed linear supports/folds through ordered Gram limits, a pole-free bilateral determinant and finite border, and a complete cone certificate with simple linear normal/shear screw channels. Auxiliary periodicity is not a physical boundary condition. No elementary global placement solution, generic trace-lift rate or physical evaluation is claimed.

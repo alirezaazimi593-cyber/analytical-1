@@ -53,3 +53,7 @@ The [finite-load continuation](../docs/FINITE_LOAD_PLACEMENT.md) includes four e
 [EDGE_CLEARANCE_TRANSITION.md](../docs/EDGE_CLEARANCE_TRANSITION.md) records the strict singular-clearance counterexample and executed interval checks. Run analytical_validation/edge_clearance_transition.py without -O. It bounds a compatible subspace, constructs a full-domain admissible trial and a feasible trimmed area competitor; it does not solve the full contact branch or actual positive-clearance ceiling.
 
 [SINGULAR_CLEARANCE_LAW.md](../docs/SINGULAR_CLEARANCE_LAW.md) gives the sharp singular limit proof and executed interval coefficient bounds. Run analytical_validation/slope_limit.py without -O; it computes the analytical two-slope bilateral Schur matrix and unilateral trial lower endpoint. It does not solve the limiting pressure or the finite-clearance transition.
+
+## Finite rectangular panel Green continuation
+
+Run `python verification/finite_panel_series_checks.py` with SymPy and assertions enabled for five exact small checks of reflection, redundant frame identity, residual identity, pole border and cutoff. [G395–G400](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) derives the nonperiodic Green series and residual enclosures; these checks are not a physical Green evaluation, proof audit or full regression.
