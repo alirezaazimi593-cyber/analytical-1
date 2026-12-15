@@ -1079,3 +1079,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 38. General hardening modulus and contact-dependent saturation (G401–G406)
 
 [Normal–shear §§99–105](GENERAL_NORMAL_SHEAR_SATURATION.md) extends G6–G9 and G303–G304 with exact full-cone scalar/two-channel envelopes, sharp modulus-to-rate transfer, finite-contact face selection and endpoint dichotomy, and a uniform relative fixed-layout bilateral reaction law at arbitrary diverging normal/shear ratios. Abstract rank-one cone examples yield arbitrarily slow powers and a logarithmic rate. No physical continuum-contact rate is inferred from finite tests.
+
+## 39. Physical point-contact repair and shear-compatible hardening (G407–G411)
+
+[Normal–shear §§106–111](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes the general finite-rank lineality/range criterion, a normal-stiffness-uniform shear error, and a full-domain point-normal repair for the physical parallel two-sheet class with locally proportional uncoupled bending and a pure membrane lift. A conservative joint upper bound and general directional reaction lower tests are derived. The normal rate is not sharp, not layout-uniform, and not proved for arbitrary folded or coupled contacts.

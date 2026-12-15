@@ -2478,3 +2478,138 @@ This rules out a universal positive power even for a fixed finite port and a coe
 ## 105. Status after G406 (stage 779)
 
 New: exact scalar and two-channel deficit envelopes, endpoint criterion and inverse concave majorant; sharp modulus-to-rate transfer including coefficient; local contact-to-hard metric regularity bound; finite-contact exact face selector and finite endpoint versus inverse-first-power dichotomy; uniform relative bilateral two-channel reaction asymptote even at diverging stiffness ratio; explicit arbitrary slower-power and logarithmic abstract counterexamples. These extend G6–G9 and G303–G304 rather than re-proving their price classifications. No prescribed single buckling mode, symmetric geometry, fixed unilateral active region or complicated screw constitutive law is used. G401–G403 require normalized compactness/coercivity on H; G404–G405 require coercivity on the whole compatible space and finite contact list for G404 or bilateral contact-free space for G405. True continuum-contact exponents and coefficients are NOT determined by finite face selection; no claim that the abstract counterexamples occur in the reference plate. Open: actual reference/folded Green and reaction evaluation; proof of continuum contact regularity or explicit physical counterexample; layout-uniform reaction/deficit bounds as count changes, finite-placement optimization and sharp joint count/shear law; G179–G224 recovery. Journal unchanged. Small exact symbolic checks executed, not a continuum proof audit or full FE.
+
+
+## 106. Exact shear-compatible lift and a normal-stiffness-uniform shear estimate (G407; stages 780–784)
+
+Continue G401–G406 with the full compatible space V, fixed prescribed prestress, nonnegative B and compact nonnegative G, and weakly closed convex homogeneous contact cone H. Keep all physical relative rigid modes; assume B+||C_n.||²+||C_t.||² >= c||.||² on H after legitimate common gauges only, as in G401. Both observation groups are finite, bounded, and include square roots of fixed base stiffnesses. Actual tangential channels are finite-area averaged linear slips, with signed eccentricities. The dimensionless multipliers k_n,k_t refer to the common fixed stiffness scales, not to a stiffness ratio. Work in the same energy/no-common-half and load convention throughout, with fixed nondimensional length and observation scales when logarithms are used. Assume the simultaneous hard ceiling d is finite and G-positive hard fields exist.
+
+Define the closed linear space L = (H intersect -H) intersect ker C_n. A sufficient condition for eliminating shear without changing contact or normal port work is
+$$
+\boxed{C_t L=C_t V.}\tag{G407a}
+$$
+This is an exact finite-rank test: for an orthogonal projector P_L in the chosen positive reference metric, ran(C_t P_L C_t*)=ran C_t. On the common range a bounded right inverse is
+$$
+J_t=P_L C_t^*(C_tP_L C_t^*)^\dagger,\qquad C_t J_t=I_{\operatorname{ran}C_t}.
+\tag{G407b}
+$$
+For real physical row matrices the adjoints are reference Riesz adjoints, not a discretized transpose of a point slope. If u in H, then h=u-J_t C_tu belongs to H (addition of any lineality vector preserves a convex cone), C_nh=C_nu and C_th=0. One can use any smaller closed admissible lift subspace inside L. If G has only transverse-gradient work and the lift is purely membrane, G[h]=G[u] exactly; otherwise the normalization is controlled as below.
+
+Let d_t(k_n)=inf_{H intersect ker C_t,G=1}(B+k_n||C_n.||²). Then for all k_n,k_t>=1,
+$$
+\boxed{0\le d_t(k_n)-\lambda(k_n,k_t)\le A_t²/(4k_t).}\tag{G407c}
+$$
+Here A_t is a finite constant independent of k_n and k_t, for this fixed layout. Proof: take an attained normalized soft minimizer (or a bounded near-minimizing sequence). Its value is <=d; hence ||u||<=M=sqrt(d/c) and ||C_tu||<=sqrt(d/k_t). If r_t=||C_tu||, then ||h-u||<=||J_t||r_t. For r_t<=1, ||h||<=M+||J_t|| and boundedness of B,G yields |B[h]-B[u]|<=b r_t and |G[h]-1|<=g r_t with b=||B||(2M+||J_t||)||J_t|| and g defined identically with G. The unnormalized normal work is unchanged and B[u]+k_n||C_nu||²<=d. When g r_t<=1/2, dividing by G[h] gives d_t(k_n)<= B[u]+k_n||C_nu||²+2(b+dg)r_t. For larger r_t use d_t<=d and nonnegative B+normal work, increasing the constant to A_t=max(2(b+dg),d/r_*) with r_*=min(1,1/(2g)) (take 1/(2g)=infinity when g=0). Therefore d_t-lambda<=A_t r_t-k_t r_t²<=A_t²/(4k_t). If d=0 the result is immediate. No assumption of isolated critical modes or fixed active contact, and no restriction on the ratio k_n/k_t. Unlike the shear-only expansion G304, this is a uniform one-sided rate with a varying normal multiplier; it is not a sharp coefficient. The finite lift may be ill-conditioned as sites move, counts grow or footprints shrink.
+
+For a general finite multi-panel network with contact and normal observations depending only on transverse fields, a purely membrane lift subspace is contained in L. Test its actual shear observation range rather than assuming it. In the co-oriented two-sheet reference with independent membrane fields and fixed signed eccentricity e_i on each sheet, every slope-slip contribution is the same averaged observation applied to the admissible membrane field e_i grad w_i (H¹). With free membrane fields this proves (G407a) on the membrane subspace, even for redundant or rational-period footprint rows. With essential ends the same conclusion holds if compactly supported H¹ membrane increments are admissible and all finite footprints have positive clearance: multiply e_i grad w_i by a smooth cutoff equal to one on their union. It also holds for co-oriented networks when the signed offset field is common per panel over all its ports and the lift respects the actual supports. Different offsets per port, inclined normal channels depending on membrane displacement, and membrane-coupled folds need their own range test; do not assume the reference argument applies.
+
+## 107. Local two-dimensional borderline estimates on physical panels (G408; stages 785–788)
+
+The next results apply to the physical parallel two-plate overlap, without a prescribed contact region or mode. Work in a fixed length unit and take a finite set of distinct point-normal positions p_i strictly inside the overlap with positive clearance (coincident positive-weight rows may be grouped). Choose disjoint closed disks of a common fixed radius R_i>0 inside both panels, with a surrounding slightly larger interior neighborhood; the radii need not be uniform in a sequence of layouts. In a periodic direction use local charts and disks avoiding seams or the equivalent torus chart. Finite-length end conditions may be arbitrary homogeneous linear trace conditions admitting compactly supported variations in these disks. For the two sheets assume the normal gap is g=w_1-w_2>=0 everywhere in the overlap, as in the original model, with point normal springs; no enforced zero slope observation. The H² norm of g is controlled by the full reference norm.
+
+For a scalar H² field g in the disk neighborhood and h in H¹ there, standard cutoff to a larger auxiliary periodic square gives, for 0<rho<R_i/e and x with |x-p_i|=rho,
+$$
+|g(x)-g(p_i)|\le C\|g\|_{H²}\rho\sqrt{1+\log(R_i/\rho)},\qquad
+\int_{|x-p_i|<\rho}|h|²\le C\|h\|_{H¹}²\rho²(1+\log(R_i/\rho)).
+\tag{G408a}
+$$
+Constants depend on the fixed neighborhood and units. Here is a Fourier proof, avoiding an illicit Lipschitz bound at critical Sobolev regularity. Multiply the field by a smooth cutoff equal to one on the disk, supported in the neighborhood, and extend by zero periodically in a containing square. For h split Fourier coefficients at |k|=1/rho. The low part has squared sup bounded by C||h||_{H¹}² sum_{|k|<=1/rho}(1+|k|²)^-1 <= C||h||²(1+log(1/rho)); the high part has global squared L² <=rho²||h||_{H¹}². Integrate the low part on the disk and use |a+b|²<=2(|a|²+|b|²). For g use Cauchy–Schwarz and the sum of min(4,|k|²rho²)/(1+|k|²)^2. In two dimensions the low part is O(rho² log(1/rho)) and the high part O(rho²), by counting square shells with O(j) modes. Constants absorb the fixed length R_i. This proves both inequalities, including for h=each component of grad g.
+
+The estimates are uniform on the bounded near-minimizing sublevels of G401. They require neither C¹ gap nor bounded point slopes. They also show that a simple single-scale point correction is not justified by a uniform H² bound: the borderline logarithm matters.
+
+## 108. A positive point-contact repair with vanishing one-sided bending excess (G409; stages 789–795)
+
+Let r be the dimensionless upper bound on the weighted normal point observation norm, and suppose 0<r sufficiently small. Since the retained point weights are strictly positive and fixed, 0<=g(p_i)<=c_i r. For one disk put L_r=log(1/r), T=sqrt(L_r), U=L_r/2 and J=log(U/T)>0. Require L_r>16 for estimates with J bounded below, or reduce r further. Define t=log(R_i/|x-p_i|), and
+$$
+\chi_i(x)=
+\begin{cases}
+0,&t\le T,\\
+3s²-2s³,\ s=\log(t/T)/J,&T<t<U,\\
+1,&t\ge U.
+\end{cases}
+\tag{G409a}
+$$
+Set chi_i(p_i)=1. This is a C¹ piecewise smooth radial cutoff supported inside radius R_i exp(-T), equal to one inside radius R_i exp(-U)=R_i sqrt(r). Its first derivatives vanish at both seams. On the transition annulus, for J>=1 and t>=1, differentiation gives
+$$
+|\nabla\chi_i|\le C/(rho\,tJ),\qquad
+|\nabla²\chi_i|_F\le C/(rho² tJ).
+\tag{G409b}
+$$
+For example s'=1/(tJ) in t and s''=-1/(t²J), while |grad t|=1/rho and |Hess t|_F=sqrt(2)/rho². The cubic derivatives are uniformly bounded. All constants are independent of r. These cutoffs do NOT correspond to shrinking actual bolt footprints; they are proof variations.
+
+Put g'= (1-sum_i chi_i)g. Since supports are disjoint, 0<=g'<=g and g'(p_i)=0. Thus the original continuous contact cone is satisfied, not a sampled approximation. On a disk
+$$
+\nabla²g'=(1-\chi_i)\nabla²g+E_i,\quad
+E_i=-2\operatorname{sym}(\nabla\chi_i\otimes\nabla g)-g\nabla²\chi_i.
+$$
+We now give the actual energy bound. Partition the transition annulus into t-bands of length one (partial bands allowed), so radius in each band differs by at most e. By G408a the squared L² of grad g in such a band is <=C rho²(1+t) on the fixed H² sublevel. Also |g-g(p_i)|²<=C rho²(1+t). Multiplying these estimates by the squared derivative bounds and integrating the pointwise term shows that each band's contribution to ||E_i||², excluding the constant g(p_i), is <=C/(J² t). Sum from T to U to obtain <=C/J (since sum 1/t<=C+log(U/T)). The constant term contributes at most
+$$
+C r² J^{-2}\int_{R_i e^{-U}}^{R_i e^{-T}}\rho^{-3}t^{-2}\,d\rho
+\le C r² e^{2U}\le Cr.
+$$
+Hence
+$$
+\boxed{\|E_i\|_{L²}\le C(J^{-1/2}+\sqrt r),\qquad
+\|g'-g\|_{H¹}\le C\left(e^{-T}\sqrt{1+T}+\sqrt r\right).}\tag{G409c}
+$$
+For the second inequality, chi_i grad g is bounded by the disk H¹ estimate for grad g, chi_i g by bounded sup times disk radius, and g grad chi_i by the same point-difference annulus estimate (one fewer inverse power of rho, so its squared integral is <=C e^{-2T}(1+T) plus Cr). Inside the inner disk there are no cutoff derivative terms. This proves the claimed H¹ bound with fixed constants. No assertion that ||g'-g||_{H²}->0 uniformly is made: the term chi_i Hess g can retain a finite norm on a bounded H² family.
+
+Assume first identical, or more generally proportionally stiff, uncoupled bending tensors on the two sheets in these disks: B_b=sum_i integral a_i Q_x(Hess w_i) with a_1,a_2>0 constant and Q_x the same measurable uniformly positive bounded quadratic form there. Outside the disks the two tensors may differ. The original identical isotropic reference satisfies this exactly. Define m=(a_1 w_1+a_2 w_2)/(a_1+a_2); reconstruct on each disk
+$$
+w_1'=w_1-\frac{a_2}{a_1+a_2}\chi_i g,\qquad
+w_2'=w_2+\frac{a_1}{a_1+a_2}\chi_i g.
+\tag{G409d}
+$$
+The weighted mean is unchanged and the gap equals g'. The exact identity
+$$
+a_1Q_x(\nabla² w_1)+a_2Q_x(\nabla² w_2)
+=(a_1+a_2)Q_x(\nabla² m)+\frac{a_1a_2}{a_1+a_2}Q_x(\nabla² g)
+$$
+is valid by polarization. In the gap part the principal Hessian term (1-chi_i)Hess g does not increase Q_x. The triangle inequality in the positive quadratic metric and G409c give
+$$
+\boxed{B_b[w']-B_b[w]\le C J^{-1/2}+C\sqrt r.}\tag{G409e}
+$$
+This is a ONE-SIDED energy estimate and is why no uniform H² distance claim is needed. The membrane field is unchanged in this step. The variations vanish on a neighborhood of each disk boundary and are admissible H² fields; no changes to physical free edges or connector positions. The G409e proof does not cover arbitrary unrelated bending tensors or membrane/bending constitutive coupling in the disks, where the mean-gap cross term need not cancel. This is an explicit physical subcase of the general G401 envelope, not a theorem for every spatial contact network.
+
+## 109. Continuum-contact joint saturation bound for the full two-sheet model (G410; stages 796–801)
+
+Combine G409 with G407 for the actual pair. Require the shear lift to be purely membrane (so it does not change the repaired gap), B to be the sum of the positive bending and membrane forms without coupling in the disks, and G to be the prescribed compact transverse-gradient work with bounded coefficients. Outside disks the bending correction is zero. Assume full B+||C_n.||²+||C_t.||² coercivity on H after common gauges and finite hard d as above. These assumptions allow arbitrary mode competition, active contact geometry, in-plane rigid modes as permitted by the actual observations, and unequal positive plate moduli with proportional tensors in the disks. No constant relative gap or finite-mode restriction is made.
+
+For any normalized field with B<=d and ||C_nu||<=r, ||C_tu||<=r, its norm is uniformly bounded for r<=1. Apply G409 to w; since the tangential observations use fixed L² kernels of displacements/slopes, the change in C_t is bounded by C||w'-w||_{H¹}, not by a point slope. Correct its remaining slip by the membrane lift -J_t C_t(w',v). Its norm is <=C(r+e^{-T}sqrt(1+T)+sqrt r), and it does not disturb gap or C_n. The membrane energy increase is bounded by the same small order by bilinear expansion on the bounded sublevel (the coupling is absent wherever w is changed). G differs from 1 by at most C||w'-w||_{H¹}; divide the final field by sqrt(G) for small r. Both hard equalities and homogeneous contact are preserved by positive normalization. This yields a hard normalized trial with B no larger than B[u]+C J^-1/2+o(J^-1/2). Since d is its infimum, taking F(r) maximizers of G401 (each channel norm <=r when the combined norm <=r) gives
+$$
+\boxed{F(r)\le \frac{A}{\sqrt{\log\log(1/r)}}\quad(0<r<r_0).}\tag{G410a}
+$$
+Indeed J=log(U/T)=0.5 log L_r-log 2. Constants A,r0 depend on the actual finite layout, geometry, bounded energy and lift; they are not claimed numerically evaluated. This is a guaranteed upper modulus for the real continuum contact model. It is not a power expansion and is deliberately conservative; it does not rule out a much faster physical rate.
+
+A stronger separated conclusion follows by taking a minimizer of d_t(k_n), already hard in shear, with B+k_n||C_n||²<=d. Apply the same repair with r=||C_n||<=sqrt(d/k_n), and correct only the O(||w'-w||_{H¹}) induced slip. If r=0 it is already hard. Thus, for sufficiently large k_n,
+$$
+0\le d-d_t(k_n)\le \frac{A_n}{\sqrt{\log\log k_n}}.
+$$
+With G407, for independent hardening multipliers (each at least one, k_n sufficiently large),
+$$
+\boxed{0\le d-\lambda(k_n,k_t)
+\le \frac{A_n}{\sqrt{\log\log k_n}}+\frac{A_t²}{4k_t}.}\tag{G410b}
+$$
+All logarithms are of dimensionless variables in the fixed scales. This is a joint UPPER bound, not an additive asymptotic equality, and there is no restriction on relative rates of divergence. It is for a FIXED finite point-normal layout, not a uniform N->infinity result or the full continuously distributed hard normal dictionary. Averaged normal observations over positive footprints, nonproportional bending at a contact site and general folded contact need different repairs. The point-normal correction here uses the actual complete two-dimensional domains and the physical linear shear law, not the abstract epigraph examples of G406.
+
+## 110. A general hard-field directional lower bound, including multiple critical fields (G411; stages 802–805)
+
+Retain the general hypotheses of G401, not those specific to G409. For any normalized hard critical field z (B[z]=d, G[z]=1, Cz=0) and any v in H with Cv nonzero, z+epsilon v is admissible by convexity and homogeneity for epsilon>=0. Let Q_d=B-dG. The exact quotient after normalization gives, with D= k_n||C_nv||²+k_t||C_tv||²,
+$$
+d-\lambda(k_n,k_t)\ge
+\frac{-2\epsilon Q_d(z,v)-\epsilon²(Q_d[v]+D)}
+{1+2\epsilon G(z,v)+\epsilon²G[v]} .
+\tag{G411a}
+$$
+Take the positive part or supremum including epsilon=0; the denominator is positive for sufficiently small epsilon. For Q_d(z,v)<0, D->infinity, choose epsilon=-Q_d(z,v)/D, obtaining
+$$
+d-\lambda(k_n,k_t)\ge \frac{Q_d(z,v)_-²}{D}\,[1+O(D^{-1})].
+\tag{G411b}
+$$
+The lower bound is an asymptotic estimate along a fixed pair (z,v); the O term may have either sign and a safe lower factor is 1-C/D for sufficiently large D. It is uniform in the normal/shear ratio for this pair since D alone enters the formula. When Cv=0, Q_d(z,v)>=0 by testing z+epsilon v in the hard cone. For common multiplier kappa the liminf of kappa(d-lambda) is at least sup_{z critical,v in H,Cv!=0} Q_d(z,v)_-²/||Cv||², possibly infinite. This is the directional reaction part of the earlier G25–G27 mechanism; no equality is asserted without the required contact-splitting estimates. G411a may be evaluated with actual full-domain Green or admissible trial fields; it does not require the contact multipliers to be finite measures.
+
+Together G407, G410 and G411 separate a normal contact repair obstruction from the regular finite-rank membrane shear lift. An observed slow rate in the full model need not come from the shear spring law. A sharp physical normal coefficient still requires further critical-field regularity and a matching lower/upper argument.
+
+## 111. Status after G411 (stage 806)
+
+G407 provides a general exact lineality/range lift criterion and normal-stiffness-uniform inverse shear upper rate. G408–G410 derive a two-dimensional, contact-preserving point repair and explicit qualitative logarithmic-logarithmic upper order for the physical parallel two-sheet model with locally proportional uncoupled bending tensors and a pure membrane shear lift. G411 gives general one-sided hard reaction lower tests (related to earlier G25–G27), including arbitrary ratios and multiple hard fields. No selected active contact region, modal restriction or nonlinear screw law. Constants have not been evaluated on the reference geometry, and the normal estimate is not sharp. General arbitrary oriented/folded networks retain G407 if their actual lineality/range test holds; the point repair cannot be silently extended to them. Remaining: sharpen the physical modulus using actual hard critical-field regularity and force balance; prove matching rates; actual reference and folded Green/reaction benchmarks; general nonproportional/coupled repairs, layout-uniform estimates, global count/location optimizer, row/area transition, and G179–G224 recovery. Journal unchanged. Small exact symbolic checks executed in this session; no full FE, full regression suite, physical interval evaluation, independent mathematical audit, external proof build or experiments.

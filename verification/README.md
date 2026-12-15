@@ -61,3 +61,7 @@ Run `python verification/finite_panel_series_checks.py` with SymPy and assertion
 ## Contact-dependent hardening continuation
 
 Run `python verification/hardening_modulus_checks.py` with SymPy and assertions enabled for the small exact anisotropic sandwich, power-cone stationary/deficit and linear-envelope checks. G401–G406 proofs are in [the normal–shear note](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md). No continuum contact or physical Green evaluation is implied.
+
+## Physical point-contact repair continuation
+
+Run `python verification/point_contact_repair_checks.py` with SymPy and assertions enabled for weighted gap algebra, preserved mean and gap, cutoff endpoints, logarithmic integral and shear square completion. [G407–G411](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the actual analytic estimates; these small tests do not verify the functional estimates or compute physical rates.

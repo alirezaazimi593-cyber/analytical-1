@@ -411,3 +411,7 @@ G395–G400 (stage 744): explicit finite rectangular extension/coercivity, exact
 ## Full-cone saturation modulus and anisotropic hardening (G401–G406)
 
 G401–G406 (stage 779): exact scalar/two-channel deficit envelopes and endpoint regions, modulus-to-rate coefficient, contact metric regularity, finite-contact exact face selector and saturation dichotomy, fixed-layout bilateral uniform relative normal/shear reaction asymptote, and slower-power/logarithmic abstract cone counterexamples. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual continuum contact modulus and count-uniform rates remain open.
+
+## Physical continuum-contact repair and uniform shear hardening (G407–G411)
+
+G407–G411 (stage 806): general lineality/range shear lift, inverse shear upper rate uniform in normal stiffness, two-dimensional borderline estimates, contact-preserving point repair with one-sided bending control, conservative physical two-sheet joint saturation upper bound, and hard-field reaction lower tests. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp normal rate and general folded contact remain open.

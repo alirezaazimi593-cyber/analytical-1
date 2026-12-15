@@ -209,3 +209,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G401–G406 (stages 745–779)
 
 [Normal–shear §§99–105](GENERAL_NORMAL_SHEAR_SATURATION.md): scalar and two-channel hard deficit envelopes, endpoint and inverse concave-majorant identity, sharp modulus-to-rate coefficient, local metric bound, finite-contact face-selector dichotomy, uniform anisotropic bilateral reaction law and abstract slower-power/logarithmic counterexamples. Small symbolic checks executed; no actual continuum contact rate or physical evaluation.
+
+## G407–G411 (stages 780–806)
+
+[Normal–shear §§106–111](GENERAL_NORMAL_SHEAR_SATURATION.md): lineality/range shear lift and uniform inverse shear upper bound, borderline 2D point/gradient estimates, positive logarithmic-logarithmic point contact repair with one-sided bending excess, physical two-sheet joint upper bound, general hard-field directional lower tests. Exact small algebra checks executed; sharp physical rates and benchmark evaluation open.
