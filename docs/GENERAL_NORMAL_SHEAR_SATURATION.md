@@ -5701,3 +5701,132 @@ The error is uniform in the shear multiplier, including exact hard shear. Thus a
 ## 228. Scope after G511 (stage 906)
 
 G507 provides an exact primal-polar residual square and one-halfspace expression with finite-rank normal/shear inverse and exact hard compression. G508 handles every hard slice by approximate polar decomposition without assuming an attained contact multiplier. G509 constructs a finite set of full-domain feasible fields and polar tests with arbitrary uniform index tolerance over the entire compactified stiffness orthant and load interval, without an opening direction or pressure assumption. G510 converts this into explicit uniform relative load brackets under the existing joint coercivity. G511 shows sharp virtual-support behavior when the polar sum is not closed. The hard-node projection problems, valid polar-test construction, list length and sharp actual reference saturation exponent/coefficients are not evaluated. No general moving-layout/count uniformity, prestress dependence, friction/preload generalization, independent continuum audit, FE, experiment or journal theorem change. The new exact algebraic checks were executed, not a full regression.
+
+
+## 229. Ordered stiffness cells and quadratic forcing error (G512; stage 907)
+
+Retain G507–G510: the complete mechanically compatible real separable Hilbert energy space V in the positive reference E0, B=I-R>=0, R>=0 finite rank, prescribed compact G>=0, weakly closed convex homogeneous H, and fixed finite bounded normal and simple two-component averaged linear shear port groups C_j. No physical relative rigid mode is removed. All norms and Riesz vectors are in E0 and all work uses consistent dimensionless units and no common half. For k in [1,infinity]^m, use the exact hard slice X_k and A_k from G507. No opening direction, normal/shear lineality lift, finite contact pressure, or active-region hypothesis.
+
+At fixed forcing b0 choose an ordered pair k^-<=k^+ in the extended orthant, with every k^-_j FINITE. Let v^-,v^+ be the unique true driven maximizers J_H(b0,k^-), J_H(b0,k^+). The latter is allowed to contain arbitrary exact hard constraints. Write
+$$
+g=J_H(b_0,k^-)-J_H(b_0,k^+)\ge0,\qquad
+p^-=b_0-A_{k^-}v^-\in H^\circ,\quad \langle p^-,v^-\rangle=0.
+$$
+For any intermediate k^-<=k<=k^+ and any b, put delta=||b-b0||. Let O be any outer cone of H imposing the single polar test <p^-,w><=0. Then
+$$
+\boxed{0\le J_H(b,k)-l^+(b,k)
+\le J_O(b,k)-l^+(b,k)\le(\sqrt g+\delta)^2,\quad
+l^+(b,k)=2\langle b,v^+\rangle-A_k[v^+].}\tag{G512a}
+$$
+The field v^+ is feasible on every intermediate hard slice, because X_{k^+} is contained in X_k. Its work at k is no greater than at k^+. For proof use the variational inequality for v^- at the lower finite node:
+$$
+\|v^--v^+\|_{A_{k^-}}^2
+\le J_H(b_0,k^-)-(2\langle b_0,v^+\rangle-A_{k^-}[v^+])\le g.
+$$
+Increasing stiffness or imposing hard constraints can only decrease J_O. G507 with the exact residual p^- gives
+$$
+J_O(b,k)\le J_O(b,k^-)\le
+J_H(b_0,k^-)+2\langle b-b_0,v^-\rangle+\delta^2 .
+$$
+On the other hand l^+(b,k)>=J_H(b0,k^+)+2<b-b0,v^+>. Subtract and apply Cauchy–Schwarz in E0, since A_{k^-}>=I. This proves the bound. It is a rigorous quadratic forcing-net estimate when the cell gap is small; it does not assume twice differentiable contact responses. It avoids ANY dual multiplier at the hard upper node, even when the polar sum of G508 is not closed. The bound is for a driven support, not a direct formula for the physical pressure.
+
+The same result holds for an INEXACT cell construction: take a finite outer cone O_- containing H, its exact driven maximizer w^- at the finite lower node, and an arbitrary genuinely feasible v^+ in H intersect X_{k^+}. Suppose p^-=b0-A_{k^-}w^- belongs to H^circ (automatic since O_- contains H), with exact complementarity at w^-. Set g=J_{O_-}(b0,k^-)-[2<b0,v^+>-A_{k^+}[v^+]]>=0. The variational inequality on O_- still bounds ||w^--v^+||²<=g. Complete the square directly on the halfspace defined by p^-, without requiring w^- to belong to the final outer cone O. The same upper estimate (G512a) follows. Inexact field feasibility at the upper node must NOT be substituted by sampled feasibility.
+
+## 230. Explicit finite covering number with a hardening-tail cap (G513; stage 908)
+
+For S finite let B_S={D_S^(1/2)z:||z||<=1}, D_S=R+SG. Let M=sqrt(||D_S||), the forcing radius. If M=0 all indices vanish and no nonzero fields are needed. Otherwise for a stiffness cap L>=1 define k^{[L]} by changing every coordinate k_j>=L to exact infinity, leaving all other coordinates unchanged, and define the driven tail modulus
+$$
+T(L)=\sup_{b\in B_S,\ k\in[1,\infty]^m}
+[J_H(b,k)-J_H(b,k^{[L]})].
+$$
+It is nonnegative, nonincreasing, bounded by M², and tends to zero. Indeed J_H is jointly continuous on B_S times the compactified orthant: uniformly bounded driven maximizers have weak subsequential limits satisfying every limiting hard equality, finite work lower semicontinuity and compact/norm-convergent forcing pairings give the upper limit of the maximized objective; the reverse follows by testing its exact limiting maximizer, whose limiting hard observations vanish even at nearby finite multipliers. For any L_n tending to infinity and k_n tending along a subsequence to k*, both k_n and k_n^{[L_n]} have the SAME compactified limit. Compactness of B_S and continuity yield T(L)->0. This is a driven-support modulus, not automatically a rate for the physical load deficit or a computable cap independent of H.
+
+Fix epsilon>0. Set q=1+epsilon/(8M²)>1. Choose integer n>=1 with L=q^n and T(L)<=epsilon/8 (existence just proved). The finite geometric nodes are 1,q,...,q^n, plus exact infinity. Form every ordered cell with consecutive endpoints in each coordinate, the last interval [L,infinity] included. Its lower vertex has all coordinates finite. At any forcing b0 in B_S its gap g=J_H(b0,k^-)-J_H(b0,k^+) satisfies
+$$
+g\le M²(1-1/q)+T(L)\le\epsilon/4.
+\tag{G513a}
+$$
+First raise the coordinates not in a last interval to their finite upper endpoint, keeping the others at L. The positive energy form increases by at most factor q, hence J decreases by at most factor 1/q (rescale the maximizing trial by 1/q). Then harden the last-interval coordinates; T(L) also bounds the cost of hardening any SUBSET of eligible coordinates, by monotonicity. This proves the bound with no restriction on relative normal and shear stiffnesses.
+
+Let d_r be the decreasing eigenvalues of D_S in E0, padded with zeros. Choose r>=0 such that d_(r+1)<=epsilon/16. Orthogonal projection P_r onto the first r eigenvectors sends B_S into itself and the tail radius is <=sqrt(epsilon)/4. Cover P_r B_S by a net of radius sqrt(epsilon)/4 with centers in P_r B_S. A maximal separated net and disjoint balls of half the separation in the r-dimensional M-ball give a cardinality at most
+$$
+N_b\le (1+8M/\sqrt{\epsilon})^r .
+$$
+For r=0 use the single center zero. Thus every b in B_S has a center b_i within sqrt(epsilon)/2 by the triangle inequality. Use v^+ at every upper vertex for every b_i and the polar p^- at every finite lower vertex for every b_i. G512 and G513a yield error <=epsilon on every cell. Since B_s is contained in B_S, the scale optimization 2<b,v>-A[v]<=D_s[v]/A[v] as in G509 gives its full uniform index enclosure, now with explicit list-size bounds:
+$$
+\boxed{
+N_{\rm fields}\le (1+8M/\sqrt{\epsilon})^r(n+2)^m,\qquad
+N_{\rm polar}\le (1+8M/\sqrt{\epsilon})^r(n+1)^m.}\tag{G513b}
+$$
+The integer cardinalities are bounded by these real expressions; duplicated and zero fields/tests may be discarded. In particular no hard-node polar tests are necessary. This is an explicit bound IN TERMS OF the driven cap and compact spectral tail; neither the smallest cap nor the optimal field count is evaluated by it. A proved T(L)<=A L^-alpha, alpha>0, gives the explicit sufficient n=max(1,ceil(log(max(1,(8A/epsilon)^(1/alpha)))/log(q))). No such power is asserted in the general cone or identified with G419's physical load rate. With an arbitrary non-power modulus one uses its generalized inverse. The bound may be conservative or enormous, not a universal polynomial complexity claim.
+
+There is a direct alternative a posteriori CAP TEST: evaluate the actual gaps at all grid cells for all forcing net centers (or upper bounds for them as in G512's inexact version). Accept when each <=epsilon/4. One can try successively larger n with the same q. If the exact driven supports are accessible, G513a implies this terminates; for certified approximations use strict slack by choosing q=1+epsilon/(16M²), T(L)<epsilon/16 and gap certificates converging to true gaps. No certification at an unknown exact equality is needed. The number in G513b counts the retained final fields and polar tests, not the cost of repeated cap trials or the cost of evaluating them.
+
+## 231. Full-domain driven fields and polar tests by an exact Green series (G514; stage 909)
+
+Provide a constructive convergent representation of the driven problems used above. Keep separable V and fixed H. Choose a countable dense sequence of normalized polar Riesz vectors ell_i in H^circ intersect the unit sphere; omit the list if the polar is zero. Alternatively any explicit countable polar family whose halfspaces intersect to H suffices. In a continuous scalar or vector gap patch, point gap dual tests at a dense set of positions and a dense set of finite-dimensional dual directions supply such a family when those gap evaluations are bounded on V (e.g. H² transverse normal gaps); for L² contact use a dense family of nonnegative L² pullbacks as in G387. Do NOT evaluate unregularized H¹ membrane points or H² slopes. For arbitrary abstract H, access to valid polar tests is a data requirement, not an effective enumeration deduced solely from separability.
+
+Set H_N={w:<ell_i,w><=0, i<=N}. Fix b,k, compress exactly to X=X_k, and let A_X be the positive compressed reference operator with finite installed normal/shear rows. Let L_N:X->R^N be the list of ell_i pairings, d=L_N A_X^-1 b_X and T=L_N A_X^-1 L_N^*. The Green vectors and entries use the positive full-domain reference inverse and the finite-rank Woodbury/hard projection in G507b; G391–G397 give the earlier physical Green representations and enclosures. The driven solution on H_N intersect X is
+$$
+\boxed{
+v_N=A_X^{-1}(b_X-L_N^*\mu),\qquad
+\mu\ge0,\quad T\mu-d\ge0,\quad \mu^T(T\mu-d)=0 .}\tag{G514a}
+$$
+Existence follows from finite-halfspace constrained projection: the residual is a nonnegative combination of the active projected normals. To see this, feasible perturbations at v_N have nonpositive work against the active normals (the finitely many strict inactive inequalities allow a sufficiently small step). The residual belongs to the polar of those perturbations, the closed finitely generated cone of active normals, by finite-dimensional separation on their span. The component orthogonal to their span is zero by testing both signs. This argument permits redundant or zero projected rows. Conversely the displayed conditions prove optimality by complementarity and coercivity.
+
+Enumerate the active multiplier supports I. Solve T_II mu_I=d_I, mu_Ic=0, and check nonnegativity and Tmu-d>=0. Singular blocks can be treated by the pseudoinverse plus kernel feasibility; alternatively a nonnegative combination can always be reduced to linearly independent nonzero projected active generators by eliminating linear dependencies without changing the represented vector (change sign of a dependency to have a positive coefficient and subtract until a coefficient first vanishes). Then the selected Gram block is positive definite. The empty support is allowed. Thus finitely many explicit matrix inversions and inequality checks give the unique v_N, even when multipliers are nonunique. The exact objective value is
+$$
+\boxed{J_N=\langle b_X,A_X^{-1}b_X\rangle-\mu^T d
+=A_X[v_N].}\tag{G514b}
+$$
+This follows by complementarity, Tmu dot mu=d dot mu, and scaling stationarity. For an entirely finite stiffness node X=V, p_N=L_N^*mu is a TRUE polar vector of H because each ell_i is polar, even if v_N violates true continuum contact. These p_N can be used directly in the inexact G512. At hard nodes the projected polar vector alone need not lie in H^circ; our method never needs a hard-node polar test.
+
+As N increases, J_N decreases and remains >=J_H(b,k). For M'>N, v_M' is feasible in H_N, and strong concavity plus the first variation at v_N gives
+$$
+\|v_{M'}-v_N\|_{A_X}^2\le J_N-J_{M'} .
+$$
+Hence v_N is Cauchy in the full energy norm. Its limit satisfies every polar halfspace and the fixed exact hard equalities, so it is the unique true driven maximizer and J_N decreases to J_H. In particular the following are analytical convergent series:
+$$
+\boxed{
+v=v_1+\sum_{N\ge1}(v_{N+1}-v_N),\quad
+\sum_{N\ge1}\|v_{N+1}-v_N\|_{A_X}^2\le J_1-J_H.}\tag{G514c}
+$$
+The first series converges in energy norm by the Cauchy estimate, not necessarily absolutely. At finite nodes the exact polar p=b-Av is the limit of the valid p_N. All normal and shear coupling is retained through the Green Gram, no displacement discretization or fixed contact active set. This is a closed convergent matrix/series construction, NOT an elementary finite expression for arbitrary continuum contact, and no a priori effective convergence rate of this series follows for arbitrary H. A finite v_N is generally not a valid lower-bound field; only the limit, or a separately certified feasible field, can be used for the lower side. When a genuine feasible trial w is known, J_N-[2<b,w>-A[w]] is a computable nonnegative bound on the support error and on ||v_N-w||_A², and G512 can exploit it.
+
+## 232. One-parameter cap-free cardinality by exact support levels (G515; stage 910)
+
+On a common stiffness ray, or for one independent variable group with every other group fixed (possibly hard), absorb fixed finite works into A_base>=I and fixed hard equalities into V and H. Then let k>=1 multiply the remaining bounded port work; this covers a common positive weighted normal/shear ray with C stacking the weighted groups. For each forcing center b_i define j(k)=J_H(b_i,k), continuous nonincreasing on [1,infinity], with 0<=j(infinity)<=j(1)<=M². For a prescribed positive cell-gap tolerance g0 choose
+$$
+n_i=\max(1,\lceil (j(1)-j(\infty))/g_0\rceil).
+$$
+If n_i=1 take endpoints 1,infinity. Otherwise choose interior finite endpoints at the exact support levels j(1)-l(j(1)-j(infinity))/n_i, l=1,...,n_i-1, in increasing stiffness order. They exist by continuity and monotonicity; choose any such point, since the levels are distinct. Each cell has gap <=g0, including the final interval ending at infinity. G512 applied on the compressed fixed-hard space gives an enclosure for the entire ray. In particular with g0=epsilon/4 and the forcing net of G513,
+$$
+\boxed{
+N_{\rm fields},N_{\rm polar}\le
+(1+8M/\sqrt{\epsilon})^r\max(1,\lceil4M^2/\epsilon\rceil).}\tag{G515}
+$$
+Keep one upper field and one lower polar per cell; one may retain additional endpoint fields if desired but they are not needed. If there are fixed hard rows, use the polar within that fixed compressed space, not as an ambient polar for other hard slices. This bound is independent of how slowly the ray saturates, unlike a geometric mesh cap. The endpoints can be characterized by scalar monotone root equations (or brackets with strict slack); these roots and fields still require the true driven values, for example the convergent G514 series. No bound on largest finite stiffness, evaluation cost or simultaneous independent m-dimensional grid count follows. This result does not assume a saturation power.
+
+## 233. Finite-certified implementation and the exact limit of the load envelope (G516; stage 911)
+
+Use the exact or inexact G512 cells, the forcing net and either G513 or G515. On the full compactified orthant use the G513 product cells. At each finite lower node, one may obtain p^- from any finite polar-list projection G514. At the upper node take a truly feasible hard-compatible field v^+; it need not be a driven maximizer. Certify the gap by
+$$
+g_{\rm cert}=J_{N}(b_i,k^-)-[2\langle b_i,v^+\rangle-A_{k^+}[v^+]].
+$$
+If every cell has g_cert<=epsilon/4, the forcing radius sqrt(epsilon)/2 and G512 give G509's enclosure with tolerance epsilon. This is a finite a posteriori test using positive Green inverses and finite work values, conditional on actually valid lower fields and certified arithmetic. G394/G397's Gram enclosures may be used to upper-bound the finite driven support; no assertion that an arbitrary approximate multiplier or field passes its required sign test. For instance a rigorous upper bound for J_N follows from ANY nonnegative multiplier by evaluating <b_X-L_N^*mu,A_X^-1(b_X-L_N^*mu)>; it does not need an exact active-set decision. This follows by completing the square on the feasible cone. A certified upper replacing J_N in g_cert is safe.
+
+There is a conditional finite termination statement: if one has access, on each fixed hard slice, to truly feasible fields with driven objectives converging to the maximum (e.g. a dense feasible list with arbitrary positive scaling, or exact G514 limits), and converging upper Green evaluations, then a finite cell search with strict slack in G513 terminates by dovetailing the refinement of both sides at each finite grid and increasing caps. Indeed a sufficiently large cap gives all true gaps <epsilon/4 with margin, and at that finite grid each upper and lower objective converges. A sequential algorithm that waits forever for a failing smaller cap is not justified; dovetail or test exact gaps. In the absence of a feasible-field oracle with certified errors, G514 provides strong convergence but not a general finite stopping rule for lower-field feasibility. This distinction prevents treating a finite outer approximation as exact contact.
+
+Under G510's joint cone coercivity and finite positive hard cap S, let epsilon_l decrease to zero below gamma=c/(c+||R||). For each level form its explicit finite lower/upper loads L_l,U_l of G510 from the upper-node fields. Then simultaneously for every normal/shear stiffness vector including exact hard channels,
+$$
+\boxed{
+\lambda(k)=\sup_l L_l(k)=\inf_l U_l(k),
+\quad (1-\epsilon_l/\gamma)\lambda(k)\le L_l(k)\le\lambda(k)
+\le U_l(k)\le\frac{\gamma}{\gamma-\epsilon_l}\lambda(k).
+}\tag{G516}
+$$
+Use prefix max/min if nested enclosures are desired. The upper load is the minimum of finitely many affine stiffness functions on each fixed hard slice (and S); the lower formula is the corresponding reference-adjusted affine envelope. This is a full-domain convergent analytical representation with explicit finite error and conditional size bounds. It is not a new claim that the exact general unilateral eigenvalue is an elementary finite formula. Arbitrarily unequal normal/shear stiffnesses are included, including exact hard limits. The representation applies with no uniform opening direction, pressure regularity or preselected mode. The fixed-layout hypothesis and prescribed prestress remain essential here; variable layout, actual sharp saturation coefficient and reference numerical/physical evaluation remain separate.
+
+## 234. Scope after G516 (stage 911)
+
+G512 gives a quadratic forcing perturbation bound on an ordered stiffness cell, with only finite-node true polar tests and exact hard-compatible upper trials. G513 gives an explicit list bound using the compact spectral tail and a driven-support stiffness cap, plus a gap-based cap test. G514 gives exact finite Gram active-set problems and norm-convergent series of full-domain fields; the finite outer fields are not automatically feasible. G515 removes the cap from the retained count bound for a single stiffness parameter by level selection. G516 provides certified cell checks, conditional finite termination with valid lower-field access, and the convergent load envelope. No universal computable cap or contact-series rate, minimum count, unrestricted moving-layout uniformity, physical reference pressure finiteness, actual sharp physical saturation exponent or design-dependent prestress is established. No independent continuum audit, FE, experiment or journal theorem change. Exact algebraic checks executed locally, not the full regression.

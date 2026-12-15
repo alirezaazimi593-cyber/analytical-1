@@ -101,3 +101,7 @@ Run from repository root: `python verification/contact_resolution_checks.py` (Sy
 ## G507–G511 primal-polar certificates
 
 Run `python verification/dual_cover_checks.py` (SymPy, assertions enabled). Checks the exact residual square, halfspace formula, Woodbury inversion with redundant ports, hard force suppression, relative index margin and nonclosed polar sum example coefficient. This is not a continuum solver or an independent proof of the finite-cover hypotheses.
+
+## G512–G516 constructive-cover identities
+
+Run `python verification/constructive_cover_checks.py` (SymPy, assertions enabled). Checks ordered objective changes, quadratic tolerance, scale rounding, redundant active-set Gram, nested projection identity and explicit scalar level nodes. Does not solve actual continuum contact, evaluate a driven cap or certify a physical specimen.

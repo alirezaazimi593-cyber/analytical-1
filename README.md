@@ -495,3 +495,7 @@ Stages 897–901: a physical plate-gap example with vanishing pin opening but no
 ## General primal-polar certificates and uniform relative spectral brackets (G507–G511)
 
 Stages 902–906: exact residual square on arbitrary hard slices; approximate polar decomposition at hard channels; finite uniform full-domain certificate list without an opening direction, pressure or rate assumption; explicit relative buckling brackets; sharp nonattainment example with active linear shear. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#223-exact-primal-polar-residual-certificate-on-every-hard-slice-g507-stage-902) · [Exact checks](verification/dual_cover_checks.py). Driven solutions and polar tests still need to be constructed; no universal list-length or physical sharp exponent claim.
+
+## Constructive spectral certificate counts and Green series (G512–G516)
+
+Stages 907–911: ordered stiffness cells with quadratic forcing-net error; explicit full-orthant list count using the driven stiffness cap and compact spectral tail; finite Green active-set solves and full energy-convergent series; cap-free one-parameter count; certified cell checks and load envelopes. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#229-ordered-stiffness-cells-and-quadratic-forcing-error-g512-stage-907) · [Exact checks](verification/constructive_cover_checks.py). Finite outer fields are not presumed feasible; effective cap and series rates remain unresolved in arbitrary contact.

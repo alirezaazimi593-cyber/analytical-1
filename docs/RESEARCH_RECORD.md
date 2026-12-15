@@ -249,3 +249,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G507–G511 (stages 902–906)
 
 [Normal–shear §§223–228](GENERAL_NORMAL_SHEAR_SATURATION.md): exact primal-polar residual square, approximate hard polar decomposition, finite uniform full-domain certificate representation, relative load brackets and a sharp virtual-support example of nonattained hard multiplier. Algebra checks executed; physical sharp saturation and constructive driven-field/polar recovery remain open.
+
+## G512–G516 (stages 907–911)
+
+[Normal–shear §§229–234](GENERAL_NORMAL_SHEAR_SATURATION.md): quadratic ordered-cell error, spectral net and explicit driven-cap count, full-field Green active-set series, cap-free ray count, certified checks and convergent load envelope. Exact algebra checks executed; effective feasible lower recovery and physical sharp saturation remain open.
