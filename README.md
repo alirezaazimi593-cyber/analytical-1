@@ -499,3 +499,7 @@ Stages 902–906: exact residual square on arbitrary hard slices; approximate po
 ## Constructive spectral certificate counts and Green series (G512–G516)
 
 Stages 907–911: ordered stiffness cells with quadratic forcing-net error; explicit full-orthant list count using the driven stiffness cap and compact spectral tail; finite Green active-set solves and full energy-convergent series; cap-free one-parameter count; certified cell checks and load envelopes. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#229-ordered-stiffness-cells-and-quadratic-forcing-error-g512-stage-907) · [Exact checks](verification/constructive_cover_checks.py). Finite outer fields are not presumed feasible; effective cap and series rates remain unresolved in arbitrary contact.
+
+## Exact driven cap laws and multi-parameter field-count obstruction (G517–G521)
+
+Stages 912–916: exact hard multiplier inverse coefficient, reciprocal force-radius law, sharp uniform mixed-slice cap coefficient and limsup transform, relative shear shorting and cap separation, and a lower bound proving that universal cap-free multi-parameter true-field counts cannot depend only on spectral rank/radius and tolerance. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#235-exact-driven-inverse-saturation-coefficient-and-multiplier-selection-g517-stage-912) · [Exact checks](verification/driven_cap_checks.py). Physical sharp normal cap and geometry-dependent counts remain open.

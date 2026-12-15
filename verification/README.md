@@ -105,3 +105,7 @@ Run `python verification/dual_cover_checks.py` (SymPy, assertions enabled). Chec
 ## G512–G516 constructive-cover identities
 
 Run `python verification/constructive_cover_checks.py` (SymPy, assertions enabled). Checks ordered objective changes, quadratic tolerance, scale rounding, redundant active-set Gram, nested projection identity and explicit scalar level nodes. Does not solve actual continuum contact, evaluate a driven cap or certify a physical specimen.
+
+## G517–G521 driven-cap identities
+
+Run `python verification/driven_cap_checks.py` (SymPy, assertions enabled). Checks scalar dual coefficient, reciprocal power transforms, two-channel shear square, exact coupled-cone transition and log-coverage roots. Not a continuum contact solver, numerical complexity benchmark or physical validation.

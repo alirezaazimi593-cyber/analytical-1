@@ -5830,3 +5830,177 @@ Use prefix max/min if nested enclosures are desired. The upper load is the minim
 ## 234. Scope after G516 (stage 911)
 
 G512 gives a quadratic forcing perturbation bound on an ordered stiffness cell, with only finite-node true polar tests and exact hard-compatible upper trials. G513 gives an explicit list bound using the compact spectral tail and a driven-support stiffness cap, plus a gap-based cap test. G514 gives exact finite Gram active-set problems and norm-convergent series of full-domain fields; the finite outer fields are not automatically feasible. G515 removes the cap from the retained count bound for a single stiffness parameter by level selection. G516 provides certified cell checks, conditional finite termination with valid lower-field access, and the convergent load envelope. No universal computable cap or contact-series rate, minimum count, unrestricted moving-layout uniformity, physical reference pressure finiteness, actual sharp physical saturation exponent or design-dependent prestress is established. No independent continuum audit, FE, experiment or journal theorem change. Exact algebraic checks executed locally, not the full regression.
+
+
+## 235. Exact driven inverse-saturation coefficient and multiplier selection (G517; stage 912)
+
+Retain G507–G516's complete compatible Hilbert space in the positive E0 reference, weakly closed convex homogeneous H, B=I-R>=0, finite-rank R and compact prescribed G>=0, fixed bounded finite normal and simple averaged two-component linear shear groups. All work uses the no-common-half convention in fixed consistent units. The original free longitudinal edges, strictly interior pins and actual relative rigid modes remain unchanged. No pressure measure, active contact region, spectral gap or shear lift is required in G517–G519.
+
+Choose a nonempty subset of groups to harden. Absorb all other exactly hard rows in a fixed closed subspace X, work on H'=H intersect X, and set A0=I_X plus the other finite nonnegative spring works. Let C be the stacked selected rows compressed to X; positive fixed relative weights can be included in C. For arbitrary b (compressed when paired with X) define the strongly concave driven support and its hard limit:
+$$
+J(k)=\max_{u\in H'}(2\langle b,u\rangle-A_0[u]-k\|Cu\|^2),\qquad
+J_\infty=\max_{u\in H'\cap\ker C}(2\langle b,u\rangle-A_0[u]).
+$$
+Both have unique maximizing fields, by A0>=I and weak closure. Write v_infty for the hard one, and
+$$
+\Phi(f)=\max_{u\in H'}(2\langle b-C^*f,u\rangle-A_0[u]),\qquad
+a(f)=\Phi(f)-J_\infty\ge0.
+$$
+The function Phi is finite convex continuous on the finite-dimensional force space (in fact differentiable by the unique strongly concave maximizer); inf a=0 by the hard convergence argument of G439 in the A0 metric. Completing the penalty square, with equality at the actual driven force f_k=k C v_k, gives
+$$
+\boxed{\Delta_J(k):=J(k)-J_\infty
+=\min_f[a(f)+k^{-1}\|f\|^2].}\tag{G517a}
+$$
+The minimizer is unique. This is G439's force formula applied to the selected groups on an arbitrary fixed mixed slice, with the baseline metric explicitly retained.
+
+Let F_infty={f:a(f)=0}; its empty-set minimum norm is infinity. It is the closed convex set of exact hard multipliers: equivalently b-A0 v_infty-C^*f is in the negative polar of H' within X, with zero work on v_infty. Indeed the hard field gives objective J_infty for every f; equality of the sup is equivalent to its first-order optimality for the driven objective defining Phi. This does not require representing the polar as an attained ambient contact-pressure plus hard-force decomposition.
+
+Multiplying G517a by k proves that k Delta_J(k) is nondecreasing. Test any f in F_infty to bound it above by ||f||². Conversely if the nondecreasing limit is finite, the minimizers f_k stay bounded and a(f_k)->0; every cluster belongs to F_infty and the lower bound is its minimum squared norm. If F_infty is empty the limit must be infinite. Hence
+$$
+\boxed{\lim_{k\to\infty} k\Delta_J(k)=
+\inf_{f\in F_\infty}\|f\|^2\quad\text{(including infinity)}.}\tag{G517b}
+$$
+If F_infty is nonempty its unique minimum-norm member f_* is the strong limit of f_k: all clusters lie in F_infty with norm<=||f_*||, so must equal f_*. If F_infty is empty, ||f_k||->infinity (a bounded subsequence would yield attainment, since a(f_k)<=Delta_J(k)->0). If the minimum norm is zero, f=0 gives Delta_J identically zero. More generally any zero deficit at a finite k implies a(0)=0. Consequently a nonzero driven deficit cannot be o(k^-1). These exact coefficient and attainment statements concern unique virtual driven fields, not the physical G-normalized buckling eigenfields, whose faster rates are possible by G500.
+
+## 236. Sharp reciprocal force-radius law for the driven support (G518; stage 913)
+
+In G517 define E_b(R)=min_{||f||<=R} a(f) for R>=0, a finite nonincreasing convex function, tending to zero. Convexity follows by taking convex combinations of minimizing forces in the two balls. It is continuous including R=0 by continuity of a and compactness of finite-dimensional balls. Put e_b(x)=E_b(sqrt(x)); this is convex since E_b is convex nonincreasing and sqrt is concave, and closed on x>=0. Then
+$$
+\boxed{
+\Delta_J(k)=\min_{R\ge0}[E_b(R)+R^2/k],\qquad
+E_b(R)=\sup_{k>0}[\Delta_J(k)-R^2/k].
+}\tag{G518a}
+$$
+The first is G517a grouped by force radius. For the second, the closed convex epigraph of e_b has supporting affine minorants of nonpositive slope, by monotonicity and its boundedness on the unbounded positive axis. The slope -tau<0 has intercept inf_x(e_b(x)+tau x)=Delta_J(1/tau). A zero slope is included by the limit tau down to zero (the intercept tends to inf e_b=0). At x=0 the same formula follows by closed convex biconjugacy or tau tending to infinity, because e_b is continuous there. This proves equality including endpoint R=0.
+
+For p>0, alpha=p/(p+2), and positive finite coefficients, this yields the sharp equivalence
+$$
+\boxed{E_b(R)\sim a_0 R^{-p}\ \Longleftrightarrow\
+\Delta_J(k)\sim A k^{-\alpha},\quad
+A=a_0(1+p/2)(p a_0/2)^{-p/(p+2)}.}\tag{G518b}
+$$
+For the forward direction use two-sided power bounds at large R and optimize R=(p a_0 k/2)^(1/(p+2)); minimizing radii tend to infinity since a has no finite zero in this branch, and Delta_J->0. For the converse use the second G518a. The boundedness Delta_J(k)<=||b||² implies a positive supremum at large R only for k>=R²/||b||². Thus the two-sided power bounds on Delta_J apply to all contributing k, and maximize a k^-alpha-R²/k at k=(R²/(alpha a))^(1/(1-alpha)). Squeezing coefficients gives
+$$
+\boxed{p=\frac{2\alpha}{1-\alpha},\qquad
+a_0=(1-\alpha)A(\alpha A)^{\alpha/(1-\alpha)}.}\tag{G518c}
+$$
+This inverse coefficient is for a squared-support defect a(f), not G440's target-stability force threshold. At a finite hard multiplier E_b becomes identically zero beyond its minimum norm; G517 handles that branch. Non-power moduli are allowed by G518a.
+
+For tau=1/k>0, Delta_J(1/tau) is concave in tau as an infimum of affine functions. Its derivative equals ||f_k||²: comparison using the unique minimizers at neighboring positive tau and local boundedness/coercivity gives their convergence and squeezes the secant. Consequently a positive power equivalent in G518b implies ||f_k||²~alpha A k^(1-alpha) by concave secants at (1±epsilon)tau, followed by epsilon down to zero. This is the actual driven virtual spring force, not the physical critical force.
+
+## 237. Exact uniform driven cap criterion over all independent hard slices (G519; stage 914)
+
+Use G513's compact forcing ellipsoid B_S and M=sqrt(||D_S||), with the trivial M=0 case omitted. A context c consists of b in B_S, a nonempty subset I of the m groups being hardened, and arbitrary values in [1,infinity] of the other groups, with A0,X,C constructed as in G517. For L>=1, the driven tail T(L) of G513 is EXACTLY
+$$
+\boxed{T(L)=\sup_c \Delta_{J,c}(L).}\tag{G519a}
+$$
+To prove the upper bound, in a G513 trial harden the subset I of finite groups with k_j>=L; decrease their current multipliers to L before the comparison (monotonicity), leaving every other group unchanged. For the reverse, fix any context with selected groups at L; G513 hardens at least these groups, and possibly more, which can only increase the gap. The case of no eligible finite group has zero gap. Extend the right side to L>0 for use in transforms below; on L>=1 it equals the original T. It is bounded by M² throughout and tends to zero at infinity by G513.
+
+Define F_c as G517's hard multiplier set in each compressed working space, and
+$$
+Q_*=\sup_c\inf_{f\in F_c}\|f\|^2 .
+$$
+Then
+$$
+\boxed{\lim_{L\to\infty} L T(L)=Q_*,\qquad
+T(L)=O(L^{-1})\ \Longleftrightarrow\ Q_*<\infty.}\tag{G519b}
+$$
+Indeed every L Delta_c(L) is nondecreasing, so its supremum is nondecreasing and the supremum over L commutes with the supremum over c. Apply G517b to each fixed context. This includes missing multipliers and arbitrarily large but individually finite multipliers. If 0<Q_*<infinity then T(L)~Q_*/L; if Q_*=0 then T vanishes identically. This is the sharp uniform cap coefficient, not just an estimate with a chosen pressure bound. A proved finite Q_* gives a sufficient cap L>=max(1,8Q_*/epsilon) in G513 since T(L)<=Q_*/L at every L.
+
+More generally let E_*(R)=sup_c E_c(R) be the worst minimum residual in a force ball. The second G518a gives the exact transform
+$$
+\boxed{E_*(R)=\sup_{L>0}[T(L)-R^2/L].}\tag{G519c}
+$$
+Here two suprema commute; by contrast only T(L)<=inf_R[E_*(R)+R²/L] is claimed for the reverse direction, since one cannot interchange a supremum over contexts with a force minimization. For 0<alpha<1 and p=2alpha/(1-alpha) the sharp upper-coefficient identity is
+$$
+\boxed{
+\limsup_{R\to\infty}R^p E_*(R)
+=(1-\alpha)\alpha^{\alpha/(1-\alpha)}
+\left[\limsup_{L\to\infty}L^\alpha T(L)\right]^{1/(1-\alpha)}.
+}\tag{G519d}
+$$
+It includes zero and infinity. The upper bound follows by T<=M² (localizing a positive transform contribution to L>=R²/M²) and an arbitrary strict upper power bound at large L. For the lower bound choose a>0 strictly below the limsup and L_i->infinity with T(L_i)>=a L_i^-alpha; set R_i²=alpha a L_i^(1-alpha). Test L_i in G519c to obtain (1-alpha)a L_i^-alpha; multiply by R_i^p and let a increase to the limsup. Zero/infinity follow by the same one-sided arguments. In particular a uniform T=O(L^-alpha) is equivalent to E_*=O(R^-p). A positive exact power equivalent for T implies the exact equivalent for E_* by two-sided power maximization as in G518. A power equivalent for E_* alone is not claimed to imply an equivalent for T; G519d gives its exact limsup coefficient without a minimax interchange. These are uniform cap criteria for arbitrary coupled normal and shear groups; they do not assert an actual pressure exponent for plates.
+
+## 238. Sharp driven shear shorting and cap separation (G520; stage 915)
+
+Now retain a separate sufficient mechanical hypothesis, not used above: the stacked simple linear shear map C_t has a bounded right inverse J_t on its range Z_t with image in the contact lineality H intersect (-H) and in the kernels of every other fixed port group, in particular C_n. For independent partial shear hardening, require a lift of the selected shear rows preserving the other shear rows; this follows by restricting a full product-range right inverse if available. With redundant rows one may instead treat the whole shear range and compress its positive stiffness matrix to Z_t. No G-null requirement is needed for this driven problem. This is the physical pure-membrane lift when available; it must be checked with actual supports and footprints.
+
+Fix arbitrary other multipliers, including exact hard constraints, and b in B_S. Let A0=I_X plus their finite spring energies; the lift is invisible to all these ports. Write any feasible field uniquely as u=h+J_t p with h in H intersect X intersect ker C_t, p=C_tu. Lineality proves this bijection without changing contact. Put l0(h)=2<b,h>-A0[h], R(h)=J_t^*(b-h), M_t=J_t^*J_t. For any positive definite shear stiffness K on Z_t, exact maximization in p gives
+$$
+\boxed{
+p_*=(K+M_t)^{-1}R(h),\qquad
+J_{\rm soft}=\max_h[l_0(h)+R(h)^T(K+M_t)^{-1}R(h)].
+}\tag{G520a}
+$$
+No approximation of the normal field is made, and all normal/shear coupling through the actual compatible full field is retained.
+
+Let h0 be the unique hard-shear driven field, R0=R(h0). Then the following sharper relative bounds hold for EVERY positive K:
+$$
+\boxed{
+R_0^T(K+M_t)^{-1}R_0\le J_{\rm soft}-J_{\rm hard}
+\le R_0^T K^{-1}R_0 .
+}\tag{G520b}
+$$
+Lower bound: test h0 in G520a. Upper bound: use strong concavity and the hard variational inequality to get l0(h0+d)-l0(h0)<=-A0[d]<=-||d||². Keep the p variable before maximization; the remaining work is bounded by
+$$
+2 R_0^T p-p^T K p-\|d+J_t p\|^2
+\le R_0^T K^{-1}R_0 .
+$$
+This proves the upper bound without a small parameter or an eigenmode gap. Since A0[h0]=<b,h0> and A0>=I, ||b-h0||²<=||b||², hence ||R0||<=M||J_t||. With k_min the least eigenvalue of K,
+$$
+\boxed{
+\frac{R_0^T K^{-1}R_0}{1+\|J_t\|^2/k_{\min}}
+\le J_{\rm soft}-J_{\rm hard}\le R_0^T K^{-1}R_0 .
+}\tag{G520c}
+$$
+In particular for K=k_t I the exact leading coefficient is ||R0||², the absolute error is <=M²||J_t||^4/k_t² and the relative error is uniformly O(k_t^-1), independently of normal stiffness, including hard normal and arbitrary b. If R0=0 the deficit is exactly zero at every positive K. The actual driven shear force f_t=Kp equals J_t^*(b-u) by two-sided lineality stationarity; strong concavity at the soft optimizer gives ||u-h0||²<=J_soft-J_hard, so f_t->R0 uniformly as k_min->infinity. For scalar hardening G517 identifies R0 as the minimum-norm hard multiplier (in the chosen range). No extra rotational, frictional or nonlinear screw law is introduced.
+
+For the uniform cap with one normal and one shear group define T_n(L) as the supremum of the normal-only gaps at k_n=L and k_n=infinity, with arbitrary fixed shear k_t>=1 or infinity and b in B_S. Under the lift hypothesis
+$$
+\boxed{T_n(L)\le T(L)\le T_n(L)+M^2\|J_t\|^2/L.}\tag{G520d}
+$$
+Use G519a and harden normal first, then shear; the normal comparison is bounded by T_n and the shear comparison by G520b. With several independent normal groups define T_n with all nonempty subsets thereof; several shear groups obey the same bound if the full product-range lift permits independent partial lifts of norm at most ||J_t||. This separates the cap problem into the unresolved normal contact regularity and an explicit inverse shear correction, at fixed layout. It is a theorem about driven supports; a physical buckling-load shear coefficient still follows its own G478/G495 hypotheses.
+
+## 239. No universal cap-free multi-parameter field count (G521; stage 916)
+
+G515's cap-independent retained count for one stiffness parameter cannot in general be extended to several independently varying groups using ONLY the forcing radius, effective spectral rank, number of groups and tolerance. The following exact counterexample gives a lower bound on ANY true feasible-field list (not merely ordered rectangles). It is an abstract closed convex cone, not a physical plate equilibrium or a claim of a shear-dependent frictionless gap.
+
+Use V=R^5 with coordinates (x1,x2,y,z,h), B=I, R=0, G[u]=y²+z²/4. For a>2 let
+$$
+H_a=\{x_1,x_2\ge0,\ y^2\le a^2 x_1x_2,\ z,h\in\mathbb R\}.
+$$
+This is closed convex: it is the inverse image of the 2-by-2 PSD cone with offdiagonal y/a, times two free directions. Choose normal groups C1=x1,C2=x2 and a simple shear group Ct=h. The latter has a unit contact-lineality right inverse and is retained (the optimizing shear field in this example is zero). One may omit h to get the abstract two-group obstruction. All ports have norm one, joint coercivity constant at least one, simultaneous hard load d=4, and S=4 gives D_S=4G with M=2 and rank r=2, independent of a. For fixed finite k1,k2 and arbitrary shear, put K_i=1+k_i. At given y, the exact minimum port-plus-reference work in x1,x2 is
+$$
+\min_{x_1x_2\ge y^2/a^2}(K_1x_1^2+K_2x_2^2)
+=2\sqrt{K_1 K_2}\,y^2/a^2.
+$$
+This is AM-GM with equality at x1x2=y²/a² and K1 x1²=K2 x2². Hence
+$$
+\boxed{
+\lambda(k_1,k_2,k_t)=\min(1+2\sqrt{K_1K_2}/a^2,4),\qquad
+I_H(1,k)=\max((1+2\sqrt{K_1K_2}/a^2)^{-1},1/4).
+}\tag{G521a}
+$$
+The quotient splits by y,z and the nonnegative h work; each pure branch is feasible. On the exact transition K1 K2=a^4/4, for 2<=K1<=a^4/8, both finite multipliers are >=1 and I_H(1,k)=1/2, lambda=2. Fix any shear multiplier >=1. Suppose a finite true feasible trial list approximates I_H from below to absolute epsilon in (0,1/4) uniformly along this transition. A trial covering any point must have y nonzero, since with y=0 its quotient is <=1/4. Its squared normal ratios A=x1²/y², B=x2²/y² obey AB>=a^-4. Write q=1/2-epsilon and T_eps=q^-1-1>1. The trial's quotient >=q requires
+$$
+K_1 A+K_2 B\le T_\epsilon,
+$$
+since the omitted z contribution on the energy side has coefficient q-1/4>0 and the shear work is nonnegative. With K2=a^4/(4K1), the product of the two terms is >=1/4. Therefore
+$$
+l_\epsilon\le K_1 A\le u_\epsilon,\qquad
+l_\epsilon=\frac{T_\epsilon-\sqrt{T_\epsilon^2-1}}2,\quad
+u_\epsilon=\frac{T_\epsilon+\sqrt{T_\epsilon^2-1}}2 .
+$$
+This follows by t+1/(4t)<=T_eps. Each FIXED trial can thus cover at most log(u_eps/l_eps) length in the coordinate log K1, regardless of its other components and normalization. Covering the entire interval from log 2 to log(a^4/8) requires
+$$
+\boxed{
+N_{\rm fields}\ge
+\left\lceil\frac{\log(a^4/16)}
+{\log(u_\epsilon/l_\epsilon)}\right\rceil .
+}\tag{G521b}
+$$
+For any fixed epsilon this diverges as a->infinity while M,r,m,c and all port norms remain fixed. The conclusion also applies to any G509/G516 lower-index list and in particular any ordered-cell method based on such trials. It does not prohibit cap-independent counts involving additional quantitative cone geometry or a specific physical class, nor does it establish a lower bound on arbitrary alternative nonlinear representations (G521a itself is elementary). The shear-lift variant with two independent normal groups shows that even a perfectly regular simple shear law does not remove the multi-parameter obstruction. The example is not a varying physical screw layout or a claim that the actual two-sheet reference has this cone.
+
+## 240. Scope after G521 (stage 916)
+
+G517 identifies the exact driven inverse coefficient and hard force attainment/selection; G518 gives the exact force-radius transforms and sharp reciprocal power law; G519 identifies the uniform cap as the supremum of mixed-slice gaps and proves exact uniform inverse and limsup coefficients without an invalid minimax interchange. G520 gives exact relative shear shorting and cap separation under a checked contact-lineality lift. G521 proves the absence of a universal multi-parameter true-field cardinality bound based only on tolerance, compact spectral rank/radius, group count and port norms, even with a free linear shear channel. These are fixed-layout abstract driven-support results with an explicit counterexample, not proof of actual normal pressure finiteness or a sharp physical load exponent. The physical reference cap, contact-series feasible recovery, geometry-dependent multi-parameter counts, moving physical screws and design-dependent prestress remain separate. Exact symbolic checks executed locally; no full regression, FE, experiments, independent continuum audit or journal theorem change.
