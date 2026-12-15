@@ -1139,3 +1139,7 @@ G455–G460 (stage 855): pointwise graph Hessian relaxation for coupled anisotro
 ## 53. Load-dependent shear shorting and pressure-tail spectral theory (G478–G482)
 
 [Normal–shear §§189–193](GENERAL_NORMAL_SHEAR_SATURATION.md) extends exact shear shorting to contact-lineality lifts with nonzero geometric work; gives the full constant matrix quartic fundamental kernel and pressure-tail/Hessian growth equivalence; replaces the global secant-gap condition with a local clamped hard-replacement pressure condition; and proves matching conditional normal and joint shear powers without homogeneous blow-up. The replacement-family uniform upper tail and actual hard-field lower tail remain physical hypotheses, not established for the reference. The global coefficient and count/placement laws remain open.
+
+## 54. Replacement pressure regularity, mixed principal coupling and sharp finite-force coefficients (G483–G486)
+
+[Normal–shear §§194–198](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes uniform conservative pressure tails on local hard replacements by energy contraction, extends pressure-growth equivalence to compatible constant mixed membrane-bending principal systems, derives the anisotropic/mixed finite-pressure leading logarithmic sign test, and proves a sharp joint maximum-over-critical-modes coefficient under uniform finite-pressure nonconcentration. No global secant gap or prescribed homogeneous tip is required. Actual sharp divergent pressure tails and finite-mass nonconcentration for the reference remain open.

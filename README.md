@@ -471,3 +471,7 @@ Stage 872: two-gap reaction-direction necessity in the one-atom class; bipartite
 ## Pressure-tail theory without global secant gap (G478–G482)
 
 Stage 877: exact load-dependent shear shorting without G-null lift, normalized matrix fundamental kernel, pressure-tail to Hessian-growth implication, local hard replacement comparison and conditional matching global normal/shear powers without an assumed homogeneous tangent. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual uniform replacement pressure tails and global hard lower tails remain to be established.
+
+## Mixed principal and finite-force spectral theory (G483–G486)
+
+Stage 881: proved conservative replacement pressure tails, compatible mixed membrane-bending Fourier Schur symbol and strain kernels, anisotropic finite-pressure sign and isolation test, and conditional sharp joint first-order normal/shear coefficient over the full hard critical set. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). The sharp actual pressure regime and count/placement laws remain open.

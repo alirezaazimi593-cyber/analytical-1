@@ -102,3 +102,7 @@ Executed python /tmp/chain_global_checks.py with SymPy; Git blob bf434dd79c06fa9
 ## Pressure-tail and local replacement checks (G478–G482)
 
 Executed python /tmp/pressure_replacement_checks.py with SymPy; Git blob e8fa79e0c10738439893fdd356a2a7e40a99d322. Output: target shear Schur, fundamental normalization, dyadic and pressure-rate identities: PASS. Checks are symbolic algebra/normalization identities, not an independent proof of distributional/continuum estimates, validation of actual hard replacement tails, or full regression. No FE or experiments.
+
+## Mixed principal and finite-pressure checks (G483–G486)
+
+Executed python /tmp/mixed_pressure_checks.py with SymPy; Git blob 859a2889a0d18350831648fa5b1d5739af5a2f1d. Output: mixed Schur, log normalization, cone force, mode competition and pressure scaling: PASS. These checks cover exact algebraic identities and illustrative finite examples, not independent validation of the continuum regularity or no-concentration hypotheses. No full regression, FE or experiments.

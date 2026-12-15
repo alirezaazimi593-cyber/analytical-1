@@ -4818,3 +4818,159 @@ $$
 This does not require G-null shear lifts, provided the actual compact local lift and lower-order assumptions of G479–G480 hold. If S_max=0 only the upper inverse-shear bound and the normal lower order are asserted; G478c refines the shear correction. For fixed budgets the crossover scales as k_t~k_n^(1-sigma) when both coefficients are positive. Exact additive leading coefficients are not inferred from order bounds.
 
 G478–G482 extend exact target-form shear elimination, derive a normalized matrix fundamental kernel and pressure-tail/full Hessian growth equivalence for the stated principal system, replace the global secant-gap hypothesis by a local clamped-replacement pressure condition, and obtain a matching conditional full-field power without a homogeneous tangent. They do NOT establish uniform sharp pressure-tail bounds for the actual replacement family, lower-tail occurrence in the free-edge reference or folded member, a sharp coefficient, an arbitrary mixed principal system or a joint count/placement law. These are distinct from the fixed-layout global-hard-field hypothesis of G477. No new empirical benchmark, design-dependent prestress, G179–G224 recovery, independent continuum audit or journal change. Only the small symbolic script was executed; no FE or full regression.
+
+
+## 194. Uniform pressure tails for local hard replacements from energy contraction (G483; stage 878)
+
+Continue G478–G482 on fixed finite interior point-normal sites with prescribed G and two linear L² footprint-averaged tangential observations. Retain the G401 coercivity/compactness hypotheses and bounded pure membrane normal-invisible contact-lineality right inverse J_t. Assume the common-chart local geometry of G417, with positive bounded coupled membrane/bending strain tensors and bounded transverse-gradient geometric work. Each local contact is a compatible gap cone, independent of membrane variations; disks are disjoint and strictly interior. For use of the vector pressure functional and G480 additionally assume the complete point-gap observation and compatible local gap lift of G475. No active region or degree of homogeneity is specified.
+
+Enlarge G480's local space Y to contain BOTH compact clamped transverse and compact H¹_0 membrane variations on these fixed disks, each corrected linearly by -J_t C_t of the raw variation. This is necessary for the coupled principal system below. On raw variations the norm is the sum of squared Hessian and symmetric-gradient norms, using fixed-domain scaled Korn and Poincare. The norm of the shear correction in the full reference space is O(R_0) times this strain norm (the observations depend on membrane L² and transverse gradient L²); for sufficiently small fixed R_0 the corrected norm is equivalent and the corrected range is closed. Uniform principal positivity and bounded lower-order geometric terms give Q_d[y]>=c_Y||y||_Y²: the raw strain energy controls the norm, the correction has O(R_0) relative norm, and geometric work is O(R_0²) for raw transverse increments. The pure membrane correction does not change the transverse gradients. All support and normal compatibility are checked on actual component fields. This is a fixed-layout small-disk argument, not uniform in shrinking port footprints or number.
+
+For any bounded family of shear-hard fields u with feasible gaps, form the unique local hard replacement h(u)=argmin Q_d on (u+Y) intersect H intersect ker C_n. Existence, boundedness and uniqueness follow exactly as G480 by a bounded compatible cutoff repair and local coercivity. The family may include normalized soft critical fields and the normalized shear-hard parts of joint soft minimizers from G478. They need not be global minimizers. For any smaller disk around a site, apply G417b,e to h itself with r=0, including the compact membrane rigid repair and restoring hard shear. The difference is in Y by construction, and preserves every hard point equality. Local minimality Q_d[h]<=Q_d[h_repaired] therefore gives the same contraction as G418, uniformly over the replacement family:
+$$
+E_{h,p}(\theta R)\le q E_{h,p}(R)+C R,\qquad
+E_{h,p}(R)\le C_\eta R^\eta,\quad
+0<\eta<\min(1,\log q/\log\theta).
+\tag{G483a}
+$$
+Here q<1 is obtained by fixing J in G417 sufficiently large; the second statement is the geometric iteration in G418. No G-normalization of h is used. G417's affine targets work for its finite polyhedral contact graphs. For a general fixed full-dimensional pointed compatible gap cone K in E=ran L with complete observation at the hard point, an alternative affine target is available: in scaled coordinates W=w(p+Ry)/R choose an affine approximant through its center with slope equal to the average gradient. The error in H² and sup norm is O(sqrt(E)). The center gap is zero, so feasibility at the opposite points +/-e_j/2 bounds the two projected gap slopes by O(sqrt(E)): for each unit dual direction their pairings are bounded in both signs by the affine error, and the dual spans E. Project the slopes onto ker L (bounded finite-dimensional right inverse), so the affine target has zero gap throughout. Its error has the same bound and center error zero. For any unobserved contact lineality use the compatible pointed quotient first. This establishes the hard r=0 repair and contraction for this more general cone without a polyhedral approximation. It does not assert such an affine repair for arbitrary spatially varying contact cones.
+
+The dyadic gradient-average argument of G420 gives, uniformly,
+$$
+\sup_{B_R}|g_i(h)|\le C R^{1+\eta/2}.
+$$
+For each compact gap test use the bounded constant compatible transverse lift and its exact pure membrane shear correction; the local principal pairing against an annular nonnegative bump in an interior cone direction has absolute value <= C R^{\eta/2-1}, and the geometric and correction pairings are O(1). The positive punctured vector measure is obtained as in G475, using local minimality on u+Y; pairing with one interior cone vector controls its total variation. Summing dyadic annuli gives
+$$
+\boxed{|\mu_{h,i}|(\{R<|x-p|<R_0/2\})\le C R^{-(1-\eta/2)}.}\tag{G483b}
+$$
+Uniform compensated point coefficients follow from bounded h and fixed cutoff tests. The compensation proof G421 applies componentwise by the weighted moment for gamma>1-eta/2. For G480's residual calculation on the enlarged space, subtract the compatible cutoff lift of chi_i g_i(u) from y=u-h, rather than multiplying arbitrary membrane corrections by chi_i; the remaining direction reaches a hard feasible field in h+Y, so its first variation is nonnegative. The local gap difference has H² norm bounded by ||y||_Y, and the rest of G475/G480 is unchanged. This establishes the G480 upper hypotheses at a conservative exponent sigma=1-eta/2 without assuming a pressure growth law. Thus d-d_t(k_n)=O(k_n^-eta/2), and G478 gives
+$$
+\boxed{0\le d-\lambda(k_n,k_t)\le C_n k_n^{-\eta/2}+C_t k_t^{-1}.}\tag{G483c}
+$$
+This reproduces G419's conservative exponent in its original class by a different comparison family, and adds a proved pressure-tail bound on that family. It is not a sharp exponent, nor a lower tail, nor a global homogeneous tangent theorem. G419 already proves a positive power on its own class; do not claim priority over it. Constants are fixed-layout and may be poor. For a sharper sigma in G480 additional estimates are still necessary.
+
+## 195. Compatible mixed membrane-bending principal symbol and compensated strain kernel (G484; stage 879)
+
+Consider a common interior chart with constant real positive definite constitutive tensor on the full membrane and bending strains, including their cross terms. No equal-sheet or proportional bending assumption. Membrane amplitudes v are finite vectors in W_m and transverse amplitudes w in W_b; retain all actual supports and rigid modes globally. The whole-plane principal Fourier symbol has the Hermitian block form
+$$
+\mathscr A(\xi)=
+\begin{pmatrix}A(\xi)&B_3(\xi)\\B_3(\xi)^*&D_4(\xi)\end{pmatrix}
+$$
+with real symmetric even blocks of degrees 2 and 4, respectively, and purely imaginary odd block B_3 of degree 3 (from i xi and -xi tensor xi in the strain maps). Positivity and the Fourier Korn inequality imply
+$$
+\mathscr A(\xi)\succeq c\,\operatorname{diag}(|\xi|^2 I_m,|\xi|^4 I_b),\quad \xi\ne0 .
+$$
+Eliminating the actual membrane amplitudes at each frequency yields the EXACT compatible principal Schur symbol and response
+$$
+\boxed{P_c=D_4-B_3^*A^{-1}B_3,\qquad
+\widehat w=P_c^{-1}\widehat q,\quad
+\widehat v=-A^{-1}B_3 P_c^{-1}\widehat q}\tag{G484a}
+$$
+for zero membrane forcing and transverse forcing q. P_c is a smooth real symmetric even homogeneous symbol of degree 4 with P_c>=c|xi|^4 I. It is generally rational. This is a Fourier reduction, NOT a local fourth-order differential equation with an arbitrary pointwise condensed constitutive tensor, and not a finite-domain Green inverse. It differs from finite screw shear elimination G462/G478, which is still applied to the actual observations.
+
+The transverse inverse kernel has exactly the ridge expression G479a with P_c replacing P, as a tempered inverse Fourier kernel away from zero frequency:
+$$
+\boxed{\mathcal E_c(x)=\frac1{8\pi^2}\int_{\mathbb S^1}
+(x\cdot\omega)^2\log|x\cdot\omega|\,P_c(\omega)^{-1}d\omega.}\tag{G484b}
+$$
+The Fourier calculation of G479 applies because the angular weight is smooth and even; for a rational symbol do not assert an unqualified distributional product at xi=0. For the response of each membrane derivative to q, the multiplier
+$$
+M_j(\xi)=-i\xi_j A^{-1}B_3 P_c^{-1}
+$$
+is real even of degree -2. More generally any real even smooth matrix multiplier M of degree -2 has the inverse kernel (off zero frequency)
+$$
+\boxed{\mathcal L_M(x)=-\frac1{4\pi^2}\int_{\mathbb S^1}\log|x\cdot\omega|\,M(\omega)d\omega.}\tag{G484c}
+$$
+Indeed the one-dimensional transform of log is -pi/|tau| off zero and the transverse delta contributes 2pi; the two angular directions contribute 2/|xi|. These kernels and the transverse Hessian of E_c have the form constant matrix times log r plus a smooth angular matrix. Rotation of the angular integrals differentiates the smooth weights, proving |grad kernel|<=C/r. Thus the near/far translation estimates of G479 hold for the entire strain response.
+
+Here is a precise local consequence that avoids any zero-frequency ambiguity. Suppose the actual full mixed differential system has local sources
+$$
+\mathscr A(D)(v,w)^T=
+\binom{f_m}{q+\operatorname{div}b_w+f_w},\qquad
+q=A_0\delta_0+\int(\delta_y-\delta_0)d\nu(y),
+\tag{G484d}
+$$
+with uniformly bounded L² f_m,b_w,f_w, bounded A_0 and a truncated vector pressure satisfying the G479 tail O(R^-sigma), 0<sigma<1. Here notation A(D) uses the Fourier symbol (derivatives with their i factors). For physical equilibrium on parallel common charts, membrane stationarity with compact membrane variations and exact finite shear lift gives an L² body force (fixed L² footprint membrane observations), while bounded transverse-gradient work and slope-averaged shear give L² lower-order transverse divergence forces. This also applies to the enlarged replacement minimization G483: for a raw test, the shear correction pairs with the fixed residual, producing a finite linear combination of footprint functionals. Require actual bounded residual and lift; additional membrane-gradient geometric terms are NOT automatically L² body forces and are outside this source hypothesis. Constant principal coefficients and a fixed compatible contact map are assumed on the patch.
+
+Localize the sources by cutoffs in a larger disk, using the compensated representation for q, and apply the full block inverse with a smooth high-frequency cutoff vanishing near zero and equal to one for large |xi|. The highpass inverse applied to q (compact H^-2 source by the weighted moment), f_m and f_w+div b_w gives bounded H¹ membrane and H² transverse norms, by the homogeneous degrees of its blocks (-2,-3,-4). Its equation differs from the original localized sources by a smooth low-frequency term with bounded derivatives on compact sets. The difference from the actual field on the inner disk is smooth: multiply the coupled differential equation by the polynomial adjugate of the full symbol; its determinant is a scalar elliptic homogeneous polynomial of degree 2 dim W_m+4 dim W_b, so ordinary interior elliptic regularity applies to each component. The resulting interior derivative bounds are uniform on smaller fixed disks for bounded field norms and smooth source bounds. Highpass strain kernels differ from the displayed log kernels by smooth low-frequency corrections locally.
+
+For f_m and div b_w the strain multipliers are imaginary odd of degree -1. Every such multiplier m can be written sum_j i xi_j m_j with m_j=-i xi_j m/|xi|² real even of degree -2. Thus their kernels are derivatives of G484c, bounded by C/r locally up to smooth terms. For f_w the strain kernels have degree -2 multipliers. Young's inequality near B_2R and the far Cauchy–Schwarz argument of G479 give O(R sqrt(1+|log R|)) for degree -1 terms and O(R) for degree -2 L² terms. The compensated pressure uses the same dyadic near/far estimates as G479, and the point source contributes O(R(1+|log R|)). Consequently
+$$
+\boxed{\|\nabla v\|_{L^2(B_R)}+\|D^2w\|_{L^2(B_R)}
+\le C R^{1-\sigma}.}\tag{G484e}
+$$
+This is a full mixed principal strain estimate from pressure tails, not merely an effective transverse estimate. Conversely the annular positive dual test of G483 gives the tail bound from this growth when the physical compatible local pressure/lift hypotheses hold. Together with G480 on the enlarged locally coercive space, this extends the pressure-based upper order to this constant mixed principal class; G481's lower trial is unchanged (its coupled energy is O(R^-2)). No unrestricted mixed-order homogeneous contact classification or actual sharp pressure exponent is proved here.
+
+## 196. Anisotropic and mixed finite-pressure point singularity and sign test (G485; stage 880)
+
+Under G484's source hypotheses replace q by a locally finite signed transverse vector measure with atom a at the origin and atomless remainder. Define the positive matrix for each unit direction e,
+$$
+\mathsf A(e)=\frac1{8\pi^2}\int_{\mathbb S^1}(e\cdot\omega)^2P_c(\omega)^{-1}d\omega\succ0 .
+$$
+For uncoupled principal bending use P in place of P_c. The ridge formula gives E_c(re)=r² log r A(e)+r² B(e), with smooth angular B. Its gradient is continuous at zero and the Hessian is logarithmic plus smooth angular part. As in G426, the atomless measure potential has first-order Taylor remainder o(r²|log r|): split the source at a fixed small radius epsilon, use the uniform kernel Taylor bound C r²(1+|log r|) near and C_epsilon r² far, then send epsilon->0 using the zero atom. For the L² membrane forcing and transverse divergence forcing the highpass transverse multipliers have degree -3. Cauchy–Schwarz in Fourier space bounds the first-order Taylor remainder by C times
+$$
+\left(\int_{|\xi|\ge1}|e^{i\xi\cdot x}-1-i\xi\cdot x|^2|\xi|^{-6}d\xi\right)^{1/2}
+=O(r²\sqrt{1+|\log r|}).
+$$
+Split at |xi|=1/r and use respectively the quadratic and linear exponential remainder bounds. The degree -4 L² transverse forcing has at most the same bound. The gradients exist continuously by integrability of the differentiated kernels against L² (or the same highpass Fourier Cauchy–Schwarz estimate). Smooth corrections have O(r²) remainder. We obtain the actual first-order derivative and uniform directional expansion
+$$
+\boxed{w(re)=w(0)+r\nabla w(0)e+r²\log r\,\mathsf A(e)a+o(r²|\log r|).}\tag{G485a}
+$$
+No point slope observation is introduced. Positivity of A(e) is strict because P_c^-1 is positive and (e dot omega)^2 is nonzero on positive angular measure. This extends G426 to full constant anisotropic/mixed principal systems under the explicit source hypothesis.
+
+Let g=Lw be actual compatible gaps and K a fixed full-dimensional pointed cone in E=ran L, and suppose all gaps are hard-pinned to zero at the site, with finite punctured dual pressure, represented by L^T(mu-F delta_0) using zero pressure atom at the site. Then the derivative of g vanishes by cone feasibility in both spatial directions. Setting a=-L^T F gives
+$$
+\boxed{g(re)=r²\log(1/r)\,L\mathsf A(e)L^T F+o(r²\log(1/r)).}\tag{G485b}
+$$
+Hence L A(e)L^T F must belong to K for every e. If it lies in int K for all e, compactness of the circle gives a strictly interior gap in a punctured disk and hence zero local pressure there. In the scalar gap case F>=0, and F>0 isolates contact, for any such anisotropic or mixed principal symbol. This does not imply finite pressure in the first place. For general vector K the displayed family of cone inequalities is the exact necessary leading-log sign test, not a componentwise sign theorem for F.
+
+At an ordinary soft contact point with no installed point force, a positive dual pressure atom F!=0 would give a=L^T F. Complementarity F^T g(0)=0 and nonnegativity F^Tg>=0 imply that its first derivative vanishes. The leading log term in this scalar pairing is r² log r F^T L A(e)L^T F<0, impossible since L maps onto E. Thus the soft pressure has no such atom, including at a site whose entire normal point force is zero. At an installed multi-gap site with nonzero other point forces cancellation is possible in the pairing, so this argument does NOT exclude every atom there. No no-concentration conclusion for varying soft or replacement fields follows from fixed-field atomlessness.
+
+## 197. Finite-mass local replacement force bound and sharp joint coefficient (G486; stage 881)
+
+Return to G480/G483 with fixed disjoint interior sites, all relevant gap values controlled, compatible local cutoff lifts, coercive local Y, G401 and G478. At site i write the weighted normal stack as N_i g_i(p_i), with N_i injective on the retained compatible gap space E_i, and g_i in K_i. The point stacks at distinct sites are independent observations (redundant rows at each site allowed). Retain the full field G, including possible nonzero geometric work of the shear lift as in G478. For each hard replacement h assume finite punctured dual pressure on the fixed cutoff supports, so its exact local functional is
+$$
+T_{h,i}(\varphi)=\int\varphi^T d\mu_{h,i}-F_{h,i}^T\varphi(p_i),\quad
+F_{h,i}=\int\chi_i\,d\mu_{h,i}-T_{h,i}(\chi_i\,\cdot).
+$$
+The last expression denotes the vector representing the functional on constant vectors times chi_i. Define the force functional on the compatible cone
+$$
+\boxed{\mathcal L_i(F)=\max_{q\in K_i}(2F^Tq-\|N_iq\|²)
+=\|\Pi_{N_i K_i}((N_i^\dagger)^T F)\|².}\tag{G486a}
+$$
+Proof: injectivity and finite dimension make N_i K_i closed; complete the Euclidean square and use the orthogonal cone decomposition (N_i^\dagger is the left Moore–Penrose inverse on its range). This is an evaluated projection formula, not a claim that arbitrary nonpolyhedral cone projection is elementary. For a scalar gap with weight a_i, L_i=(F^+)²/a_i.
+
+Write u=h+y for the actual normalized shear-hard input of the replacement. Subtract the compatible lift of chi_i g_i(u) from y; the remainder reaches a hard admissible field in h+Y, so its pairing with Q_d h is nonnegative. Each removed test has nonnegative pressure work, thus Q_d(h,y)>=-sum F_{h,i}^T g_i(u)(p_i). Since Q_d[h]>=0 and Q_d[y]>=c_Y||y||², obtain the exact upper inequality
+$$
+\boxed{-Q_d[u]-k_n\|C_nu\|²
+\le k_n^{-1}\sum_i\mathcal L_i(F_{h,i})-c_Y\|y\|_Y².}\tag{G486b}
+$$
+This gives inverse normal hardening WITHOUT a global spectral gap if the effective replacement forces are uniformly bounded. Uniform finite total pressure on the fixed cutoff supports is sufficient, by bounded cutoff work. This is the finite-mass endpoint missed by the strictly 0<sigma<1 power argument: no logarithmic loss is needed. It is not deduced from finite pressure of a single hard critical field.
+
+For the sharp coefficient assume ambient coercivity modulo finite-rank stabilization as in G476 (on the hard-shear linear space; no secant gap), and uniformly vanishing pressure mass near the sites on the replacement family AND the global normalized simultaneous hard critical set Z:
+$$
+\lim_{\epsilon\downarrow0}\sup_h|\mu_{h,i}|(0<|x-p_i|<\epsilon)=0
+$$
+with uniformly bounded mass on fixed cutoff supports. Include in the replacement family the normalized shear-hard parts of all joint soft minimizers for min(k_n,k_t)->infty, as well as shear-hard normal-soft minimizers; all are bounded, their G normalization is possible by G478, and their unrelaxed E_n tends to d. This condition is a no-concentration hypothesis, not a consequence of fixed-field finite mass or atomlessness.
+
+We prove the needed convergence rather than assume it. Compact G, bounded energies and ambient coercivity modulo finite rank imply any such u_j has a strong subsequence converging to z in Z, by the argument of G476 (B[u_j]->d, normal ports vanish). For its local replacement h_j choose the hard comparison field u_j plus the raw compact cutoff chi_i(z-u_j) in both fields and its shear correction, on each disk. This interpolates feasible gaps and pins the point to the hard value; it belongs to u_j+Y, and tends strongly to z by boundedness of fixed cutoffs and lift. Call it h_j^0. Strong convexity and local minimality give c_Y||h_j-h_j^0||_Y²<=Q_d[h_j^0]-Q_d[h_j]<=Q_d[h_j^0]->0. Therefore h_j->z strongly, regardless of global secant degeneracy. Local functionals converge in dual norm on fixed lifted test spaces; positivity and a fixed compact bump bound pressure masses away from the point and give weak measure convergence there. Uniform vanishing mass at the point now implies int chi_i dmu_{h_j,i}->int chi_i dmu_{z,i}. Hence F_{h_j,i}->F_{z,i}. The same argument for sequences in Z shows continuity of F_z on its strongly compact set under the stated uniform no-concentration condition.
+
+Define L_n(z)=sum_i L_i(F_{z,i}) and S(z)=||J_t^*Q_d z||² as in G478, continuous on Z. Using G478a at a normalized shear-hard part u of a joint critical field gives the exact deficit identity
+$$
+d-\lambda=-Q_d[u]-k_n||C_nu||²+
+R_\lambda(u)^T(k_t I+M_\lambda)^{-1}R_\lambda(u).
+$$
+Uniform boundedness and lambda->d give the last term k_t^-1 S(z)+o(k_t^-1) along any strong subsequence u->z. Apply G486b and force convergence; the resulting upper estimate is L_n(z)/k_n+S(z)/k_t+o(k_n^-1+k_t^-1). A subsequence contradiction gives the upper bound uniformly in relative speeds with the maximum over Z.
+
+For the reverse fix any z in Z and desired point gaps q_i in K_i. Choose nonnegative cone-valued compact shrinking bumps q_i psi_i of these heights, lifted compatibly and with shear cancelled. Denote the fixed resulting direction v_epsilon. Its pressure work tends to zero as epsilon->0 by finite punctured mass, so Q_d(z,v_epsilon)->-sum F_{z,i}^T q_i. Use the trial z+k_n^-1 v_epsilon-k_t^-1 J_t R_d(z). It is contact feasible (conic addition and shear lineality), its normal and shear observations have the displayed scaling, and its G normalization tends to one. For each fixed epsilon the self and cross work of Q_d on the increment is O_epsilon((1/k_n+1/k_t)^2). Expand the quotient to first order, then let epsilon->0 and optimize q_i by G486a. To show uniform joint asymptotic, along any sequence pass to a subsequence on which (1/k_n)/(1/k_n+1/k_t) converges; maximize the corresponding weighted continuous functional on Z, choose that fixed z and its fixed optimal q_i, and use the above trial. Compactness of Z makes the maximum continuous in the weight. This establishes
+$$
+\boxed{
+d-\lambda(k_n,k_t)=
+\max_{z\in Z}\left\{\frac{L_n(z)}{k_n}+\frac{S(z)}{k_t}\right\}
++o(k_n^{-1}+k_t^{-1}).}\tag{G486c}
+$$
+This includes the already-hard-shear slice by omitting the shear term. It proves a SHARP conditional global coefficient in the finite-force nonconcentration class, without an isolated critical mode, homogeneous tip or global secant gap. In general the maximum of the sum is not the sum of separate maxima; the same hard field must provide both coefficients. If both maxima vanish this gives only a little-o bound, not finite attainment. For scalar locally constant anisotropic/mixed gaps under G485, finite hard F_z>=0 so the positive part can be dropped. Uniformity here is fixed layout, not across changing site count or geometry.
+
+## 198. Scope after G486 (stage 881)
+
+G483 supplies conservative uniform replacement pressure tails from the existing G417 energy contraction (and its hard complete-gap cone extension), without prescribing a pressure exponent or global secant gap. G484 keeps full mixed principal membrane-bending coupling through a compatible Fourier Schur symbol and log strain kernels; its pressure-growth implication assumes the stated actual lower-order source form. G485 extends finite-mass leading-log sign and isolation/ordinary atomlessness to this class. G486 proves a finite-force upper bound and a sharp joint maximum-over-modes coefficient conditional on uniform finite mass and nonconcentration on the replacement family and hard critical set. It does not establish those sharper conditions for the two-plate free-edge reference or folded member, prove the actual sharp divergent pressure exponent, classify all mixed homogeneous tips, give count-uniform placement or design-dependent prestress, recover G179–G224 or complete independent continuum audit. Actual positive interior clearances and linear averaged screw shear are unchanged. No journal theorem is altered. Only the small exact symbolic script was executed; no FE, full regression or experiment.
