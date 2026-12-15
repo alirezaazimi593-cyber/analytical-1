@@ -503,3 +503,7 @@ Stages 907–911: ordered stiffness cells with quadratic forcing-net error; expl
 ## Exact driven cap laws and multi-parameter field-count obstruction (G517–G521)
 
 Stages 912–916: exact hard multiplier inverse coefficient, reciprocal force-radius law, sharp uniform mixed-slice cap coefficient and limsup transform, relative shear shorting and cap separation, and a lower bound proving that universal cap-free multi-parameter true-field counts cannot depend only on spectral rank/radius and tolerance. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#235-exact-driven-inverse-saturation-coefficient-and-multiplier-selection-g517-stage-912) · [Exact checks](verification/driven_cap_checks.py). Physical sharp normal cap and geometry-dependent counts remain open.
+
+## Physical driven cap and sharp spectral-to-load conversion (G522–G527)
+
+Stages 917–922: physical driven-field energy contraction and positive normal cap rate, explicit joint cap/count and dual defect bound, general near-active moving-forcing load conversion, sharp uniform-profile coefficient, and a competing-mode example showing different index and physical load selectors. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#241-physical-driven-field-energy-contraction-under-lower-order-forcing-g522-stage-917) · [Exact checks](verification/physical_cap_bridge_checks.py). Fixed compatible parallel disks and a checked linear shear lift are required for the physical cap; the conversion is general. Sharp physical profile remains open.

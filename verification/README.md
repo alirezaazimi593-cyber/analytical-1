@@ -109,3 +109,7 @@ Run `python verification/constructive_cover_checks.py` (SymPy, assertions enable
 ## G517–G521 driven-cap identities
 
 Run `python verification/driven_cap_checks.py` (SymPy, assertions enabled). Checks scalar dual coefficient, reciprocal power transforms, two-channel shear square, exact coupled-cone transition and log-coverage roots. Not a continuum contact solver, numerical complexity benchmark or physical validation.
+
+## G522–G527 physical-cap and load-bridge identities
+
+Run `python verification/physical_cap_bridge_checks.py` (SymPy, assertions enabled). Checks Young absorption, normal scalar optimum/exponent, reciprocal force-radius coefficient, and exact two-block index and physical load selection. Not a continuum contact solver, numerical physical specimen evaluation or independent proof of the local repair hypotheses.

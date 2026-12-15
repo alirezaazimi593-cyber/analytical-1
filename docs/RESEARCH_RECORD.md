@@ -257,3 +257,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G517–G521 (stages 912–916)
 
 [Normal–shear §§235–240](GENERAL_NORMAL_SHEAR_SATURATION.md): exact driven inverse coefficient, force-radius reciprocal laws, sharp uniform cap criteria, relative shear cap separation and a multi-parameter field-count impossibility result. Exact algebra checks executed; physical sharp normal cap/pressure and geometry-dependent counts remain open.
+
+## G522–G527 (stages 917–922)
+
+[Normal–shear §§241–247](GENERAL_NORMAL_SHEAR_SATURATION.md): lower-order driven energy contraction, positive physical normal cap, joint cap/count and dual-radius estimates, general near-active moving-forcing load conversion, uniform-profile coefficient and exact competing-mode counterexample. Exact algebra checks executed; sharp physical profile and physical constant evaluation remain open.

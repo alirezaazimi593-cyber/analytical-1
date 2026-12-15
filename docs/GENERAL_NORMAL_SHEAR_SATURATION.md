@@ -6004,3 +6004,157 @@ For any fixed epsilon this diverges as a->infinity while M,r,m,c and all port no
 ## 240. Scope after G521 (stage 916)
 
 G517 identifies the exact driven inverse coefficient and hard force attainment/selection; G518 gives the exact force-radius transforms and sharp reciprocal power law; G519 identifies the uniform cap as the supremum of mixed-slice gaps and proves exact uniform inverse and limsup coefficients without an invalid minimax interchange. G520 gives exact relative shear shorting and cap separation under a checked contact-lineality lift. G521 proves the absence of a universal multi-parameter true-field cardinality bound based only on tolerance, compact spectral rank/radius, group count and port norms, even with a free linear shear channel. These are fixed-layout abstract driven-support results with an explicit counterexample, not proof of actual normal pressure finiteness or a sharp physical load exponent. The physical reference cap, contact-series feasible recovery, geometry-dependent multi-parameter counts, moving physical screws and design-dependent prestress remain separate. Exact symbolic checks executed locally; no full regression, FE, experiments, independent continuum audit or journal theorem change.
+
+
+## 241. Physical driven-field energy contraction under lower-order forcing (G522; stage 917)
+
+Use G417's fixed parallel local panel-network class, not an assumed contact region or a modal ansatz. Each distinct interior normal site has a fixed disjoint disk in every participating panel, with a constant local gap graph of inequalities w_i-w_j>=0. All normal rows at a site are repaired together; take one common normal multiplier with fixed positive base weights. The same argument applies to a subset only if the compatible affine repair can preserve every other installed observation, including redundant hard rows; this is not automatic. Supports admit the local variations of G417. Both longitudinal edges of the reference pair remain free; all physical normal pins strictly interior. Uniform positive bounded measurable local coupled membrane/bending constitutive laws are allowed. Retain the G407 contact-lineality, normal-invisible bounded shear lift for the entire simple averaged linear shear map, with fixed L² footprint kernels in membrane displacement and transverse slopes. The correction restores ALL shear observations exactly, so their independent finite or infinite stiffnesses are immaterial to the comparison. No G-null lift is needed for the driven estimates here.
+
+Choose a positive reference E0=B+R0 with R0 a finite-rank nonnegative lower-order form controlling ker B. For example when the elastic kernel is finite-dimensional and B has its stated gap off that kernel, take squared L² moments against an L²-orthonormal basis of ker B on the full collection of fields. This form is positive on the kernel and bounded by the squared product L² norm; the usual finite-rank coercivity contradiction proves E0 equivalent to the energy norm. Keep all mechanically legitimate relative rigid fields. R is the Riesz operator of R0 in E0, so B=I-R; the correction is subtracted exactly in the stability index. Define the lower-order norm
+$$
+\|u\|_{\rm lo}^2=\sum_i(\|v_i\|_{L^2}^2+\|w_i\|_{H^1}^2).
+$$
+For prescribed bounded nonnegative transverse-gradient geometric work G, 0<=s<=S and b in B_S={D_S^(1/2)z:||z||<=1}, D_S=R+SG, we have
+$$
+|\langle b,\zeta\rangle_{E0}|\le \sqrt{R_0[\zeta]+S G[\zeta]}
+\le C_S\|\zeta\|_{\rm lo}.
+\tag{G522a}
+$$
+This explains why a lower-order reference correction matters for this particular physical cap estimate. It is not a requirement of the abstract spectral theorem. More generally the proof works for any forcing family with the last inequality and a common bounded E0 norm.
+
+Let u be the unique driven maximizer at b, finite normal k>=1, and arbitrary fixed shear multipliers (also exact hard). In the hard-normal case take all pins exact and r_p=0. Scaling stationarity gives A[u]=<b,u>, hence ||u||_{E0}<=||b||<=M, where M=sqrt(||D_S||). Let E_p(R) denote the actual sum of elastic strain energies on the local disk; r_p is the norm of the weighted normal observations at p. The proof of G417 is local: its affine center error depends only on r_p, not on remote observations. Use the same fixed double-log cutoff parameter J and core radius theta of G417. The lower-order bound BEFORE restoring shear is C_J(R sqrt(E_p(R))+r_p), by the first inequality in G417d (do not replace sqrt(E_p(R)) by a constant). The shear lift has norm bounded by the same quantity and preserves all normal rows. On r_p<=R<=R0_disk the repaired fields are uniformly bounded in energy. Thus the additional elastic change from the lift, the difference of R0 works, and the linear forcing work are each at most a fixed constant times R sqrt(E_p(R))+r_p. For R0 this follows by polarizing the bounded lower-order quadratic form; for the forcing use G522a. By G417c, the full repaired field h satisfies
+$$
+E_0[h]-E_0[u]+2\langle b,u-h\rangle
+\le -E_p(\theta R)+C J^{-2} E_p(R)
++C_J(r_p^2/R^2+R\sqrt{E_p(R)}+r_p).
+$$
+All other normal rows and all shear observations remain unchanged. Since u maximizes the full driven objective, the left side minus k r_p² is nonnegative (omit that term at a hard pin, where r_p=0). Choose J once sufficiently large, then use Young's inequality on R sqrt(E_p(R)) and r_p<=(R²+r_p²/R²)/2. In particular one can arrange q=1/2 by choosing the Young coefficient <=1/4 and C/J²<=1/4. This proves
+$$
+\boxed{E_p(\theta R)+k r_p^2
+\le q E_p(R)+C(R^2+r_p^2/R^2),\quad r_p\le R\le R0_{\rm disk}.}\tag{G522b}
+$$
+The exact hard-normal convention is zero for the penalty term. Constants depend on the fixed geometry/materials/lift/forcing cap and chosen cutoff, not on k or any shear stiffness. Discard the penalty to iterate on R_j=theta^j R0_disk as in G418. For every fixed 0<eta<min(2,log(q)/log(theta)), sum the geometric series (q<theta^eta) and use monotonicity of E_p between adjacent radii. The result is
+$$
+\boxed{E_p(R)\le C(R^\eta+r_p^2/R^2),\qquad r_p\le R\le R0_{\rm disk}.}\tag{G522c}
+$$
+No quantitative numerical value or sharpness of eta is asserted. In particular the improved R² forcing remainder does not imply that eta is close to 2, because theta can be extremely small. These estimates exploit actual driven minimization; G502 excludes a uniform strong H² metric repair on all bounded fields. The local construction does not cover a pin on an edge or seam, arbitrary inclined gaps, or a graph changing inside the disk.
+
+## 242. Positive-power physical normal driven cap and sharp scalar optimization (G523; stage 918)
+
+Retain G522 with one common normal group. Put r=||C_n u|| for the actual driven soft optimizer. Since A[u]=<b,u><=M², r<=M/sqrt(k). If r=0 the optimizer is already hard and its deficit is zero. Otherwise repair all the finitely many disjoint disks with the same radius R comparable to r^{2/(2+eta)}, in fixed dimensionless scales; for sufficiently large k this obeys r<=R<=R0_disk. Use G522c at each disk with r_p<=r, G417c and the refined lower-order bound in G522; combine all local repairs and restore the original stacked shear observation with a single lift. The full h is actually feasible and hard in normal, with identical shear work. Because the number of disks is fixed, the lower-order errors sum to at most C(R sqrt(sum E_p(R))+r), absorbable into C(R²+sum E_p(R)+r²/R²). Hence
+$$
+E_0[h]-E_0[u]+2\langle b,u-h\rangle\le C(R^\eta+r^2/R^2)
+\le A r^\beta,\qquad \beta=\frac{2\eta}{2+\eta}.
+$$
+Testing h in the hard-normal driven objective and subtracting the soft objective gives
+$$
+\boxed{0\le J(b,k,k_t)-J(b,\infty,k_t)\le A r^\beta-k r^2.}\tag{G523a}
+$$
+Uniformity in b in B_S and in independently finite or hard shear multipliers follows from G522. Optimize the right side over r>=0; its maximizer is r_*=(A beta/(2k))^(1/(2-beta)) and its value is A(1-beta/2)(A beta/2)^(beta/(2-beta)) k^(-beta/(2-beta)). Therefore
+$$
+\boxed{T_n(L)\le A_n L^{-\eta/2},\qquad
+A_n=A(1-\beta/2)(A\beta/2)^{\eta/2}.}\tag{G523b}
+$$
+Increase A_n for the bounded range of L>=1 if necessary. This is a proved conservative positive-power bound on the PHYSICAL DRIVEN cap of G520d, not merely a restatement of G419's physical load bound. No finite pressure, exact hard multiplier, or fixed active contact region is assumed. From G523a,
+$$
+\boxed{\|C_nu\|\le(A/k)^{(2+\eta)/4},\qquad
+\|kC_nu\|\le A^{(2+\eta)/4}k^{(2-\eta)/4}.}\tag{G523c}
+$$
+These are virtual driven normal observations and forces. At fixed normal hard sites G522c also gives the point differentiability and vanishing-gap upper order of G420 by its scaled affine Poincare argument. Neither a sharp exponent nor individual finite contact pressure follows. In particular all constants need actual geometry and support verification; there is no bound uniform in moving count or shrinking clearance.
+
+## 243. Explicit joint cap and force-radius bound, with linear shear (G524; stage 919)
+
+Under G522–G523, assume the selected shear groups admit the G520 lift invisible to any other installed groups. For one stacked shear group this is exactly the stated lift; for independent components require the full product-range lift or the corresponding partial lift property of G520. Combining G520d with G523 yields
+$$
+\boxed{T(L)\le A_n L^{-\alpha}+A_t/L\le (A_n+A_t)L^{-\alpha},\quad
+\alpha=\eta/2\in(0,1),\quad A_t=M^2\|J_t\|^2.}\tag{G524a}
+$$
+All relative normal/shear stiffness speeds are permitted. In the G513 grid, put A_*=A_n+A_t, q_g=1+epsilon/(8M²), and choose
+$$
+n=\max\left(1,\left\lceil\frac{\log(\max(1,(8A_*/\epsilon)^{1/\alpha}))}{\log q_g}\right\rceil\right).
+$$
+Then L=q_g^n is sufficient and the retained field count is at most (1+8M/sqrt(epsilon))^r_eff (n+2)^m, with r_eff from the compact tail of D_S as in G513. For a fixed physical model this gives an explicit sufficient cap and count in terms of proved constants, rather than an unknown cap function. No minimum count or small computational cost is claimed. A finite effective bound still needs certified numerical bounds on the cutoff/material/Korn/lift constants and the spectral tail; G390 supplies an applicable geometric tail when its hypotheses hold.
+
+Extend the mixed-slice T to L>0 by G519a, increasing A_* if necessary since T<=M² for L<1. By the exact G519c transform and maximizing A_* L^-alpha-R²/L,
+$$
+\boxed{E_*(R)\le (1-\alpha)A_*(\alpha A_*)^{\alpha/(1-\alpha)}
+R^{-2\alpha/(1-\alpha)}.}\tag{G524b}
+$$
+The exponent equals 2 eta/(2-eta). This is an upper bound on the worst minimum dual defect over the physical driven contexts, not a sharp asymptotic equivalent or a finite pressure result. If the constants are known, G524a also bounds the actual spectral index excess at the hard load, but the sharp coefficient of the load cannot simply be identified with that excess. The following theorem makes the exact missing conversion explicit without requiring a unique critical mode.
+
+## 244. General moving-forcing conversion from driven support to physical buckling deficit (G525; stage 920)
+
+Return to the abstract G507/G510 model, not the local hypotheses of G522. Use arbitrary fixed bounded finite normal and simple averaged shear ports, H weakly closed convex homogeneous, B=I-R>=0, compact positive R,G (finite-rank R suffices), joint coercivity B[u]+sum_j||C_j u||²>=c||u||² on H, and finite positive simultaneous hard load d. All critical fields exist by the earlier assumptions. Let k=(k_j) tend to the all-hard corner with min_j k_j->infinity (some groups may already be hard). Write delta_k=d-lambda(k), T_k=sup_{b in B_d}(J_H(b,k)-J_H(b,infinity)); T_k->0 by G513. Denote J_H(b,k) by J_k(b) and J_H(b,infinity) by J_inf(b). A convenient factorization of the entire numerator, avoiding differentiation of a possibly singular operator square root, is
+$$
+b_s(z)=R^{1/2}z_1+\sqrt{s}\,G^{1/2}z_2,\qquad
+z=(z_1,z_2)\in\mathcal Z=\{(z_1,z_2):\|z_1\|^2+\|z_2\|^2\le1\}.
+$$
+The image of this weakly compact ball is exactly B_s: both closed convex sets have support sqrt(R[v]+sG[v]). Compactness of R,G makes b_s and its s derivative norm-continuous for weak z on a positive compact s interval. The index is I_k(s)=max_Z J_k(b_s(z)). The unique driven maximizer v_k(b) is 1-Lipschitz in b in E0 by adding the two strong monotonicity projection inequalities (the fixed installed A>=I and hard slice stay unchanged). Also J_k is differentiable in b with derivative 2v_k(b): comparison of objectives at b and b+e sandwiches the increment between 2<b increment,v_k(b)> and 2<b increment,v_k(b+e)>. The Lipschitz property gives a uniform O(||e||²) remainder. For every b in B_d,
+$$
+\|v_k(b)-v_\infty(b)\|^2\le J_k(b)-J_\infty(b)\le T_k,
+$$
+since the hard optimizer is feasible in the soft problem and its spring work is zero. Define
+$$
+g(z)=\frac{1}{\sqrt d}\langle G^{1/2}z_2,v_\infty(b_d(z))\rangle,\quad
+j_\infty(z)=J_\infty(b_d(z)).
+$$
+Taylor expansion of b_s and the preceding uniform objective estimate yield, uniformly over z and 0<=a<=d/2,
+$$
+\boxed{J_k(b_{d-a}(z))=J_k(b_d(z))-a g(z)
++O(a\sqrt{T_k}+a^2).}\tag{G525a}
+$$
+Constants are fixed-model constants, not dependent on relative hardening speeds. No differentiability of the contact active set is used.
+
+Let Z_*={z:j_inf(z)=1}. It is nonempty compact in the weak topology, because the hard index at d is one. For z in Z_*, put v=v_inf(b_d(z)). Since A_inf=I on the hard slice, scaling gives ||v||²=<b_d,v>=J_inf=1. Hard stability gives D_d[v]<=1. Cauchy–Schwarz in the product factor space shows equality throughout, so z=(R^(1/2)v,sqrt(d)G^(1/2)v) and D_d[v]=1. Therefore v is a hard critical field in reference-unit normalization, and
+$$
+\boxed{g(z)=G[v]\ge c/d>0\quad(z\in Z_*).}\tag{G525b}
+$$
+Conversely every reference-unit simultaneous hard critical field yields this active z. By compactness and continuity choose a fixed sigma>0 sufficiently small that g>=c/(2d) on Z_sigma={z:j_inf(z)>=1-sigma}. At s=lambda(k), for large k, all maximizing z are in Z_sigma: outside it J_k(b_s)<=J_inf(b_s)+T_k, and J_inf(b_s) differs uniformly from j_inf by O(delta_k); alternatively use G525a and bounded g. Since I_k(lambda)=1, define
+$$
+P_k=\max_{z\in Z_\sigma}\frac{(J_k(b_d(z))-1)_+}{g(z)}.
+$$
+The expansion G525a gives
+$$
+\boxed{|\delta_k-P_k|\le C(\delta_k\sqrt{T_k}+\delta_k^2).}\tag{G525c}
+$$
+For the upper estimate on P_k, every z has J_k(b_lambda)<=1; apply the expansion and divide by g>=c/(2d). For the lower estimate use a maximizing z at lambda (in Z_sigma); replacing the numerator by its positive part cannot decrease it. If delta_k=0 both are zero, since I_k(d)=1; otherwise P_k/delta_k->1. Thus G525c is a relative first-order conversion even if no power equivalent exists, retaining near-active directions and their different geometric works. G440a also ensures delta_k=O(T_k) (or use G525c and P_k<=2d T_k/c). The exact nonlinear minimization has not been evaluated; P_k uses driven support at the single fixed target d, rather than an unknown shifted target. This distinction is essential for general nonunique hard modes.
+
+## 245. Sharp profile transfer and inverse coefficient with competing hard modes (G526; stage 921)
+
+In G525 suppose a positive scale a_k->0 is given along any path to the all-hard corner, and a finite continuous profile P on B_d satisfies
+$$
+\sup_{b\in B_d}\left|\frac{J_k(b)-J_\infty(b)}{a_k}-P(b)\right|\longrightarrow0.
+\tag{G526a}
+$$
+The profile is necessarily nonnegative. This is a conditional sharp-profile hypothesis, not implied solely by a uniform upper power bound. Then T_k=O(a_k), delta_k=O(a_k), and G525c gives the exact coefficient
+$$
+\boxed{\lim\frac{d-\lambda(k)}{a_k}
+=\max_{z\in Z_*}\frac{P(b_d(z))}{G[v_\infty(b_d(z))]}
+=\max_{\substack{v\in H\cap\ker C,\ \|v\|=1\\B[v]=dG[v]}}
+\frac{P(D_d v)}{G[v]}.}\tag{G526b}
+$$
+Proof: on Z_* the numerator in P_k equals the driven defect. These active trials give the lower bound on P_k/a_k. For an upper bound if P_k>0 select a maximizing z_k in Z_sigma. Its hard value is >=1-O(a_k), so weak cluster points belong to Z_*; the compact forcing map and continuity of P and g show the limsup of the ratio is no greater than the active maximum (the negative hard deficit can only reduce it). If P_k=0 along a subsequence the upper bound is immediate. Then G525c transfers the limit. A zero maximum proves o(a_k), not a positive equivalent. For comparison the index excess at d has coefficient max_{Z_*}P(b_d(z)), generally a different optimization. No simple eigenvalue or mode continuation is assumed.
+
+For the common weighted stiffness ray k_j=k b_j with fixed b_j>0 (weights absorbed in C), G517 gives the pointwise coefficient Q(b)=inf_{f in F_infty(b)}||f||². If Q is finite and continuous on B_d, then k[J_k(b)-J_inf(b)] increases pointwise to Q; each function of b is continuous, and compactness plus Dini gives the uniform convergence G526a with a_k=1/k. Consequently the physical load coefficient is max_{hard v} Q(D_d v)/G[v]. Merely finite pointwise multipliers, or even a uniform bound without continuity, are not enough for this Dini step. Without uniform profile G525c remains valid. This is an exact bridge between the driven force coefficient and the physical normalized buckling law under an explicit sufficient hypothesis; it does not identify arbitrary virtual connector forces with physical critical reactions.
+
+## 246. Exact competing-mode example and the necessity of geometric normalization (G527; stage 922)
+
+Consider a bilateral abstract compatible space R^4 with two independent coordinate pairs (z_i,h_i), H=V, normal port C=(h_1,h_2), and an optional independent free linear shear coordinate h_t with B contribution h_t² and C_t=h_t (no geometric work); the shear optimum is zero. Set physical elastic matrices on the two pairs
+$$
+B_i=\begin{pmatrix}2&-c_i\\-c_i&a_i\end{pmatrix},\quad G_i=\operatorname{diag}(1,0),\quad
+(c_1,a_1)=(1,2),\quad(c_2,a_2)=(2,3).
+$$
+Both B_i are positive definite. Choose the permissible nonnegative reference corrections R0_i=diag(r_i,0), r_1=0,r_2=10 (the positive reference need not be minimal); E0=B+R0. The hard critical load is d=2 on a two-dimensional hard subspace. Exact elimination of h_i for the physical quotient gives
+$$
+\lambda(k)=\min_i\left(2-\frac{c_i^2}{k+a_i}\right),\qquad
+\lim_{k\to\infty}k(2-\lambda(k))=4 .
+$$
+The spectral index at d=2 instead has exact block values (positive rank-one numerator)
+$$
+I_i(2,k)=1+\frac{c_i^2}{(2+r_i)(k+a_i)-c_i^2}.
+$$
+Thus the leading index-excess coefficients are 1/2 and 1/3, respectively; for sufficiently large k the first block maximizes the index at d, but the second determines the lowest physical load. On each reference-unit pure hard field G[v_i]=1/(2+r_i), and G526b divides those coefficients by G[v_i], giving 1 and 4. On mixed hard fields the numerator and geometric denominator are corresponding nonnegative weighted sums, so their ratio is bounded by the maximum 4 and attains it at block 2. This verifies the sharp distinction between a fixed-target spectral index selector and the actual physical load selector. It is an abstract exactly solvable example, not a thin-walled benchmark; adding the free linear shear channel leaves all conclusions unchanged. No claim that the reference correction changes the physical load.
+
+## 247. Scope after G527 (stage 922)
+
+G522–G524 establish a conservative positive-power driven cap for the G417 fixed compatible parallel local contact class, with a lower-order reference correction and a checked normal-invisible linear shear lift. They supply a cap, a conditional explicit numerical list-size estimate in terms of proved constants, and a uniform dual-defect upper order. G525 gives a general moving-forcing, near-active ratio conversion with relative first-order error without assuming a unique mode or a power law. G526 identifies the sharp physical load coefficient from a uniform driven profile (in particular a continuous finite hard multiplier coefficient); G527 shows why geometric normalization changes mode selection. Actual sharp normal driven profile, individual pressure finiteness and numerical values of all physical constants are not proved. The general folded/inclined contact problem, moving layouts/count and design-dependent prestress remain separate. No independent continuum audit, FE, experiments, full regression or journal theorem change. Exact algebraic checks executed locally.
