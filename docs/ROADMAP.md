@@ -350,3 +350,7 @@ The general strict-target joint optimal-value limit is now resolved (G305), but 
 ## After G319 (stage 526)
 
 The fixed common-space covariance and compatible-lift joint energy estimate are resolved. Actual periodic one-row membrane symbol and finite-count aliases yield G317 bounds and G318 sharp finite harmonic correction, including arithmetic footprint effects. Next derive regularity/source estimates for critical and near-critical fields of the complete contact problem, extend alias/Green estimates to coupled rows and variable supports, and transfer uniformly to optimized price via G319 or a stable-complement reduction. Do not substitute the N^-4 fixed-mode shear correction for the normal discreteness law or the global optimum. All earlier finite placement/contact open problems remain.
+
+## After G328 (stage 541)
+
+The single permitted periodic row now has a joint optimized-price upper rate including unilateral contact, obtained without assuming slip smoothness. G320–G323 supply the general stable-slice transfer; G324–G326 supply physical reaction and coefficient estimates. Next prove sharp lower bounds and actual asymptotic coefficient (possible contact cancellations), extend to multiple interacting rows with their mean rigid projection and to full-overlap free placement and nonperiodic geometry. The arithmetic-free modulus is convergent but not a universal power. Do not extrapolate the upper rate O(N^-3+tau^-3/4) or sufficient balance tau~N^4 to all geometries. Earlier finite placement and missing-sequence issues remain.

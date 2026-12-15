@@ -393,3 +393,177 @@ when the fraction <=1 and the recovery has <=N sites. Proof: take K equal to RHS
 
 G312–G314 give a common fixed Hilbert-space representation and an exact, geometry-independent count/shear resolvent estimate for compatible lifts. G315–G318 identify the actual periodic free-edge one-row membrane symbol, its rectangular-footprint arithmetic zeros, exact finite-count aliases, sufficient joint regularity-dependent rates, and a sharp correction for fixed finite Fourier demands. G319 states the additional uniform conditions that turn an energy bound into a whole-structure price bound. The model retains simple linear shear and eccentricity. General optimal-location, multiple rows with interacting footprints, variable contact, nonperiodic geometry, sharp force regularity for actual critical fields, and the global sharp joint price law remain open. G315–G318 use a single uniform row only as a mechanical specialization, not as a general design restriction. No new numerical simulations, FE, fitting, or independent proof review; manuscript scope unchanged.
 
+## 20. Strong, not uniform, shear convergence and a stable-slice theorem (G320–G323; stages 527–531)
+
+Use the G293 fixed-target reduction and G312–G314 common compatible lift. Write V_b for the real bending Hilbert space, H_b for the closed convex homogeneous contact cone. Assume Q0 has a finite-dimensional nonpositive spectral block and a positive gap on its orthogonal complement, in the V_b metric. This follows for the uncoupled bending B_b-sigma G_b of the reference (B_b has finite kernel and G_b compact); for a general completed-square Q0 it must be checked. Let Z:V_b->Z_m be the bounded compatible lift projected onto (ker C_mu)^perp for a fixed full-support probability mu on the common allowed support. Define the normal forms A=A_n,mu and A_N=A_n,muN. The recovery measures have <=N sites on that support, converge weakly to mu and hence satisfy ||A_N-A||->0 and C_N->C_mu by G313. With t=K tau, the exact condensed forms are
+$$
+F_h(K)=Q_0+KA+Z^*Z,\qquad
+F_N(K)=Q_0+KA_N+Z^*Z-D_N(K\tau),\quad
+D_N(t)=Z^*(I+tC_N)^{-1}Z .
+$$
+These identities retain all bending fields and contact. Assume K_*>0, F_h(K_*)>=0 on H_b, and a K_ref>K_* with F_h(K_ref)[u]>=m_ref ||u||² on H_b (m_ref>0). Full-support hard design at K_* is not asserted in arbitrary placement problems. The joint limit means N,tau->infinity independently.
+
+**G320.** D_N(t) is PSD and ||D_N(t)||<=M_D=||Z||². G314 gives D_N(t)[u]->0 for every fixed u; therefore D_N(t)u->0 in norm since
+$$
+\boxed{\|D_N(t)u\|²\le M_D D_N(t)[u].}\tag{G320}
+$$
+Here forms are identified with bounded self-adjoint operators by the V_b inner product. Pointwise strong convergence does not imply norm convergence. For example if C_mu is injective compact of infinite rank and Z=I, every finite-rank C_N has an infinite-dimensional nullspace, so ||D_N||=1 for all N,t. This is why the uniform source assumption of G319 is too restrictive in general.
+
+**G321 (uniform stable complement with invisible neutral modes).** Split V_b=E_- plus W by the negative spectral subspace of Q0, retaining the neutral directions in W. Use orthogonal projections in the chosen Hilbert metric. If E_- empty, the target needs no connectors. Otherwise E_- is finite dimensional and Q0>=0 on W with finite kernel and positive gap off it. Set
+$$
+R=\ker(Q_0|_W)\cap\ker A\cap\ker Z,\qquad P_R^\perp=\Pi_{R^\perp}.
+$$
+R is a finite-dimensional subspace of the original bending space; it need not be a legitimate kinematic gauge. It annihilates Q0 globally by the spectral split, A_N by full support of mu and continuity of normal observations, and the soft/hard shear terms by Zr=0. Thus all F_N(K), F_h(K) and their differences annihilate R, including cross work. The strict hard reference implies H_b intersect R={0}. Consequently
+$$
+\|u\|\le C_H\|\Pi_{R^\perp}u\|\quad(u\in H_b).
+$$
+Otherwise unit u_j in H_b with projected norm->0 converge strongly along a subsequence to a unit vector of R, by finite dimensionality, contradiction. This estimate preserves the original contact cone; no relative neutral motion is deleted from it.
+
+For K=K_* or K_ref the soft forms converge strongly to F_h(K), not necessarily in norm. They have Q0 plus PSD uniformly bounded additions. For any bounded weakly convergent u_j->u and joint sequence, expand at u and use strong operator convergence for cross terms, nonnegativity of the additions and the gap of Q0 off its finite nonpositive block. With c0>0 the positive spectral gap this gives
+$$
+\liminf_j \{F_{N_j}(K)[u_j]-F_h(K)[u]-c_0\|u_j-u\|²\}\ge0 .
+$$
+In particular F_h(K_*)|W is coercive on W intersect R^perp: a unit sequence of energy tending to zero has a weak limit in its kernel R, hence zero there, while the Q0 gap prevents vanishing energy. The same argument and the displayed lower estimate give a uniform c_W>0 for sufficiently large N,tau:
+$$
+\boxed{F_N(K_*)[v]\ge c_W\|\Pi_{R^\perp}v\|²\quad(v\in W),\qquad
+F_N(K_{\rm ref})[u]\ge c_{\rm ref}\|u\|²\quad(u\in H_b).}\tag{G321}
+$$
+For the second assertion apply the estimate to a contradicting unit sequence, obtaining a positive lower bound min(m_ref,c0) for its liminf; take any smaller positive c_ref. The constants are joint-uniform along the recovery for large N,tau; this is a qualitative coercivity threshold, not an explicit integer N_0. No membrane spectral lower bound or uniform D_N norm estimate is used.
+
+**G322 (exact stable-slice transfer inequality).** For feasible a in E_- let u_a minimize F_h(K_*) on H_b intersect {Pi_E_- u=a}. Define m(a)=F_h(K_*)[u_a]>=0. Coercivity on W modulo R and the cone bound above make minimizing sequences bounded: expand at the fixed a, bound cross work by a constant times ||a|| ||Pi_Rperp v||, and complete the square. Weak closedness of slice and weak lower semicontinuity of the positive W quadratic give attainment. The minimizer need not be unique in R; all form values and estimates of E u_a below are independent of that ambiguity. For any feasible u=u_a+v, v in W, minimality on the convex slice gives F_h(K_*)(u_a,v)>=0 (one-sided derivative). Put Delta A=A_N-A, E=K_* Delta A-D_N(K_* tau). Then G321 and completion of the square on W intersect R^perp yield
+$$
+\boxed{F_N(K_*)[u]\ge m(a)+E[u_a]-c_W^{-1}\|E u_a|_{W\cap R^\perp}\|².}\tag{G322a}
+$$
+In particular
+$$
+F_N(K_*)[u]\ge m(a)-K_*|\Delta A[u_a]|
+ -(1+2M_D/c_W)D_N(K_*\tau)[u_a]
+ -2K_*² c_W^{-1}\|\Delta A u_a\|² .\tag{G322b}
+$$
+All bilinear terms use the no-half convention. This follows from (x+y)^2<=2x²+2y² and G320. Crucially it does not expand in ||D_N||. The corresponding exact slice infimum is m(a)+E[u_a]-sup_{v in W,u_a+v in H_b}{-2F_h(u_a,v)-2E(u_a,v)-F_N(K_*)[v]}, which requires neither an unchanged active contact set nor an approximate free release.
+
+For quantitative use define M=||F_h(K_*)|| and the family of hard slice minimizers with ||a||<=1, m(a)<=M. They have uniformly bounded V_b norm by the completion-of-square and cone bound, even if the set of feasible a has a boundary where its fibers vary. Every unit test u in H_b has a in this family since m(a)<=F_h(K_*)[u]<=M. Let alpha_N=sup over this family |Delta A[u_a]|, b_N=sup ||Delta A u_a||, d_N(t)=sup D_N(t)[u_a]. Define
+$$
+\epsilon_{N,\tau}=K_*\alpha_N+2K_*² b_N²/c_W+
+(1+2M_D/c_W)d_N(K_*\tau).
+$$
+G322 implies F_N(K_*)>=-epsilon_{N,tau}||u||² on H_b. Only this family of minimizers, not all fields of bounded energy, is tested for the rates. The statement of the inequality needs no compactness or uniform regularity of that family. It does not assert d_N->0 for every abstract cone without more information.
+
+**G323 (price transfer with no uniform full-space source condition).** For fixed tau the original full form is affine in K; minimizing over membrane coordinates makes F_N(K)[u] concave in K for each u. Alternatively t C_N(I+t C_N)^-1 is operator concave in t. Interpolate the two bounds at K_* and K_ref with theta=epsilon/(c_ref+epsilon). The interpolated condensed form is nonnegative on H_b. Hence for the global price with this recovery allowed,
+$$
+\boxed{K_N^\star(\tau)\le K_*+(K_{\rm ref}-K_*)
+ \frac{\epsilon_{N,\tau}}{c_{\rm ref}+\epsilon_{N,\tau}}.}\tag{G323}
+$$
+If K_*=K_h of G305 this is a global excess enclosure; otherwise it is an upper bound relative to the chosen hard design. It is not an elementary evaluation of the optimal locations. Unlike G319, only direct normal work and normal residual on the hard slice family, and scalar shear deficit on that family, enter the quantitative bound. The squared residual makes exact moment/quadrature cancellation useful. No simple eigenvalue, differentiable contact set or full-space source regularity is assumed. In the bilateral case one may instead use the kernel of F_h(K_*) and its positive complement, with the same completion-of-square bound and only the critical eigenspace as test family. For a general cone, replacing the whole slice family by the hard critical set without a growth/recovery argument is not justified.
+
+## 21. Reaction measure on hard slices, with no assumed slip smoothness (G324; stages 532–533)
+
+Suppose the contact cone is H_b={u:Gamma u>=0 on compact contact domain D_c}, Gamma:V_b->C(D_c) bounded, and there is an opening lift r0 in W with Gamma r0=1. This is a mechanical condition, not a generic property of convex cones. For the two periodic parallel plates with initially touching frictionless contact over the closed overlap, constant relative transverse opening is in ker Q0 and hence W (subtract only common gauge if necessary). Both longitudinal edges remain free; all installed points have fixed positive clearance. Do not require a uniformly positive actual critical gap.
+
+Let u_a be any of the bounded hard slice minimizers of G322. For v in W with Gamma v>=0, u_a+sv is feasible for s>=0, so the functional ell(v)=F_h(K_*)(u_a,v) is nonnegative. If Gamma v=0 use both signs to obtain ell(v)=0. It factors through Gamma(W). Furthermore
+$$
+|\ell(v)|\le \ell(r_0)\|\Gamma v\|_\infty
+$$
+by testing ||Gamma v||_inf r0 +/- v. The induced functional on the subspace Gamma(W) containing constants is positive and has norm equal to its value at 1. Extend it to C(D_c) preserving its norm by Hahn-Banach; equality of norm and value at 1 implies positivity (test 0<=f<=1 and use 1-f). The Riesz representation theorem gives a nonnegative finite Radon measure lambda_a such that
+$$
+\boxed{F_h(K_*)(u_a,v)=\int_{D_c}\Gamma v\,d\lambda_a
+\quad(v\in W),\qquad
+\lambda_a(D_c)=F_h(K_*)(u_a,r_0)\le C\|u_a\|.}\tag{G324}
+$$
+This is stationarity on the fixed-negative-coordinate slice, not the assertion of a unique contact multiplier. Complementarity on u_a itself is not needed and is not asserted by this particular extension. The total reaction bound is uniform on the slice family. For actual zero-energy hard critical u, the same argument on all V_b also gives integral Gamma u d lambda=0. If the opening direction is absent from W, the above proof cannot be used on that slice without a different constraint qualification. The bilateral case has lambda=0. This derives force regularity from a geometric opening lift and the equilibrium, not a prescribed contact-active set.
+
+## 22. Uniform free-edge bending Green bound (G325; stages 534–535)
+
+Specialize now to the same two periodic Kirchhoff-Love strips, fixed positive thickness and elastic moduli, fixed longitudinal compressive prestress, with membrane geometric work and bending-membrane coupling absent (the reference form). Use the energy per length convention of G315. The cone is frictionless touching overlap; free longitudinal edges, fixed interior common row, fixed symmetric rectangular shear footprint. Constant relative translations are free in the membrane problem. Both shear ratios constant positive (unit ratios below; fixed diagonal scalings do not change the estimates). This is a physical specialization of the general G320–G324, not a general geometry assumption.
+
+For k=2pi m/L, the uncoupled bending Fourier form of plate i is
+$$
+q_{i,k}[w]=D_i\int_{I_i}
+ (|w''|²+k^4|w|²-2\nu_i k²\operatorname{Re}(w''\bar w)
+ +2(1-\nu_i)k²|w'|²)\,dy-\sigma_* t_i k²\int_{I_i}|w|²dy .
+$$
+For |nu_i|<1, D_i>0 and fixed sigma_*, sufficiently large |k|, it is uniformly comparable to ||w''||²+k²||w'||²+k⁴||w||² (constants include D_i). Natural free conditions are those in the earlier strip Green formula. All sufficiently high Fourier modes lie in W when using a translation-invariant H² inner product and the spectral split of Q0. No restriction on the high modes themselves is made.
+
+Let G_{i,k}(y,z) be the inverse kernel with evaluation load at z, including z at a free endpoint via the variational definition. There are constants C,gamma>0 independent of large |k| and of y,z in the whole closed strip such that
+$$
+\boxed{|G_{i,k}(y,z)|\le C |k|^{-3}e^{-\gamma |k||y-z|},\qquad
+|\partial_yG_{i,k}(y,z)|\le C |k|^{-2}e^{-\gamma |k||y-z|}.}\tag{G325}
+$$
+Proof without replacing the strip by an infinite plane: rescale s=|k| y and divide the form by |k|³. On an interval of length |k| times the physical width (>=1 for high k) the rescaled form a_k is bounded and uniformly coercive on H², by the displayed expression (the stress term is lower by k^-2). For the unit evaluation inverse U at s0, take weight omega=exp(phi), phi=gamma(sqrt(1+(s-s0)²)-1). Then |phi'|+|phi''|<=2gamma, omega(s0)=1. The derivative product rule in the displayed form gives
+$$
+|a_k(U,\omega²U)-a_k(\omega U,\omega U)|\le C\gamma\|\omega U\|_{H²}²
+\quad(0<\gamma<=1).
+$$
+Indeed substitute omega U for U; for each derivative of order at most two the extra terms have factors phi', phi'' or (phi')² and bounded coefficients, and Cauchy-Schwarz controls all products. For complex fields use the real part. The form domain is all H² in the transverse interval, so the test omega²U needs no essential boundary condition. For gamma small, absorb the error by coercivity; RHS a_k(U,omega²U)=overline{U(s0)} is bounded by C||omega U||_H² using the one-dimensional trace bound uniform on intervals of length >=1 (use unit subintervals, including endpoints). Thus weighted H² norm <=C. The same trace bound for the function and first derivative, and |phi'|<=gamma, give |U(s)|+|U'(s)|<=C exp(-gamma |s-s0|), adjusting C for the square root offset. Scaling back the point-source inverse gives the factors |k|^-3 and |k|^-2. This proof includes natural free edges and arbitrary finite measure forcing; it is not an interior-only asymptotic. Reciprocity follows from the self-adjoint positive high-k form. Standard Kirchhoff-Love H² variational coercivity is consistent with the background formulation in https://doi.org/10.1093/imanum/drab062 ; the scaled kernel estimate above is derived directly, not imported from that paper.
+
+## 23. Critical/slice slip and gap regularity from equilibrium (G326; stages 536–537)
+
+Continue the single common row of G315. The hard normal design uses uniform row measure dx/L (probability). Denote the gap by g(x) at that interior level. The two-vector d_m is the Fourier coefficient of the eccentric slope demand before longitudinal box averaging and after transverse box averaging. Write E_m for this bounded observation on bending fields (include e1,e2); its components are averages of ik w_i and w_i' with fixed transverse box density and signs. Let Q_{b,m} be the direct sum of the two bare bending Fourier forms. Hard shear after membrane condensation contributes E_m* H_m^-1 E_m at observable nonzero m (chi_m!=0); at exact zero it contributes zero. Mean removed by free relative translations. This is G315/G316 at continuum hard limit, not a pointwise slope evaluation.
+
+By G324 the reaction lambda_a has bounded mass uniformly on the hard slice family. The normal purchase force -K_*g dx/L on the row has bounded total variation because H² controls the continuous gap. Therefore for all sufficiently high |m| the bare plus hard-shear equilibrium on W is
+$$
+(Q_{b,m}+E_m^*H_m^{-1}E_m)w_m=f_m
+\quad(\chi_m\ne0),
+$$
+with f_m a vector of finite complex transverse measures of total variation <=C uniformly in a,m. At chi_m=0 omit the E term. This follows by testing all Fourier fields in W; Fourier projection of each normal or contact measure has TV at most the original TV (up to the consistent period normalization). No pressure smoothness, absolutely continuous contact reaction, or stationarity in the excluded negative block is assumed.
+
+Let w_m^0=Q_{b,m}^{-1}f_m. G325 gives sup_y|w_m^0(y)|<=C |m|^-3. The averaged slope demand obeys the sharper bound
+$$
+|d_m^0|=|E_m w_m^0|\le C |m|^{-3}.
+$$
+For the x derivative integrate |k| times the first Green bound against the fixed transverse box: integral exp(-gamma |k||y-z|)dy<=2/(gamma|k|). For the y derivative use the second bound and the same integral; multiplying by fixed 1/(2c) and eccentricities does not change the power. This works uniformly even for measure forces at a free edge, and also bounds the point value of Q_b,m^-1 E_m^* applied to a port vector by C|m|^-3 times its norm (self-adjointness, evaluate the averaged derivative of the kernel with its source at the point). It does not apply to an unaveraged point slope.
+
+For observable m, applying E_m to the full equilibrium gives
+$$
+d_m=(I+R_m H_m^{-1})^{-1}d_m^0,\qquad R_m=E_mQ_{b,m}^{-1}E_m^*\succeq0.
+$$
+Because H_m is SPD with condition number uniformly bounded by G315, conjugate I+R_m H_m^-1 to I+H_m^-1/2 R_m H_m^-1/2 to bound the inverse uniformly. Thus |d_m|<=C |m|^-3. At invisible modes d=d0. Also w_m=w_m^0-Q_b,m^-1 E_m^*H_m^-1 d_m, where ||H_m^-1 d_m||<=C |m|^-1. The correction in point values is O(|m|^-4), so the row gap satisfies |g_m|<=C |m|^-3. Finitely many low modes are bounded by the V_b bound on the slice family and bounded observations. In summary,
+$$
+\boxed{|d_m|+|g_m|\le C(1+|m|)^{-3}
+\quad\text{uniformly over the hard slice family}.}\tag{G326}
+$$
+This proves d,g in H^s of the row for every s<5/2, with uniform norm at each fixed such s; in particular the endpoint dyadic bound sum_{M<=|m|<2M}(|d_m|²+|g_m|²)<=C M^-5 also holds. It is an upper estimate, not a claim of optimal regularity or membership in H^(5/2). It is derived from hard equilibrium with possibly singular contact reactions and retains eccentric shear. It is not a uniform bound on arbitrary H² bending fields or on arbitrary soft eigenmodes. No arithmetic restriction on footprint width is used for G326.
+
+## 24. Joint price upper law for the physical permitted-row class (G327–G328; stages 538–541)
+
+For the recovery of N equally spaced sites and equal relative weights on the single permitted row, the normal quadrature error Delta A has uniform estimates on the hard slice family:
+$$
+|\Delta A[u_a]|\le C N^{-3},\qquad
+\|\Delta A u_a\|_{V_b^*}\le C N^{-3/2}.\tag{G327a}
+$$
+Proof: from G326, the Fourier convolution for g² obeys |(g²)_m|<=C(1+|m|)^-3: split the convolution into |j|>=|m|/2 or |m-j|>=|m|/2 and use summability. The uniform-rule error is the sum of nonzero N-multiple coefficients, hence O(N^-3). For a test v, its row gap belongs to H^(3/2) with norm bounded by ||v||_Vb (interior trace H², or high-k point trace from the scaled H² norm). The product of that gap with g_a is bounded in H^(3/2) by the one-dimensional Sobolev algebra inequality and the uniform H^(3/2) norm from G326. The discrepancy of the N-grid probability from dx/L has H^(-3/2) norm O(N^-3/2), by summing (1+|lN|²)^(-3/2) over l!=0. Duality proves the second estimate. All normal work uses point openings, not point membrane observations. This yields the squared residual order N^-3 in G323 without requiring a full form norm rate.
+
+For shear, define alpha=2h/L and the explicit arithmetic modulus
+$$
+\mathcal R_\alpha(a)=\sum_{\substack{m\ge1\\\sin(\pi\alpha m)\ne0}}
+m^{-4}\min\{1,a m^4/\sin^2(\pi\alpha m)\},\qquad a>0.
+$$
+G317a and G326, including high-frequency sum_{m>=N/2}m^-4<=C N^-3, give
+$$
+\boxed{\sup_{u_a}D_N(t)[u_a]\le C[\mathcal R_\alpha(t^{-1}+N^{-4})+N^{-3}].}\tag{G327b}
+$$
+For every fixed alpha in (0,1), R_alpha(a)->0 by dominated convergence; no rationality, genericity or Diophantine hypothesis is needed for this modulus. Exact zeros are omitted, not interpreted as very small nonzero channels. If a quantitative lower bound |sin(pi alpha m)|>=c m^-kappa holds on observed modes, p=4+2kappa>3. Split at m approximately a^-1/p; sum a m^(p-4) below and m^-4 above, obtaining R_alpha(a)<=C a^(3/p) for a<=1. Rational alpha is included with kappa=0. This uses the endpoint coefficient bound directly and avoids an arbitrary epsilon loss from the Sobolev exponent. No universal matching lower bound in alpha is inferred.
+
+**G328 (unilateral physical row-price theorem).** Restrict the permitted dictionary to the one fixed interior row; normal weights and longitudinal site locations remain arbitrary in the definition of K_N,row^*. The full hard shear constraint is all observations on this row. Translation invariance of the original periodic full energy and cone, and linearity of normal work on the hard constraint, allow any hard feasible measure to be averaged over translations, giving uniform row measure of the same mass. Thus the optimal hard price on this dictionary is attained at K_* dx/L (G305 compactness); assume K_*=K_h,row^*>0 and the strict attainable target regime of G1 for the row combined observations. The strict finite reference averaged in x and restricted to the hard-shear space yields a strict hard reference at uniform row measure. More explicitly: strict full form >=c(||w||²+||v||²) on the full cone; minimizing over compatible membrane fields retains >=c||w||², then averaging the normal measure preserves that inequality by translation isometries. Increase K_ref above K_* if necessary. Hence the hard margin required in G321–G323 holds; no assumption of hard-optimal critical mode is used. In this periodic free-membrane model the compatible lift of G313 exists for all w by taking the eccentric slopes as membrane displacements (no essential membrane constraints). The finite nonpositive bending block and W opening lift are as in G324–G325. All constants depend on the fixed plates, target, row, footprint and hard/reference margins.
+
+Apply G323 with G327a,b and t=K_* tau. The recovery is an admissible N-site design; every soft design on the row has price >=hard row price. Thus for all sufficiently large N,tau jointly,
+$$
+\boxed{0\le K_{N,\mathrm{row}}^\star(\tau)-K_{h,\mathrm{row}}^\star
+\le C[N^{-3}+\mathcal R_\alpha((K_*\tau)^{-1}+N^{-4})].}\tag{G328a}
+$$
+If the observed sine lower bound holds with kappa>=0,
+$$
+\boxed{K_{N,\mathrm{row}}^\star(\tau)-K_{h,\mathrm{row}}^\star
+\le C[N^{-3}+((K_*\tau)^{-1}+N^{-4})^{3/(4+2\kappa)}].}\tag{G328b}
+$$
+In particular for rational fixed footprint alpha, subadditivity of the power 3/4 gives the explicit law
+$$
+\boxed{0\le K_{N,\mathrm{row}}^\star(\tau)-K_{h,\mathrm{row}}^\star
+\le C(N^{-3}+\tau^{-3/4}).}\tag{G328c}
+$$
+The corresponding sufficient balance of the two upper terms is tau of order N^4. Neither the rate nor the balance is asserted sharp. G318's fixed-harmonic N^-4 shear loss cannot replace G327b in this contact-driven family: summing arbitrarily many high modes produces the weaker N^-3 upper order even for rational width. This theorem covers unilateral contact, competing modes, arbitrary normal weights and positions *on the prescribed row*; only the recovery is regular. It does not prove the hard optimum over the entire two-dimensional overlap lies on a single row. K_h,row may differ from the global hard price; the bound is not a global full-overlap excess estimate. If the row cannot reach the target strictly, K_h=0, essential membrane constraints invalidate the common lift, or the opening direction is absent, the stated quantitative transfer does not apply. The general G305 limit still has its own scope.
+
+## 25. Status after G328 (stage 541)
+
+G320–G323 replace the full-space uniform error hypothesis of G319 by hard-slice energy and residual tests, with a uniform positive complement derived from strong (not norm) shear convergence; invisible relative neutral motions are retained in the cone. G324 supplies finite reaction measures on slices under an opening lift. G325–G326 derive actual free-edge high-frequency decay and uniform hard-slice slip/gap coefficients O(m^-3), without assuming Sobolev source regularity or finitely many harmonics. G327–G328 transfer this to an explicit optimized-price upper law for a single permitted periodic row, including an arithmetic-free convergent modulus and the rational-width N^-3+tau^-3/4 bound. These are upper bounds, not sharp two-term asymptotics. The physical sharp lower bound, possible improvements from contact cancellation, multiple interacting rows (mean/alias rigid projection must be redone), full-overlap free placement, nonperiodic geometries and general networks lacking a common compatible lift or opening lift remain open. No numerical FE, experiment, fitted data or independent proof review performed. No change to the first journal manuscript.
+

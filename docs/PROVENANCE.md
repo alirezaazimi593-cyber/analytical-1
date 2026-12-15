@@ -292,3 +292,7 @@ G305–G311 derive from G1, G2, G293 and the exact new hard-space construction, 
 ## Common-space and strip shear continuation from c2d5caa6b5ac077b13afbb1043447aa508d29cfa
 
 G312–G319 derive from G293, G305–G309, the existing strip free-edge membrane inverse, Hilbert-space resolvent order, compact observation covariance and Fourier aliasing. Classical source conditions are background only (DOI 10.1080/01630563.2021.2007948); all mechanical comparison formulas are derived in [normal–shear §§13–19](GENERAL_NORMAL_SHEAR_SATURATION.md). No new material parameters, experimental measurements or simulation results.
+
+## Stable-slice and reaction continuation from 50b29a5b56d6c709998e1ef5cba1e897ca3ca0df
+
+G320–G328 derive from G293, G305, G312–G319, positive-form Cauchy–Schwarz, stable-slice minimization, a positive extension of the slice reaction functional, rescaled weighted free-edge Kirchhoff form and Fourier quadrature. The standard plate H² formulation is background (DOI 10.1093/imanum/drab062); the kernel estimate and rates are derived in [normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md), not attributed to that source. No fitted data, experimental validation or full computation.

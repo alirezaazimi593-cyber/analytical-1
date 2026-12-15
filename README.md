@@ -359,3 +359,7 @@ The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATI
 ## Common-space and physical row shear (G312–G319)
 
 [Normal–shear §§13–19](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives an exact common-space resolvent, general joint energy bound, physical free-edge periodic row compliance and alias formulas, arithmetic-dependent upper rates, a sharp fixed-harmonic correction and a conditional target-price enclosure. No universal optimized sharp rate is claimed.
+
+## Stable-slice transfer and hard-field regularity (G320–G328)
+
+[Normal–shear §§20–25](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives a general stable-slice price bound without full-space uniform shear convergence, and a derived contact-driven Fourier decay and joint upper rate on the physical single permitted periodic row. Rational footprint: O(N^-3+tau^-3/4); arbitrary width: explicit convergent modulus. Sharp global full-overlap rates remain open.

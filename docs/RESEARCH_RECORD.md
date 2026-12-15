@@ -157,3 +157,7 @@ These are separate research extensions of the G54 baseline; no narrow reference 
 ## G312–G319 (stages 513–526)
 
 [Normal–shear §§13–19](GENERAL_NORMAL_SHEAR_SATURATION.md) gives the fixed-space covariance and joint resolvent comparison, actual free-edge row compliance and exact Fourier aliases, arithmetic-dependent energy rates, sharp fixed-harmonic joint correction and sufficient global price transfer. No physical validation or general optimized sharp rate claimed.
+
+## G320–G328 (stages 527–541)
+
+[Normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md) gives strong-convergence stable-slice transfer, finite slice reactions, uniform free-edge bending Green decay, O(m^-3) hard-slice slip/gap coefficients, normal quadrature residual rates and an explicit joint optimized-price upper law on a single permitted periodic row. General sharp joint asymptotics remain open.

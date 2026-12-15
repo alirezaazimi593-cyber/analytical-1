@@ -1027,3 +1027,7 @@ The numbering follows the conversation; G179–G224 cannot be reconstructed from
 ## 25. Common-space joint normal–shear bounds (G312–G319)
 
 [Normal–shear §§13–19](GENERAL_NORMAL_SHEAR_SATURATION.md#13-common-membrane-energy-space-and-compatible-lifts-g312g313-stages-513515) develops a fixed membrane Hilbert-space covariance, a joint resolvent bound with source regularity and arbitrary measure perturbations, actual free-edge periodic single-row symbols and discrete aliases, arithmetic-dependent shear-energy rates and a conditional whole-structure price transfer. G318 is a fixed Fourier-demand correction, not a restriction on the general model or an optimized count law.
+
+## 26. Stable-slice and physical reaction transfer (G320–G328)
+
+[Normal–shear §§20–25](GENERAL_NORMAL_SHEAR_SATURATION.md) proves a quantitative whole-cone price transfer based on strong shear convergence and hard-slice residuals, not a full-space norm source estimate. For the free-edge periodic single permitted row, hard-slice reaction measures, scaled bending Green estimates and equilibrium yield uniform O(m^-3) slip and gap Fourier coefficients and the joint upper law N^-3+R_alpha((K_h tau)^-1+N^-4), in particular O(N^-3+tau^-3/4) for rational width. No sharpness or unrestricted full-overlap location result is claimed.
