@@ -351,3 +351,7 @@ The analytical continuation beyond G54 is indexed in [the general theory](docs/G
 - [G293–G304](docs/GENERAL_NORMAL_SHEAR_SATURATION.md): exact membrane elimination, spectral saturation, graph rank, algebraic price and necessary/sufficient finite-price test.
 
 The exact source sequence G179–G224 was not recovered. These are research documents, not unconditionally proved extensions of the published-paper scope. See [audit](docs/AUDIT.md), [provenance](docs/PROVENANCE.md) and [roadmap](docs/ROADMAP.md) for hypotheses, corrections and open problems. The planar constant uses the existing pinned external Gaussian theorem; the fixed-layout shear result does not depend on it.
+
+## Joint connector count and shear stiffness (G305–G311)
+
+The [normal–shear continuation, §§8–12](docs/GENERAL_NORMAL_SHEAR_SATURATION.md) proves the strict-target joint hard-shear optimal-value limit, uniform compliance spectral tails and weighted saturation criteria, with an exact abstract counterexample to a universal additive two-parameter rate. Physical plate-specific rates and finite-load optimal positions remain open.

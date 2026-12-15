@@ -1019,3 +1019,7 @@ The later research development is maintained in three substantive companion note
 3. [G293–G304](GENERAL_NORMAL_SHEAR_SATURATION.md): exact membrane condensation with linear shear, compatibility and saturation, fixed-layout algebraic root price and finite reachability criterion, infinite shear limit and first saturation correction.
 
 The numbering follows the conversation; G179–G224 cannot be reconstructed from the accessible text and are explicitly missing. In particular later claims requiring G219–G224 remain conditional. Strictly interior connector clearance, both free longitudinal edges, independent relative rigid fields, prescribed prestress and bounded averaged slips remain the conventions. No inference of unconditional periodic translate independence or a joint count/stiffness asymptotic is made. See [audit](AUDIT.md) and [roadmap](ROADMAP.md).
+
+## 24. Joint count and shear limit (G305–G311)
+
+[Sections 8–12 of the normal–shear theory](GENERAL_NORMAL_SHEAR_SATURATION.md#8-joint-countshear-limit-and-its-hard-constraint-g305g306-stages-502504) prove the full-field joint hard-shear price limit under strict attainability, give uniform compliance spectral-tail and force-weighted saturation criteria, and derive a closed two-parameter counterexample to a universal additive rate. The hard problem is posed on the intersection of all allowed shear kernels, not merely the support of its normal optimum. The example is abstract; physical plate-specific source and recovery estimates remain open.

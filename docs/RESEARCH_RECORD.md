@@ -149,3 +149,7 @@ The weighted heat comparison and the exact Dirichlet value in [P8–P10](PLANAR_
 - G293–G304, stages 484–501: [exact normal–shear reduction](GENERAL_NORMAL_SHEAR_SATURATION.md). Membrane inverse reduced to the port compliance, spectral channel saturation, finite-price criterion, and limit/first correction at infinite shear. The joint count/shear limit is open.
 
 These are separate research extensions of the G54 baseline; no narrow reference result is silently generalized. [Audit](AUDIT.md) records the distinction between exact, conditional, and unresolved statements.
+
+## G305–G311 (stages 502–512)
+
+[Normal–shear §§8–12](GENERAL_NORMAL_SHEAR_SATURATION.md) establish the hard constrained joint price limit, hard dual, uniform compliance eigenvalue tails, exact weighted saturation criteria and a closed crossover example showing failure of universal additive count/shear asymptotics. The counterexample is abstract and does not identify physical plate exponents.
