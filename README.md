@@ -454,4 +454,8 @@ G449–G454 (stage 849): exact standard point and averaged shear observation inc
 
 ## Anisotropic multicomponent contact-tip continuation (G455–G460)
 
-G455–G460 (stage 855): exact graph Schur complement for anisotropic/coupled plate bending; two linear averaged shear channels per screw with exact membrane shorting; lower-order shear in subquadratic blow-ups; cone-valued reaction measures and a matrix Mellin angular pencil; scalar anisotropic one-ray 3/2 classification; an exact positive orthotropic tip with infinite compensated reaction; and a local square-root hardening law with conditional global spectral transfer. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual global blow-up existence and matching global coefficients remain open.
+G455–G460 (stage 855): pointwise graph Hessian relaxation for anisotropic/coupled plate bending (corrected by G461); two linear averaged shear channels per screw with exact membrane shorting; lower-order shear in subquadratic blow-ups; cone-valued reaction measures and a matrix Mellin angular pencil; scalar anisotropic one-ray 3/2 classification; an exact positive orthotropic tip with infinite compensated reaction; and a local square-root hardening law with conditional global spectral transfer. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual global blow-up existence and matching global coefficients remain open.
+
+## General matrix contact-tip theorem (G461–G466)
+
+Stage 861: compatible Fourier principal Schur reduction (corrects G455), weighted rigid/shear shorting (corrects G456), repeated-root matrix slit formula, exact one-reaction-ray exponent 3/2 from positive line compliance and complementarity, coupled two-gap example, and general square-root local cell. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Global homogeneous blow-up existence and general reaction topology remain open.

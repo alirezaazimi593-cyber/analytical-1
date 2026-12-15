@@ -86,3 +86,7 @@ Executed python /tmp/ceiling_checks.py with SymPy on exactly the script contents
 ## Anisotropic contact pencil (G455–G460)
 
 Executed `verification/anisotropic_contact_pencil.py` with SymPy. PASS: orthotropic quartic expansion; positive Hessian-coordinate tensor; one-ray boundary moments; third-normal jump and reaction coefficient 9/8; exact positivity identity for the complex-power profile; compensated bump trace integral -64/21; anisotropic bump energy 160π/3; two-plate graph Schur complement; blow-up scaling exponents. These are symbolic/algebraic checks only. No FE, experiment, full regression or independent continuum audit.
+
+## Matrix one-ray contact theorem (G461–G466)
+
+Executed python /tmp/vector_tip_checks.py with SymPy; exact Git blob 0080151376b6696b52dd5b40949db6967351a7c7. Output: Hessian incompatibility, repeated-root projector, line compliance, coupled reactions, monodromy and weighted rigid elimination: PASS. Tests are symbolic identities, not an independent continuum proof or global reference benchmark. No full regression, FE or experiments.
