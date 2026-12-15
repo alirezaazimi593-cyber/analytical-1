@@ -415,3 +415,7 @@ G401–G406 (stage 779): exact scalar/two-channel deficit envelopes and endpoint
 ## Physical continuum-contact repair and uniform shear hardening (G407–G411)
 
 G407–G411 (stage 806): general lineality/range shear lift, inverse shear upper rate uniform in normal stiffness, two-dimensional borderline estimates, contact-preserving point repair with one-sided bending control, conservative physical two-sheet joint saturation upper bound, and hard-field reaction lower tests. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp normal rate and general folded contact remain open.
+
+## Exact shear relaxation and stronger physical contact repair (G412–G416)
+
+G412–G416 (stage 811): contact-preserving exact finite shear relaxation, uniform shear reaction control, local pressure balance, weighted Hardy/strain contraction and stronger physical point-normal repair bounds. Nonproportional and coupled parallel panels admit an inverse squared double-log upper bound; the proportional pair admits an inverse squared log upper bound. [Derivations](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Sharp physical normal rates and general inclined contact remain open.

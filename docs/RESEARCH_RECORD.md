@@ -213,3 +213,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G407–G411 (stages 780–806)
 
 [Normal–shear §§106–111](GENERAL_NORMAL_SHEAR_SATURATION.md): lineality/range shear lift and uniform inverse shear upper bound, borderline 2D point/gradient estimates, positive logarithmic-logarithmic point contact repair with one-sided bending excess, physical two-sheet joint upper bound, general hard-field directional lower tests. Exact small algebra checks executed; sharp physical rates and benchmark evaluation open.
+
+## G412–G416 (stages 807–811)
+
+[Normal–shear §§112–117](GENERAL_NORMAL_SHEAR_SATURATION.md): exact shear-coordinate relaxation, fixed-normal sharp coefficient (if nonzero), uniform weighted shear reaction, local pressure equilibrium, weighted Hardy and strain contraction, coupled parallel point repair, positivity-based angular estimate and improved normal upper bounds. Small exact algebra checks executed; sharp physical normal coefficient, arbitrary inclined contact and physical benchmark evaluation remain open.

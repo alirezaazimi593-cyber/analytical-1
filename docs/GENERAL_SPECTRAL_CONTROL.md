@@ -1083,3 +1083,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## 39. Physical point-contact repair and shear-compatible hardening (G407–G411)
 
 [Normal–shear §§106–111](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes the general finite-rank lineality/range criterion, a normal-stiffness-uniform shear error, and a full-domain point-normal repair for the physical parallel two-sheet class with locally proportional uncoupled bending and a pure membrane lift. A conservative joint upper bound and general directional reaction lower tests are derived. The normal rate is not sharp, not layout-uniform, and not proved for arbitrary folded or coupled contacts.
+
+## 40. Exact shear relaxation and stronger physical contact repair (G412–G416)
+
+[Normal–shear §§112–117](GENERAL_NORMAL_SHEAR_SATURATION.md) establishes exact finite shear-coordinate relaxation under a G-null lineality lift, uniform shear reaction and local pressure balance, weighted Hardy and whole-strain contraction, and stronger normal point repair bounds. The coupled parallel class needs no proportional material tensors; the stronger inverse squared logarithmic bound uses the proportional pair and nonnegative gap. Neither is asserted sharp or layout-uniform.

@@ -2613,3 +2613,120 @@ Together G407, G410 and G411 separate a normal contact repair obstruction from t
 ## 111. Status after G411 (stage 806)
 
 G407 provides a general exact lineality/range lift criterion and normal-stiffness-uniform inverse shear upper rate. G408–G410 derive a two-dimensional, contact-preserving point repair and explicit qualitative logarithmic-logarithmic upper order for the physical parallel two-sheet model with locally proportional uncoupled bending tensors and a pure membrane shear lift. G411 gives general one-sided hard reaction lower tests (related to earlier G25–G27), including arbitrary ratios and multiple hard fields. No selected active contact region, modal restriction or nonlinear screw law. Constants have not been evaluated on the reference geometry, and the normal estimate is not sharp. General arbitrary oriented/folded networks retain G407 if their actual lineality/range test holds; the point repair cannot be silently extended to them. Remaining: sharpen the physical modulus using actual hard critical-field regularity and force balance; prove matching rates; actual reference and folded Green/reaction benchmarks; general nonproportional/coupled repairs, layout-uniform estimates, global count/location optimizer, row/area transition, and G179–G224 recovery. Journal unchanged. Small exact symbolic checks executed in this session; no full FE, full regression suite, physical interval evaluation, independent mathematical audit, external proof build or experiments.
+
+
+## 112. Exact shear relaxation on the full contact cone (G412; stage 807)
+
+Continue G401/G407 with fixed finite bounded point-normal and averaged linear shear rows, prescribed compact nonnegative G, bounded nonnegative B, a closed convex homogeneous contact cone H, and B+||C_n.||²+||C_t.||² coercive on H. Remove only legitimate common gauges; keep the two-sheet reference with free longitudinal edges and positive connector clearance. All scales are fixed, including dimensionless stiffness multipliers and observation units. Assume finite simultaneous hard ceiling d. Use a bounded right inverse J_t on Z_t=ran C_t with range contained in (H intersect -H) intersect ker C_n, as in G407. For this section additionally require G[J_t p]=0 for every p in Z_t (hence G(J_t p,u)=0 by positivity). A pure membrane lift and transverse-gradient geometric work satisfy this without an assumption about the contact region. Do not silently assume it for inclined contact or a design-dependent prestate.
+
+There is an exact bijection u=h+J_t p between H and (H intersect ker C_t) times Z_t: p=C_tu, h=u-J_t p. It preserves C_nu=C_nh and G[u]=G[h]. In the fixed reference metric define M=J_t* B J_t>=0 and R(h)=J_t* B h, where B in products denotes its Riesz operator. For k_t>0, completing the square gives
+$$
+p_* = -(M+k_t I_{Z_t})^{-1}R(h),
+$$
+$$
+\boxed{\lambda(k_n,k_t)=
+\inf_{h\in H\cap\ker C_t,\ G[h]=1}
+\{B[h]+k_n\|C_nh\|²-R(h)^T(M+k_t I)^{-1}R(h)\}.}\tag{G412a}
+$$
+This eliminates exactly the finite shear coordinates, not all the membrane fields; h retains the full shear-invisible membrane subspace and all bending fields. The formula is independent of the chosen right inverse because the original minimization is unchanged, although the individual reduced coordinates and M can depend on that choice. It works with redundant channels using the actual attainable range Z_t; no inverse on a spurious zero channel. No assumed modal multiplicity, fixed active region or proportional material tensors. It differs from G293's full membrane condensation: it needs no invertible membrane energy block, but it does need the contact-preserving G-null lift. The remaining minimization over h is not an elementary closed placement solution.
+
+For fixed k_n>=1 let Z_n be the normalized minimizer set of B+k_n||C_n.||² on H intersect ker C_t, and d_t its value. Coercivity on that cone and compact G give existence, boundedness and weak sequential compactness of Z_n. For k_t>=1 the original soft minimizers are uniformly bounded by sqrt(d/c), and their h are bounded independently of k_n,k_t. Expand the finite inverse in (G412a):
+$$
+\|(M+k_t I)^{-1}-k_t^{-1}I\|\le\|M\|/k_t².
+$$
+Testing hard shear minimizers gives the lower deficit; testing reduced minimizers gives the upper, since their unrelaxed energy is at least d_t. Every subsequential weak limit of reduced minimizers as k_t->infinity at fixed k_n belongs to Z_n, by lower semicontinuity and the O(k_t^-1) correction. R has finite rank so its values converge along those subsequences. Consequently
+$$
+\boxed{d_t(k_n)-\lambda(k_n,k_t)=
+k_t^{-1}\max_{h\in Z_n}\|R(h)\|²+o(k_t^{-1}).}\tag{G412b}
+$$
+At a hard shear minimizer R(h) is invariant under changing the G-null lift: the difference of two lifts is a two-sided admissible direction invisible to both port groups and G, and stationarity gives zero B pairing. If the coefficient vanishes, only little-o is proved here. The inverse expansion is uniform on the bounded sublevel even as k_n changes; the selection of Z_n in (G412b) is a FIXED k_n statement, not an interchange of hard-normal and shear limits.
+
+## 113. Uniform shear reactions and exact local equilibrium (G413; stage 808)
+
+Under G407's range condition alone, without the G-null assumption of G412, let u be a soft normalized critical field, k_n,k_t>=1, lambda its quotient, and Q_lambda=B-lambda G. For every p in Z_t, both u+epsilon J_t p and u-epsilon J_t p remain in H for small epsilon. The installed target form is nonnegative on H and zero at u. Its first variation therefore vanishes in these directions. With the no-common-half energy convention,
+$$
+\boxed{k_t C_tu=-J_t^*Q_\lambda u,\qquad
+\|k_t C_tu\|\le \|J_t\|(\|B\|+d\|G\|)\sqrt{d/c}.}\tag{G413a}
+$$
+The equality holds on Z_t (the observation C_tu already lies there). Actual physical tangential forces include the fixed base square-root stiffness factors in C_t; do not identify the weighted vector with raw force components. This proves slip O(k_t^-1), not just the O(k_t^-1/2) energy bound, independently of normal hardening for fixed layout. It does not bound individual normal reactions.
+
+In a local disk of the parallel pair with no other contacts, use the physical gap g=w_1-w_2>=0. For a test eta in C_c^infinity of the disk let V_eta have transverse increments (eta/2,-eta/2) and zero membrane increment. The distribution
+$$
+p(\eta)=Q_\lambda(u,V_\eta)+k_n(C_nu,C_nV_\eta)+k_t(C_tu,C_tV_\eta)
+\tag{G413b}
+$$
+is positive: eta>=0 gives a feasible positive variation. A positive distribution is a locally finite positive Radon measure (bound on each compact set by a positive cutoff and extend the order-zero functional to continuous tests). On any compact subset of g>0 both variation signs are feasible since g is continuous; thus p is supported on g=0 locally. This is the exact weak gap equilibrium for arbitrary bounded positive constitutive coupling in the disk, with all membrane and geometric terms retained in Q_lambda. For a normal point row of base weight a_i, its term is k_n a_i g(p_i) eta(p_i). For an uncoupled homogeneous isotropic identical pair, the bending term is D_s/2 times int Hessian bilinear gap test with the usual isotropic Poisson combination; the geometric term is the actual relative transverse stress work, not assumed equal without the appropriate stress data. The averaged shear term is bounded uniformly in k_n,k_t for each fixed test by G413a. For a fixed cutoff eta equal to one at a single site, the difference between p(eta) and k_n a_i g(p_i) is uniformly bounded by the energy and shear reaction bounds. Hence pressure and point force may cancel in the weak equilibrium; neither their individual uniform boundedness nor an atom of hard pressure follows. At a hard point eta>=0 need not be an allowed variation if eta(p_i)>0, so the positive measure argument cannot be transported unchanged through the hard equality. The identity gives a precise local force-balance starting point for sharper physical regularity; no uniform C¹ or H^{2+s} estimate is inferred.
+
+## 114. Logarithmic Hardy control and a whole-field contraction lemma (G414; stage 809)
+
+Here are stronger bounds than the shell-by-shell estimate G408a. In a fixed disk of radius R (using a larger interior neighborhood if needed) put rho=|x-p|, t=log(R/rho), and integrate over t>=2. For scalar or vector h in H¹ and w in H²,
+$$
+\int_{\rho<Re^{-2}}\frac{|h|²}{\rho²t²}\,dx\le C\|h\|_{H¹}²,\qquad
+\int_{\rho<Re^{-2}}\frac{|w-w(p)|²}{\rho⁴t²}\,dx\le C\|w\|_{H²}².\tag{G414a}
+$$
+Proof of the first: in polar coordinates the left is int |h(t,theta)|²/t² dt dtheta, while int |h_t|² dt dtheta is bounded by the radial H¹ energy. Choose a starting trace t0 in [1,2] with bounded squared angular L² by averaging over that annulus. On [t0,L], integration by parts of 1/t gives an upper bound by the starting trace divided by t0 plus 2(int |h|²/t²)^1/2(int |h_t|²)^1/2 (discard the nonpositive final boundary term). Absorb and let L->infinity. Approximation by smooth functions and Fatou extend the estimate. For w use
+(w(rho,theta)-w(p))/rho = int_0^infty e^-s w_r(rho e^-s,theta) ds
+first for smooth functions. Jensen, the first estimate for grad w and (t+s)/t<=1+s/2 for t>=2 bound its weighted squared integral by a constant times ||grad w||_{H¹}²; integrate e^-s(1+s/2)². Smooth approximation in H² on the disk neighborhood preserves point values by H² continuity and proves the result by Fatou. These statements require no point value of h or grad w.
+
+For any nonnegative elastic quadratic form Q_x on a strain vector a, 0<chi<=1, and error e, convexity gives
+$$
+\boxed{Q_x((1-\chi)a+e)\le(1-\chi)Q_x(a)+Q_x(e)/\chi.}\tag{G414b}
+$$
+This retains the energy contraction instead of estimating the cross term by an unweighted triangle inequality. Choose the smooth step P(s)=35s^4-84s^5+70s^6-20s^7 for 0<=s<=1. It is increasing since P'=140s³(1-s)³; derivatives through third order vanish at endpoints, and P(0)=0,P(1)=1. Both |P'|²/P and |P''|²/P are bounded: near zero P~35s⁴ and the derivatives have orders 3,2, respectively; elsewhere use continuity. Define chi by the cutoff G409a with this P in place of its cubic, on T<t<U, T=sqrt(log(1/r)), U=log(1/r)/2, J=log(U/T), with r small enough J>=1. Then
+$$
+|\nabla\chi|²/\chi\le C/(\rho²t²J²),\qquad
+|\nabla²\chi|²/\chi\le C/(\rho⁴t²J²)
+\tag{G414c}
+$$
+on the transition (set zero when chi=0). Apply G414a to h=v or grad w. The constant mismatch |w(p)-c_w|<=C r contributes at most C r² e^{2U}/J²=Cr/J² to the integral of |w-c_w|²|Hess chi|²/chi. Hence the combined membrane and bending strain commutator has squared weighted L² norm O(J^-2), uniformly on bounded H¹/H² sublevels. This is a true one-sided energy estimate, not uniform strong H² convergence.
+
+## 115. Extension to nonproportional and coupled panels, including local contact networks (G415; stage 810)
+
+In a parallel two-panel overlap, take disjoint fixed interior disks at the distinct normal point sites as in G409. Allow arbitrary bounded uniformly positive local membrane/bending constitutive tensors, including their cross terms, and distinct materials, thicknesses and anisotropies; the elastic energy is the integral of a positive quadratic form of (sym grad v,Hess w) on each panel. Do not require the tensors to be proportional or smooth. Supports admit these compactly supported variations. The normal gap is w_1-w_2>=0 (initially touching, frictionless) and the hard normal rows are positive-weight point differences. On a disk choose c_w=w_2(p). For both panels put
+$$
+v_i'=(1-\chi)v_i,\qquad
+w_i'=(1-\chi)w_i+\chi c_w.
+\tag{G415a}
+$$
+The gap becomes (1-chi)g, preserving the full inequality, and the normal point rows vanish. The strain vector on EACH panel is (1-chi) times its old strain plus the commutator consisting of -sym(v_i tensor grad chi) and -2 sym(grad chi tensor grad w_i)-(w_i-c_w) Hess chi. Since |w_i(p)-c_w|<=Cr, G414a,c and the constitutive upper bound give int Q_x(e)/chi<=C/J² on that disk. In the core chi=1 strains vanish, outside the cutoff they are unchanged. Apply G414b to the ENTIRE coupled strain vector to obtain
+$$
+B[u']-B[u]\le C/J².\tag{G415b}
+$$
+This avoids the weighted mean-gap tensor identity needed by G409; no proportionality or absence of constitutive coupling in the disks is needed. The membrane L² and bending H¹ changes are O(e^-T sqrt(1+T)+sqrt r) on the bounded sublevel: use G408a for the shrinking disk terms and bound first-derivative cutoff terms by the outer radius times the weighted second-derivative-scale integrals in G414a,c (or the point difference inequality of G408). The constant mismatch in the gradient term is at most O(sqrt r) by direct annulus integration. No bound of this small order on the membrane H¹ or bending H² change is claimed.
+
+The construction also applies to a finite local co-oriented parallel panel network with point normal differences and unilateral pairwise gap inequalities of the form w_i-w_j>=0. At each site take a disk contained in the domains of ALL panels participating in any affected local contact or point row, with the local contact graph constant on the disk; include all overlapping affected panels, and do not cut across an intervening physical edge or incompatible fold. The point-value vector q=(w_i(p)) satisfies the local contact inequalities; choose a vector c of constants satisfying those same inequalities and all hard normal equalities at the site, with ||q-c||<=Cr by the finite-dimensional polyhedral error bound G403 (the hard feasible cone is nonempty since c=0 works). In (G415a) replace c_w on each panel by its c_i. Every repaired gap is a convex interpolation of the actual gap and a feasible constant gap. Every hard point row vanishes, and all commutator estimates still hold. This allows different local contact graphs and redundant normal rows. It is not a statement for arbitrary inclined gaps that depend on slopes/membrane fields, a contact graph changing through a site, or an arbitrary folded seam.
+
+Use G407 with a purely membrane lift, L² footprint kernels in v and grad w, prescribed transverse-gradient G, and the coercive bounded sublevel of G401. Then the shear observation changes by the small lower-order norm just estimated; correct it with J_t as before. B bounded (including its cross terms) bounds the added energy by O(r+e^-T sqrt(1+T)+sqrt r); normalize by positive sqrt(G), whose difference from one is the same small order. It follows that
+$$
+\boxed{F(r)\le C/[\log\log(1/r)]²,\quad
+0\le d-\lambda(k_n,k_t)\le C_n/[\log\log k_n]²+A_t²/(4k_t).}\tag{G415c}
+$$
+For the second inequality first use a normalized minimizer of d_t(k_n), already hard in shear, with r=||C_nu||<=sqrt(d/k_n); repair it and correct the induced slip, then apply G407c. If r=0 no repair is needed. All sufficiently large k_n and k_t>=1 are permitted independently. Constants are fixed-layout, with fixed length/observation scales, and not evaluated for a benchmark. This improves the (log log)^(-1/2) upper bound and extends its mechanical scope; it is not a sharp physical rate or equality.
+
+## 116. Positivity removes a borderline angular obstruction for the proportional pair (G416; stage 811)
+
+For the locally proportional uncoupled bending pair of G409 there is a stronger estimate using the nonnegative gap itself instead of repairing all strain fields. For g>=0 in H² on a disk and g0=g(p), on any annulus a<rho<b<=R,
+$$
+\boxed{
+\int_{a<\rho<b}\left(\frac{|\nabla g|²}{\rho²}+\frac{|g|²}{\rho⁴}\right)dx
+\le C\left(\|\nabla²g\|_{L²(\text{disk})}²+\frac{g0²}{a²}\right).}\tag{G416a}
+$$
+Proof: first work with smooth nonnegative g and angular Fourier modes g_n(rho), with mean m=g_0(rho) (here m(0)=g0). In polar orthonormal coordinates the Hessian entries of mode n are g_n'', T_n=g_n'/rho-n²g_n/rho² and i n M_n=i n(g_n'/rho-g_n/rho²). Parseval bounds their integrated squared norms by the Hessian norm. For |n|>=2, (n²-1)g_n/rho²=M_n-T_n, so the sums of squared n²g_n/rho² and g_n'/rho are controlled by the Hessian norm using n²/(n²-1)<=4/3 and |n|>=2; the angular gradient term follows too. For the mean, int |m'|²/rho drho is controlled by T_0. Also
+$$
+\int_0^R |m(\rho)-g0|²/\rho³\,d\rho
+\le \int_0^R |m'(\rho)|²/\rho\,d\rho
+$$
+by the radial identity used in G414, now Jensen and translation of unweighted dt integrals (t=log(R/rho)). Nonnegativity gives |g_1|,|g_{-1}|<=m pointwise, so their squared rho^-2 terms in area are bounded by the mean estimate and Cg0²/a². Their radial derivatives divided by rho equal T_n+g_n/rho²; angular gradient terms are already bounded. Summing proves (G416a). For a nonsmooth g use nonnegative smooth convolution on a slightly smaller disk, convergence in H² locally and convergence of point values; fix annuli strictly interior first, then exhaust. The bound involves the original disk Hessian only. It is the nonnegative gap constraint that controls the first angular harmonics; no analogous unweighted estimate for arbitrary sign-changing H² functions is asserted.
+
+For r small choose now T=log(1/r)/4, U=log(1/r)/2, J_1=U-T, and the same polynomial P with s=(t-T)/J_1 on the transition, zero before and one after. Then |grad chi|²/chi<=C/(rho² J_1²), |Hess chi|²/chi<=C/(rho⁴ J_1²). The inner radius a=R sqrt(r), and g0<=Cr makes g0²/a²<=Cr. Apply G416a to obtain an O(J_1^-2) weighted commutator energy. Keep the weighted bending mean exactly fixed via G409d, contract only the gap Hessian using G414b; the membrane is unchanged during this normal repair. The H¹ changes are exponentially small in T (bounded by C e^-T sqrt(1+T)+C sqrt r from G408a and G416a). Correct the resulting averaged shear via the pure membrane lift and normalize G as in G410. The resulting stronger estimate is
+$$
+\boxed{
+F(r)\le C/[\log(1/r)]²,\qquad
+0\le d-\lambda(k_n,k_t)\le C_n/[\log k_n]²+A_t²/(4k_t).
+}\tag{G416b}
+$$
+The assumptions for this strengthened version are the locally proportional uncoupled bending pair of G409/G410; G415 remains available when this decomposition fails. The normal term is an UPPER bound, not an asymptotic equivalent. No finite-contact approximation or assumption that the real minimizer has a particular angular shape. This does not prove a positive power, matching coefficient, or uniform count limit. Further progress requires actual hard critical-field regularity and contact reaction estimates beyond bounded H² sublevels.
+
+## 117. Status after G416 (stage 811)
+
+New: exact finite shear-coordinate relaxation with a contact-preserving G-null lift; sharp first-order shear coefficient at fixed normal stiffness; uniform weighted shear reaction bound and local positive-pressure equilibrium; weighted Hardy and strain contraction estimates; extension of the point-normal repair to arbitrary nonproportional membrane/bending coupled materials on parallel local contact graphs; stronger logarithmic-logarithmic upper bound there, and inverse squared logarithmic upper bound for the proportional nonnegative-gap pair. All actual normal point positions remain interior and shear uses fixed finite footprints. G412 and G413 are general operator results under their stated lift/coercivity hypotheses, not a proof of those hypotheses for every folded network. The new normal estimates do not settle the sharp physical saturation rate, individual hard pressure/normal reaction regularity, averaged normal ports, inclined contact or arbitrary seam repairs. No uniformity as count increases, actual reference/folded Green computation, finite-location optimizer or sharp joint count/shear law. G179–G224 remain missing. Journal unchanged. Small exact symbolic checks of the new cutoff, energy inequality identity, angular algebra and shear elimination were actually executed in this session; no full regression, FE, independent continuum audit, experiment or external proof build.

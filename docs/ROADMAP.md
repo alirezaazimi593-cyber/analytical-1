@@ -406,3 +406,7 @@ The general finite-layout deficit envelope and its modulus-to-rate transfer are 
 ## After G411 (stage 806)
 
 The G407 lift separates the regular shear penalty from the normal contact obstruction. G408–G410 give a contact-preserving point-normal repair for the physical parallel pair and a conservative joint upper order (log log k_n)^(-1/2)+O(k_t^-1). Next sharpen the physical normal modulus using actual critical-field regularity, local equilibrium and reaction structure; seek matching bounds using G411/G25. Compute certified reference/folded Green and reaction data; extend repairs to nonproportional tensors, coupled contact, averaged normal ports and layout-uniform estimates before claiming sharp count/shear laws. G179–G224, finite placement, actual row/area transition and independent validation remain open.
+
+## After G416 (stage 811)
+
+G412 gives exact finite shear-coordinate elimination and a fixed-normal first-order coefficient. G413 bounds weighted shear forces uniformly in normal hardening and identifies local pressure/point-force cancellation. G414–G416 improve the normal repair to O((log log k_n)^-2) for locally compatible coupled parallel panels and O((log k_n)^-2) for the proportional pair. Next control hard normal reactions and local regularity by the actual equilibrium, determine matching rates, and examine averaged normal ports, inclined/folded contact and count-uniform estimates. Actual reference/folded Green benchmarks, G179–G224, finite placement, row/area transition and independent validation remain open.

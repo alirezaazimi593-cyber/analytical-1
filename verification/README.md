@@ -65,3 +65,7 @@ Run `python verification/hardening_modulus_checks.py` with SymPy and assertions 
 ## Physical point-contact repair continuation
 
 Run `python verification/point_contact_repair_checks.py` with SymPy and assertions enabled for weighted gap algebra, preserved mean and gap, cutoff endpoints, logarithmic integral and shear square completion. [G407–G411](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the actual analytic estimates; these small tests do not verify the functional estimates or compute physical rates.
+
+## Whole-field contraction and shear relaxation
+
+Run `python verification/continuum_contact_hardening_checks.py` with SymPy and assertions enabled for the cutoff, convex energy identity, angular Hessian algebra and finite shear elimination/reaction checks. These were executed in the development session. [G412–G416](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) contains the functional proofs; the script does not independently validate them or evaluate a physical normal rate.
