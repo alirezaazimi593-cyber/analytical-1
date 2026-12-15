@@ -85,3 +85,7 @@ Run `python verification/green_joint_checks.py` with SymPy and assertions enable
 ## Mechanical crack-contact continuation
 
 Run `python verification/crack_contact_checks.py` with SymPy and assertions enabled for the small exact angular solution, pressure jump, bending and bump integrals, Green Gram, scaling, explicit bound algebra and pressure-tail optimization checks executed during development. [G430–G433](../docs/GENERAL_NORMAL_SHEAR_SATURATION.md) gives the analytic proofs. This does not evaluate the sharp local coefficient or independently validate any global buckling model.
+
+## G492–G496 vector-pressure identities
+
+Run from repository root: `python verification/vector_pressure_checks.py` (SymPy, assertions enabled). Checks the radial algebra, extremum identity, a rational strict coupling example and the cone-force square/atom defect. Does not solve contact equilibrium or verify individual pressure finiteness.

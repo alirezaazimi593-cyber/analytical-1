@@ -5127,3 +5127,135 @@ This is a necessary leading-order mode-selection rule. It does not imply that ev
 ## 204. Scope after G491 (stage 886)
 
 G487 proves a strict 3/5 radial-defect upper bound and the cancellation of lower-order Fourier terms. G488 proves automatic uniform mass bounds and nonconcentration for individually finite pinned scalar pressures, including strong-limit closure of that branch. G489 gives the explicit scalar anisotropic/mixed kernel criterion and its open isotropic neighborhood. G490 derives the sharp joint coefficient from individual finiteness of actual-target replacements, removing separate uniform mass/nonconcentration hypotheses in this class; G491 establishes both force limits at arbitrary relative stiffness speeds, necessary mode selection and consequent soft-pressure nonconcentration. No proof of individual finite pressure of actual reference replacements or exclusion of the infinite-pressure regime is given. General vector-gap radial estimates, sharp divergent pressure rates and coefficients, count-uniform placement, design-dependent prestress, actual reference/folded Green/reaction benchmarks, G179–G224 recovery and independent continuum audit remain open. Fixed positive connector clearance, full domains and simple linear averaged shear are unchanged. Journal theorems unchanged. The small symbolic script was executed; no FE, full regression or experiment.
+
+
+## 205. Sharp radial contraction and a common elliptic metric (G492; stage 887)
+
+Retain G487's notation, with \(a=|Y|^2,\ b=|e-Y|^2,\ |e|=1\). The exact sharp constant is
+$$
+\boxed{\theta_*=\sup_{|Y|\ge1}J(e,Y)=\mathrm e/2-1.}\tag{G492a}
+$$
+For \(b<a\) and \(a\ge1\), G487 gives \(J\le0\). For \(b\ge a\), put \(t=b/a\). Then
+$$
+J=a[t-1-(1+t)\log(t)/2]+\log(t)/2
+\le t-1-t\log(t)/2,
+$$
+since \(\log t\ge2(t-1)/(t+1)\), \(a\ge1\). The last function has its global maximum at \(t=\mathrm e\). Equality is feasible at \(a=1,b=\mathrm e\): the distance between two unit vectors ranges from 0 to 2. This proves sharpness, not merely an upper bound.
+
+For later cross-gap terms a bound on the entire plane is needed, because the nearest zero of one gap need not be nearest for another. In fact
+$$
+|J(e,Y)|\le2,\quad -1\le1-J(e,Y)\le3.\tag{G492b}
+$$
+Exchange \(a,b\) to reduce to \(b\ge a\). If \(a+b\ge1\), the triangle inequalities give \(0\le a+b-1\le2\sqrt{ab}\). Since \(\sqrt{ab}\log(b/a)\le b-a\) (the hyperbolic sine inequality), \(0\le J\le (b-a)/(a+b)\le1\). If \(a+b<1\), use \(0<1-a-b\le2\sqrt{ab}\) to obtain \(0\le J\le2(b-a)\le2\). Extend continuously at \(Y=0,e\); the limiting values are 1 and -1. The far estimate of G487 is unchanged. These global bounds need not be sharp.
+
+The sharp exterior bound also holds for every scalar elliptic-square principal kernel \(E(x)=c|A x|^2\log|Ax|\), \(c>0\), \(A\) invertible, with no restriction on its condition number. Use coordinates \(X=Ax\), choose the nearest contact in the metric \(|Ax|\), and apply the same radial defect in \(X\). The defect kills quadratic polynomials, so a quadratic ambiguity in the fundamental kernel has no effect. Fixed invertible linear coordinate changes preserve the energy and lower-order source estimates of G487b, with constants allowed to depend on \(A\). This extends G489 beyond its open isotropic neighborhood for this entire elliptic-square class; arbitrary quartic symbols are not asserted to have this form.
+
+## 206. A coupled vector-pressure contraction theorem (G493; stage 888)
+
+At each fixed interior pin, use independent compatible gap coordinates \(g\in\mathbb R^m_+\), with ALL these gap values pinned to zero in the hard problem. The local gap tests have a bounded compatible right inverse with fixed compact cutoffs and the necessary averaged-shear correction, as in G483/G486. In one fixed linear spatial coordinate system the principal gap Green matrix is
+$$
+E(X)=M |X|^2\log |X|,\qquad M=M^T>0.
+$$
+This includes a common elliptic metric as in G492; \(M\) absorbs the positive dimensional normalization. Assume the G487b lower-source estimates componentwise, including the bounded smooth correction independently of pressure mass; for strongly convergent fields and targets assume the corresponding uniform little-o defect. These hold by the G487b Fourier argument for the common scalar principal kernel and bounded, strongly precompact degree -3/-4 lower sources. They are explicit local source hypotheses, not consequences of arbitrary geometric-stiffness operators.
+
+Define \(\gamma_{jl}=1\) if \(M_{jl}\ge0\), and \(\gamma_{jl}=3\) otherwise. Suppose there exists \(w\in(0,\infty)^m\) with
+$$
+\boxed{\delta_j=(1-\theta_*) M_{jj} w_j
+-\sum_{l\ne j}\gamma_{jl}|M_{jl}|w_l>0\quad(j=1,\dots,m).}\tag{G493a}
+$$
+The condition is finite and checkable: for the nonnegative matrix \(A_0\) with zero diagonal and entries \((A_0)_{jl}=\gamma_{jl}|M_{jl}|/[(1-\theta_*)M_{jj}]\), it is equivalent to \(\rho(A_0)<1\). Indeed \(A_0w<w\) bounds its weighted maximum-row norm strictly below one, and conversely \(w=(I-A_0)^{-1}\mathbf1=\sum_{k\ge0}A_0^k\mathbf1>0\). The inverse gives explicit weights. The signed coefficients exploit the one-sided bounds in G492b.
+
+Consider a bounded family of actual locally stationary pinned hard fields, each having individually finite punctured component pressures \(\mu_l\ge0\) supported on \(g_l=0\). Fix a common nonnegative cutoff \(\chi=1\) near the pin. Write \(m_l=\int\chi\,d\mu_l,\ t_l=T_l(\chi)\), \(F=m-t\) and the exact local representation \(g=E*(\chi\mu-F\delta_0)+U\). The vector \(t\) is uniformly bounded by fixed compatible tests; annular pressures are uniformly bounded by positive tests. As in G487b, local equilibrium bounds the COMBINED source in \(H^{-2}\) independently of pressure mass. Finite measures give differentiability of all gaps and the leading logarithmic expansion of G485:
+$$
+g_j(r e)=-(MF)_j r^2\log r+o(r^2|\log r|).
+$$
+The affine terms vanish since \(g_j(0)=0\) is an interior minimum. Thus \((MF)_j\ge0\); strict positivity isolates the j-th zero. It is NOT necessary that \(F_j\ge0\).
+
+Let \(R=\max_l m_l/w_l\), and choose j attaining it. For \(R\) large, \((MF)_j\ge R(M_{jj}w_j-\sum_{l\ne j}|M_{jl}|w_l)-O(1)>0\) by (G493a). If there is no j-contact in the fixed inner disk, its mass is bounded by the annular estimate and so is R. Otherwise the nearest punctured j-contact \(r e\) exists and is isolated from zero for this field. Both \(g_j\) and its gradient vanish there. Apply the radial defect to row j, giving
+$$
+(MF)_j=\sum_l M_{jl}\int J(e,Y/r)\chi(Y)d\mu_l(Y)+O(1).
+$$
+Only the j-th pressure support is guaranteed to satisfy \(|Y|\ge r\). Use G492a for that term and the entire-plane bound G492b for the other terms. Substituting \(F=m-t\) yields
+$$
+(1-\theta_*)M_{jj}m_j-\sum_{l\ne j}\gamma_{jl}|M_{jl}|m_l\le C.
+$$
+The left side is at least \(R\delta_j\), proving a uniform bound for every \(m_l\) and \(F_l\). This proof does not select a shared nearest contact, assume a common active set, or neglect cross-gap forces.
+
+For strong energy/target convergence to a pinned locally stationary hard limit, bounded positive measures have subsequential weak measure limits \(\chi\mu_*+v\delta_0\), \(v\ge0\), by convergence of fixed residual tests away from zero. The limit has finite punctured mass, and \(F_{\rm seq}\to F_*+v\); its own leading log signs give \(MF_*\ge0\) componentwise. Suppose \(v\ne0\). Pick j maximizing \(v_j/w_j\). Then \((Mv)_j>0\), hence \((MF_{\rm seq})_j>0\) eventually, and j has punctured contacts at distances \(r\to0\) by concentration of its own measure. Apply the nearest-contact identity. At every fixed positive distance its kernel tends uniformly to zero by G487a; its remainder tends to zero by the uniform little-o of G487b. On the inner ball use G492a on the diagonal and G492b on off-diagonals; first pass to the sequence limit at a radius with zero limiting boundary mass, then shrink that radius. This gives
+$$
+(MF_*)_j+(1-\theta_*)M_{jj}v_j-\sum_{l\ne j}\gamma_{jl}|M_{jl}|v_l\le0,
+$$
+contradicting \((MF_*)_j\ge0\) and (G493a). Consequently \(v=0\), every component is nonconcentrating, and \(F_{\rm seq}\to F_*\). Finite initial members do not affect uniform vanishing mass. This proves the vector analog of G488 for this explicit coupling class, and strong-limit closure of the individually finite branch. No proof that every local hard pressure is individually finite is implied; no restriction on modal multiplicity, contact itinerary, or the number of retained gaps is used.
+
+## 207. Mechanical realization and exact material threshold (G494; stage 889)
+
+For parallel uncoupled isotropic plates with positive bending rigidities \(D_a\), let \(L\) be the independent signed incidence rows defining the gap coordinates. The principal compliance matrix is exactly
+$$
+M=(8\pi)^{-1}L\,\operatorname{diag}(D_a^{-1})L^T.
+$$
+This follows by applying the scalar biharmonic inverse to the equilibrium loads \(L^T\mu\) and taking the gaps by L; no independent minimization of incompatible membrane strains is used. If all plates have a common elliptic-square metric the same expression holds up to its common positive normalization. Linear footprint shear enters the lower source, not this principal matrix, under the source/lift hypotheses.
+
+For the physical successive-gap three-sheet stack \(g_1=w_2-w_1,\ g_2=w_3-w_2\), with identical outer rigidities \(D_o\) and middle rigidity \(D_m\), the scaled M has diagonal \(D_o^{-1}+D_m^{-1}\) and off-diagonal \(-D_m^{-1}\). Equal weights give the exact threshold for the SUFFICIENT test (G493a):
+$$
+\boxed{D_m/D_o>3/(2-\mathrm e/2)-1.}\tag{G494a}
+$$
+Indeed its nonnegative test matrix has two equal off-diagonal entries and spectral radius equal to that entry. This is a nontrivial coupled physical class with two simultaneous gaps, not an assertion of necessity for pressure nonconcentration itself. Equal-rigidity three-sheet stacks do not pass this test; the earlier local singular examples G469/G470/G474 remain admissible. The two-sheet reference has just one independent gap and needs no coupling test. Its free longitudinal edges and strictly interior connector positions are unchanged.
+
+## 208. Full vector normal–shear sharp law in the contraction class (G495; stage 890)
+
+Use G490's actual-target local replacement, ambient finite-rank coercivity, compact prescribed G, fixed finite pin layout, G478's bounded normal-invisible contact-lineality shear right inverse (not necessarily G-null), and G486's complete gap observations \(C_{n,i}=N_i g_i(p_i)\), \(N_i\) injective on the independent gap coordinates. At each pin assume the local orthant vector class of G493, including its source conditions, or the scalar case G492/G489. Assume only individual finite punctured pressure of each actual-target hard-normal replacement for all sufficiently large joint stiffnesses (also on the hard-shear slice if considered). The replacement keeps the ACTUAL shear observations unchanged. The global critical set is not assumed simple or isolated.
+
+Let \(W_i=N_i^T N_i>0\),
+$$
+q_i^*(F)=\arg\max_{q\ge0}(2F^Tq-q^TW_i q),\quad
+L_i(F)=\|N_i q_i^*(F)\|^2 .
+$$
+The solution is equivalently the projection of \(N_i^{\dagger T}F\) onto \(N_i\mathbb R_+^{m_i}\), as in G486a. In finite dimension it has a closed finite active-set evaluation: for every subset I, set \(q_I=W_{II}^{-1}F_I,\ q_{I^c}=0\), retain precisely candidates with \(q_I\ge0,\ (Wq-F)_{I^c}\ge0\) (including I empty); all retained candidates give the same unique q. This enumerates force coordinates only, not contact active sets in the plate. Complementarity gives \(q^T(Wq-F)=0\); the strong square bound
+$$
+2F^Tq-q^TWq\le L_i(F)-\|N_i(q-q_i^*(F))\|^2
+$$
+follows by expanding the objective difference and the nonnegative residual.
+
+For normalized soft critical \(u\) at \(s=\lambda(k_n,k_t)\), let \(h\) be its actual-target hard-normal replacement as in G490. The same admissible cutoff comparison gives
+$$
+Q_s[u]+k_n\|C_nu\|^2
+\ge Q_s[h]-k_n^{-1}\sum_iL_i(F_i(h))
++c_Y\|u-h\|_Y^2
++k_n\sum_i\|N_i(g_i(u)(p_i)-k_n^{-1}q_i^*(F_i(h)))\|^2 .
+$$
+Here the remaining cutoff direction reaches a hard feasible field; the removed test is cone-valued, so its pressure work is nonnegative. This proves the inequality directly, including its strong square remainder. Since \(C_th=C_tu\), apply G478 at s to h and drop the nonnegative square terms. Uniform mass and force bounds of G493 give \(d-s=O(k_n^{-1}+k_t^{-1})\), exactly by the compactness and local-coercive comparison of G490b: along each hardening sequence u converges strongly on a subsequence to a simultaneous hard critical z, and the fixed cutoff interpolation from u to z with shear correction makes h converge strongly to z too. The shear-hard part of h then has G-work tending to one. No global secant gap is needed.
+
+Every global hard critical z is individually finite in all gap components. Indeed an infinite punctured component pressure gives unbounded negative work of fixed compatible nonnegative bump tests in that component with prescribed unit pin value (G422/G433: the cutoff difference has zero pin value, and its nonnegative pressure work diverges as the inner bump shrinks). These tests have zero averaged shear by the local lift. A trial z plus a fixed bump divided by k on the diagonal gives arbitrarily large lower bounds on \(k(d-\lambda(k,k))\), contradicting the preceding inverse bound. The same argument does not prove finiteness of every hard replacement, which remains the stated hypothesis.
+
+By G493 (or G488/G489), replacement forces converge to the hard forces and the force map is continuous on the strongly compact hard critical set \(\mathcal Z\). The upper coefficient follows by dropping the strong square terms and exact shear shorting at s. For the lower coefficient choose any fixed z and use the cone-valued shrinking lifts of \(q_i^*(F_i(z))\), then the shear-lineality variation \(-J_t J_t^*Q_d z/k_t\), as in G486. Take the stiffness limit before shrinking the supports; all fixed-direction quadratic cross terms are \(O((k_n^{-1}+k_t^{-1})^2)\), and finite punctured pressure makes the bump pressure work tend to zero. Subsequence compactness of the ratio of compliances proves uniformity for all relative speeds. Thus
+$$
+\boxed{d-\lambda(k_n,k_t)=
+\max_{z\in\mathcal Z}\left[
+\frac{\sum_i L_i(F_i(z))}{k_n}+
+\frac{\|J_t^*Q_d z\|^2}{k_t}\right]
++o(k_n^{-1}+k_t^{-1}).}\tag{G495a}
+$$
+The same z supplies both contributions. This is a full-domain conditional sharp coefficient with no separate uniform mass/nonconcentration hypothesis in the coupled class, including multiple modes and arbitrary relative stiffness speeds. It is not an elementary evaluation of the hard fields or an unconditional finite-pressure theorem.
+
+## 209. Vector reaction selection and the contact atom defect (G496; stage 891)
+
+Under G495, along a convergent critical subsequence \(u\to z\), apply actual-target local minimality to h plus a fixed compatible positive bump divided by \(k_n\) with pin values \(q_i^*(F_i(z))\). The shear observations stay unchanged. Take the stiffness limit before shrinking the bump supports, exactly as in G491. The local upper coefficient tends to \(-\sum_i L_i(F_i(z))\). Combining with the strong square remainder in G495 proves
+$$
+k_n\|u-h\|_Y^2\to0,\qquad
+k_n g_i(u)(p_i)\to q_i^*(F_i(z)),\qquad
+k_t C_tu\to-J_t^*Q_d z.\tag{G496a}
+$$
+Injectivity of N gives the unweighted gap limit. The last equality is the exact G478 shear inverse at the actual target. No comparison of the sizes of \(k_n,k_t\) is needed. In particular the normal spring force in gap coordinates tends to \(W_iq_i^*\), not necessarily the effective hard point force \(F_i\).
+
+The soft positive dual pressures on a fixed interior cutoff, INCLUDING possible atoms, satisfy \(T_u=\mu_u-k_n W_i g_i(u)(p_i)\delta_{p_i}\) by local stationarity and the compatible zero-shear tests. Their masses are uniformly bounded by fixed cutoff work and (G496a). Hence the weak measure limit at each pin is
+$$
+\boxed{\mu_u\rightharpoonup \mu_z+
+[W_i q_i^*(F_i(z))-F_i(z)]\delta_{p_i}.}\tag{G496b}
+$$
+This is on compact interior tests; \(\mu_z\) denotes punctured hard pressure extended by zero at the pin. The defect is in the positive orthant and complementary to \(q_i^*\). Thus absence of a limiting contact atom is equivalent to \(W_i q_i^*=F_i\) (equivalently \(W_i^{-1}F_i\ge0\)). The conclusion concerns the limit of TOTAL soft pressure, not a claim that each soft pressure is atom-free. Even with finite hard pressures one must not silently identify the hard effective force with the actual spring force in a general vector cone. Algebraic example: \(W=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)\), \(F=(1,0)^T\), \(q^*=(1/2,0)^T\), defect \((0,1/2)^T\). This is an admissible force-coordinate example, not a constructed global plate equilibrium. Scalar positive hard force recovers G491 without a defect.
+
+If \(\theta=(1/k_n)/(1/k_n+1/k_t)\) has a limit, the actual cluster z must maximize \(\theta\sum_i L_i(F_i(z))+(1-\theta)\|J_t^*Q_d z\|^2\), by the upper coefficient evaluated at z and matching lower maximum. This remains necessary only, not sufficient to realize every tied maximizer.
+
+## 210. Scope after G496 (stage 891)
+
+G492 evaluates the sharp exterior constant and extends it to every common elliptic-square metric. G493 gives a sufficient signed spectral-radius condition for uniform vector finite-pressure bounds, nonconcentration and closure; G494 gives a coupled three-sheet realization. G495–G496 transfer the result to the complete normal/shear spectral coefficient and separate force limits, exposing the vector contact atom defect. Remaining: individual finiteness of actual reference replacements, general vector systems outside the strict coupling test (including equal-sheet chains), general anisotropic quartic kernels without a common elliptic-square metric, sharp divergent-pressure rates, varying-count uniformity, design-dependent prestress, actual reference/folded benchmark evaluation, G179–G224 recovery and independent continuum review. No journal theorem is changed. The algebraic checks do not validate continuum regularity or the actual reference branch.

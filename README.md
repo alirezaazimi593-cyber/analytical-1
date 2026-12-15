@@ -479,3 +479,7 @@ Stage 881: proved conservative replacement pressure tails, compatible mixed memb
 ## Scalar radial pressure contraction and sharp force convergence (G487–G491)
 
 Stage 886: strict logarithmic-kernel radial bound, automatic uniform mass and nonconcentration of individually finite pinned pressures, scalar anisotropic criterion, conditional sharp joint coefficient without a separate concentration assumption, and actual normal/shear force convergence with mode selection. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Individual finite pressure in the reference and general vector contact remain open.
+
+## Sharp radial constant and coupled vector contact (G492–G496)
+
+Stages 887–891: sharp exterior radial defect e/2-1, common elliptic metric, sufficient signed coupling spectral-radius criterion for finite vector pressure nonconcentration, a three-sheet material threshold, conditional sharp full-domain normal/shear saturation and actual force limits with a vector contact atom defect. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md#205-sharp-radial-contraction-and-a-common-elliptic-metric-g492-stage-887) · [Exact identity checks](verification/vector_pressure_checks.py). Individual finite pressure of actual replacements and unrestricted coupled vector contact remain open.

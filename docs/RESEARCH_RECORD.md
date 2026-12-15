@@ -233,3 +233,7 @@ G389–G394: compact positive reference, explicit material/geometry spectral tai
 ## G430–G433 (stages 825–828)
 
 [Normal–shear §§134–138](GENERAL_NORMAL_SHEAR_SATURATION.md): exact mechanical crack-contact patch with infinite pressure, unique hard minimizer and square-root energy penalty exponent with explicit variational coefficient bounds, reaction fourth-root exponent, quantitative general hard critical pressure-tail obstruction and optimized lower coefficient. Linear shear included, exactly decoupled only in the local symmetric example. Small symbolic checks actually executed; not a reference global buckling counterexample.
+
+## G492–G496 (stages 887–891)
+
+[Normal–shear §§205–210](GENERAL_NORMAL_SHEAR_SATURATION.md): exact sharp exterior radial defect; common elliptic-square metric; strict signed vector coupling criterion and three-sheet realization; sharp conditional full normal–shear coefficient, separate force convergence and limiting contact atom defect. Individually finite actual replacements remain a hypothesis; exact algebraic checks executed, not continuum validation.
