@@ -1668,3 +1668,183 @@ Matrices act on the edge coordinate, commuting with T. Explicit lower-order term
 
 G370 solves the exact rectangular averaging nullspace. G371 obtains periodized force equilibrium and evaluates the slip-divergence term on phase patches without inverting small Fourier multipliers or requiring a bounded port-force representation. G372–G373 give a closed positive phase-coupled flexibility and exposure equation, with local C² transverse exposure for arbitrary eccentricity away from finitely many seams. G374 closes the no-singular-continuous theorem for the bilateral periodic rectangular parallel-plate problem, and gives an exact necessary cross-contact-work condition in the unilateral problem. G375 supplies coupled density and atomic jump inversions and the common-footprint co-oriented forest extension. No claim of universal row count, physical transition load, uniform regularity across phase seams, sharp joint count/shear law or arbitrary-eccentricity unilateral no-Cantor theorem. The remaining contact-work obstruction is explicit. The existing equal/proportional eccentricity unilateral G341/G360 is unchanged. Proof uses exact translation identities, Hilbert projections, the existing measure-potential argument and standard BV diffuse locality (background https://doi.org/10.1093/oso/9780198502456.003.0003). No FE, full numerical execution, fitted data, experimental or independent mathematical validation; journal manuscript unchanged.
 
+## 70. Exact diffuse reconstruction with unilateral contact (G376; stages 652–654)
+
+Retain G370–G375, in particular the actual full averaged rectangular hard dictionary, constant co-oriented isotropic plates, both tangential directions, fixed interior clearance, prescribed prestress, no-half energy convention and periodic longitudinal coordinate. Work on the open phase patches of G373, further excluding the finitely many permitted endpoint phases, so each copied port is entirely permitted or entirely unpermitted. The unilateral contact is homogeneous, frictionless, initially touching. A hard optimum is attained with a bounded-mass hard optimal dual under the strict-reference assumptions of G329. The statements below do not assume a finite number of longitudinal Fourier modes, pointwise hard slip, or a finite number of normal rows. The general full-field model with finite linear normal/shear springs is unchanged.
+
+For two plates or the common-footprint forest, let m_0>0 denote the flexibility lower bound (J_* for two plates and lambda_min(J_m) for the forest). On a phase patch the exact G373b equation holds:
+$$
+D^4\boldsymbol\phi=\mathbf F_{\rm reg}dz-2M\boldsymbol\eta+2\boldsymbol\Lambda,\qquad
+M\succeq m_0\operatorname{diag}(\phi_j).
+$$
+Use diff to denote the entire nonatomic part of a finite measure, i.e. its absolutely continuous and singular continuous parts, and sc for the singular continuous part alone. For a signed measure take the same decomposition componentwise. Define S_j={z:phi_j(z)=1} on the permitted portion only and let S_j^b be its bilateral accumulation set, restricted to S_j. This removes at most countably many points of S_j. Because phi<=1 on permitted intervals, G341's Taylor argument yields phi'=phi''=0 and both traces of phi''' zero at these points. Standard diffuse BV locality (AFP, Prop. 3.92, chapter DOI 10.1093/oso/9780198502456.003.0003) implies the restriction of (D^4 phi_j)^diff to S_j^b is zero. Every nonatomic eta_j is supported on S_j^b.
+
+For a fixed compact phase subpatch, set theta=dz+sum_j |Lambda_j|^diff; all measures are restricted to the subpatch. First show that eta_j^diff << theta. Let omega=sum_j eta_j^diff and decompose omega into its part singular to theta and its absolutely continuous part. On a theta-null set supporting that singular part, write r_j=d eta_j^diff/d omega, r_j>=0, sum r_j=1 omega-a.e. Taking measure densities of G373b on S_j^b, where r_j>0, gives (M r)_j=0. Multiplying by r_j and summing contradicts r^T M r >=m_0 sum r_j²>0. Hence the singular-to-theta part is zero. Now at theta-a.e. point define the active set A(z)={j:z in S_j^b}; this set can contain components with zero density. Taking theta densities on every such set, with zero normal densities outside A, gives
+$$
+\boxed{\eta_j^{\rm diff}\ll\theta,\qquad
+\frac{d\boldsymbol\eta_{\mathcal A}^{\rm diff}}{d\theta}
+=M_{\mathcal A\mathcal A}^{-1}\left[
+\tfrac12(\mathbf F_{\rm reg})_{\mathcal A}\frac{dz}{d\theta}
++\frac{d\boldsymbol\Lambda_{\mathcal A}^{\rm diff}}{d\theta}\right].}\tag{G376}
+$$
+The inverse exists because phi_j=1 on A. The inactive vector is zero, and an empty A needs no inverse. This uses the full saturated accumulation set, not a guessed active contact configuration. The formula is exact for the actual dual and contact work, not sufficient by itself to determine those fields. In particular eta^sc is absolutely continuous with respect to sum |Lambda_j|^sc; on the singular part only the contact-work term remains. A negative component in a proposed reconstructed positive measure invalidates the proposed certificate. These arguments exhaust all open patches; the excluded finite phase points can carry atoms only.
+
+## 71. Quantitative singular-contact transfer and a complete uncoupled-region result (G377; stages 655–657)
+
+For the single two-plate interface, retain the notation J_*=1/D_eff, kappa=zeta²/S and T for the phase projection of G372. Let nu be the common bounded-mass optimal dual, and choose G_max as a uniform bound on the absolute gap on the coverage J over its unit-ball fields (Sobolev embedding); g>=0 there. Define the positive transverse contact measure
+$$
+\beta(E)=\int\sum_{j=1}^n \lambda_{j,u}(\mathbb T_L\times E)d\nu(u)
+$$
+on a phase patch. The individual reaction on the open overlap is unique as a distribution: for any smooth compactly supported prescribed gap psi choose delta w1=psi and delta v1=e1 grad psi, all other components zero; this is a hard-compatible gap lift. Its work determines the reaction pairing against psi, so local positive reactions agree. Weak measurability follows from the bounded bilinear work on these fixed lifts and the uniform mass bound; extend to continuous tests and then Borel sets. Thus beta is well-defined without imposing measurable selection of boundary multipliers. If there is an admissible constant opening r0 with B(r0,u)=G(r0,u)=0, as in the free/periodic reference, the total physical reaction mass is int g dxi_h by the contact extension; hence
+$$
+\int\lambda_u(\overline D_c)d\nu(u)
+=\int_P\int g_p(u)d\nu\,d\xi_h
+\le \sqrt{\nu(U)}K_h .
+$$
+This global upper bound holds under the stated zero-elastic/geometric-work opening condition; the local construction and estimates need only the uniform reaction mass bound of G364. Do not confuse the aggregate beta^sc with the integral of the individual singular components; their Lebesgue decompositions need not commute.
+
+For any Borel phase set, self-adjointness of T under longitudinal measure/function pairing gives
+$$
+\sum_j\int r_j\,d\Lambda_j
+=\kappa\int\sum_j\int_{\mathbb T_L}
+[\mathcal T(r g)]_j\,d\lambda_{j,u}\,d\nu(u)
+$$
+when r_j(z) are bounded real measurable tests (include the indicator of that set). The direct J_* term is zero by g_j lambda_j=0. Both sides are defined first for continuous tests and then by bounded Borel integration. Since the projection acts only in x and the copy index at fixed phase, its action preserves support in z. Uniform sup norm bounds on T imply each Lambda_j << beta. Consequently G376 implies omega=sum eta_j^sc << beta^sc. For omega-a.e. write r_j=d eta_j^sc/d omega, sum r_j=1, r_j>=0. The exact G374b equality gives the lower bound J_*/n times omega in the paired contact identity.
+
+If alpha=2h/L is irrational, T(rg)_j=(1/n)sum_k r_k g_k, so at every contact point it is between zero and G_max/n. Thus, as positive measures on a fixed open phase patch,
+$$
+\boxed{\omega\le \frac{\kappa G_{\max}}{J_*}\,\beta^{\rm sc}.}\tag{G377a}
+$$
+For clarity, integrate the G374b bound on any Borel subset of a null, nonatomic carrier of omega, and use the displayed contact identity with its r; extend r by zero elsewhere. Since omega<<beta^sc, the right-hand bound may be restricted to the singular continuous part of beta. If the longitudinal width is rational, P_0=P_q-P_mean and O=I-P_0. For a nonnegative r_j g_j bounded by r_j G_max, |P_0(r_jg_j)|<=r_j G_max and |O(r_jg_j)|<=2r_j G_max. Therefore |T(rg)_j|<=G_max(1+2/n) and the same proof gives the (not claimed sharp) bound
+$$
+\boxed{\omega\le \frac{\kappa G_{\max}(n+2)}{J_*}\,\beta^{\rm sc}.}\tag{G377b}
+$$
+These are domination of transverse measures, not just total mass estimates. At kappa=0 the contact term vanishes exactly as before. The bounds give no contradiction when beta has nonzero singular continuous mass; no sign condition is silently assumed. They localize any singular normal design to a singular transverse contact reaction and quantify its maximum mass. For a global estimate sum the disjoint phase patches, using the largest applicable constant and the global contact mass bound when available.
+
+There is a stronger statement where n=1: T=I for every longitudinal width, so J=(1/D_r)I and Lambda=0 by local contact complementarity. Thus eta^sc=0 on every permitted region with only one covered transverse copy. This conclusion does NOT require proportional eccentricity or vanishing contact reaction. In particular let w=b-a be the width of the permitted center interval. In coordinates with A_0=a-c at phase zero, J has length T+w, T=2c. If 0<w<=c, I=[c,c+w] lies in the one-copy phase interval (w,T), except possibly its endpoints. All excluded endpoints/seams are finite and cannot carry nonatomic mass. Hence
+$$
+\boxed{0<b-a\le c\ \Longrightarrow\ 
+\eta=\rho\,dy+\sum_j k_j\delta_{y_j}
+\quad\text{for the original unilateral two-plate averaged hard problem}.}\tag{G377c}
+$$
+Both physical plate edges remain free and the center/footprint clearance is still required. This is a theorem for this width regime, not an assumption imposed on the general model. For larger permitted widths the same conclusion holds locally in every one-copy phase region, and G376/G377a,b cover the other regions.
+
+## 72. Phase seam atom recovery without unproved classical traces (G378; stages 658–659)
+
+Retain the two-plate physical class of G366 with arbitrary eccentricities, and the full periodic hard dictionary (rectangular for comparison with G370). The corrected relative moment m_g=D_r Delta g+gamma C_1 div v_1 has local W^{1,p}, p<2, uniformly on the whole physical interior neighborhood of I, independently of phase seams. In G366 let b_0=m'-j be the global transverse BV flux, m=<Delta Phi+2a int g d_1 dnu>, a=gamma C_1/D_r. Using Delta(g²)=2g Delta g+2|grad g|² and the definitions of j and m_g, integration by parts in x gives the explicit first-derivative expression
+$$
+\boxed{
+b_0(y)=\frac{2}{D_r}\int\left\langle
+g\,\partial_y m_g-g_y m_g\right\rangle_x d\nu
++8\int\langle g_x g_{xy}\rangle_x d\nu .}\tag{G378a}
+$$
+Indeed m=(2/D_r)int<g m_g>dnu+2int<|grad g|²>dnu. Subtract j= int<8 g_y Delta g+4a d_1 g_y>dnu from m', use m_g/D_r=Delta g+a d_1, and use <g_y g_xx>=-<g_x g_xy>. Every product is locally L¹, the product differentiation follows by mollification in H² and W^{1,p} (g is continuous and bounded, grad g is in every finite L^r, m_g in L²); hence the identity holds distributionally and a.e. The BV representative is supplied by G366b, not by an assumed classical trace of each product.
+
+For every y_0 in I, including all phase seams and permitted endpoints,
+$$
+\boxed{k(y_0)=\eta(\{y_0\})=\frac{D_r}{2}
+\lim_{\epsilon\downarrow0}\left[
+\frac1\epsilon\int_{y_0-\epsilon}^{y_0}b_0(y)dy-
+\frac1\epsilon\int_{y_0}^{y_0+\epsilon}b_0(y)dy\right].}\tag{G378b}
+$$
+The limits exist by BV one-sided traces, taken inside the larger physical interior neighborhood, and the formula follows from Db_0=f_0 dy-2 eta/D_r. No classical fourth derivative or global C² regularity across seams is required. It is an exact seam reconstruction in terms of the full bending and membrane fields; it does not determine those fields, nor prove additional seam smoothness. The equation also implies m is W^{1,p} locally with derivative b_0+j, so m has a continuous representative across a seam. This continuity is for the corrected exposure moment, not necessarily phi''. All weights from G375b on ordinary phase patches must agree with this global formula. No half-energy or per-period factor is introduced.
+
+## 73. Cyclic phase equilibrium on the mechanically effective quotient (G379; stages 660–662)
+
+Extend G375c to a finite co-oriented parallel graph with cycles, common open overlap, constant A,E,D,C as in G368, common fixed rectangular footprint, both shear directions active, identical full allowed interval I on every labelled edge, and periodic longitudinal coordinate. Assume the full hard problem is strictly attainable and has the contact representation of G368 (automatic in the bilateral problem with lambda=0; in unilateral contact it requires the stated positive-opening lift or another proof). A translation-invariant optimal normal measure exists on each labelled edge by averaging an arbitrary continuous optimum over x (feasibility is convex, mass invariant). We select such an optimum; do not infer cyclic uniqueness or invariance of all optima from the forest argument. All critical fields remain full fields.
+
+Use G368 to construct r, a vector of force-divergence distributions, chosen orthogonal in edge coordinates to ker S_m=ker A intersect ker E:
+$$
+D\Delta^2 w+l+E r=A f,\qquad C\Delta d=A r,\quad
+S_m r=\Delta q+E^TD^{-1}(A f-l).
+$$
+This r is locally H^-2 with energy and finite normal/contact mass bounds: G368's constant matrix construction uses D Delta²w, membrane derivatives, L² l and finite measures (H² in two dimensions embeds continuously in C^0 on compact patches). It is uniquely specified by Ar and Er on the effective quotient. Outside the union of closed footprints, arbitrary compact bending and membrane variations are hard-compatible. They imply Ar=Er=0 there, so this representative is zero. Its support is thus compact in transverse physical interior J. It is not asserted to be the divergence of an actual bounded edge-force multiplier for cyclic edges.
+
+For arbitrary invisible smooth bending and membrane tests, the averaged slip increments vanish. After subtracting the contact work, stationarity and the equilibrium equations imply P_0 Ar=P_0 Er=0; hence P_0 r=0 in the effective quotient. More explicitly for Ar use a pure membrane variation grad psi in each component (the work is int Sigma:Hess psi=<C Delta d,psi>); for Er use a pure bending test psi. For observable tests choose smooth functions of x and phase, T-periodic in y on a neighborhood of J, of zero transverse mean. Grad psi and the derivatives of psi retain zero transverse mean and periodicity, so these pure membrane-gradient or pure bending variations are hard-compatible by G370. Extend by a cutoff identically one on a neighborhood of J, as in G371. Consequently the periodizations of Ar and Er annihilate all such zero-mean tests and are independent of transverse phase. Injectivity of [A;E] on (ker S_m)^perp now yields
+$$
+\boxed{\mathfrak P_T r=\mathbf C_F(x),\qquad P_0\mathbf C_F=0,\quad
+\mathbf C_F\in H^{-2}(\mathbb T_L;\mathbb R^m).}\tag{G379a}
+$$
+Here m is the number of graph edges; the phase copy number is n. This proof needs no independent edge variation on a cycle. The transverse mean in G379a is not presumed zero in x. The quotient reaction may include cycle stresses.
+
+Apply the projection T of G372 to each edge, commuting with the constant edge matrices. The copied Oq coincide by the actual hard dictionary. Periodizing the S_m equation on each open phase patch and using invisible reaction zero gives
+$$
+\Delta\mathbf q=\frac1n S_m\mathbf C_F\mathbf1
+-\mathcal T E^TD^{-1}(A\mathbf f-\mathbf l).
+$$
+Substitute into G368:
+$$
+\boxed{\begin{aligned}
+\Delta^2\mathbf g&=\mathcal J_{\rm cyc}\mathbf f+\mathbf L
+-\frac1n A^TD^{-1}E\mathbf C_F\mathbf1,\\
+\mathcal J_{\rm cyc}&=J_m(I-\mathcal T)+J_{\rm base}\mathcal T,\\
+J_{\rm base}&=A^TD^{-1}A,\quad
+J_m=J_{\rm base}-A^TD^{-1}E S_m^\dagger E^TD^{-1}A,\\
+\mathbf L&=-A^TD^{-1}\mathbf l+
+ A^TD^{-1}E S_m^\dagger(I-\mathcal T)E^TD^{-1}\mathbf l .
+\end{aligned}}\tag{G379b}
+$$
+S_m^dagger S_m acts as identity on C_F because r was chosen in the effective quotient. The operators are positive semidefinite, not necessarily invertible, and the exact inverse on the effective subspace is the Moore–Penrose inverse
+$$
+\boxed{\mathcal J_{\rm cyc}^{\dagger}
+=J_m^\dagger(I-\mathcal T)+J_{\rm base}^\dagger\mathcal T.}\tag{G379c}
+$$
+This follows by orthogonally splitting the projection and the finite edge matrices. No inversion of a small Fourier multiplier is used.
+
+The same local regularity and exposure identity as G373 apply to any selected translation-invariant optimum: the coefficient maps finite measures boundedly, L is L², the x-dependent term is H^-2_x and independent of z. For its nonzero longitudinal frequencies solve partial_x^4 v_F=the corresponding term by division by k_m^4, giving an H²_x field independent of z. For its longitudinal mean use a constant vector times z^4/24 as a local particular solution. The remaining field satisfies a biharmonic measure equation, giving W^{3,p} locally for p<2. Consequently the G373 exposure product argument gives C² transverse exposures with BV third derivatives on each compact open patch and locally L¹ regular residual (indeed L^p, p<2 as in G373). The additional polynomial is smooth, and the x-only distribution pairs with H²_x traces a.e. z. The Gram matrix M now uses the combined edge-copy index and J_cyc. These statements preserve all compatibility constraints and the original free physical edge conditions.
+
+## 74. Positive normal loads cannot disappear into the cyclic kernel (G380; stages 663–665)
+
+The essential additional fact is the compatibility of actual gaps with the effective flexibility. Set P_c=I-A^T(AA^T)^dagger A, W_c=ker(P_c E^T) as in G344. Let psi=P_c E^T w. Since P_c A^T=0,
+$$
+P_c O t^{(y)}=-\partial_y O\psi .
+$$
+By G370, the left side is periodic in y on J with zero integral over any complete transverse period. Therefore O psi(y+T)=O psi(y) whenever both copies are in J, as an H² trace identity. Thus (I-T)w belongs to W_c in component coordinates at every phase where the copies are defined (with equality a.e. in x, extended to traces by H² regularity). This uses only actual averaged shear compatibility, not unaveraged zero slip. Also g=A^T w.
+
+Recall from G368 that
+$$
+\ker J_m=\{h:\exists y,\ Ay=0,\ Ah=Ey\},\qquad
+\ker J_{\rm base}=\ker A .
+$$
+For any h in ker J_m and w_c in W_c, <A^T w_c,h>=<w_c,E y>=0, since y in ker A and P_c E^T w_c=0. Hence the difference-observable part of g is in ran J_m, and its T-projected part is in ran J_base. It follows that on the x/copy/edge Hilbert space, for each actual hard field and phase,
+$$
+\boxed{\mathbf g\in\operatorname{ran}\mathcal J_{\rm cyc}.}\tag{G380a}
+$$
+The range is closed because the two constant finite matrices act on complementary orthogonal projection spaces. Let j_+ be the smallest strictly positive eigenvalue among J_m and J_base, ignoring a matrix with no positive eigenvalues; a nontrivial graph has J_base nonzero. Let P_J=J_cyc^dagger J_cyc. Then J_cyc>=j_+ P_J. For a real vector r on the combined edge-copy indices, define h=(r_i g_i)_i. At each phase integrate the Hilbert-space identity <g,h>=<g,P_J h> over the dual:
+$$
+\sum_i r_i\phi_i=\int\langle \mathbf g,P_J h\rangle d\nu,\quad
+r^T M r=\int\langle h,\mathcal J_{\rm cyc}h\rangle d\nu .
+$$
+Cauchy–Schwarz, including integration over the dual, proves
+$$
+\boxed{
+r^T M r\ge j_+\frac{(\sum_i r_i\phi_i)^2}{\sum_i\phi_i}
+}\tag{G380b}
+$$
+whenever the denominator is positive; if it is zero all these gap observations vanish and the bound is interpreted as zero. This holds for signed r, but gives strict positivity on nonnegative nonzero vectors supported on saturated indices even if M is singular. On such indices phi_i=1; for a probability vector r the bound is >=j_+/C_phi, with C_phi a uniform finite upper bound for sum phi_i on the phase patch. C_phi follows from the energy embedding, finite number of copies and finite dual mass; some copies are outside the allowed port interval and their phi need not be <=1. This is a mechanical compatibility bound, not full positive definiteness of M. It replaces the forest coercivity step without a graph-tree restriction.
+
+## 75. Cyclic bilateral structure and measure/weight reconstruction (G381; stages 666–668)
+
+Under G379–G380 with lambda=0, select a translation-invariant hard optimum as described. Let omega=sum eta_i^sc in a phase patch and r_i=d eta_i^sc/d omega. As in G374, diffuse BV locality on saturated bilateral accumulation sets and the exact exposure equation give (M r)_i=0 wherever r_i>0. Then r^T M r=0. But sum r_i phi_i=1 and G380b gives r^T M r>=j_+/C_phi>0. This contradiction excludes every nonzero omega. Exhaust open patches and omit their finitely many boundary phases, which carry no nonatomic mass. We have proved
+$$
+\boxed{
+\text{Every longitudinally invariant hard optimum in this bilateral cyclic/forest class has }
+\eta_e=\rho_e(y)dy+\sum_j k_{e,j}\delta_{y_{e,j}}
+\text{ on each labelled edge}.}\tag{G381a}
+$$
+At least one such optimum exists by convex averaging. It is not a theorem that every noninvariant optimum has this representation, nor that the optimum on a cyclic graph is unique. Arbitrary moduli, independent eccentricities and prescribed longitudinal resultants are allowed within the stated co-oriented constant-coefficient common-footprint class. No proportional eccentricity or pointwise hard slip assumption. In unilateral contact, G380b yields instead the necessary condition r^T ell=r^T M r>=j_+/C_phi for the singular contact density ell of G374. Under the G368 contact representation, the absolute continuity of diffuse normal measures relative to dz+sum |Lambda_i|^diff in G376 also follows with this same probability-vector contradiction. The cross-contact term itself is not eliminated.
+
+For an active set A of positive diffuse or atomic weights, the corresponding linear reconstruction is M_AA x=b (b is half the regular forcing plus contact density, or minus half the third-derivative jump plus contact atom, in the appropriate measure convention of G375/G376). Here M_AA may be singular. Since an actual optimal field and measures solve it, b belongs to its range. All algebraic solutions are
+$$
+\boxed{x=M_{\mathcal A\mathcal A}^\dagger b+z,\qquad z\in\ker M_{\mathcal A\mathcal A},\quad x\ge0.}\tag{G381b}
+$$
+The inactive equations, saturation, global positivity and full structural feasibility must still hold. Crucially G380b gives sum z_i=0 for each kernel vector on saturated indices, so the total weight on this phase/active set is uniquely recovered even if individual labelled weights are not:
+$$
+\boxed{\mathbf1^T x=\mathbf1^T M_{\mathcal A\mathcal A}^\dagger b.}\tag{G381c}
+$$
+This mass identification is for a fixed actual certificate and fixed active set; it is not uniqueness of global designs. For the non-atomic reconstruction use the theta of G376 and the full saturated bilateral accumulation set, so the formula holds theta-a.e. In the bilateral case theta=dz, and the density is locally L^p on phase patches even without a lower bound on the positive eigenvalues of M_AA itself: dot Mx=b with x>=0 to obtain j_+ (sum x)^2/C_phi<=x^T b<=||b||_infty sum x. Thus sum x<=C_phi||b||_infty/j_+ for nonzero x. No global L^p bound near phase seams is inferred.
+
+## 76. Status after G381 (stage 669)
+
+G376–G377 give exact diffuse reconstruction with contact, domination of singular continuous normal mass by the singular transverse contact reaction, and unconditional exclusion of singular continuous mass in the one-copy phase region (in particular for the full interval b-a<=c, arbitrary eccentricities and unilateral contact). The unrestricted unilateral cross-contact regularity problem is not solved. G378 gives a global exact corrected flux and seam atom formula for two plates, without an unjustified classical trace at seams. G379–G381 extend the phase-coupled equilibrium and bilateral row/area decomposition to cyclic co-oriented graphs with common rectangular footprints: the cyclic flexibility is semidefinite, but actual hard gaps are in its range and positive saturated loads obey a coercive mass bound. Invariant optima exist, not necessarily unique; pseudoinverse reconstruction identifies total active weight for a fixed certificate. General folded normals, distinct footprints, actual physical transition loads and sharp finite-count/shear rates remain open. The proof uses exact virtual work, finite-dimensional range/kernel algebra, the G339 measure-potential argument and BV locality; no full numerical computation, FE, fit, experiment or independent mathematical audit. Journal manuscript unchanged.
+

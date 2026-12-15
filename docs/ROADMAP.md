@@ -383,3 +383,7 @@ Exact hard reaction and coupled gap equations no longer require proportional ecc
 
 The original rectangular averaged hard dictionary now has an exact phase reduction and closed coupled flexibility. Arbitrary-eccentricity bilateral periodic normal measures have no singular continuous part; common-footprint forests are included. Unilateral contact requires control of the explicit cross-contact measure Lambda in G373–G374, particularly its singular transverse part. Also determine seam matching, actual mechanical exposure and transition, and sharp full-dictionary count/shear recovery. General footprint dictionaries and folded/cyclic geometry remain separate extensions.
 
+## After G381 (stage 669)
+
+Contact-induced singular normal mass is now dominated by the singular transverse contact reaction; one-copy regions exclude it without proportional eccentricity. Global corrected flux recovers seam atoms. Common-footprint cyclic co-oriented graphs now have an effective quotient phase equation and bilateral no-singular-continuous structure for invariant hard optima. Next control singular transverse contact work in multi-copy regions, establish cyclic uniqueness or characterize noninvariant optima, extend to unequal footprints/folded normals, and solve actual mechanical transition and sharp count/shear recovery. Do not infer full positive definiteness or general unilateral exclusion.
+

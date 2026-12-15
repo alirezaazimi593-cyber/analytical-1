@@ -190,3 +190,7 @@ G364–G369: exact hard distributed reaction without proportional eccentricity, 
 
 G370–G375: exact rectangular hard-slip nullspace, periodized force equilibrium, closed positive phase-coupled flexibility and local transverse exposure regularity, exclusion of singular continuous normal mass for arbitrary eccentricities in the bilateral class, explicit unilateral cross-contact obstruction, coupled density/jump recovery and common-footprint forest extension. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). Unilateral cross-contact work and sharp physical rates remain open.
 
+## G376–G381 (stages 652–669)
+
+G376–G381: diffuse/contact reconstruction and singular-mass domination, unilateral one-copy no-singular-continuous result, global corrected-flux seam atoms, cyclic quotient phase equilibrium, compatibility coercivity and bilateral cyclic row/area structure for invariant optima. [Proofs](GENERAL_NORMAL_SHEAR_SATURATION.md). Multi-copy unilateral contact and sharp physical rates remain open.
+

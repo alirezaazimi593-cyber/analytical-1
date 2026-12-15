@@ -325,3 +325,7 @@ G364–G369 derive from G329/G337–G344/G352/G359–G360, exact pointwise shear
 
 G370–G375 derive from G338/G341/G344/G364–G369, moving-average differentiation, compactly supported reaction periodization, orthogonal projections, local biharmonic measure potentials and the standard BV diffuse level-set locality (Ambrosio–Fusco–Pallara Prop. 3.92, chapter DOI 10.1093/oso/9780198502456.003.0003). The coupled Gram positivity argument is derived explicitly in [normal–shear §§64–69](GENERAL_NORMAL_SHEAR_SATURATION.md). No new empirical data, FE or independent validation.
 
+## Contact transfer and cyclic continuation from 7cbca15cb3a0caef2203f97be72c1181d843adaf
+
+G376–G381 derive from G338/G341/G366/G368/G370–G375, diffuse BV level-set locality (AFP Prop. 3.92, chapter DOI 10.1093/oso/9780198502456.003.0003), exact corrected-moment differentiation, hard-compatible periodized virtual work and constant-matrix range/kernel identities. The cyclic positive-load bound is derived by projecting actual gaps and applying Cauchy–Schwarz; no external network theorem or empirical input. [Derivations](GENERAL_NORMAL_SHEAR_SATURATION.md). No FE, full numerical execution, experiments or independent audit.
+
