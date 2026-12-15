@@ -467,3 +467,7 @@ Stage 867: exact homogeneous angular Green representation for arbitrary finite a
 ## Plate-chain exponents and conditional matching global powers (G473–G477)
 
 Stage 872: two-gap reaction-direction necessity in the one-atom class; bipartite compliance theorem and exact identical m-sheet local exponent 2-1/m; hard-field growth and pressure-tail residual control; quantitative second-order spectral criterion for the full hard critical set; conditional matching joint normal/shear powers. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual hard-field regularity and the secant gap for the reference, global sharp coefficients and general contact selection remain open.
+
+## Pressure-tail theory without global secant gap (G478–G482)
+
+Stage 877: exact load-dependent shear shorting without G-null lift, normalized matrix fundamental kernel, pressure-tail to Hessian-growth implication, local hard replacement comparison and conditional matching global normal/shear powers without an assumed homogeneous tangent. [Proofs](docs/GENERAL_NORMAL_SHEAR_SATURATION.md). Actual uniform replacement pressure tails and global hard lower tails remain to be established.

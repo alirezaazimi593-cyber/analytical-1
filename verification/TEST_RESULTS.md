@@ -98,3 +98,7 @@ Executed python /tmp/multiray_tip_checks.py with SymPy; Git blob f768aa8e09cf5ee
 ## Plate-chain and matching global power checks (G473–G477)
 
 Executed python /tmp/chain_global_checks.py with SymPy; Git blob bf434dd79c06fa9bb57dd1b45732e104503146be. Output: angular derivative, chain recurrence, two-color positivity and global absorption identities: PASS. Preliminary numerical fallback for sample chain sizes was removed; final checks are exact for m=2,3,4,6 and symbolic for the general sine recurrence and scaling/absorption. These checks do not prove the continuum arguments or validate actual hard-field hypotheses. No full regression, FE or experiments.
+
+## Pressure-tail and local replacement checks (G478–G482)
+
+Executed python /tmp/pressure_replacement_checks.py with SymPy; Git blob e8fa79e0c10738439893fdd356a2a7e40a99d322. Output: target shear Schur, fundamental normalization, dyadic and pressure-rate identities: PASS. Checks are symbolic algebra/normalization identities, not an independent proof of distributional/continuum estimates, validation of actual hard replacement tails, or full regression. No FE or experiments.

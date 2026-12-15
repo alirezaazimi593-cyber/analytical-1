@@ -4659,3 +4659,162 @@ All bounds hold uniformly in the relative speed of hardening at this fixed layou
 ## 188. Scope after G477 (stage 872)
 
 G473 removes the presumed opposite directions for exactly one reaction atom per interacting isotropic gap in the two-gap case. G474 solves the connected bipartite signed-compliance class and yields the explicit arbitrary-length independent identical-plate chain beta_m=2-1/m. G475 derives a pressure-tail and actual hard-growth upper bound on the full residual for local compatible point observations; G476 supplies a separate quantitative second-order gap via limiting feasible secants to the full hard critical set; G477 combines these with the previously proved lower transfer and linear shear reduction to match joint global POWERS under explicit hypotheses. This is not a proof of G475a/G476a for the actual free-edge reference or folded member, nor an exact global leading coefficient. In particular no homogeneity/existence theorem, unrestricted multi-ray or diffuse classification, arbitrary mixed principal membrane-bending system, design-dependent prestress, count-uniform placement result, reference/folded Green/reaction benchmarks, G179–G224 recovery or independent continuum audit has been completed. Fixed positive connector clearance, full plate domains and all legitimate relative rigid modes remain unchanged. No journal theorem is altered. The small exact algebra script was executed; no FE, full regression or experiment.
+
+
+## 189. Load-dependent exact shear shorting without the G-null hypothesis (G478; stage 873)
+
+Continue G401 with fixed finite bounded point-normal and averaged two-component linear shear observations, prescribed compact nonnegative G, bounded nonnegative B, a weakly closed convex homogeneous contact cone H, B+||C_n.||²+||C_t.||² coercive on H, and finite positive simultaneous hard ceiling d. Use fixed reference metric, dimensionless stiffnesses and no common half in the forms. Keep all admissible relative rigid modes, positive clearance and actual free longitudinal edges. Assume only the G407 bounded right inverse J_t:Z_t=ran C_t -> (H intersect -H) intersect ker C_n, C_t J_t=I. Unlike G412 and G428, DO NOT require G[J_t p]=0. All stiffness-independent prestress terms are retained.
+
+For s in [0,d], put Q_s=B-sG, M_s=J_t^* Q_s J_t, R_s(h)=J_t^* Q_s h (using Riesz operators). The exact bijection u=h+J_t p, h in H intersect ker C_t, p in Z_t preserves normal observations and contact, but not necessarily G. For k_t>sup_s||M_s|| (the supremum is finite), the target quadratic form is
+$$
+Q_s[u]+k_n||C_nu||²+k_t||C_tu||²
+=Q_s[h]+k_n||C_nh||²+2p^TR_s(h)+p^T(k_tI+M_s)p .
+$$
+Complete the square to obtain
+$$
+\boxed{p_*(s,h)=-(k_tI+M_s)^{-1}R_s(h),\qquad
+\mathcal Q_s[h]=Q_s[h]+k_n||C_nh||²-
+R_s(h)^T(k_tI+M_s)^{-1}R_s(h).}\tag{G478a}
+$$
+The original buckling load is >=s iff this reduced target form is nonnegative for EVERY h in H intersect ker C_t, including G-null h. The equality is exact for all such targets, with no change of the prestate. The matrix M_s can be indefinite; it is k_t I+M_s that must be positive definite. The formula is a finite-dimensional inverse attached to the full retained field, not a closed elementary solution of the remaining cone problem. At an actual critical soft field the eliminated p is the minimizer at s=lambda, by two-sided variations in the lift. The G-null case recovers G412.
+
+Let X={h in H intersect ker C_t:G[h]=1}, E_n[h]=B[h]+k_n||C_nh||², d_t(k_n)=inf_X E_n. Uniformly for k_n>=1 and large k_t, put tau=1/k_t. The exact soft minimizer is bounded by coercivity and lambda<=d; its decomposed h is bounded, and p_*(lambda,h)=O(tau). Thus G[h]=1+O(tau)>0 for an originally normalized soft field. Since the reduced target is nonnegative and zero at this h, its rescaling to G[h]=1 gives
+$$
+\lambda=\inf_X\{E_n[h]-R_\lambda(h)^T(k_tI+M_\lambda)^{-1}R_\lambda(h)\}.
+$$
+Evaluation at the rescaled minimizer yields 0<=d_t-lambda<=C tau, uniformly in k_n. On X, E_n>=c||h||²; the correction in braces and tau||R_{d_t}(h)||² are bounded by C tau E_n. Hence for sufficiently small tau both minimizations may be compared on the common bounded sublevel E_n<=2(d+1) (use near-minimizers if needed). The finite resolvent bound ||(k_tI+M_s)^-1-tau I||<=2tau² sup||M_s|| and ||R_lambda-R_{d_t}||=O(tau) in operator norm now give
+$$
+\boxed{\lambda(k_n,k_t)=
+\inf_{h\in X}\{E_n[h]-k_t^{-1}||J_t^*Q_{d_t(k_n)}h||²\}
++O(k_t^{-2}).}\tag{G478b}
+$$
+The absolute remainder is uniform in k_n>=1, including arbitrary relative hardening speeds, at fixed layout. This is stronger than directly inserting s=d in a finite-normal problem. It does not replace the reduced target by a load-independent matrix at finite stiffness.
+
+For fixed k_n the first-order shear coefficient is the maximum of ||J_t^*Q_{d_t}h||² over its hard-shear normalized minimizers, by compactness and the same bounded-sublevel comparison as G412. Jointly as min(k_n,k_t)->infinity, let Z_d be the simultaneous hard critical set and S(h)=||J_t^*Q_d h||²; set S_min and S_max its extrema on Z_d. Compact G, finite rank R_d, coercivity and d_t->d prove
+$$
+\max\{\Delta_n+k_t^{-1}(S_{\min}-o(1)),\
+k_t^{-1}S_{\max}-O(k_t^{-2})\}
+\le d-\lambda\le\Delta_n+k_t^{-1}(S_{\max}+o(1)),
+\tag{G478c}
+$$
+where Delta_n=d-d_t. For the upper/first lower use G478b and convergence of minimizing sequences to Z_d weakly; the O(tau)||h||² corrections vanish, so the finite-rank coefficient converges along subsequences. For the second lower, evaluate G478a at s=lambda and at a normalized hard z maximizing S; d-lambda>=R_lambda(z)^T(k_tI+M_lambda)^-1R_lambda(z). This gives k_t^-1 S_max-O(k_t^-1 Delta_n+k_t^-2), or, more directly, the claimed k_t^-1 S_max-O(k_t^-2) lower bound by considering the normal-hard slice: its load differs from d by O(tau), and the full soft load is no greater. The difference of two allowed lifts is in hard contact lineality with zero normal and shear rows, hence hard two-sided stationarity makes R_d(z) independent of that choice. If S is constant over Z_d, d-lambda=Delta_n+S/k_t+o(k_t^-1) jointly. All statements need the contact-lineality right inverse, not merely a bounded ambient inverse. If its range condition fails, retain the original G401/G438 formulations.
+
+## 190. Exact matrix fundamental kernel and pressure-to-growth implication (G479; stage 874)
+
+Use the full constant strongly elliptic symmetric matrix quartic P of G461/G463 on a common interior chart in two dimensions, P(xi)>=c|xi|^4 I; never substitute the incompatible G455 Hessian relaxation. The Fourier convention in this section is forward integral exp(-i xi dot x), inverse factor (2pi)^-2. One real matrix fundamental solution is
+$$
+\boxed{\mathcal E_P(x)=\frac{1}{8\pi²}\int_{\mathbb S¹}
+(x\cdot\omega)^2\log|x\cdot\omega|\,P(\omega)^{-1}d\omega.}\tag{G479a}
+$$
+Set t² log|t|=0 at t=0. To check the normalization, the one-dimensional transform of log|t| off zero is -pi/|tau| (differentiate and use the Fourier transform of pv 1/t, obtained by the sine integral); consequently that of t² log|t| is 2pi/|tau|³ off zero. The ridge transform in the transverse coordinate contributes 2pi delta(xi dot omega_perp). Angular integration of this delta for xi!=0 gives the two directions +/-xi/|xi| with weights 1/|xi|. Thus the transform of E_P equals P(xi)^-1 off zero. Under positive scaling E_P is degree two plus a quadratic-polynomial logarithmic term. P(D) annihilates that polynomial, so P(D)E_P is homogeneous of degree -2, its transform homogeneous of degree zero. The difference of that transform from I is supported at zero and homogeneous of degree zero, impossible for a nonzero point-supported distribution in dimension two. This proves P(D)E_P=I delta_0. For P=D|xi|^4 the log-r coefficient is D^-1 |x|²/(8pi), agreeing with G430. Polynomial terms in the fundamental solution are immaterial for the local estimates.
+
+Let K=D² E_P (a Hessian-valued matrix). By differentiating the ridge twice,
+$$
+K_{ij}(x)=\frac1{8\pi²}\int \omega_i\omega_j
+[2\log|x\cdot\omega|+3]P(\omega)^{-1}\,d\omega .
+$$
+Write K(r e)=A log r+B(e), with smooth bounded angular B (rotate the angular integral so that derivatives land on the smooth rotated weights, not on log|cos theta|). Thus |grad K(x)|<=C/|x|. For |y|=s<=R, cancellation of the log scale and splitting B_R into |x|<=2s and its complement show
+$$
+||K(\cdot-y)-K||_{L²(B_R)}
+\le C s\sqrt{1+\log(R/s)}\le C_\gamma R(s/R)^\gamma,\quad 0<\gamma<1.
+$$
+On the inner region rescale by s: the constant log s cancels and the remaining logarithmic singularities at 0 and y/s are uniformly square integrable. On the outer region integrate the bound Cs/|x|. For s>=2R, the log form directly gives ||K(.-y)-K||_{B_R}<=C R(1+log(s/R)); for R<s<2R the same estimate follows by rescaling with R. These estimates are for the complete tensor, not a symmetrized scalar approximation.
+
+Suppose an actual local hard field w solves on a fixed disk, in distributions including the hard point at 0,
+$$
+P(D)w=A_0\delta_0+\int [\delta_y-\delta_0]\,d\nu(y)
++\operatorname{div}b+f ,
+\tag{G479b}
+$$
+where the measure is cut off inside a fixed larger interior disk, b,f locally L², A_0 bounded. More precisely the compensated integral acts on tests by int [V(y)-V(0)]^T dnu(y); the equation is understood only on the inner disk, and sources b,f may be truncated farther outside it. nu may be signed/vector valued. Assume for 0<sigma<1
+$$
+|\nu|(\{R<|y|<R_0\})\le C R^{-\sigma}
+$$
+and uniformly bounded mass away from the point. In a physical gap system nu=L^T(chi mu) using the actual gap map and a smooth cutoff, from G421/G475 compensation. The point coefficient also includes the cutoff compensation; it is bounded if the residual functional and cutoff are bounded. Any lineality is treated in the full W or quotient, not by an invalid local energy reduction. The local lower-order/principal and exact finite shear lift assumptions of G462 are needed to identify (G479b); without that equation this implication is not claimed.
+
+The Hessian of the compensated convolution is int [K(x-y)-K(x)] dnu(y). Use the near bound with gamma>sigma on dyadic shells s~2^-j R; the sum is <= C R^(1-sigma) sum 2^-j(gamma-sigma). Use the far bound for s~2^j R; its sum is <=C R^(1-sigma) sum (1+j)2^-j sigma. Both converge, so the convolution is well defined in H²_loc and its Hessian norm on B_R is O(R^(1-sigma)). The zeroth and first derivatives also converge locally: E_P and grad E_P are locally Hölder of any exponent below one on bounded sets, and the same compensated moment is finite. For the bounded point source the norm of K on B_R is O(R(1+|log R|)). For the truncated divergence source split |y|<=2R and farther: Young's inequality with ||grad K||_{L¹(B_3R)}=O(R) bounds the near part by CR||b||_2; Cauchy–Schwarz and ||grad K||_{L²(annulus R to fixed radius)}=O(sqrt(1+|log R|)) bound the far part by CR sqrt(1+|log R|)||b||_2. The L² f source uses the bounded local L² norm of K and contributes O(R)||f||_2. A homogeneous-equation remainder is smooth by constant-coefficient interior elliptic regularity; on a fixed smaller disk its Hessian is bounded in terms of its H² norm on the larger one. All potential norms on fixed inner disks are bounded by the stated source bounds; thus the estimate is uniform when w has bounded H² norm and the source constants are uniform. We have proved
+$$
+\boxed{||D²w||_{L²(B_R)}=O(R^{1-\sigma}).}\tag{G479c}
+$$
+Dyadic affine Poincare as in G420 gives a first-order affine expansion with remainder O(R^(2-sigma)). For a hard gap zero at the point, its derivative belongs to the contact cone lineality by feasibility; on pointed contact coordinates the derivative vanishes. Hence ||g||_{L^\infty(B_R)}=O(R^(2-sigma)) for those coordinates. Conversely this HESSIAN growth, with the physical equation and dual cone pressure of G475, implies the pressure-tail bound by the nonnegative cutoff test there. Under these assumptions the pressure tail and the full Hessian growth are equivalent in order for 0<sigma<1 (not an asymptotic equality, nor a statement that the field has a homogeneous tangent). No assertion at the endpoint sigma=0 or sigma=1; log factors and different estimates may be needed. No specific contact directions, analytic contact boundary, or unique hard field have been used.
+
+## 191. Local hard replacement: upper spectral bound without a global secant gap (G480; stage 875)
+
+Here is a different sufficient route to G477's upper order that does NOT assume G476a, an isolated eigenmode, or a homogeneous blow-up. The replacement-family hypothesis below is explicit and must not be confused with a bound on just the globally critical hard fields. Work on the already-hard-shear linear subspace with actual contact cone H and target Q_d. Use the same fixed disjoint interior disks and complete point-gap observation, local compatible gap lifts and local cone assumptions of G475. For the physical pressure-only application require G462's constant principal and lower-order conditions on each disk. Require the exact pure membrane shear correction for compact transverse increments, with norm bounded by their gradient/L² norms; it need not be G-null. Local contact is independent of these membrane corrections. For clarity all observed contact coordinates are pointed (or take a compatible quotient with no unobserved constrained coordinates).
+
+Let Y be the closed linear space of compact clamped transverse variations on the disks (H²_0 of each disk, extended by zero), together with their fixed linear normal-invisible shear corrections. Its norm ||y||_Y is the sum-of-squares Hessian norm of the transverse variations, equivalent to the full reference norm there by the bounded lift and Poincare. Local restrictions must be actual compatible component variations; not every arbitrary gap is independently available in a cyclic graph. Assume local coercivity
+$$
+Q_d[y]\ge c_Y||y||_Y²\quad(y\in Y),\quad c_Y>0 .
+\tag{G480a}
+$$
+For positive definite principal bending, bounded lower-order geometric terms, and the indicated pure membrane lift, this follows by taking sufficiently small fixed disks: ||grad w||<=C R_0||D²w|| and ||w||<=C R_0²||D²w|| for clamped compact increments. The lift costs O(R_0)||D²w|| in membrane H¹; lower-order cross terms are O(R_0)||D²w||² and other lower-order work O(R_0²)||D²w||², while the principal bending is bounded below. For a different mixed principal system verify G480a directly. Local coercivity on Y does not imply, and does not require, positivity on global secants.
+
+For each soft normalized shear-hard minimizer u of E_n with k>=1, define h=h(u) as the unique minimizer of Q_d on
+$$
+(u+Y)\cap H\cap\ker C_n .
+$$
+All fields already have hard shear. This set is nonempty: remove each point gap by multiplying the relevant gap field by 1-chi_i near its site and lifting the cutoff correction in Y, preserving the other constraints as in G475. The affine feasible set is convex and weakly closed. Q_d on u+Y is a strictly coercive quadratic in y plus a bounded linear term, so it has a unique minimizer. It is not required that G[h]=1. Since u is uniformly bounded and the fixed cutoff repair is bounded, the minimizing difference and h are uniformly bounded by coercivity; Q_d[h]>=0 since h is in the simultaneous hard cone. This is a local clamped-boundary minimization with exterior field held fixed except for the membrane shear correction, not a new global eigenproblem.
+
+For all these h(u) assume their actual local dual pressure measures satisfy a common tail bound O(R^-sigma), with 0<sigma<1, and the physical equation of G479 with uniformly bounded lower-order sources and compensated point coefficients. Alternatively assume directly both local gap growth O(R^(2-sigma)) and the pressure-tail bound for these replacements. The pressure-only version follows from G479 under its stated conditions. The local equilibrium/positivity is obtained by the same feasible compact variation argument as G475, now using minimization on u+Y. Variations in the local contact lineality annihilate the residual; it can therefore be expressed by the compatible gap functional, not by a multiplier on independent inconsistent gaps. All constants must hold for the actual family of replacements. This is NOT a proven consequence of a tail bound on Z_d alone.
+
+Write y=u-h, r=||C_nu|| and H_Y=||y||_Y. The residual estimate of G475 applies to Q_d(h,y) in this affine local problem: for a cutoff chi supported in the interior, (1-chi)y as a transverse increment with its corresponding linear lift is a feasible one-sided hard variation at h (the local gaps interpolate h and u, and the point value of the variation is zero). Hence its pairing is nonnegative. The inner residual has the compensated representation; use nonnegativity of the actual soft gaps at opposite points to bound affine slopes of the difference, exactly as G475, and use the uniform hard replacement growth. The pressure-tail dyadic estimate then yields, for small R,
+$$
+-Q_d(h,y)\le C[rR^{-\sigma}+H_Y R^{1-\sigma}+R^{2-2\sigma}].
+$$
+This argument does not assume that y itself has nonnegative gaps. More generally let M(R) uniformly bound the pointed hard replacement gap values in B_R, and W(R)>=1 bound both the outer pressure mass from R/2 to the fixed disk and the inner weighted moment int_{s<R/2}(s/R)^gamma d|mu| for some gamma in (0,1), and the point coefficients. The same proof gives -Q_d(h,y)<=C W(R)(r+R H_Y+M(R)). The moment must be finite and the compensation justified, e.g. by G421's weighted moment assumption. This version allows non-power moduli.
+
+Since u is normalized and h is hard,
+$$
+d-d_t(k)=-Q_d[u]-kr²
+\le -2Q_d(h,y)-c_Y H_Y²-kr² .
+$$
+Complete squares without using G476:
+$$
+\boxed{d-d_t(k)\le C_1\big[(k^{-1}+R²)W(R)^2+M(R)W(R)\big].}\tag{G480b}
+$$
+If the pressure-tail/growth hypotheses hold, take R=k^-1/2, W=O(R^-sigma), M=O(R^(2-sigma)), obtaining
+$$
+\boxed{0\le d-d_t(k)=O(k^{-(1-\sigma)}).}\tag{G480c}
+$$
+The same inequality retaining half the negative squares gives ||u-h(u)||_Y=O(k^-(1-sigma)/2) and ||C_nu||=O(k^-(2-sigma)/2); the distance here is to the LOCAL replacement, not a rate of distance to Z_d. The comparison does not require homogeneity of h, any global secant gap or soft active-set matching. It is an alternative sufficient hypothesis to G475–G477, not an unconditional weakening of every one of their assumptions. The normal-hardening rate follows even if the global minimizer set has degenerate secants. No count-uniform estimate follows from fixed disks and a fixed lift.
+
+## 192. Nonhomogeneous pressure-tail lower bound for compatible vector contact (G481; stage 876)
+
+Use an actual simultaneous hard normalized critical field z at one of the sites as in G475, with positive dual punctured pressure mu_z and compensated local functional T_z, full local pointed cone K_i, all relevant point gaps observed, and exact shear lift. Suppose for some interior vector b in K_i and 0<sigma<1,
+$$
+\int_{R<|x-p|<R_0} b^T d\mu_z(x)\ge c_L R^{-\sigma}
+$$
+for all sufficiently small R, where a fixed cutoff chi equals one on B_R0. For a full-dimensional cone and unit dual density, b pairs uniformly positively with unit dual vectors, so a lower bound on total variation implies this scalar condition. No angular limit or homogeneous blow-up is assumed. Let v_R be the compatible lifted transverse bump with gap b psi((x-p)/R), psi=(1-|x|²)_+², zero elsewhere, with exact shear correction. It lies in H, has zero shear, and changes no other point observations. Its gap is nonnegative; its point value is b. The compensated formula implies
+$$
+q_R=-Q_d(z,v_R)\ge \int_{R<|x-p|<R_0} b^T d\mu_z-T_z(\chi b)
+\ge c R^{-\sigma}
+$$
+for small R: on the inner ball psi<=chi=1, on the outside psi=0 and chi>=0. B[v_R]<=C R^-2 and ||C_n v_R|| is fixed by scaling. The gradient work gives G[v_R]<=C in the transverse-gradient model; even a general bounded G gives G[v_R]<=C R^-2 by the reference norm. Set A_R=C'(R^-2+k) an upper bound on Q_d[v_R]+k||C_n v_R||², with C'>0 large enough. Testing z+t v_R in the soft Rayleigh quotient and choosing t=q_R/A_R gives
+$$
+d-\lambda(k,k_t)\ge
+\frac{q_R²/A_R}{(1+(q_R/A_R)\sqrt{G[v_R]})²}.
+$$
+For R=k^-1/2 one can choose instead t=c R^-sigma/A_R using only the lower q_R bound. The numerator is >=c² R^-2sigma/A_R and the denominator tends to one even with G[v_R]=O(R^-2) since sigma<1. Hence
+$$
+\boxed{\liminf_{k\to\infty} k^{1-\sigma}
+[d-\lambda(k,k_t)]>0.}\tag{G481}
+$$
+This is uniform in every shear stiffness, including hard shear, since the trial's slip is exactly zero and the hard field is shear-free. It uses no homogeneous blow-up, unlike G472. A subsequential tail lower bound yields a subsequential conclusion; a tail order alone does not determine a sharp coefficient. The argument extends G433's scalar pressure-tail obstruction to compatible vector-valued reactions and makes the use of nonnegative dual pressure explicit. If the total pressure is finite this divergent-tail theorem does not apply; G423's finite-force lower law is a different mechanism.
+
+## 193. Conditional matching normal/shear power from actual pressures, without global gap or homogeneous tangent (G482; stage 877)
+
+Assume G480's local replacement construction and uniform upper pressure-tail and growth (or G479 pressure-only hypothesis). Suppose one actual global hard field has the lower pressure tail in G481 at the SAME sigma, 0<sigma<1. Then
+$$
+\boxed{d-d_t(k)=\Theta(k^{-(1-\sigma)}).}\tag{G482a}
+$$
+This needs neither G476's global second-order secant gap nor an assumed homogeneous contact tip. The mechanical condition is a uniform upper tail on the local hard replacement family and a nonzero lower tail on at least one actual global hard field. These conditions are not verified for the reference simply by this theorem. If the same field has a homogeneous tangent of degree beta=2-sigma, the power agrees with G472/G477; homogeneity is no longer needed for the matching order.
+
+With the G478 contact-lineality normal-invisible right inverse and S_max>0, the exact target shear relaxation adds the uniform bound O(k_t^-1) and a positive inverse shear lower order. Combining the two lower bounds (max>=half the sum) gives
+$$
+\boxed{d-\lambda(k_n,k_t)=
+\Theta(k_n^{-(1-\sigma)}+k_t^{-1}),\qquad
+\min(k_n,k_t)\to\infty.}\tag{G482b}
+$$
+This does not require G-null shear lifts, provided the actual compact local lift and lower-order assumptions of G479–G480 hold. If S_max=0 only the upper inverse-shear bound and the normal lower order are asserted; G478c refines the shear correction. For fixed budgets the crossover scales as k_t~k_n^(1-sigma) when both coefficients are positive. Exact additive leading coefficients are not inferred from order bounds.
+
+G478–G482 extend exact target-form shear elimination, derive a normalized matrix fundamental kernel and pressure-tail/full Hessian growth equivalence for the stated principal system, replace the global secant-gap hypothesis by a local clamped-replacement pressure condition, and obtain a matching conditional full-field power without a homogeneous tangent. They do NOT establish uniform sharp pressure-tail bounds for the actual replacement family, lower-tail occurrence in the free-edge reference or folded member, a sharp coefficient, an arbitrary mixed principal system or a joint count/placement law. These are distinct from the fixed-layout global-hard-field hypothesis of G477. No new empirical benchmark, design-dependent prestress, G179–G224 recovery, independent continuum audit or journal change. Only the small symbolic script was executed; no FE or full regression.
